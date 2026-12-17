@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AutoMint Labs — Developer CLI Tools &amp; Micro-SaaS Utilities</title>
+  <meta name="description" content="Independent software studio by Leonard (Republic of Korea). Digital developer utilities, CLI automation packs, and security data tools.">
+  <style>
+    :root {
+      --bg: #0b0e14;
+      --surface: #131823;
+      --surface-alt: #19202e;
+      --border: #252f42;
+      --text: #eef2f8;
+      --muted: #9aa7bd;
+      --accent: #38bdf8;
+      --accent-soft: rgba(56, 189, 248, 0.12);
+      --ok: #34d399;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .container { max-width: 1020px; margin: 0 auto; padding: 0 24px; }
+
+    header {
+      border-bottom: 1px solid var(--border);
+      background: rgba(11, 14, 20, 0.9);
+      position: sticky;
+      top: 0;
+      backdrop-filter: blur(8px);
+      z-index: 10;
+    }
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 64px;
+      gap: 16px;
+    }
+    .brand {
+      font-weight: 700;
+      font-size: 1.08rem;
+      letter-spacing: -0.01em;
+      color: var(--text);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .brand-badge {
+      font-size: 0.72rem;
+      font-weight: 600;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      border: 1px solid rgba(56, 189, 248, 0.3);
+    }
+    .nav-links {
+      display: flex;
+      gap: 20px;
+      font-size: 0.9rem;
+      flex-wrap: wrap;
+    }
+    .nav-links a { color: var(--muted); }
+    .nav-links a:hover { color: var(--text); text-decoration: none; }
+
+    .hero {
+      padding: 72px 0 56px;
+      border-bottom: 1px solid var(--border);
+    }
+    .eyebrow {
+      display: inline-block;
+      font-size: 0.8rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+      margin-bottom: 14px;
+    }
+    h1 {
+      font-size: clamp(2rem, 4vw, 2.8rem);
+      line-height: 1.2;
+      letter-spacing: -0.02em;
+      margin-bottom: 18px;
+      max-width: 780px;
+    }
+    .hero p {
+      color: var(--muted);
+      font-size: 1.06rem;
+      max-width: 680px;
+      margin-bottom: 24px;
+    }
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+    .pill {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 6px 12px;
+      border-radius: 8px;
+    }
+
+    section { padding: 56px 0; border-bottom: 1px solid var(--border); }
+    h2 {
+      font-size: 1.55rem;
+      letter-spacing: -0.015em;
+      margin-bottom: 10px;
+    }
+    .section-sub {
+      color: var(--muted);
+      margin-bottom: 28px;
+      font-size: 0.96rem;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 26px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 18px;
+    }
+    .card-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; }
+    .tag {
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 3px 9px;
+      border-radius: 6px;
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      color: var(--muted);
+      white-space: nowrap;
+    }
+    .card h3 { font-size: 1.18rem; line-height: 1.35; }
+    .card p { color: var(--muted); font-size: 0.94rem; }
+    .features {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      font-size: 0.9rem;
+      color: #cbd5e1;
+    }
+    .features li::before {
+      content: "✓ ";
+      color: var(--ok);
+      font-weight: 700;
+    }
+    .price-row {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+    }
+    .price { font-size: 1.45rem; font-weight: 700; }
+    .price-note { font-size: 0.82rem; color: var(--muted); }
+
+    .legal-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+    .legal-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 22px;
+    }
+    .legal-box h3 { font-size: 1.05rem; margin-bottom: 10px; }
+    .legal-box p { color: var(--muted); font-size: 0.9rem; }
+
+    .contact-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 26px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 18px;
+    }
+    .contact-label { font-size: 0.8rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.06em; }
+    .contact-val { font-size: 0.98rem; font-weight: 600; margin-top: 4px; word-break: break-word; }
+
+    footer {
+      padding: 32px 0 48px;
+      color: var(--muted);
+      font-size: 0.86rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand">
+        <span>AutoMint Labs</span>
+        <span class="brand-badge">Software Studio</span>
+      </div>
+      <nav class="nav-links">
+        <a href="#products">Products</a>
+        <a href="#terms">Terms</a>
+        <a href="#privacy">Privacy</a>
+        <a href="#refunds">Refunds</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <span class="eyebrow">Independent Developer Utilities</span>
+      <h1>Practical CLI tools, cost calculators, and security data feeds for software teams.</h1>
+      <p>
+        AutoMint Labs (operated by Leonard in the Republic of Korea) builds lightweight, zero-bloat
+        digital software utilities, local CLI automation packs, and developer-focused web tools.
+        All products are delivered digitally as downloadable packages and license keys.
+      </p>
+      <div class="hero-meta">
+        <span class="pill">100% Digital Software Delivery</span>
+        <span class="pill">Instant License Key Checkout</span>
+        <span class="pill">Merchant of Record: Lemon Squeezy</span>
+      </div>
+    </section>
+
+    <section id="products">
+      <h2>Digital Software Products</h2>
+      <p class="section-sub">
+        One-time digital licenses for engineers, DevSecOps teams, and AI application builders.
+      </p>
+      <div class="grid">
+        <article class="card">
+          <div>
+            <div class="card-top">
+              <h3>LLM Token &amp; Cost Simulator Pro Pack</h3>
+              <span class="tag">Digital License</span>
+            </div>
+            <p style="margin-top: 10px;">
+              Estimate monthly LLM API spend across major model providers using synced public catalog pricing,
+              cache-hit assumptions, and batch workload profiles.
+            </p>
+            <ul class="features" style="margin-top: 16px;">
+              <li>Bulk CSV &amp; JSON workload cost report exporter</li>
+              <li>Local CLI budget-check script for CI/CD pipelines</li>
+              <li>Instant digital download &amp; personal/commercial license key</li>
+            </ul>
+          </div>
+          <div class="price-row">
+            <span class="price">$9 USD</span>
+            <span class="price-note">One-time digital license</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <div>
+            <div class="card-top">
+              <h3>KEV + EPSS Vulnerability Priority CLI &amp; SARIF Gate</h3>
+              <span class="tag">DevSecOps CLI</span>
+            </div>
+            <p style="margin-top: 10px;">
+              Prioritize real-world exploited CVEs by combining CISA KEV status and FIRST EPSS probability scores
+              directly against your repository lockfiles.
+            </p>
+            <ul class="features" style="margin-top: 16px;">
+              <li>SBOM &amp; lockfile batch audit CLI with SARIF 2.1.0 output</li>
+              <li>Offline SQLite vulnerability snapshot &amp; delta feed</li>
+              <li>Instant digital download &amp; team-ready license key</li>
+            </ul>
+          </div>
+          <div class="price-row">
+            <span class="price">$19 USD</span>
+            <span class="price-note">One-time digital license</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="policies">
+      <h2>Policies &amp; Legal</h2>
+      <p class="section-sub">Clear, transparent terms for all digital software purchases.</p>
+      <div class="legal-grid">
+        <div class="legal-box" id="terms">
+          <h3>Terms of Service</h3>
+          <p>
+            All products sold by AutoMint Labs are digital software tools, CLI scripts, and downloadable
+            developer resources. Upon completing checkout, you receive a non-exclusive, non-transferable
+            license to use the software for personal or internal commercial development workflows.
+            Redistribution or resale of raw license keys or source packages is prohibited.
+          </p>
+        </div>
+
+        <div class="legal-box" id="privacy">
+          <h3>Privacy Policy</h3>
+          <p>
+            We collect only the minimum information required to deliver your digital software license and
+            provide customer support. Payments, invoicing, and global sales tax/VAT compliance are securely
+            processed by our Merchant of Record, Lemon Squeezy. We do not sell or share customer data with
+            third-party advertisers.
+          </p>
+        </div>
+
+        <div class="legal-box" id="refunds">
+          <h3>14-Day Refund Policy</h3>
+          <p>
+            If a digital software package or CLI tool does not work as described or you are not satisfied
+            with your purchase, you may request a full refund within 14 days of the transaction date by
+            contacting our support email below with your order number.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" style="border-bottom: none;">
+      <h2>Contact &amp; Operator Information</h2>
+      <p class="section-sub">Direct support for licensing, technical questions, and refund requests.</p>
+      <div class="contact-card">
+        <div>
+          <div class="contact-label">Studio / Operator</div>
+          <div class="contact-val">AutoMint Labs (Leonard)</div>
+        </div>
+        <div>
+          <div class="contact-label">Support Email</div>
+          <div class="contact-val"><a href="mailto:leonard1021@gmail.com">leonard1021@gmail.com</a></div>
+        </div>
+        <div>
+          <div class="contact-label">GitHub</div>
+          <div class="contact-val"><a href="https://github.com/leonard1021-bot" target="_blank" rel="noopener">github.com/leonard1021-bot</a></div>
+        </div>
+        <div>
+          <div class="contact-label">Country</div>
+          <div class="contact-val">Republic of Korea</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="container">
+    <span>&copy; 2026 AutoMint Labs. All rights reserved.</span>
+    <span>Digital Software &amp; Developer Utilities · Republic of Korea</span>
+  </footer>
+</body>
+</html>
