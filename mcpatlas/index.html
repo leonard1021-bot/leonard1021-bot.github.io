@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MCPAtlas — Official MCP Server Directory &amp; Config Builder</title>
+  <meta name="description" content="Browse active Model Context Protocol servers, filter by category and transport, and generate mcp.json for Cursor, Claude Desktop, and VS Code.">
+  <link rel="canonical" href="https://leonard1021-bot.github.io/mcpatlas/index.html">
+  <link rel="alternate" type="application/rss+xml" title="MCPAtlas New Servers RSS" href="feeds/new-servers.xml">
+  <link rel="stylesheet" href="assets/styles.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "MCPAtlas Directory & Config Builder",
+  "applicationCategory": "DeveloperApplication",
+  "operatingSystem": "Web, macOS, Windows, Linux",
+  "url": "https://leonard1021-bot.github.io/mcpatlas/index.html",
+  "description": "Searchable Model Context Protocol server directory and multi-client mcp.json generator."
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "name": "Featured & Top Active MCP Servers",
+  "numberOfItems": 25,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Gateco",
+      "url": "https://leonard1021-bot.github.io/mcpatlas/servers/ai-gateco-gateco.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Dubbly",
+      "url": "https://leonard1021-bot.github.io/mcpatlas/servers/ai-dubbly-dubbly.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Fabric Verify",
+      "url": "https://leonard1021-bot.github.io/mcpatlas/servers/ai-augmentev-fabric-verify.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "Marrow AI: Control Layer for AI Agents",
+      "url": "https://leonard1021-bot.github.io/mcpatlas/servers/ai-getmarrow-marrow.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "Bowmark web data: LinkedIn, Amazon, YouTube, Reddit, Airbnb, Instagram",
+      "url": "https://leonard1021-bot.github.io/mcpatlas/servers/ai-bowmark-bowmark.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "Browse AI",
+      "url": "https://leonard1021-bot.github.io/mcpatlas/servers/ai-browse-browse-ai.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "name": "AISTLabs",
+      "url": "https://leonard1021-bot.github.io/mcpatlas/servers/ai-aistlabs-aistlabs.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 8,
+      "name": "Brain Memory",
+      "url": "https://leonard1021-bot.github.io/mcpatlas/servers/ai-brainmemory-brain.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 9,
+      "name": "Ganju",
+      "url": "https://leonard1021-bot.github.io/mcpatlas/servers/ai-ganju-ganju.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 10,
+      "name": "DOS Legal Core (Vietnamese Law MCP)",
+      "url": "https://leonard1021-bot.github.io/mcpatlas/servers/ai-dos-law.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 11,
+      "name": "Perspective AI",
+      "url": "https://leonard1021-bot.github.io/mcpatlas/servers/ai-getperspective-mcp.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 12,
+      "name": "AMZ666 Amazon Research MCP",
+      "url": "https://leonard1021-bot.github.io/mcpatlas/servers/ai-amz666-amz666-mcp.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 13,
+      "name": "Elicitly",
+      "url": "https://leonard1021-bot.github.io/mcpatlas/servers/ai-elicitly-elicitly.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 14,
+      "name": "Cartesia",
+      "url": "https://leonard1021-bot.github.io/mcpatlas/servers/ai-cartesia-mcp.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 15,
+      "name": "A1 Lane",
+      "url": "https://leonard1021-bot.github.io/mcpatlas/servers/ai-a1lane-a1lane.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 16,
+      "name": "Embodier Rails — Direct Booking for AI Agents",
+      "url": "https://leonard1021-bot.github.io/mcpatlas/servers/ai-embodier-embodier-rails.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 17,
+      "name": "Echoteka - audio mastering for AI songs",
+      "url": "https://leonard1021-bot.github.io/mcpatlas/servers/ai-echoteka-mastering.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 18,
+      "name": "toolbox",
+      "url": "https://leonard1021-bot.github.io/mcpatlas/servers/ai-airshelf-mcp-toolbox.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 19,
+      "name": "garmlink",
+      "url": "https://leonard1021-bot.github.io/mcpatlas/servers/ai-garmlink-garmlink.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 20,
+      "name": "AgentPlaybooks",
+      "url": "https://leonard1021-bot.github.io/mcpatlas/servers/ai-agentplaybooks-agentplaybooks.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 21,
+      "name": "ChatImg AI Image & Character Studio",
+      "url": "https://leonard1021-bot.github.io/mcpatlas/servers/ai-chatimg-image-generator.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 22,
+      "name": "DeepChart by CVIL",
+      "url": "https://leonard1021-bot.github.io/mcpatlas/servers/ai-cvil-deepchart.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 23,
+      "name": "CAPPZ Marketplace",
+      "url": "https://leonard1021-bot.github.io/mcpatlas/servers/ai-cappz-cappz-market.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 24,
+      "name": "Buivo",
+      "url": "https://leonard1021-bot.github.io/mcpatlas/servers/ai-buivo-buivo.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 25,
+      "name": "Watchfire by 1Alexander",
+      "url": "https://leonard1021-bot.github.io/mcpatlas/servers/ai-1alexander-watchfire.html"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Where does MCPAtlas source its server list?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "MCPAtlas syncs directly from the official Model Context Protocol Registry API and indexes active latest server versions."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which MCP client config formats are supported?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "MCPAtlas generates ready-to-use JSON configurations for Cursor (.cursor/mcp.json), Claude Desktop (claude_desktop_config.json), and VS Code (.vscode/mcp.json)."
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+  <header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">M</span>
+      <span class="brand-text">MCPAtlas</span>
+      <span class="brand-badge">Official MCP Index</span>
+    </a>
+    <nav class="main-nav" aria-label="Primary Navigation">
+      <a href="index.html">Directory &amp; Builder</a>
+      <a href="v1/catalog.json">JSON API</a>
+      <a href="feeds/new-servers.xml">RSS Feed</a>
+      <a class="nav-cta-secondary" href="https://polar.sh/" target="_blank" rel="noopener noreferrer">Pro Kit ($19)</a>
+      <a class="nav-cta" href="https://polar.sh/" target="_blank" rel="noopener noreferrer">Feature Server ($29/30d)</a>
+    </nav>
+  </div>
+</header>
+  <main class="container main-content">
+    
+<section class="hero">
+  <h1>Official MCP Server Registry Directory &amp; One-Click <code>mcp.json</code> Builder</h1>
+  <p>Browse verified active Model Context Protocol servers synced from the official MCP Registry. Filter by domain category or transport and generate ready-to-use configs for Cursor, Claude Desktop, and VS Code.</p>
+  <div class="stats-row">
+    <div class="stat-pill"><strong>1473</strong> active servers</div>
+    <div class="stat-pill"><strong>9</strong> domain categories</div>
+    <div class="stat-pill"><strong>5</strong> transport runtimes</div>
+    <div class="stat-pill">Source mode: <strong>live</strong></div>
+  </div>
+</section>
+
+<div id="server-inspector" class="detail-inspector hidden"></div>
+
+<section class="panel" style="margin-bottom:24px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;">
+  <div>
+    <span class="badge badge-featured">Featured Slot Open</span>
+    <h3 style="margin:6px 0 4px;">Pin your MCP server at the top of MCPAtlas</h3>
+    <p class="muted" style="margin:0;">Self-serve 30-day Featured placement ($29) across the directory and category hubs.</p>
+  </div>
+  <a class="btn btn-primary" href="https://polar.sh/" target="_blank" rel="noopener noreferrer">Promote Your MCP Server ($29 / 30d)</a>
+</section>
+
+<section style="margin-bottom:20px;">
+  <div class="chip-row" aria-label="Category Hubs"><a class="chip" href="categories/general-utilities.html">General Utilities <span>(486)</span></a>
+<a class="chip" href="categories/coding-ide.html">Coding &amp; IDE <span>(417)</span></a>
+<a class="chip" href="categories/ai-media.html">AI &amp; Media <span>(181)</span></a>
+<a class="chip" href="categories/web-search.html">Web &amp; Search <span>(116)</span></a>
+<a class="chip" href="categories/productivity-docs.html">Productivity &amp; Docs <span>(80)</span></a>
+<a class="chip" href="categories/security-auth.html">Security &amp; Auth <span>(69)</span></a>
+<a class="chip" href="categories/finance-commerce.html">Finance &amp; Commerce <span>(68)</span></a>
+<a class="chip" href="categories/databases-data.html">Databases &amp; Data <span>(39)</span></a>
+<a class="chip" href="categories/devops-cloud.html">DevOps &amp; Cloud <span>(17)</span></a></div>
+  <div class="chip-row" aria-label="Transport Hubs"><a class="chip" href="transports/streamable-http.html">Streamable HTTP <span>(1376)</span></a>
+<a class="chip" href="transports/stdio-npm.html">Stdio (NPM / npx) <span>(117)</span></a>
+<a class="chip" href="transports/stdio-pypi.html">Stdio (PyPI / uvx) <span>(23)</span></a>
+<a class="chip" href="transports/sse.html">SSE (Server-Sent Events) <span>(11)</span></a>
+<a class="chip" href="transports/oci-container.html">OCI Container (Docker) <span>(4)</span></a></div>
+</section>
+
+<section class="grid-2">
+  <div>
+    <div class="panel" style="margin-bottom:14px;">
+      <div class="controls">
+        <input id="search-input" type="search" placeholder="Search MCP servers, packages, or capabilities..." aria-label="Search MCP servers">
+        <select id="category-filter" aria-label="Filter by category">
+          <option value="">All Categories</option>
+          <option value="general-utilities">General Utilities (486)</option>
+<option value="coding-ide">Coding &amp; IDE (417)</option>
+<option value="ai-media">AI &amp; Media (181)</option>
+<option value="web-search">Web &amp; Search (116)</option>
+<option value="productivity-docs">Productivity &amp; Docs (80)</option>
+<option value="security-auth">Security &amp; Auth (69)</option>
+<option value="finance-commerce">Finance &amp; Commerce (68)</option>
+<option value="databases-data">Databases &amp; Data (39)</option>
+<option value="devops-cloud">DevOps &amp; Cloud (17)</option>
+        </select>
+        <select id="transport-filter" aria-label="Filter by transport">
+          <option value="">All Transports</option>
+          <option value="streamable-http">Streamable HTTP (1376)</option>
+<option value="stdio-npm">Stdio (NPM / npx) (117)</option>
+<option value="stdio-pypi">Stdio (PyPI / uvx) (23)</option>
+<option value="sse">SSE (Server-Sent Events) (11)</option>
+<option value="oci-container">OCI Container (Docker) (4)</option>
+        </select>
+      </div>
+      <div style="display:flex;justify-content:space-between;align-items:center;font-size:0.86rem;" class="muted">
+        <span id="result-count">Loading catalog...</span>
+        <span id="page-info">Page 1</span>
+      </div>
+    </div>
+    <div id="server-grid" class="server-list">
+      <div class="panel">Loading 1473 servers from <code>v1/catalog.json</code>...</div>
+    </div>
+    <div class="pagination-bar">
+      <button type="button" class="btn" id="prev-page-btn">&larr; Previous</button>
+      <button type="button" class="btn" id="next-page-btn">Next &rarr;</button>
+    </div>
+  </div>
+
+  <aside class="builder-sticky">
+    <div class="panel">
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;">
+        <h2 style="margin:0;font-size:1.15rem;">One-Click <code>mcp.json</code> Builder</h2>
+        <span class="badge"><span id="selected-count">0</span> selected</span>
+      </div>
+      <p class="muted" style="font-size:0.85rem;margin:8px 0 12px;">Check any servers on the left to merge them into a single client configuration.</p>
+      <div class="tabs">
+        <button type="button" class="tab-btn active" data-client-tab="cursor">Cursor</button>
+        <button type="button" class="tab-btn" data-client-tab="claude">Claude Desktop</button>
+        <button type="button" class="tab-btn" data-client-tab="vscode">VS Code</button>
+      </div>
+      <pre class="code-box" id="builder-output">{}</pre>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;">
+        <button type="button" class="btn btn-primary" id="copy-builder-btn">Copy mcp.json</button>
+        <button type="button" class="btn" id="download-builder-btn">Download JSON</button>
+        <button type="button" class="btn" id="clear-builder-btn">Clear</button>
+      </div>
+    </div>
+
+    <div class="panel" style="margin-top:16px;">
+      <h3 style="margin-bottom:6px;">MCPAtlas Pro Snapshot &amp; Team Sync CLI ($19)</h3>
+      <p class="muted" style="font-size:0.86rem;margin-top:0;">Download the full offline bundle (<code>catalog.json</code>, <code>catalog.csv</code>, indexed <code>catalog.sqlite</code>, standalone <code>mcpatlas_sync.py</code> CLI, and GitHub Actions workflow).</p>
+      <a class="btn btn-primary" style="display:inline-block;" href="https://polar.sh/" target="_blank" rel="noopener noreferrer">Get Pro Snapshot Kit ($19)</a>
+    </div>
+  </aside>
+</section>
+
+<section class="hosting-section">
+  <div class="section-head">
+    <h2>Deploy &amp; Host Remote MCP Servers</h2>
+    <p class="muted">Production infrastructure references for Streamable HTTP, SSE, and containerized MCP servers.</p>
+  </div>
+  <div class="hosting-grid"><a class="hosting-card" href="https://developers.cloudflare.com/agents/guides/remote-mcp-server/" target="_blank" rel="noopener noreferrer">
+  <div class="hosting-top"><span class="badge">Cloudflare Docs</span><span class="badge badge-muted">Official Guide</span></div>
+  <h4>Deploy Remote Streamable-HTTP MCP on Cloudflare Workers</h4>
+  <span class="hosting-link">Open deployment guide &rarr;</span>
+</a><a class="hosting-card" href="https://docs.digitalocean.com/products/app-platform/" target="_blank" rel="noopener noreferrer">
+  <div class="hosting-top"><span class="badge">DigitalOcean Docs</span><span class="badge badge-muted">Official Guide</span></div>
+  <h4>Run Containerized &amp; Stdio MCP Bridges on DigitalOcean</h4>
+  <span class="hosting-link">Open deployment guide &rarr;</span>
+</a><a class="hosting-card" href="https://modelcontextprotocol.io/docs/concepts/transports" target="_blank" rel="noopener noreferrer">
+  <div class="hosting-top"><span class="badge">MCP Official Docs</span><span class="badge badge-muted">Official Guide</span></div>
+  <h4>MCP Remote Transport &amp; Enterprise Auth Specification</h4>
+  <span class="hosting-link">Open deployment guide &rarr;</span>
+</a></div>
+</section>
+
+<section class="faq-list" style="margin-top:28px;">
+  <h2>Frequently Asked Questions</h2>
+  <details open>
+    <summary>Where does MCPAtlas source its server list?</summary>
+    <p class="muted">MCPAtlas syncs directly from the official Model Context Protocol Registry API, deduplicating versions so only active, latest releases are indexed.</p>
+  </details>
+  <details>
+    <summary>What is the difference between Streamable HTTP, SSE, npx, and uvx?</summary>
+    <p class="muted">Streamable HTTP and SSE connect to remote HTTPS endpoints without local installs, while stdio-npm (npx) and stdio-pypi (uvx) run local MCP server packages inside your workstation or IDE.</p>
+  </details>
+  <details>
+    <summary>How do teams keep .cursor/mcp.json or claude_desktop_config.json synchronized?</summary>
+    <p class="muted">The Pro Snapshot Kit includes <code>mcpatlas_sync.py</code>, a zero-dependency Python 3.12 CLI and GitHub Actions template that filters by category/transport and outputs diffs for added or deprecated servers.</p>
+  </details>
+</section>
+
+  </main>
+  <footer class="site-footer">
+  <div class="container footer-inner">
+    <div>
+      <strong>MCPAtlas</strong> — Automated Directory synced from the Official Model Context Protocol Registry.
+      <div class="muted">Indexed active servers: 1473 · Last build: 2026-12-18T12:08:49Z</div>
+    </div>
+    <div class="footer-links">
+      <a href="index.html">Directory</a>
+      <a href="v1/catalog.json">v1/catalog.json</a>
+      <a href="feeds/new-servers.xml">RSS 2.0</a>
+    </div>
+  </div>
+</footer>
+  <script src="assets/app.js" defer></script>
+</body>
+</html>
