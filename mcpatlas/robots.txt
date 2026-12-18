@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://leonard1021-bot.github.io/mcpatlas/sitemap.xml
