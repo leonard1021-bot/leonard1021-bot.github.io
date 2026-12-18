@@ -1,7 +1,7 @@
 (function () {
   "use strict";
 
-  const STATIC_SLUGS = new Set(["ai-1alexander-watchfire", "ai-a1lane-a1lane", "ai-agentplaybooks-agentplaybooks", "ai-airshelf-mcp-toolbox", "ai-aistlabs-aistlabs", "ai-amz666-amz666-mcp", "ai-augmentev-fabric-verify", "ai-bowmark-bowmark", "ai-brainmemory-brain", "ai-browse-browse-ai", "ai-buivo-buivo", "ai-cappz-cappz-market", "ai-cartesia-mcp", "ai-chatimg-image-generator", "ai-cvil-deepchart", "ai-dos-law", "ai-dubbly-dubbly", "ai-echoteka-mastering", "ai-elicitly-elicitly", "ai-embodier-embodier-rails", "ai-ganju-ganju", "ai-garmlink-garmlink", "ai-gateco-gateco", "ai-getmarrow-marrow", "ai-getperspective-mcp"]);
+  const STATIC_SLUGS = new Set(["ai-a1lane-a1lane", "ai-airshelf-mcp-toolbox", "ai-aistlabs-aistlabs", "ai-amz666-amz666-mcp", "ai-ankimcp-anki-mcp-server", "ai-audiopod-audiopod", "ai-augmentev-fabric-verify", "ai-bowmark-bowmark", "ai-brainmemory-brain", "ai-browse-browse-ai", "ai-cartesia-mcp", "ai-chainhilt-wallet", "ai-cuehuman-mcp", "ai-dinglebear-labby", "ai-dos-law", "ai-dubbly-dubbly", "ai-echoteka-mastering", "ai-elicitly-elicitly", "ai-embodier-embodier-rails", "ai-flinger-mcp", "ai-ganju-ganju", "ai-garmlink-garmlink", "ai-gateco-gateco", "ai-getmarrow-marrow", "ai-getperspective-mcp"]);
   const PAGE_SIZE = 30;
 
   const state = {

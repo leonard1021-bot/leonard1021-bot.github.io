@@ -3,21 +3,21 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>DeepChart by CVIL (ai.cvil/deepchart) — MCPAtlas</title>
-  <meta name="description" content="Extract calibrated CSV, JSON &amp; Markdown from chart images &amp; PDFs ($0.003/chart, keyless 20/day). Transport: streamable-http. Copy ready-to-use mcp.json for Cursor, Claude Desktop, and VS Code.">
-  <link rel="canonical" href="https://leonard1021-bot.github.io/mcpatlas/servers/ai-cvil-deepchart.html">
+  <title>ChainHilt Wallet (ai.chainhilt/wallet) — MCPAtlas</title>
+  <meta name="description" content="MCP wallet for AI agents to swap, bridge and trade Hyperliquid and Polymarket via the ChainHilt API Transport: stdio-npm. Copy ready-to-use mcp.json for Cursor, Claude Desktop, and VS Code.">
+  <link rel="canonical" href="https://leonard1021-bot.github.io/mcpatlas/servers/ai-chainhilt-wallet.html">
   <link rel="alternate" type="application/rss+xml" title="MCPAtlas New Servers RSS" href="../feeds/new-servers.xml">
   <link rel="stylesheet" href="../assets/styles.css">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "SoftwareApplication",
-  "name": "DeepChart by CVIL",
-  "alternateName": "ai.cvil/deepchart",
-  "softwareVersion": "0.2.0",
+  "name": "ChainHilt Wallet",
+  "alternateName": "ai.chainhilt/wallet",
+  "softwareVersion": "0.0.5",
   "applicationCategory": "DeveloperApplication",
-  "url": "https://leonard1021-bot.github.io/mcpatlas/servers/ai-cvil-deepchart.html",
-  "description": "Extract calibrated CSV, JSON & Markdown from chart images & PDFs ($0.003/chart, keyless 20/day)."
+  "url": "https://leonard1021-bot.github.io/mcpatlas/servers/ai-chainhilt-wallet.html",
+  "description": "MCP wallet for AI agents to swap, bridge and trade Hyperliquid and Polymarket via the ChainHilt API"
 }
 </script>
 <script type="application/ld+json">
@@ -27,10 +27,10 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How do I install DeepChart by CVIL in Cursor or Claude Desktop?",
+      "name": "How do I install ChainHilt Wallet in Cursor or Claude Desktop?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Copy the streamable-http JSON snippet from MCPAtlas into .cursor/mcp.json or claude_desktop_config.json."
+        "text": "Copy the stdio-npm JSON snippet from MCPAtlas into .cursor/mcp.json or claude_desktop_config.json."
       }
     }
   ]
@@ -57,21 +57,21 @@
   <main class="container main-content">
     
 <nav class="muted" style="margin-bottom:14px;font-size:0.88rem;">
-  <a href="../index.html">Directory</a> / <a href="../categories/coding-ide.html">Coding &amp; IDE</a> / <span>DeepChart by CVIL</span>
+  <a href="../index.html">Directory</a> / <a href="../categories/coding-ide.html">Coding &amp; IDE</a> / <span>ChainHilt Wallet</span>
 </nav>
 
 <section class="hero">
   <div class="badge-row" style="margin-top:0;margin-bottom:10px;">
     <a class="badge" href="../categories/coding-ide.html">Coding &amp; IDE</a>
-    <a class="badge" href="../transports/streamable-http.html">streamable-http</a> <a class="badge" href="../transports/stdio-npm.html">stdio-npm</a> 
-    <span class="badge badge-muted">v0.2.0</span>
+    <a class="badge" href="../transports/stdio-npm.html">stdio-npm</a> 
+    <span class="badge badge-muted">v0.0.5</span>
   </div>
-  <h1>DeepChart by CVIL</h1>
-  <div class="server-name" style="margin-bottom:10px;">ai.cvil/deepchart</div>
-  <p>Extract calibrated CSV, JSON &amp; Markdown from chart images &amp; PDFs ($0.003/chart, keyless 20/day).</p>
+  <h1>ChainHilt Wallet</h1>
+  <div class="server-name" style="margin-bottom:10px;">ai.chainhilt/wallet</div>
+  <p>MCP wallet for AI agents to swap, bridge and trade Hyperliquid and Polymarket via the ChainHilt API</p>
   <div style="display:flex;gap:10px;flex-wrap:wrap;">
-    <a class="btn" href="https://github.com/cvil-ai/deepchart-js" target="_blank" rel="noopener noreferrer">Source Repository</a><a class="btn" href="https://cvil.ai/deepchart" target="_blank" rel="noopener noreferrer">Official Website</a>
-    <a class="btn btn-primary" href="../index.html?server=ai-cvil-deepchart">Open in Interactive Builder</a>
+    <a class="btn" href="https://github.com/bancorprotocol/chainhilt-wallet" target="_blank" rel="noopener noreferrer">Source Repository</a><a class="btn" href="https://chainhilt.ai" target="_blank" rel="noopener noreferrer">Official Website</a>
+    <a class="btn btn-primary" href="../index.html?server=ai-chainhilt-wallet">Open in Interactive Builder</a>
   </div>
 </section>
 
@@ -81,25 +81,37 @@
     <h3>Cursor (<code>.cursor/mcp.json</code>)</h3>
     <pre class="code-box">{
   &quot;mcpServers&quot;: {
-    &quot;ai-cvil-deepchart&quot;: {
-      &quot;url&quot;: &quot;https://mcp.cvil.ai/mcp&quot;
+    &quot;ai-chainhilt-wallet&quot;: {
+      &quot;command&quot;: &quot;npx&quot;,
+      &quot;args&quot;: [
+        &quot;-y&quot;,
+        &quot;chainhilt&quot;
+      ]
     }
   }
 }</pre>
     <h3>Claude Desktop (<code>claude_desktop_config.json</code>)</h3>
     <pre class="code-box">{
   &quot;mcpServers&quot;: {
-    &quot;ai-cvil-deepchart&quot;: {
-      &quot;url&quot;: &quot;https://mcp.cvil.ai/mcp&quot;
+    &quot;ai-chainhilt-wallet&quot;: {
+      &quot;command&quot;: &quot;npx&quot;,
+      &quot;args&quot;: [
+        &quot;-y&quot;,
+        &quot;chainhilt&quot;
+      ]
     }
   }
 }</pre>
     <h3>VS Code (<code>.vscode/mcp.json</code>)</h3>
     <pre class="code-box">{
   &quot;servers&quot;: {
-    &quot;ai-cvil-deepchart&quot;: {
-      &quot;type&quot;: &quot;http&quot;,
-      &quot;url&quot;: &quot;https://mcp.cvil.ai/mcp&quot;
+    &quot;ai-chainhilt-wallet&quot;: {
+      &quot;type&quot;: &quot;stdio&quot;,
+      &quot;command&quot;: &quot;npx&quot;,
+      &quot;args&quot;: [
+        &quot;-y&quot;,
+        &quot;chainhilt&quot;
+      ]
     }
   }
 }</pre>
@@ -109,12 +121,12 @@
     <h2>Registry Metadata</h2>
     <table class="data-table">
       <tbody>
-        <tr><th>Canonical Name</th><td><code>ai.cvil/deepchart</code></td></tr>
-        <tr><th>Version</th><td>0.2.0</td></tr>
+        <tr><th>Canonical Name</th><td><code>ai.chainhilt/wallet</code></td></tr>
+        <tr><th>Version</th><td>0.0.5</td></tr>
         <tr><th>Category</th><td><a href="../categories/coding-ide.html">Coding &amp; IDE</a></td></tr>
-        <tr><th>Primary Transport</th><td><a href="../transports/streamable-http.html">streamable-http</a></td></tr>
-        <tr><th>Endpoint / Package</th><td><code>https://mcp.cvil.ai/mcp</code></td></tr>
-        <tr><th>Updated At</th><td>2026-12-16T03:48:51.880722Z</td></tr>
+        <tr><th>Primary Transport</th><td><a href="../transports/stdio-npm.html">stdio-npm</a></td></tr>
+        <tr><th>Endpoint / Package</th><td><code>chainhilt</code></td></tr>
+        <tr><th>Updated At</th><td>2026-12-18T12:39:34.515218Z</td></tr>
       </tbody>
     </table>
     <div style="margin-top:16px;">
@@ -128,29 +140,29 @@
   <table class="data-table">
     <thead><tr><th>Server</th><th>Primary Transport</th><th>Version</th></tr></thead>
     <tbody><tr>
-  <td><a href="../servers/ai-gateco-gateco.html">Gateco</a><div class="server-name">ai.gateco/gateco</div></td>
-  <td><a href="../transports/stdio-pypi.html">stdio-pypi</a></td>
-  <td>v1.15.1</td>
-</tr><tr>
-  <td><a href="../servers/ai-dubbly-dubbly.html">Dubbly</a><div class="server-name">ai.dubbly/dubbly</div></td>
-  <td><a href="../transports/streamable-http.html">streamable-http</a></td>
-  <td>v0.1.0</td>
-</tr><tr>
-  <td><a href="../servers/ai-augmentev-fabric-verify.html">Fabric Verify</a><div class="server-name">ai.augmentev/fabric-verify</div></td>
-  <td><a href="../transports/streamable-http.html">streamable-http</a></td>
-  <td>v0.3.3</td>
-</tr><tr>
-  <td><a href="../servers/ai-getmarrow-marrow.html">Marrow AI: Control Layer for AI Agents</a><div class="server-name">ai.getmarrow/marrow</div></td>
+  <td><a href="../servers/ai-cuehuman-mcp.html">CueHuman</a><div class="server-name">ai.cuehuman/mcp</div></td>
   <td><a href="../transports/stdio-npm.html">stdio-npm</a></td>
-  <td>v3.9.133</td>
+  <td>v1.0.4</td>
 </tr><tr>
-  <td><a href="../servers/ai-browse-browse-ai.html">Browse AI</a><div class="server-name">ai.browse/browse-ai</div></td>
+  <td><a href="../servers/ai-cartesia-mcp.html">Cartesia</a><div class="server-name">ai.cartesia/mcp</div></td>
   <td><a href="../transports/streamable-http.html">streamable-http</a></td>
-  <td>v0.2.3</td>
+  <td>v1.18.0</td>
 </tr><tr>
-  <td><a href="../servers/ai-brainmemory-brain.html">Brain Memory</a><div class="server-name">ai.brainmemory/brain</div></td>
+  <td><a href="../servers/ai-dinglebear-labby.html">Labby</a><div class="server-name">ai.dinglebear/labby</div></td>
+  <td><a href="../transports/stdio-npm.html">stdio-npm</a></td>
+  <td>v2.11.0</td>
+</tr><tr>
+  <td><a href="../servers/ai-audiopod-audiopod.html">AudioPod AI</a><div class="server-name">ai.audiopod/audiopod</div></td>
   <td><a href="../transports/streamable-http.html">streamable-http</a></td>
-  <td>v0.14.0</td>
+  <td>v2026.12.18</td>
+</tr><tr>
+  <td><a href="../servers/ai-ankimcp-anki-mcp-server.html">Anki MCP Server</a><div class="server-name">ai.ankimcp/anki-mcp-server</div></td>
+  <td><a href="../transports/stdio-npm.html">stdio-npm</a></td>
+  <td>v0.28.1</td>
+</tr><tr>
+  <td><a href="../servers/ai-flinger-mcp.html">Flinger</a><div class="server-name">ai.flinger/mcp</div></td>
+  <td><a href="../transports/streamable-http.html">streamable-http</a></td>
+  <td>v0.2.25</td>
 </tr></tbody>
   </table>
 </section>
@@ -180,7 +192,7 @@
   <div class="container footer-inner">
     <div>
       <strong>MCPAtlas</strong> — Automated Directory synced from the Official Model Context Protocol Registry.
-      <div class="muted">Indexed active servers: 1473 · Last build: 2026-12-18T12:08:49Z</div>
+      <div class="muted">Indexed active servers: 1473 · Last build: 2026-12-18T20:12:37Z</div>
     </div>
     <div class="footer-links">
       <a href="../index.html">Directory</a>

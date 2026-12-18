@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-18T12:08:49Z",
-  "fetched_at": "2026-12-18T12:08:34Z",
+  "generated_at": "2026-12-18T20:12:37Z",
+  "fetched_at": "2026-12-18T20:12:21Z",
   "live_sources_ok": true,
   "source_mode": "live",
   "total_servers": 1473,
@@ -10,14 +10,14 @@
   "skipped_non_latest": 0,
   "category_counts": {
     "ai-media": 181,
-    "coding-ide": 417,
-    "databases-data": 39,
+    "coding-ide": 418,
+    "databases-data": 34,
     "devops-cloud": 17,
-    "finance-commerce": 68,
-    "general-utilities": 486,
+    "finance-commerce": 69,
+    "general-utilities": 489,
     "productivity-docs": 80,
-    "security-auth": 69,
-    "web-search": 116
+    "security-auth": 70,
+    "web-search": 115
   },
   "transport_counts": {
     "oci-container": 4,
@@ -27,6 +27,612 @@
     "streamable-http": 1376
   },
   "servers": [
+    {
+      "slug": "ai-cuehuman-mcp",
+      "name": "ai.cuehuman/mcp",
+      "title": "CueHuman",
+      "description": "Human-in-the-loop for AI agents: ask a human by email or SMS for a decision, a file or form data.",
+      "version": "1.0.4",
+      "status": "active",
+      "is_latest": true,
+      "category": "coding-ide",
+      "transports": [
+        "stdio-npm"
+      ],
+      "primary_transport": "stdio-npm",
+      "remote_urls": {},
+      "packages": {
+        "npm": "@cuehuman/mcp"
+      },
+      "primary_remote_url": "",
+      "primary_package": "@cuehuman/mcp",
+      "repository_url": "https://github.com/cuehuman/mcp-server",
+      "website_url": "https://cuehuman.ai",
+      "published_at": "2026-12-18T20:03:07.855498Z",
+      "updated_at": "2026-12-18T20:03:07.855498Z",
+      "is_featured": false,
+      "featured_url": "",
+      "featured_expires_at": "",
+      "mcp_snippets": {
+        "claude": {
+          "mcpServers": {
+            "ai-cuehuman-mcp": {
+              "command": "npx",
+              "args": [
+                "-y",
+                "@cuehuman/mcp"
+              ]
+            }
+          }
+        },
+        "cursor": {
+          "mcpServers": {
+            "ai-cuehuman-mcp": {
+              "command": "npx",
+              "args": [
+                "-y",
+                "@cuehuman/mcp"
+              ]
+            }
+          }
+        },
+        "vscode": {
+          "servers": {
+            "ai-cuehuman-mcp": {
+              "type": "stdio",
+              "command": "npx",
+              "args": [
+                "-y",
+                "@cuehuman/mcp"
+              ]
+            }
+          }
+        },
+        "entries": {
+          "claude": {
+            "command": "npx",
+            "args": [
+              "-y",
+              "@cuehuman/mcp"
+            ]
+          },
+          "cursor": {
+            "command": "npx",
+            "args": [
+              "-y",
+              "@cuehuman/mcp"
+            ]
+          },
+          "vscode": {
+            "type": "stdio",
+            "command": "npx",
+            "args": [
+              "-y",
+              "@cuehuman/mcp"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "slug": "ai-cartesia-mcp",
+      "name": "ai.cartesia/mcp",
+      "title": "Cartesia",
+      "description": "Cartesia voice AI: text-to-speech, speech-to-text, voice cloning, and voice management.",
+      "version": "1.18.0",
+      "status": "active",
+      "is_latest": true,
+      "category": "coding-ide",
+      "transports": [
+        "streamable-http",
+        "stdio-pypi"
+      ],
+      "primary_transport": "streamable-http",
+      "remote_urls": {
+        "streamable-http": "https://mcp.cartesia.ai/mcp"
+      },
+      "packages": {
+        "pypi": "cartesia-mcp"
+      },
+      "primary_remote_url": "https://mcp.cartesia.ai/mcp",
+      "primary_package": "cartesia-mcp",
+      "repository_url": "https://github.com/cartesia-ai/cartesia-mcp",
+      "website_url": "https://docs.cartesia.ai/tools/ai/mcp",
+      "published_at": "2026-12-18T19:44:13.169656Z",
+      "updated_at": "2026-12-18T19:44:13.169656Z",
+      "is_featured": false,
+      "featured_url": "",
+      "featured_expires_at": "",
+      "mcp_snippets": {
+        "claude": {
+          "mcpServers": {
+            "ai-cartesia-mcp": {
+              "url": "https://mcp.cartesia.ai/mcp"
+            }
+          }
+        },
+        "cursor": {
+          "mcpServers": {
+            "ai-cartesia-mcp": {
+              "url": "https://mcp.cartesia.ai/mcp"
+            }
+          }
+        },
+        "vscode": {
+          "servers": {
+            "ai-cartesia-mcp": {
+              "type": "http",
+              "url": "https://mcp.cartesia.ai/mcp"
+            }
+          }
+        },
+        "entries": {
+          "claude": {
+            "url": "https://mcp.cartesia.ai/mcp"
+          },
+          "cursor": {
+            "url": "https://mcp.cartesia.ai/mcp"
+          },
+          "vscode": {
+            "type": "http",
+            "url": "https://mcp.cartesia.ai/mcp"
+          }
+        }
+      }
+    },
+    {
+      "slug": "ai-dinglebear-labby",
+      "name": "ai.dinglebear/labby",
+      "title": "Labby",
+      "description": "Rust MCP gateway with Code Mode, authentication, setup, logs, CLI, HTTP API, and operator web UI.",
+      "version": "2.11.0",
+      "status": "active",
+      "is_latest": true,
+      "category": "coding-ide",
+      "transports": [
+        "stdio-npm"
+      ],
+      "primary_transport": "stdio-npm",
+      "remote_urls": {},
+      "packages": {
+        "npm": "@dinglebear/labby"
+      },
+      "primary_remote_url": "",
+      "primary_package": "@dinglebear/labby",
+      "repository_url": "https://github.com/dinglebear-ai/labby",
+      "website_url": "https://github.com/dinglebear-ai/labby",
+      "published_at": "2026-12-18T17:27:42.154293Z",
+      "updated_at": "2026-12-18T17:27:42.154293Z",
+      "is_featured": false,
+      "featured_url": "",
+      "featured_expires_at": "",
+      "mcp_snippets": {
+        "claude": {
+          "mcpServers": {
+            "ai-dinglebear-labby": {
+              "command": "npx",
+              "args": [
+                "-y",
+                "@dinglebear/labby"
+              ]
+            }
+          }
+        },
+        "cursor": {
+          "mcpServers": {
+            "ai-dinglebear-labby": {
+              "command": "npx",
+              "args": [
+                "-y",
+                "@dinglebear/labby"
+              ]
+            }
+          }
+        },
+        "vscode": {
+          "servers": {
+            "ai-dinglebear-labby": {
+              "type": "stdio",
+              "command": "npx",
+              "args": [
+                "-y",
+                "@dinglebear/labby"
+              ]
+            }
+          }
+        },
+        "entries": {
+          "claude": {
+            "command": "npx",
+            "args": [
+              "-y",
+              "@dinglebear/labby"
+            ]
+          },
+          "cursor": {
+            "command": "npx",
+            "args": [
+              "-y",
+              "@dinglebear/labby"
+            ]
+          },
+          "vscode": {
+            "type": "stdio",
+            "command": "npx",
+            "args": [
+              "-y",
+              "@dinglebear/labby"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "slug": "ai-aistlabs-aistlabs",
+      "name": "ai.aistlabs/aistlabs",
+      "title": "AISTLabs",
+      "description": "Video, image and audio generation on top AI models for agents, with an AI director built in.",
+      "version": "1.109.0",
+      "status": "active",
+      "is_latest": true,
+      "category": "ai-media",
+      "transports": [
+        "streamable-http"
+      ],
+      "primary_transport": "streamable-http",
+      "remote_urls": {
+        "streamable-http": "https://aistlabs.ai/mcp"
+      },
+      "packages": {},
+      "primary_remote_url": "https://aistlabs.ai/mcp",
+      "primary_package": "",
+      "repository_url": "https://github.com/aistlabs-ai/aistlabs-mcp",
+      "website_url": "https://aistlabs.ai",
+      "published_at": "2026-12-18T17:05:19.68145Z",
+      "updated_at": "2026-12-18T17:05:19.68145Z",
+      "is_featured": false,
+      "featured_url": "",
+      "featured_expires_at": "",
+      "mcp_snippets": {
+        "claude": {
+          "mcpServers": {
+            "ai-aistlabs-aistlabs": {
+              "url": "https://aistlabs.ai/mcp"
+            }
+          }
+        },
+        "cursor": {
+          "mcpServers": {
+            "ai-aistlabs-aistlabs": {
+              "url": "https://aistlabs.ai/mcp"
+            }
+          }
+        },
+        "vscode": {
+          "servers": {
+            "ai-aistlabs-aistlabs": {
+              "type": "http",
+              "url": "https://aistlabs.ai/mcp"
+            }
+          }
+        },
+        "entries": {
+          "claude": {
+            "url": "https://aistlabs.ai/mcp"
+          },
+          "cursor": {
+            "url": "https://aistlabs.ai/mcp"
+          },
+          "vscode": {
+            "type": "http",
+            "url": "https://aistlabs.ai/mcp"
+          }
+        }
+      }
+    },
+    {
+      "slug": "ai-audiopod-audiopod",
+      "name": "ai.audiopod/audiopod",
+      "title": "AudioPod AI",
+      "description": "Separate speakers and stems, transcribe, remove noise, make speech, voices, music and MIDI.",
+      "version": "2026.12.18",
+      "status": "active",
+      "is_latest": true,
+      "category": "coding-ide",
+      "transports": [
+        "streamable-http"
+      ],
+      "primary_transport": "streamable-http",
+      "remote_urls": {
+        "streamable-http": "https://mcp.audiopod.ai"
+      },
+      "packages": {},
+      "primary_remote_url": "https://mcp.audiopod.ai",
+      "primary_package": "",
+      "repository_url": "https://github.com/AudiopodAI/audiopod-mcp",
+      "website_url": "https://docs.audiopod.ai/agents",
+      "published_at": "2026-12-18T14:07:03.559669Z",
+      "updated_at": "2026-12-18T14:07:03.559669Z",
+      "is_featured": false,
+      "featured_url": "",
+      "featured_expires_at": "",
+      "mcp_snippets": {
+        "claude": {
+          "mcpServers": {
+            "ai-audiopod-audiopod": {
+              "url": "https://mcp.audiopod.ai"
+            }
+          }
+        },
+        "cursor": {
+          "mcpServers": {
+            "ai-audiopod-audiopod": {
+              "url": "https://mcp.audiopod.ai"
+            }
+          }
+        },
+        "vscode": {
+          "servers": {
+            "ai-audiopod-audiopod": {
+              "type": "http",
+              "url": "https://mcp.audiopod.ai"
+            }
+          }
+        },
+        "entries": {
+          "claude": {
+            "url": "https://mcp.audiopod.ai"
+          },
+          "cursor": {
+            "url": "https://mcp.audiopod.ai"
+          },
+          "vscode": {
+            "type": "http",
+            "url": "https://mcp.audiopod.ai"
+          }
+        }
+      }
+    },
+    {
+      "slug": "ai-ankimcp-anki-mcp-server",
+      "name": "ai.ankimcp/anki-mcp-server",
+      "title": "Anki MCP Server",
+      "description": "MCP server for Anki flashcards: adaptive review, notes, media, and deck management via AnkiConnect.",
+      "version": "0.28.1",
+      "status": "active",
+      "is_latest": true,
+      "category": "coding-ide",
+      "transports": [
+        "stdio-npm"
+      ],
+      "primary_transport": "stdio-npm",
+      "remote_urls": {},
+      "packages": {
+        "npm": "@ankimcp/anki-mcp-server"
+      },
+      "primary_remote_url": "",
+      "primary_package": "@ankimcp/anki-mcp-server",
+      "repository_url": "https://github.com/ankimcp/anki-mcp-server",
+      "website_url": "https://ankimcp.ai",
+      "published_at": "2026-12-18T13:38:05.96449Z",
+      "updated_at": "2026-12-18T13:38:05.96449Z",
+      "is_featured": false,
+      "featured_url": "",
+      "featured_expires_at": "",
+      "mcp_snippets": {
+        "claude": {
+          "mcpServers": {
+            "ai-ankimcp-anki-mcp-server": {
+              "command": "npx",
+              "args": [
+                "-y",
+                "@ankimcp/anki-mcp-server"
+              ]
+            }
+          }
+        },
+        "cursor": {
+          "mcpServers": {
+            "ai-ankimcp-anki-mcp-server": {
+              "command": "npx",
+              "args": [
+                "-y",
+                "@ankimcp/anki-mcp-server"
+              ]
+            }
+          }
+        },
+        "vscode": {
+          "servers": {
+            "ai-ankimcp-anki-mcp-server": {
+              "type": "stdio",
+              "command": "npx",
+              "args": [
+                "-y",
+                "@ankimcp/anki-mcp-server"
+              ]
+            }
+          }
+        },
+        "entries": {
+          "claude": {
+            "command": "npx",
+            "args": [
+              "-y",
+              "@ankimcp/anki-mcp-server"
+            ]
+          },
+          "cursor": {
+            "command": "npx",
+            "args": [
+              "-y",
+              "@ankimcp/anki-mcp-server"
+            ]
+          },
+          "vscode": {
+            "type": "stdio",
+            "command": "npx",
+            "args": [
+              "-y",
+              "@ankimcp/anki-mcp-server"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "slug": "ai-chainhilt-wallet",
+      "name": "ai.chainhilt/wallet",
+      "title": "ChainHilt Wallet",
+      "description": "MCP wallet for AI agents to swap, bridge and trade Hyperliquid and Polymarket via the ChainHilt API",
+      "version": "0.0.5",
+      "status": "active",
+      "is_latest": true,
+      "category": "coding-ide",
+      "transports": [
+        "stdio-npm"
+      ],
+      "primary_transport": "stdio-npm",
+      "remote_urls": {},
+      "packages": {
+        "npm": "chainhilt"
+      },
+      "primary_remote_url": "",
+      "primary_package": "chainhilt",
+      "repository_url": "https://github.com/bancorprotocol/chainhilt-wallet",
+      "website_url": "https://chainhilt.ai",
+      "published_at": "2026-12-18T12:39:34.515218Z",
+      "updated_at": "2026-12-18T12:39:34.515218Z",
+      "is_featured": false,
+      "featured_url": "",
+      "featured_expires_at": "",
+      "mcp_snippets": {
+        "claude": {
+          "mcpServers": {
+            "ai-chainhilt-wallet": {
+              "command": "npx",
+              "args": [
+                "-y",
+                "chainhilt"
+              ]
+            }
+          }
+        },
+        "cursor": {
+          "mcpServers": {
+            "ai-chainhilt-wallet": {
+              "command": "npx",
+              "args": [
+                "-y",
+                "chainhilt"
+              ]
+            }
+          }
+        },
+        "vscode": {
+          "servers": {
+            "ai-chainhilt-wallet": {
+              "type": "stdio",
+              "command": "npx",
+              "args": [
+                "-y",
+                "chainhilt"
+              ]
+            }
+          }
+        },
+        "entries": {
+          "claude": {
+            "command": "npx",
+            "args": [
+              "-y",
+              "chainhilt"
+            ]
+          },
+          "cursor": {
+            "command": "npx",
+            "args": [
+              "-y",
+              "chainhilt"
+            ]
+          },
+          "vscode": {
+            "type": "stdio",
+            "command": "npx",
+            "args": [
+              "-y",
+              "chainhilt"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "slug": "ai-flinger-mcp",
+      "name": "ai.flinger/mcp",
+      "title": "Flinger",
+      "description": "Your AI builds it. Flinger runs it.",
+      "version": "0.2.25",
+      "status": "active",
+      "is_latest": true,
+      "category": "coding-ide",
+      "transports": [
+        "streamable-http",
+        "stdio-npm"
+      ],
+      "primary_transport": "streamable-http",
+      "remote_urls": {
+        "streamable-http": "https://mcp.flinger.ai/mcp"
+      },
+      "packages": {
+        "npm": "flinger-mcp"
+      },
+      "primary_remote_url": "https://mcp.flinger.ai/mcp",
+      "primary_package": "flinger-mcp",
+      "repository_url": "https://github.com/flingerapps/mcp",
+      "website_url": "https://go.flinger.ai",
+      "published_at": "2026-12-18T12:09:30.168111Z",
+      "updated_at": "2026-12-18T12:09:30.168111Z",
+      "is_featured": false,
+      "featured_url": "",
+      "featured_expires_at": "",
+      "mcp_snippets": {
+        "claude": {
+          "mcpServers": {
+            "ai-flinger-mcp": {
+              "url": "https://mcp.flinger.ai/mcp"
+            }
+          }
+        },
+        "cursor": {
+          "mcpServers": {
+            "ai-flinger-mcp": {
+              "url": "https://mcp.flinger.ai/mcp"
+            }
+          }
+        },
+        "vscode": {
+          "servers": {
+            "ai-flinger-mcp": {
+              "type": "http",
+              "url": "https://mcp.flinger.ai/mcp"
+            }
+          }
+        },
+        "entries": {
+          "claude": {
+            "url": "https://mcp.flinger.ai/mcp"
+          },
+          "cursor": {
+            "url": "https://mcp.flinger.ai/mcp"
+          },
+          "vscode": {
+            "type": "http",
+            "url": "https://mcp.flinger.ai/mcp"
+          }
+        }
+      }
+    },
     {
       "slug": "ai-gateco-gateco",
       "name": "ai.gateco/gateco",
@@ -456,69 +1062,6 @@
       }
     },
     {
-      "slug": "ai-aistlabs-aistlabs",
-      "name": "ai.aistlabs/aistlabs",
-      "title": "AISTLabs",
-      "description": "Video, image and audio generation on top AI models for agents, with an AI director built in.",
-      "version": "1.107.0",
-      "status": "active",
-      "is_latest": true,
-      "category": "ai-media",
-      "transports": [
-        "streamable-http"
-      ],
-      "primary_transport": "streamable-http",
-      "remote_urls": {
-        "streamable-http": "https://aistlabs.ai/mcp"
-      },
-      "packages": {},
-      "primary_remote_url": "https://aistlabs.ai/mcp",
-      "primary_package": "",
-      "repository_url": "https://github.com/aistlabs-ai/aistlabs-mcp",
-      "website_url": "https://aistlabs.ai",
-      "published_at": "2026-12-18T00:40:40.079761Z",
-      "updated_at": "2026-12-18T00:40:40.079761Z",
-      "is_featured": false,
-      "featured_url": "",
-      "featured_expires_at": "",
-      "mcp_snippets": {
-        "claude": {
-          "mcpServers": {
-            "ai-aistlabs-aistlabs": {
-              "url": "https://aistlabs.ai/mcp"
-            }
-          }
-        },
-        "cursor": {
-          "mcpServers": {
-            "ai-aistlabs-aistlabs": {
-              "url": "https://aistlabs.ai/mcp"
-            }
-          }
-        },
-        "vscode": {
-          "servers": {
-            "ai-aistlabs-aistlabs": {
-              "type": "http",
-              "url": "https://aistlabs.ai/mcp"
-            }
-          }
-        },
-        "entries": {
-          "claude": {
-            "url": "https://aistlabs.ai/mcp"
-          },
-          "cursor": {
-            "url": "https://aistlabs.ai/mcp"
-          },
-          "vscode": {
-            "type": "http",
-            "url": "https://aistlabs.ai/mcp"
-          }
-        }
-      }
-    },
-    {
       "slug": "ai-brainmemory-brain",
       "name": "ai.brainmemory/brain",
       "title": "Brain Memory",
@@ -919,72 +1462,6 @@
               "-y",
               "elicitly"
             ]
-          }
-        }
-      }
-    },
-    {
-      "slug": "ai-cartesia-mcp",
-      "name": "ai.cartesia/mcp",
-      "title": "Cartesia",
-      "description": "Cartesia voice AI: text-to-speech, speech-to-text, voice cloning, and voice management.",
-      "version": "1.17.0",
-      "status": "active",
-      "is_latest": true,
-      "category": "coding-ide",
-      "transports": [
-        "streamable-http",
-        "stdio-pypi"
-      ],
-      "primary_transport": "streamable-http",
-      "remote_urls": {
-        "streamable-http": "https://mcp.cartesia.ai/mcp"
-      },
-      "packages": {
-        "pypi": "cartesia-mcp"
-      },
-      "primary_remote_url": "https://mcp.cartesia.ai/mcp",
-      "primary_package": "cartesia-mcp",
-      "repository_url": "https://github.com/cartesia-ai/cartesia-mcp",
-      "website_url": "https://docs.cartesia.ai/tools/ai/mcp",
-      "published_at": "2026-12-17T05:13:48.864639Z",
-      "updated_at": "2026-12-17T05:13:48.864639Z",
-      "is_featured": false,
-      "featured_url": "",
-      "featured_expires_at": "",
-      "mcp_snippets": {
-        "claude": {
-          "mcpServers": {
-            "ai-cartesia-mcp": {
-              "url": "https://mcp.cartesia.ai/mcp"
-            }
-          }
-        },
-        "cursor": {
-          "mcpServers": {
-            "ai-cartesia-mcp": {
-              "url": "https://mcp.cartesia.ai/mcp"
-            }
-          }
-        },
-        "vscode": {
-          "servers": {
-            "ai-cartesia-mcp": {
-              "type": "http",
-              "url": "https://mcp.cartesia.ai/mcp"
-            }
-          }
-        },
-        "entries": {
-          "claude": {
-            "url": "https://mcp.cartesia.ai/mcp"
-          },
-          "cursor": {
-            "url": "https://mcp.cartesia.ai/mcp"
-          },
-          "vscode": {
-            "type": "http",
-            "url": "https://mcp.cartesia.ai/mcp"
           }
         }
       }
@@ -2358,159 +2835,6 @@
       }
     },
     {
-      "slug": "ai-cuehuman-mcp",
-      "name": "ai.cuehuman/mcp",
-      "title": "CueHuman",
-      "description": "Human-in-the-loop for AI agents: ask a human by email or SMS for a decision, a file or form data.",
-      "version": "1.0.3",
-      "status": "active",
-      "is_latest": true,
-      "category": "coding-ide",
-      "transports": [
-        "stdio-npm"
-      ],
-      "primary_transport": "stdio-npm",
-      "remote_urls": {},
-      "packages": {
-        "npm": "@cuehuman/mcp"
-      },
-      "primary_remote_url": "",
-      "primary_package": "@cuehuman/mcp",
-      "repository_url": "https://github.com/cuehuman/mcp-server",
-      "website_url": "https://cuehuman.ai",
-      "published_at": "2026-12-14T16:23:37.053104Z",
-      "updated_at": "2026-12-14T16:23:37.053104Z",
-      "is_featured": false,
-      "featured_url": "",
-      "featured_expires_at": "",
-      "mcp_snippets": {
-        "claude": {
-          "mcpServers": {
-            "ai-cuehuman-mcp": {
-              "command": "npx",
-              "args": [
-                "-y",
-                "@cuehuman/mcp"
-              ]
-            }
-          }
-        },
-        "cursor": {
-          "mcpServers": {
-            "ai-cuehuman-mcp": {
-              "command": "npx",
-              "args": [
-                "-y",
-                "@cuehuman/mcp"
-              ]
-            }
-          }
-        },
-        "vscode": {
-          "servers": {
-            "ai-cuehuman-mcp": {
-              "type": "stdio",
-              "command": "npx",
-              "args": [
-                "-y",
-                "@cuehuman/mcp"
-              ]
-            }
-          }
-        },
-        "entries": {
-          "claude": {
-            "command": "npx",
-            "args": [
-              "-y",
-              "@cuehuman/mcp"
-            ]
-          },
-          "cursor": {
-            "command": "npx",
-            "args": [
-              "-y",
-              "@cuehuman/mcp"
-            ]
-          },
-          "vscode": {
-            "type": "stdio",
-            "command": "npx",
-            "args": [
-              "-y",
-              "@cuehuman/mcp"
-            ]
-          }
-        }
-      }
-    },
-    {
-      "slug": "ai-flinger-mcp",
-      "name": "ai.flinger/mcp",
-      "title": "Flinger",
-      "description": "Your AI builds it. Flinger runs it.",
-      "version": "0.2.23",
-      "status": "active",
-      "is_latest": true,
-      "category": "coding-ide",
-      "transports": [
-        "streamable-http",
-        "stdio-npm"
-      ],
-      "primary_transport": "streamable-http",
-      "remote_urls": {
-        "streamable-http": "https://mcp.flinger.ai/mcp"
-      },
-      "packages": {
-        "npm": "flinger-mcp"
-      },
-      "primary_remote_url": "https://mcp.flinger.ai/mcp",
-      "primary_package": "flinger-mcp",
-      "repository_url": "https://github.com/flingerapps/mcp",
-      "website_url": "https://go.flinger.ai",
-      "published_at": "2026-12-14T15:12:26.603238Z",
-      "updated_at": "2026-12-14T15:12:26.603238Z",
-      "is_featured": false,
-      "featured_url": "",
-      "featured_expires_at": "",
-      "mcp_snippets": {
-        "claude": {
-          "mcpServers": {
-            "ai-flinger-mcp": {
-              "url": "https://mcp.flinger.ai/mcp"
-            }
-          }
-        },
-        "cursor": {
-          "mcpServers": {
-            "ai-flinger-mcp": {
-              "url": "https://mcp.flinger.ai/mcp"
-            }
-          }
-        },
-        "vscode": {
-          "servers": {
-            "ai-flinger-mcp": {
-              "type": "http",
-              "url": "https://mcp.flinger.ai/mcp"
-            }
-          }
-        },
-        "entries": {
-          "claude": {
-            "url": "https://mcp.flinger.ai/mcp"
-          },
-          "cursor": {
-            "url": "https://mcp.flinger.ai/mcp"
-          },
-          "vscode": {
-            "type": "http",
-            "url": "https://mcp.flinger.ai/mcp"
-          }
-        }
-      }
-    },
-    {
       "slug": "ai-fatemaster-fatemaster",
       "name": "ai.fatemaster/fatemaster",
       "title": "FateMaster: BaZi & Zi Wei Dou Shu charts",
@@ -3145,93 +3469,6 @@
           "vscode": {
             "type": "http",
             "url": "https://mcp.adge.ai/mcp"
-          }
-        }
-      }
-    },
-    {
-      "slug": "ai-dinglebear-labby",
-      "name": "ai.dinglebear/labby",
-      "title": "Labby",
-      "description": "Rust MCP gateway with Code Mode, authentication, setup, logs, CLI, HTTP API, and operator web UI.",
-      "version": "2.10.0",
-      "status": "active",
-      "is_latest": true,
-      "category": "coding-ide",
-      "transports": [
-        "stdio-npm"
-      ],
-      "primary_transport": "stdio-npm",
-      "remote_urls": {},
-      "packages": {
-        "npm": "@dinglebear/labby"
-      },
-      "primary_remote_url": "",
-      "primary_package": "@dinglebear/labby",
-      "repository_url": "https://github.com/dinglebear-ai/labby",
-      "website_url": "https://github.com/dinglebear-ai/labby",
-      "published_at": "2026-12-13T02:13:39.153738Z",
-      "updated_at": "2026-12-13T02:13:39.153738Z",
-      "is_featured": false,
-      "featured_url": "",
-      "featured_expires_at": "",
-      "mcp_snippets": {
-        "claude": {
-          "mcpServers": {
-            "ai-dinglebear-labby": {
-              "command": "npx",
-              "args": [
-                "-y",
-                "@dinglebear/labby"
-              ]
-            }
-          }
-        },
-        "cursor": {
-          "mcpServers": {
-            "ai-dinglebear-labby": {
-              "command": "npx",
-              "args": [
-                "-y",
-                "@dinglebear/labby"
-              ]
-            }
-          }
-        },
-        "vscode": {
-          "servers": {
-            "ai-dinglebear-labby": {
-              "type": "stdio",
-              "command": "npx",
-              "args": [
-                "-y",
-                "@dinglebear/labby"
-              ]
-            }
-          }
-        },
-        "entries": {
-          "claude": {
-            "command": "npx",
-            "args": [
-              "-y",
-              "@dinglebear/labby"
-            ]
-          },
-          "cursor": {
-            "command": "npx",
-            "args": [
-              "-y",
-              "@dinglebear/labby"
-            ]
-          },
-          "vscode": {
-            "type": "stdio",
-            "command": "npx",
-            "args": [
-              "-y",
-              "@dinglebear/labby"
-            ]
           }
         }
       }
@@ -8699,93 +8936,6 @@
       }
     },
     {
-      "slug": "ai-ankimcp-anki-mcp-server",
-      "name": "ai.ankimcp/anki-mcp-server",
-      "title": "Anki MCP Server",
-      "description": "MCP server for Anki flashcards: adaptive review, notes, media, and deck management via AnkiConnect.",
-      "version": "0.28.0",
-      "status": "active",
-      "is_latest": true,
-      "category": "coding-ide",
-      "transports": [
-        "stdio-npm"
-      ],
-      "primary_transport": "stdio-npm",
-      "remote_urls": {},
-      "packages": {
-        "npm": "@ankimcp/anki-mcp-server"
-      },
-      "primary_remote_url": "",
-      "primary_package": "@ankimcp/anki-mcp-server",
-      "repository_url": "https://github.com/ankimcp/anki-mcp-server",
-      "website_url": "https://ankimcp.ai",
-      "published_at": "2026-11-29T18:34:01.820185Z",
-      "updated_at": "2026-11-29T18:34:01.820185Z",
-      "is_featured": false,
-      "featured_url": "",
-      "featured_expires_at": "",
-      "mcp_snippets": {
-        "claude": {
-          "mcpServers": {
-            "ai-ankimcp-anki-mcp-server": {
-              "command": "npx",
-              "args": [
-                "-y",
-                "@ankimcp/anki-mcp-server"
-              ]
-            }
-          }
-        },
-        "cursor": {
-          "mcpServers": {
-            "ai-ankimcp-anki-mcp-server": {
-              "command": "npx",
-              "args": [
-                "-y",
-                "@ankimcp/anki-mcp-server"
-              ]
-            }
-          }
-        },
-        "vscode": {
-          "servers": {
-            "ai-ankimcp-anki-mcp-server": {
-              "type": "stdio",
-              "command": "npx",
-              "args": [
-                "-y",
-                "@ankimcp/anki-mcp-server"
-              ]
-            }
-          }
-        },
-        "entries": {
-          "claude": {
-            "command": "npx",
-            "args": [
-              "-y",
-              "@ankimcp/anki-mcp-server"
-            ]
-          },
-          "cursor": {
-            "command": "npx",
-            "args": [
-              "-y",
-              "@ankimcp/anki-mcp-server"
-            ]
-          },
-          "vscode": {
-            "type": "stdio",
-            "command": "npx",
-            "args": [
-              "-y",
-              "@ankimcp/anki-mcp-server"
-            ]
-          }
-        }
-      }
-    },
-    {
       "slug": "ai-acquisity-mcp",
       "name": "ai.acquisity/mcp",
       "title": "Acquisity",
@@ -12912,93 +13062,6 @@
           "vscode": {
             "type": "http",
             "url": "https://app.getkleos.ai/mcp"
-          }
-        }
-      }
-    },
-    {
-      "slug": "ai-chainhilt-wallet",
-      "name": "ai.chainhilt/wallet",
-      "title": "ChainHilt Wallet",
-      "description": "Local wallet that signs and sends ChainHilt-verified actions",
-      "version": "0.0.4",
-      "status": "active",
-      "is_latest": true,
-      "category": "coding-ide",
-      "transports": [
-        "stdio-npm"
-      ],
-      "primary_transport": "stdio-npm",
-      "remote_urls": {},
-      "packages": {
-        "npm": "chainhilt"
-      },
-      "primary_remote_url": "",
-      "primary_package": "chainhilt",
-      "repository_url": "https://github.com/bancorprotocol/chainhilt-wallet",
-      "website_url": "https://chainhilt.ai",
-      "published_at": "2026-11-11T19:05:36.718233Z",
-      "updated_at": "2026-11-11T19:05:36.718233Z",
-      "is_featured": false,
-      "featured_url": "",
-      "featured_expires_at": "",
-      "mcp_snippets": {
-        "claude": {
-          "mcpServers": {
-            "ai-chainhilt-wallet": {
-              "command": "npx",
-              "args": [
-                "-y",
-                "chainhilt"
-              ]
-            }
-          }
-        },
-        "cursor": {
-          "mcpServers": {
-            "ai-chainhilt-wallet": {
-              "command": "npx",
-              "args": [
-                "-y",
-                "chainhilt"
-              ]
-            }
-          }
-        },
-        "vscode": {
-          "servers": {
-            "ai-chainhilt-wallet": {
-              "type": "stdio",
-              "command": "npx",
-              "args": [
-                "-y",
-                "chainhilt"
-              ]
-            }
-          }
-        },
-        "entries": {
-          "claude": {
-            "command": "npx",
-            "args": [
-              "-y",
-              "chainhilt"
-            ]
-          },
-          "cursor": {
-            "command": "npx",
-            "args": [
-              "-y",
-              "chainhilt"
-            ]
-          },
-          "vscode": {
-            "type": "stdio",
-            "command": "npx",
-            "args": [
-              "-y",
-              "chainhilt"
-            ]
           }
         }
       }
@@ -17682,69 +17745,6 @@
           "vscode": {
             "type": "http",
             "url": "https://mcp.audiopod.ai/core"
-          }
-        }
-      }
-    },
-    {
-      "slug": "ai-audiopod-audiopod",
-      "name": "ai.audiopod/audiopod",
-      "title": "AudioPod AI",
-      "description": "Audio AI tools: transcription with speakers, stems, noise removal, MIDI, speech, voices and music.",
-      "version": "2026.10.14",
-      "status": "active",
-      "is_latest": true,
-      "category": "ai-media",
-      "transports": [
-        "streamable-http"
-      ],
-      "primary_transport": "streamable-http",
-      "remote_urls": {
-        "streamable-http": "https://mcp.audiopod.ai"
-      },
-      "packages": {},
-      "primary_remote_url": "https://mcp.audiopod.ai",
-      "primary_package": "",
-      "repository_url": "https://github.com/AudiopodAI/audiopod-mcp",
-      "website_url": "https://docs.audiopod.ai/agents",
-      "published_at": "2026-10-14T19:23:22.792349Z",
-      "updated_at": "2026-10-14T19:23:22.792349Z",
-      "is_featured": false,
-      "featured_url": "",
-      "featured_expires_at": "",
-      "mcp_snippets": {
-        "claude": {
-          "mcpServers": {
-            "ai-audiopod-audiopod": {
-              "url": "https://mcp.audiopod.ai"
-            }
-          }
-        },
-        "cursor": {
-          "mcpServers": {
-            "ai-audiopod-audiopod": {
-              "url": "https://mcp.audiopod.ai"
-            }
-          }
-        },
-        "vscode": {
-          "servers": {
-            "ai-audiopod-audiopod": {
-              "type": "http",
-              "url": "https://mcp.audiopod.ai"
-            }
-          }
-        },
-        "entries": {
-          "claude": {
-            "url": "https://mcp.audiopod.ai"
-          },
-          "cursor": {
-            "url": "https://mcp.audiopod.ai"
-          },
-          "vscode": {
-            "type": "http",
-            "url": "https://mcp.audiopod.ai"
           }
         }
       }
@@ -28456,11 +28456,641 @@
       }
     },
     {
+      "slug": "ai-cfo-mcp",
+      "name": "ai.cfo/mcp",
+      "title": "cfo.ai",
+      "description": "Ari, the AI finance team for lean finance leaders. Build, update, and trace your financial model.",
+      "version": "0.1.0",
+      "status": "active",
+      "is_latest": true,
+      "category": "finance-commerce",
+      "transports": [
+        "streamable-http"
+      ],
+      "primary_transport": "streamable-http",
+      "remote_urls": {
+        "streamable-http": "https://api.cfo.ai/mcp"
+      },
+      "packages": {},
+      "primary_remote_url": "https://api.cfo.ai/mcp",
+      "primary_package": "",
+      "repository_url": "",
+      "website_url": "https://cfo.ai",
+      "published_at": "2026-12-18T20:09:58.367129Z",
+      "updated_at": "2026-12-18T20:09:58.367129Z",
+      "is_featured": false,
+      "featured_url": "",
+      "featured_expires_at": "",
+      "mcp_snippets": {
+        "claude": {
+          "mcpServers": {
+            "ai-cfo-mcp": {
+              "url": "https://api.cfo.ai/mcp"
+            }
+          }
+        },
+        "cursor": {
+          "mcpServers": {
+            "ai-cfo-mcp": {
+              "url": "https://api.cfo.ai/mcp"
+            }
+          }
+        },
+        "vscode": {
+          "servers": {
+            "ai-cfo-mcp": {
+              "type": "http",
+              "url": "https://api.cfo.ai/mcp"
+            }
+          }
+        },
+        "entries": {
+          "claude": {
+            "url": "https://api.cfo.ai/mcp"
+          },
+          "cursor": {
+            "url": "https://api.cfo.ai/mcp"
+          },
+          "vscode": {
+            "type": "http",
+            "url": "https://api.cfo.ai/mcp"
+          }
+        }
+      }
+    },
+    {
+      "slug": "ai-bolobuddy-prices",
+      "name": "ai.bolobuddy/prices",
+      "title": "BOLO Buddy: clothing resale prices",
+      "description": "Real sold prices for clothing, shoes and bags from millions of Poshmark, Mercari and eBay sales.",
+      "version": "1.0.0",
+      "status": "active",
+      "is_latest": true,
+      "category": "general-utilities",
+      "transports": [
+        "streamable-http"
+      ],
+      "primary_transport": "streamable-http",
+      "remote_urls": {
+        "streamable-http": "https://app.bolobuddy.ai/mcp"
+      },
+      "packages": {},
+      "primary_remote_url": "https://app.bolobuddy.ai/mcp",
+      "primary_package": "",
+      "repository_url": "",
+      "website_url": "https://app.bolobuddy.ai/agents",
+      "published_at": "2026-12-18T19:14:45.108011Z",
+      "updated_at": "2026-12-18T19:14:45.108011Z",
+      "is_featured": false,
+      "featured_url": "",
+      "featured_expires_at": "",
+      "mcp_snippets": {
+        "claude": {
+          "mcpServers": {
+            "ai-bolobuddy-prices": {
+              "url": "https://app.bolobuddy.ai/mcp"
+            }
+          }
+        },
+        "cursor": {
+          "mcpServers": {
+            "ai-bolobuddy-prices": {
+              "url": "https://app.bolobuddy.ai/mcp"
+            }
+          }
+        },
+        "vscode": {
+          "servers": {
+            "ai-bolobuddy-prices": {
+              "type": "http",
+              "url": "https://app.bolobuddy.ai/mcp"
+            }
+          }
+        },
+        "entries": {
+          "claude": {
+            "url": "https://app.bolobuddy.ai/mcp"
+          },
+          "cursor": {
+            "url": "https://app.bolobuddy.ai/mcp"
+          },
+          "vscode": {
+            "type": "http",
+            "url": "https://app.bolobuddy.ai/mcp"
+          }
+        }
+      }
+    },
+    {
+      "slug": "ai-casily-casily",
+      "name": "ai.casily/casily",
+      "title": "Casily",
+      "description": "Customer-approved video clips, testimonials and case studies from your calls, matched to live deals.",
+      "version": "1.0.3",
+      "status": "active",
+      "is_latest": true,
+      "category": "ai-media",
+      "transports": [
+        "streamable-http"
+      ],
+      "primary_transport": "streamable-http",
+      "remote_urls": {
+        "streamable-http": "https://casily.ai/mcp"
+      },
+      "packages": {},
+      "primary_remote_url": "https://casily.ai/mcp",
+      "primary_package": "",
+      "repository_url": "",
+      "website_url": "https://casily.ai",
+      "published_at": "2026-12-18T18:31:23.092206Z",
+      "updated_at": "2026-12-18T18:31:23.092206Z",
+      "is_featured": false,
+      "featured_url": "",
+      "featured_expires_at": "",
+      "mcp_snippets": {
+        "claude": {
+          "mcpServers": {
+            "ai-casily-casily": {
+              "url": "https://casily.ai/mcp"
+            }
+          }
+        },
+        "cursor": {
+          "mcpServers": {
+            "ai-casily-casily": {
+              "url": "https://casily.ai/mcp"
+            }
+          }
+        },
+        "vscode": {
+          "servers": {
+            "ai-casily-casily": {
+              "type": "http",
+              "url": "https://casily.ai/mcp"
+            }
+          }
+        },
+        "entries": {
+          "claude": {
+            "url": "https://casily.ai/mcp"
+          },
+          "cursor": {
+            "url": "https://casily.ai/mcp"
+          },
+          "vscode": {
+            "type": "http",
+            "url": "https://casily.ai/mcp"
+          }
+        }
+      }
+    },
+    {
+      "slug": "ai-casefetch-casefetch",
+      "name": "ai.casefetch/casefetch",
+      "title": "CaseFetch Legal Research",
+      "description": "Case search at AI speed. Check quotes against 10.9M+ U.S. opinions. Grounded in the court record.",
+      "version": "1.2.1",
+      "status": "active",
+      "is_latest": true,
+      "category": "web-search",
+      "transports": [
+        "streamable-http"
+      ],
+      "primary_transport": "streamable-http",
+      "remote_urls": {
+        "streamable-http": "https://casefetch.ai/mcp"
+      },
+      "packages": {},
+      "primary_remote_url": "https://casefetch.ai/mcp",
+      "primary_package": "",
+      "repository_url": "",
+      "website_url": "https://casefetch.ai/agents",
+      "published_at": "2026-12-18T17:13:46.677967Z",
+      "updated_at": "2026-12-18T17:13:46.677967Z",
+      "is_featured": false,
+      "featured_url": "",
+      "featured_expires_at": "",
+      "mcp_snippets": {
+        "claude": {
+          "mcpServers": {
+            "ai-casefetch-casefetch": {
+              "url": "https://casefetch.ai/mcp"
+            }
+          }
+        },
+        "cursor": {
+          "mcpServers": {
+            "ai-casefetch-casefetch": {
+              "url": "https://casefetch.ai/mcp"
+            }
+          }
+        },
+        "vscode": {
+          "servers": {
+            "ai-casefetch-casefetch": {
+              "type": "http",
+              "url": "https://casefetch.ai/mcp"
+            }
+          }
+        },
+        "entries": {
+          "claude": {
+            "url": "https://casefetch.ai/mcp"
+          },
+          "cursor": {
+            "url": "https://casefetch.ai/mcp"
+          },
+          "vscode": {
+            "type": "http",
+            "url": "https://casefetch.ai/mcp"
+          }
+        }
+      }
+    },
+    {
+      "slug": "ai-dotsy-mcp",
+      "name": "ai.dotsy/mcp",
+      "title": "dotsy",
+      "description": "Build and publish static sites on dotsy with draft-first MCP tools, OAuth Connect, and API keys.",
+      "version": "0.9.127",
+      "status": "active",
+      "is_latest": true,
+      "category": "security-auth",
+      "transports": [
+        "streamable-http"
+      ],
+      "primary_transport": "streamable-http",
+      "remote_urls": {
+        "streamable-http": "https://mcp.dotsy.ai/mcp"
+      },
+      "packages": {},
+      "primary_remote_url": "https://mcp.dotsy.ai/mcp",
+      "primary_package": "",
+      "repository_url": "",
+      "website_url": "https://dotsy.ai",
+      "published_at": "2026-12-18T16:17:45.586821Z",
+      "updated_at": "2026-12-18T16:17:45.586821Z",
+      "is_featured": false,
+      "featured_url": "",
+      "featured_expires_at": "",
+      "mcp_snippets": {
+        "claude": {
+          "mcpServers": {
+            "ai-dotsy-mcp": {
+              "url": "https://mcp.dotsy.ai/mcp"
+            }
+          }
+        },
+        "cursor": {
+          "mcpServers": {
+            "ai-dotsy-mcp": {
+              "url": "https://mcp.dotsy.ai/mcp"
+            }
+          }
+        },
+        "vscode": {
+          "servers": {
+            "ai-dotsy-mcp": {
+              "type": "http",
+              "url": "https://mcp.dotsy.ai/mcp"
+            }
+          }
+        },
+        "entries": {
+          "claude": {
+            "url": "https://mcp.dotsy.ai/mcp"
+          },
+          "cursor": {
+            "url": "https://mcp.dotsy.ai/mcp"
+          },
+          "vscode": {
+            "type": "http",
+            "url": "https://mcp.dotsy.ai/mcp"
+          }
+        }
+      }
+    },
+    {
+      "slug": "ai-drawwise-public",
+      "name": "ai.drawwise/public",
+      "title": "DrawWise",
+      "description": "Western big-game draw odds, rut and season timing, water access and campgrounds, from agency data.",
+      "version": "0.1.0",
+      "status": "active",
+      "is_latest": true,
+      "category": "general-utilities",
+      "transports": [
+        "streamable-http"
+      ],
+      "primary_transport": "streamable-http",
+      "remote_urls": {
+        "streamable-http": "https://app.drawwise.ai/mcp/public"
+      },
+      "packages": {},
+      "primary_remote_url": "https://app.drawwise.ai/mcp/public",
+      "primary_package": "",
+      "repository_url": "",
+      "website_url": "https://www.drawwise.ai/",
+      "published_at": "2026-12-18T15:37:25.718536Z",
+      "updated_at": "2026-12-18T15:37:25.718536Z",
+      "is_featured": false,
+      "featured_url": "",
+      "featured_expires_at": "",
+      "mcp_snippets": {
+        "claude": {
+          "mcpServers": {
+            "ai-drawwise-public": {
+              "url": "https://app.drawwise.ai/mcp/public"
+            }
+          }
+        },
+        "cursor": {
+          "mcpServers": {
+            "ai-drawwise-public": {
+              "url": "https://app.drawwise.ai/mcp/public"
+            }
+          }
+        },
+        "vscode": {
+          "servers": {
+            "ai-drawwise-public": {
+              "type": "http",
+              "url": "https://app.drawwise.ai/mcp/public"
+            }
+          }
+        },
+        "entries": {
+          "claude": {
+            "url": "https://app.drawwise.ai/mcp/public"
+          },
+          "cursor": {
+            "url": "https://app.drawwise.ai/mcp/public"
+          },
+          "vscode": {
+            "type": "http",
+            "url": "https://app.drawwise.ai/mcp/public"
+          }
+        }
+      }
+    },
+    {
+      "slug": "ai-buildersinfintech-fintech-data",
+      "name": "ai.buildersinfintech/fintech-data",
+      "title": "Builders in Fintech",
+      "description": "Latest fintech news, rounds, companies, investors, products, Agent-Ready scores. Free and keyless.",
+      "version": "1.6.0",
+      "status": "active",
+      "is_latest": true,
+      "category": "ai-media",
+      "transports": [
+        "streamable-http"
+      ],
+      "primary_transport": "streamable-http",
+      "remote_urls": {
+        "streamable-http": "https://buildersinfintech.ai/mcp"
+      },
+      "packages": {},
+      "primary_remote_url": "https://buildersinfintech.ai/mcp",
+      "primary_package": "",
+      "repository_url": "",
+      "website_url": "https://buildersinfintech.ai/mcp",
+      "published_at": "2026-12-18T14:46:17.103282Z",
+      "updated_at": "2026-12-18T14:46:17.103282Z",
+      "is_featured": false,
+      "featured_url": "",
+      "featured_expires_at": "",
+      "mcp_snippets": {
+        "claude": {
+          "mcpServers": {
+            "ai-buildersinfintech-fintech-data": {
+              "url": "https://buildersinfintech.ai/mcp"
+            }
+          }
+        },
+        "cursor": {
+          "mcpServers": {
+            "ai-buildersinfintech-fintech-data": {
+              "url": "https://buildersinfintech.ai/mcp"
+            }
+          }
+        },
+        "vscode": {
+          "servers": {
+            "ai-buildersinfintech-fintech-data": {
+              "type": "http",
+              "url": "https://buildersinfintech.ai/mcp"
+            }
+          }
+        },
+        "entries": {
+          "claude": {
+            "url": "https://buildersinfintech.ai/mcp"
+          },
+          "cursor": {
+            "url": "https://buildersinfintech.ai/mcp"
+          },
+          "vscode": {
+            "type": "http",
+            "url": "https://buildersinfintech.ai/mcp"
+          }
+        }
+      }
+    },
+    {
+      "slug": "ai-01010101-switchcheck",
+      "name": "ai.01010101/switchcheck",
+      "title": "SwitchCheck·开关凭证 (01010101.ai switch)",
+      "description": "Read-only AI setting switch self-check and observed-state records. Not a certification.",
+      "version": "1.0.0",
+      "status": "active",
+      "is_latest": true,
+      "category": "general-utilities",
+      "transports": [
+        "streamable-http"
+      ],
+      "primary_transport": "streamable-http",
+      "remote_urls": {
+        "streamable-http": "https://switch.01010101.ai/mcp"
+      },
+      "packages": {},
+      "primary_remote_url": "https://switch.01010101.ai/mcp",
+      "primary_package": "",
+      "repository_url": "",
+      "website_url": "https://switch.01010101.ai/",
+      "published_at": "2026-12-18T14:13:13.274514Z",
+      "updated_at": "2026-12-18T14:13:13.274514Z",
+      "is_featured": false,
+      "featured_url": "",
+      "featured_expires_at": "",
+      "mcp_snippets": {
+        "claude": {
+          "mcpServers": {
+            "ai-01010101-switchcheck": {
+              "url": "https://switch.01010101.ai/mcp"
+            }
+          }
+        },
+        "cursor": {
+          "mcpServers": {
+            "ai-01010101-switchcheck": {
+              "url": "https://switch.01010101.ai/mcp"
+            }
+          }
+        },
+        "vscode": {
+          "servers": {
+            "ai-01010101-switchcheck": {
+              "type": "http",
+              "url": "https://switch.01010101.ai/mcp"
+            }
+          }
+        },
+        "entries": {
+          "claude": {
+            "url": "https://switch.01010101.ai/mcp"
+          },
+          "cursor": {
+            "url": "https://switch.01010101.ai/mcp"
+          },
+          "vscode": {
+            "type": "http",
+            "url": "https://switch.01010101.ai/mcp"
+          }
+        }
+      }
+    },
+    {
+      "slug": "ai-01010101-tools-capability-map",
+      "name": "ai.01010101/tools-capability-map",
+      "title": "百工箱·能力地图 (01010101.ai tools)",
+      "description": "Read-only security checks plus a pending-review submission draft queue. No account, no key.",
+      "version": "1.0.0",
+      "status": "active",
+      "is_latest": true,
+      "category": "security-auth",
+      "transports": [
+        "streamable-http"
+      ],
+      "primary_transport": "streamable-http",
+      "remote_urls": {
+        "streamable-http": "https://tools.01010101.ai/mcp"
+      },
+      "packages": {},
+      "primary_remote_url": "https://tools.01010101.ai/mcp",
+      "primary_package": "",
+      "repository_url": "",
+      "website_url": "https://tools.01010101.ai/",
+      "published_at": "2026-12-18T14:13:12.791535Z",
+      "updated_at": "2026-12-18T14:13:12.791535Z",
+      "is_featured": false,
+      "featured_url": "",
+      "featured_expires_at": "",
+      "mcp_snippets": {
+        "claude": {
+          "mcpServers": {
+            "ai-01010101-tools-capability-map": {
+              "url": "https://tools.01010101.ai/mcp"
+            }
+          }
+        },
+        "cursor": {
+          "mcpServers": {
+            "ai-01010101-tools-capability-map": {
+              "url": "https://tools.01010101.ai/mcp"
+            }
+          }
+        },
+        "vscode": {
+          "servers": {
+            "ai-01010101-tools-capability-map": {
+              "type": "http",
+              "url": "https://tools.01010101.ai/mcp"
+            }
+          }
+        },
+        "entries": {
+          "claude": {
+            "url": "https://tools.01010101.ai/mcp"
+          },
+          "cursor": {
+            "url": "https://tools.01010101.ai/mcp"
+          },
+          "vscode": {
+            "type": "http",
+            "url": "https://tools.01010101.ai/mcp"
+          }
+        }
+      }
+    },
+    {
+      "slug": "ai-fluen-fluen",
+      "name": "ai.fluen/fluen",
+      "title": "Fluen",
+      "description": "AI captions and subtitle translations for video and audio, as SRT files or a review link.",
+      "version": "0.1.0",
+      "status": "active",
+      "is_latest": true,
+      "category": "ai-media",
+      "transports": [
+        "streamable-http"
+      ],
+      "primary_transport": "streamable-http",
+      "remote_urls": {
+        "streamable-http": "https://mcp.fluen.ai/mcp"
+      },
+      "packages": {},
+      "primary_remote_url": "https://mcp.fluen.ai/mcp",
+      "primary_package": "",
+      "repository_url": "",
+      "website_url": "https://fluen.ai/help/use-fluen-in-claude",
+      "published_at": "2026-12-18T13:49:50.668715Z",
+      "updated_at": "2026-12-18T13:49:50.668715Z",
+      "is_featured": false,
+      "featured_url": "",
+      "featured_expires_at": "",
+      "mcp_snippets": {
+        "claude": {
+          "mcpServers": {
+            "ai-fluen-fluen": {
+              "url": "https://mcp.fluen.ai/mcp"
+            }
+          }
+        },
+        "cursor": {
+          "mcpServers": {
+            "ai-fluen-fluen": {
+              "url": "https://mcp.fluen.ai/mcp"
+            }
+          }
+        },
+        "vscode": {
+          "servers": {
+            "ai-fluen-fluen": {
+              "type": "http",
+              "url": "https://mcp.fluen.ai/mcp"
+            }
+          }
+        },
+        "entries": {
+          "claude": {
+            "url": "https://mcp.fluen.ai/mcp"
+          },
+          "cursor": {
+            "url": "https://mcp.fluen.ai/mcp"
+          },
+          "vscode": {
+            "type": "http",
+            "url": "https://mcp.fluen.ai/mcp"
+          }
+        }
+      }
+    },
+    {
       "slug": "ai-filmai-filmai",
       "name": "ai.filmai/filmai",
       "title": "電影大師 filmai",
       "description": "AI film studio: shoot video, images and sound, review takes, audit scripts, quote before you shoot.",
-      "version": "1.29.0",
+      "version": "1.29.1",
       "status": "active",
       "is_latest": true,
       "category": "ai-media",
@@ -28476,8 +29106,8 @@
       "primary_package": "",
       "repository_url": "",
       "website_url": "https://filmai.ai",
-      "published_at": "2026-12-18T11:02:29.56602Z",
-      "updated_at": "2026-12-18T11:02:29.56602Z",
+      "published_at": "2026-12-18T13:48:19.621562Z",
+      "updated_at": "2026-12-18T13:48:19.621562Z",
       "is_featured": false,
       "featured_url": "",
       "featured_expires_at": "",
@@ -28514,6 +29144,132 @@
           "vscode": {
             "type": "http",
             "url": "https://filmai.ai/api/mcp/mcp"
+          }
+        }
+      }
+    },
+    {
+      "slug": "africa-transfersco-transfers",
+      "name": "africa.transfersco/transfers",
+      "title": "TransfersCO Transfers",
+      "description": "Quote and book airport transfers and hourly chauffeur hire worldwide, deepest across Africa.",
+      "version": "1.2.0",
+      "status": "active",
+      "is_latest": true,
+      "category": "general-utilities",
+      "transports": [
+        "streamable-http"
+      ],
+      "primary_transport": "streamable-http",
+      "remote_urls": {
+        "streamable-http": "https://www.transfersco.africa/v1/mcp"
+      },
+      "packages": {},
+      "primary_remote_url": "https://www.transfersco.africa/v1/mcp",
+      "primary_package": "",
+      "repository_url": "",
+      "website_url": "https://www.transfersco.africa/developers",
+      "published_at": "2026-12-18T13:24:15.822431Z",
+      "updated_at": "2026-12-18T13:24:15.822431Z",
+      "is_featured": false,
+      "featured_url": "",
+      "featured_expires_at": "",
+      "mcp_snippets": {
+        "claude": {
+          "mcpServers": {
+            "africa-transfersco-transfers": {
+              "url": "https://www.transfersco.africa/v1/mcp"
+            }
+          }
+        },
+        "cursor": {
+          "mcpServers": {
+            "africa-transfersco-transfers": {
+              "url": "https://www.transfersco.africa/v1/mcp"
+            }
+          }
+        },
+        "vscode": {
+          "servers": {
+            "africa-transfersco-transfers": {
+              "type": "http",
+              "url": "https://www.transfersco.africa/v1/mcp"
+            }
+          }
+        },
+        "entries": {
+          "claude": {
+            "url": "https://www.transfersco.africa/v1/mcp"
+          },
+          "cursor": {
+            "url": "https://www.transfersco.africa/v1/mcp"
+          },
+          "vscode": {
+            "type": "http",
+            "url": "https://www.transfersco.africa/v1/mcp"
+          }
+        }
+      }
+    },
+    {
+      "slug": "africa-transfersco-fares",
+      "name": "africa.transfersco/fares",
+      "title": "TransfersCO Fares",
+      "description": "Fixed all-in transfer and chauffeur prices worldwide, plus car hire and tours, with a booking link.",
+      "version": "1.3.0",
+      "status": "active",
+      "is_latest": true,
+      "category": "general-utilities",
+      "transports": [
+        "streamable-http"
+      ],
+      "primary_transport": "streamable-http",
+      "remote_urls": {
+        "streamable-http": "https://www.transfersco.africa/v1/mcp/public"
+      },
+      "packages": {},
+      "primary_remote_url": "https://www.transfersco.africa/v1/mcp/public",
+      "primary_package": "",
+      "repository_url": "",
+      "website_url": "https://www.transfersco.africa/developers",
+      "published_at": "2026-12-18T13:24:15.019117Z",
+      "updated_at": "2026-12-18T13:24:15.019117Z",
+      "is_featured": false,
+      "featured_url": "",
+      "featured_expires_at": "",
+      "mcp_snippets": {
+        "claude": {
+          "mcpServers": {
+            "africa-transfersco-fares": {
+              "url": "https://www.transfersco.africa/v1/mcp/public"
+            }
+          }
+        },
+        "cursor": {
+          "mcpServers": {
+            "africa-transfersco-fares": {
+              "url": "https://www.transfersco.africa/v1/mcp/public"
+            }
+          }
+        },
+        "vscode": {
+          "servers": {
+            "africa-transfersco-fares": {
+              "type": "http",
+              "url": "https://www.transfersco.africa/v1/mcp/public"
+            }
+          }
+        },
+        "entries": {
+          "claude": {
+            "url": "https://www.transfersco.africa/v1/mcp/public"
+          },
+          "cursor": {
+            "url": "https://www.transfersco.africa/v1/mcp/public"
+          },
+          "vscode": {
+            "type": "http",
+            "url": "https://www.transfersco.africa/v1/mcp/public"
           }
         }
       }
@@ -28766,69 +29522,6 @@
           "vscode": {
             "type": "http",
             "url": "https://mcp.ovation.ae/mcp"
-          }
-        }
-      }
-    },
-    {
-      "slug": "ai-casefetch-casefetch",
-      "name": "ai.casefetch/casefetch",
-      "title": "CaseFetch Legal Research",
-      "description": "Search 10.9M+ U.S. cases, 50-state statutes & 94 federal districts; verify quotes verbatim.",
-      "version": "1.2.0",
-      "status": "active",
-      "is_latest": true,
-      "category": "web-search",
-      "transports": [
-        "streamable-http"
-      ],
-      "primary_transport": "streamable-http",
-      "remote_urls": {
-        "streamable-http": "https://casefetch.ai/mcp"
-      },
-      "packages": {},
-      "primary_remote_url": "https://casefetch.ai/mcp",
-      "primary_package": "",
-      "repository_url": "",
-      "website_url": "https://casefetch.ai/agents",
-      "published_at": "2026-12-18T05:10:39.216325Z",
-      "updated_at": "2026-12-18T05:10:39.216325Z",
-      "is_featured": false,
-      "featured_url": "",
-      "featured_expires_at": "",
-      "mcp_snippets": {
-        "claude": {
-          "mcpServers": {
-            "ai-casefetch-casefetch": {
-              "url": "https://casefetch.ai/mcp"
-            }
-          }
-        },
-        "cursor": {
-          "mcpServers": {
-            "ai-casefetch-casefetch": {
-              "url": "https://casefetch.ai/mcp"
-            }
-          }
-        },
-        "vscode": {
-          "servers": {
-            "ai-casefetch-casefetch": {
-              "type": "http",
-              "url": "https://casefetch.ai/mcp"
-            }
-          }
-        },
-        "entries": {
-          "claude": {
-            "url": "https://casefetch.ai/mcp"
-          },
-          "cursor": {
-            "url": "https://casefetch.ai/mcp"
-          },
-          "vscode": {
-            "type": "http",
-            "url": "https://casefetch.ai/mcp"
           }
         }
       }
@@ -29381,69 +30074,6 @@
           "vscode": {
             "type": "http",
             "url": "https://mcp.dadaland.ai/api/mcp"
-          }
-        }
-      }
-    },
-    {
-      "slug": "ai-dotsy-mcp",
-      "name": "ai.dotsy/mcp",
-      "title": "dotsy",
-      "description": "Build and publish static sites on dotsy with draft-first MCP tools, OAuth Connect, and API keys.",
-      "version": "0.9.125",
-      "status": "active",
-      "is_latest": true,
-      "category": "security-auth",
-      "transports": [
-        "streamable-http"
-      ],
-      "primary_transport": "streamable-http",
-      "remote_urls": {
-        "streamable-http": "https://mcp.dotsy.ai/mcp"
-      },
-      "packages": {},
-      "primary_remote_url": "https://mcp.dotsy.ai/mcp",
-      "primary_package": "",
-      "repository_url": "",
-      "website_url": "https://dotsy.ai",
-      "published_at": "2026-12-17T17:27:47.333799Z",
-      "updated_at": "2026-12-17T17:27:47.333799Z",
-      "is_featured": false,
-      "featured_url": "",
-      "featured_expires_at": "",
-      "mcp_snippets": {
-        "claude": {
-          "mcpServers": {
-            "ai-dotsy-mcp": {
-              "url": "https://mcp.dotsy.ai/mcp"
-            }
-          }
-        },
-        "cursor": {
-          "mcpServers": {
-            "ai-dotsy-mcp": {
-              "url": "https://mcp.dotsy.ai/mcp"
-            }
-          }
-        },
-        "vscode": {
-          "servers": {
-            "ai-dotsy-mcp": {
-              "type": "http",
-              "url": "https://mcp.dotsy.ai/mcp"
-            }
-          }
-        },
-        "entries": {
-          "claude": {
-            "url": "https://mcp.dotsy.ai/mcp"
-          },
-          "cursor": {
-            "url": "https://mcp.dotsy.ai/mcp"
-          },
-          "vscode": {
-            "type": "http",
-            "url": "https://mcp.dotsy.ai/mcp"
           }
         }
       }
@@ -30604,69 +31234,6 @@
           "vscode": {
             "type": "http",
             "url": "https://mcp.cloudschool.ai/mcp"
-          }
-        }
-      }
-    },
-    {
-      "slug": "ai-casily-casily",
-      "name": "ai.casily/casily",
-      "title": "Casily",
-      "description": "Search customer-approved testimonials and case studies, and match the best proof to a prospect.",
-      "version": "1.0.2",
-      "status": "active",
-      "is_latest": true,
-      "category": "web-search",
-      "transports": [
-        "streamable-http"
-      ],
-      "primary_transport": "streamable-http",
-      "remote_urls": {
-        "streamable-http": "https://casily.ai/mcp"
-      },
-      "packages": {},
-      "primary_remote_url": "https://casily.ai/mcp",
-      "primary_package": "",
-      "repository_url": "",
-      "website_url": "https://casily.ai",
-      "published_at": "2026-12-16T21:44:40.889396Z",
-      "updated_at": "2026-12-16T21:44:40.889396Z",
-      "is_featured": false,
-      "featured_url": "",
-      "featured_expires_at": "",
-      "mcp_snippets": {
-        "claude": {
-          "mcpServers": {
-            "ai-casily-casily": {
-              "url": "https://casily.ai/mcp"
-            }
-          }
-        },
-        "cursor": {
-          "mcpServers": {
-            "ai-casily-casily": {
-              "url": "https://casily.ai/mcp"
-            }
-          }
-        },
-        "vscode": {
-          "servers": {
-            "ai-casily-casily": {
-              "type": "http",
-              "url": "https://casily.ai/mcp"
-            }
-          }
-        },
-        "entries": {
-          "claude": {
-            "url": "https://casily.ai/mcp"
-          },
-          "cursor": {
-            "url": "https://casily.ai/mcp"
-          },
-          "vscode": {
-            "type": "http",
-            "url": "https://casily.ai/mcp"
           }
         }
       }
@@ -38299,132 +38866,6 @@
           "vscode": {
             "type": "http",
             "url": "https://api.arknode.ai/mcp"
-          }
-        }
-      }
-    },
-    {
-      "slug": "africa-transfersco-transfers",
-      "name": "africa.transfersco/transfers",
-      "title": "TransfersCO Transfers",
-      "description": "Quote and book airport transfers and hourly chauffeur hire across 54 African countries.",
-      "version": "1.1.0",
-      "status": "active",
-      "is_latest": true,
-      "category": "general-utilities",
-      "transports": [
-        "streamable-http"
-      ],
-      "primary_transport": "streamable-http",
-      "remote_urls": {
-        "streamable-http": "https://www.transfersco.africa/v1/mcp"
-      },
-      "packages": {},
-      "primary_remote_url": "https://www.transfersco.africa/v1/mcp",
-      "primary_package": "",
-      "repository_url": "",
-      "website_url": "https://www.transfersco.africa/developers",
-      "published_at": "2026-12-07T08:27:09.156401Z",
-      "updated_at": "2026-12-07T08:27:09.156401Z",
-      "is_featured": false,
-      "featured_url": "",
-      "featured_expires_at": "",
-      "mcp_snippets": {
-        "claude": {
-          "mcpServers": {
-            "africa-transfersco-transfers": {
-              "url": "https://www.transfersco.africa/v1/mcp"
-            }
-          }
-        },
-        "cursor": {
-          "mcpServers": {
-            "africa-transfersco-transfers": {
-              "url": "https://www.transfersco.africa/v1/mcp"
-            }
-          }
-        },
-        "vscode": {
-          "servers": {
-            "africa-transfersco-transfers": {
-              "type": "http",
-              "url": "https://www.transfersco.africa/v1/mcp"
-            }
-          }
-        },
-        "entries": {
-          "claude": {
-            "url": "https://www.transfersco.africa/v1/mcp"
-          },
-          "cursor": {
-            "url": "https://www.transfersco.africa/v1/mcp"
-          },
-          "vscode": {
-            "type": "http",
-            "url": "https://www.transfersco.africa/v1/mcp"
-          }
-        }
-      }
-    },
-    {
-      "slug": "africa-transfersco-fares",
-      "name": "africa.transfersco/fares",
-      "title": "TransfersCO Fares",
-      "description": "Fixed all-in prices for transfers, chauffeur, car hire and tours across Africa, with a booking link.",
-      "version": "1.2.0",
-      "status": "active",
-      "is_latest": true,
-      "category": "general-utilities",
-      "transports": [
-        "streamable-http"
-      ],
-      "primary_transport": "streamable-http",
-      "remote_urls": {
-        "streamable-http": "https://www.transfersco.africa/v1/mcp/public"
-      },
-      "packages": {},
-      "primary_remote_url": "https://www.transfersco.africa/v1/mcp/public",
-      "primary_package": "",
-      "repository_url": "",
-      "website_url": "https://www.transfersco.africa/developers",
-      "published_at": "2026-12-07T08:27:08.015765Z",
-      "updated_at": "2026-12-07T08:27:08.015765Z",
-      "is_featured": false,
-      "featured_url": "",
-      "featured_expires_at": "",
-      "mcp_snippets": {
-        "claude": {
-          "mcpServers": {
-            "africa-transfersco-fares": {
-              "url": "https://www.transfersco.africa/v1/mcp/public"
-            }
-          }
-        },
-        "cursor": {
-          "mcpServers": {
-            "africa-transfersco-fares": {
-              "url": "https://www.transfersco.africa/v1/mcp/public"
-            }
-          }
-        },
-        "vscode": {
-          "servers": {
-            "africa-transfersco-fares": {
-              "type": "http",
-              "url": "https://www.transfersco.africa/v1/mcp/public"
-            }
-          }
-        },
-        "entries": {
-          "claude": {
-            "url": "https://www.transfersco.africa/v1/mcp/public"
-          },
-          "cursor": {
-            "url": "https://www.transfersco.africa/v1/mcp/public"
-          },
-          "vscode": {
-            "type": "http",
-            "url": "https://www.transfersco.africa/v1/mcp/public"
           }
         }
       }
@@ -48223,69 +48664,6 @@
           "vscode": {
             "type": "http",
             "url": "https://mcp.festivai.ai/mcp"
-          }
-        }
-      }
-    },
-    {
-      "slug": "ai-buildersinfintech-fintech-data",
-      "name": "ai.buildersinfintech/fintech-data",
-      "title": "Builders in Fintech",
-      "description": "Latest fintech news, rounds, companies, investors, products, Agent-Ready scores. Free and keyless.",
-      "version": "1.5.0",
-      "status": "active",
-      "is_latest": true,
-      "category": "ai-media",
-      "transports": [
-        "streamable-http"
-      ],
-      "primary_transport": "streamable-http",
-      "remote_urls": {
-        "streamable-http": "https://buildersinfintech.ai/mcp"
-      },
-      "packages": {},
-      "primary_remote_url": "https://buildersinfintech.ai/mcp",
-      "primary_package": "",
-      "repository_url": "",
-      "website_url": "https://buildersinfintech.ai/mcp",
-      "published_at": "2026-11-23T09:39:34.523247Z",
-      "updated_at": "2026-11-23T09:39:34.523247Z",
-      "is_featured": false,
-      "featured_url": "",
-      "featured_expires_at": "",
-      "mcp_snippets": {
-        "claude": {
-          "mcpServers": {
-            "ai-buildersinfintech-fintech-data": {
-              "url": "https://buildersinfintech.ai/mcp"
-            }
-          }
-        },
-        "cursor": {
-          "mcpServers": {
-            "ai-buildersinfintech-fintech-data": {
-              "url": "https://buildersinfintech.ai/mcp"
-            }
-          }
-        },
-        "vscode": {
-          "servers": {
-            "ai-buildersinfintech-fintech-data": {
-              "type": "http",
-              "url": "https://buildersinfintech.ai/mcp"
-            }
-          }
-        },
-        "entries": {
-          "claude": {
-            "url": "https://buildersinfintech.ai/mcp"
-          },
-          "cursor": {
-            "url": "https://buildersinfintech.ai/mcp"
-          },
-          "vscode": {
-            "type": "http",
-            "url": "https://buildersinfintech.ai/mcp"
           }
         }
       }
@@ -89433,69 +89811,6 @@
       }
     },
     {
-      "slug": "ai-getvda-multi-provider-schema-output-agent",
-      "name": "ai.getvda/multi-provider-schema-output-agent",
-      "title": "ai.getvda/multi-provider-schema-output-agent",
-      "description": "Multi-Provider Schema Output Agent",
-      "version": "1.0.0",
-      "status": "active",
-      "is_latest": true,
-      "category": "ai-media",
-      "transports": [
-        "streamable-http"
-      ],
-      "primary_transport": "streamable-http",
-      "remote_urls": {
-        "streamable-http": "https://instructor-litellm-6af681.getvda.ai/mcp"
-      },
-      "packages": {},
-      "primary_remote_url": "https://instructor-litellm-6af681.getvda.ai/mcp",
-      "primary_package": "",
-      "repository_url": "",
-      "website_url": "https://instructor-litellm-6af681.getvda.ai",
-      "published_at": "2026-09-03T11:40:34.576941Z",
-      "updated_at": "2026-09-03T11:40:34.576941Z",
-      "is_featured": false,
-      "featured_url": "",
-      "featured_expires_at": "",
-      "mcp_snippets": {
-        "claude": {
-          "mcpServers": {
-            "ai-getvda-multi-provider-schema-output-agent": {
-              "url": "https://instructor-litellm-6af681.getvda.ai/mcp"
-            }
-          }
-        },
-        "cursor": {
-          "mcpServers": {
-            "ai-getvda-multi-provider-schema-output-agent": {
-              "url": "https://instructor-litellm-6af681.getvda.ai/mcp"
-            }
-          }
-        },
-        "vscode": {
-          "servers": {
-            "ai-getvda-multi-provider-schema-output-agent": {
-              "type": "http",
-              "url": "https://instructor-litellm-6af681.getvda.ai/mcp"
-            }
-          }
-        },
-        "entries": {
-          "claude": {
-            "url": "https://instructor-litellm-6af681.getvda.ai/mcp"
-          },
-          "cursor": {
-            "url": "https://instructor-litellm-6af681.getvda.ai/mcp"
-          },
-          "vscode": {
-            "type": "http",
-            "url": "https://instructor-litellm-6af681.getvda.ai/mcp"
-          }
-        }
-      }
-    },
-    {
       "slug": "ai-getvda-fastapi-auth-token-jwt-service",
       "name": "ai.getvda/fastapi-auth-token-jwt-service",
       "title": "ai.getvda/fastapi-auth-token-jwt-service",
@@ -91008,69 +91323,6 @@
       }
     },
     {
-      "slug": "ai-getvda-minio-postgres-redis-stack-generator",
-      "name": "ai.getvda/minio-postgres-redis-stack-generator",
-      "title": "ai.getvda/minio-postgres-redis-stack-generator",
-      "description": "MinIO + Postgres + Redis Stack Generator",
-      "version": "1.0.0",
-      "status": "active",
-      "is_latest": true,
-      "category": "databases-data",
-      "transports": [
-        "streamable-http"
-      ],
-      "primary_transport": "streamable-http",
-      "remote_urls": {
-        "streamable-http": "https://minio-postgres-redis-stack-generator.getvda.ai/mcp"
-      },
-      "packages": {},
-      "primary_remote_url": "https://minio-postgres-redis-stack-generator.getvda.ai/mcp",
-      "primary_package": "",
-      "repository_url": "",
-      "website_url": "https://minio-postgres-redis-stack-generator.getvda.ai",
-      "published_at": "2026-09-03T11:40:08.894213Z",
-      "updated_at": "2026-09-03T11:40:08.894213Z",
-      "is_featured": false,
-      "featured_url": "",
-      "featured_expires_at": "",
-      "mcp_snippets": {
-        "claude": {
-          "mcpServers": {
-            "ai-getvda-minio-postgres-redis-stack-generator": {
-              "url": "https://minio-postgres-redis-stack-generator.getvda.ai/mcp"
-            }
-          }
-        },
-        "cursor": {
-          "mcpServers": {
-            "ai-getvda-minio-postgres-redis-stack-generator": {
-              "url": "https://minio-postgres-redis-stack-generator.getvda.ai/mcp"
-            }
-          }
-        },
-        "vscode": {
-          "servers": {
-            "ai-getvda-minio-postgres-redis-stack-generator": {
-              "type": "http",
-              "url": "https://minio-postgres-redis-stack-generator.getvda.ai/mcp"
-            }
-          }
-        },
-        "entries": {
-          "claude": {
-            "url": "https://minio-postgres-redis-stack-generator.getvda.ai/mcp"
-          },
-          "cursor": {
-            "url": "https://minio-postgres-redis-stack-generator.getvda.ai/mcp"
-          },
-          "vscode": {
-            "type": "http",
-            "url": "https://minio-postgres-redis-stack-generator.getvda.ai/mcp"
-          }
-        }
-      }
-    },
-    {
       "slug": "ai-getvda-kafka-redis-minio-stack-generator",
       "name": "ai.getvda/kafka-redis-minio-stack-generator",
       "title": "ai.getvda/kafka-redis-minio-stack-generator",
@@ -91197,69 +91449,6 @@
       }
     },
     {
-      "slug": "ai-getvda-memcached-mongodb-redis-compose-generator",
-      "name": "ai.getvda/memcached-mongodb-redis-compose-generator",
-      "title": "ai.getvda/memcached-mongodb-redis-compose-generator",
-      "description": "Memcached + MongoDB + Redis Compose Generator",
-      "version": "1.0.0",
-      "status": "active",
-      "is_latest": true,
-      "category": "databases-data",
-      "transports": [
-        "streamable-http"
-      ],
-      "primary_transport": "streamable-http",
-      "remote_urls": {
-        "streamable-http": "https://memcached-mongodb-redis-compose-generator.getvda.ai/mcp"
-      },
-      "packages": {},
-      "primary_remote_url": "https://memcached-mongodb-redis-compose-generator.getvda.ai/mcp",
-      "primary_package": "",
-      "repository_url": "",
-      "website_url": "https://memcached-mongodb-redis-compose-generator.getvda.ai",
-      "published_at": "2026-09-03T11:40:04.696839Z",
-      "updated_at": "2026-09-03T11:40:04.696839Z",
-      "is_featured": false,
-      "featured_url": "",
-      "featured_expires_at": "",
-      "mcp_snippets": {
-        "claude": {
-          "mcpServers": {
-            "ai-getvda-memcached-mongodb-redis-compose-generator": {
-              "url": "https://memcached-mongodb-redis-compose-generator.getvda.ai/mcp"
-            }
-          }
-        },
-        "cursor": {
-          "mcpServers": {
-            "ai-getvda-memcached-mongodb-redis-compose-generator": {
-              "url": "https://memcached-mongodb-redis-compose-generator.getvda.ai/mcp"
-            }
-          }
-        },
-        "vscode": {
-          "servers": {
-            "ai-getvda-memcached-mongodb-redis-compose-generator": {
-              "type": "http",
-              "url": "https://memcached-mongodb-redis-compose-generator.getvda.ai/mcp"
-            }
-          }
-        },
-        "entries": {
-          "claude": {
-            "url": "https://memcached-mongodb-redis-compose-generator.getvda.ai/mcp"
-          },
-          "cursor": {
-            "url": "https://memcached-mongodb-redis-compose-generator.getvda.ai/mcp"
-          },
-          "vscode": {
-            "type": "http",
-            "url": "https://memcached-mongodb-redis-compose-generator.getvda.ai/mcp"
-          }
-        }
-      }
-    },
-    {
       "slug": "ai-getvda-llm-orchestration-traced-agent",
       "name": "ai.getvda/llm-orchestration-traced-agent",
       "title": "ai.getvda/llm-orchestration-traced-agent",
@@ -91318,132 +91507,6 @@
           "vscode": {
             "type": "http",
             "url": "https://llm-orchestration-traced-agent.getvda.ai/mcp"
-          }
-        }
-      }
-    },
-    {
-      "slug": "ai-getvda-mysql-redis-compose-generator-adminer",
-      "name": "ai.getvda/mysql-redis-compose-generator-adminer",
-      "title": "ai.getvda/mysql-redis-compose-generator-adminer",
-      "description": "MySQL + Redis Compose Generator (Adminer)",
-      "version": "1.0.0",
-      "status": "active",
-      "is_latest": true,
-      "category": "databases-data",
-      "transports": [
-        "streamable-http"
-      ],
-      "primary_transport": "streamable-http",
-      "remote_urls": {
-        "streamable-http": "https://mysql-redis-compose-generator-adminer.getvda.ai/mcp"
-      },
-      "packages": {},
-      "primary_remote_url": "https://mysql-redis-compose-generator-adminer.getvda.ai/mcp",
-      "primary_package": "",
-      "repository_url": "",
-      "website_url": "https://mysql-redis-compose-generator-adminer.getvda.ai",
-      "published_at": "2026-09-03T11:40:03.690133Z",
-      "updated_at": "2026-09-03T11:40:03.690133Z",
-      "is_featured": false,
-      "featured_url": "",
-      "featured_expires_at": "",
-      "mcp_snippets": {
-        "claude": {
-          "mcpServers": {
-            "ai-getvda-mysql-redis-compose-generator-adminer": {
-              "url": "https://mysql-redis-compose-generator-adminer.getvda.ai/mcp"
-            }
-          }
-        },
-        "cursor": {
-          "mcpServers": {
-            "ai-getvda-mysql-redis-compose-generator-adminer": {
-              "url": "https://mysql-redis-compose-generator-adminer.getvda.ai/mcp"
-            }
-          }
-        },
-        "vscode": {
-          "servers": {
-            "ai-getvda-mysql-redis-compose-generator-adminer": {
-              "type": "http",
-              "url": "https://mysql-redis-compose-generator-adminer.getvda.ai/mcp"
-            }
-          }
-        },
-        "entries": {
-          "claude": {
-            "url": "https://mysql-redis-compose-generator-adminer.getvda.ai/mcp"
-          },
-          "cursor": {
-            "url": "https://mysql-redis-compose-generator-adminer.getvda.ai/mcp"
-          },
-          "vscode": {
-            "type": "http",
-            "url": "https://mysql-redis-compose-generator-adminer.getvda.ai/mcp"
-          }
-        }
-      }
-    },
-    {
-      "slug": "ai-getvda-mysql-redis-compose-generator",
-      "name": "ai.getvda/mysql-redis-compose-generator",
-      "title": "ai.getvda/mysql-redis-compose-generator",
-      "description": "MySQL + Redis Compose Generator",
-      "version": "1.0.0",
-      "status": "active",
-      "is_latest": true,
-      "category": "databases-data",
-      "transports": [
-        "streamable-http"
-      ],
-      "primary_transport": "streamable-http",
-      "remote_urls": {
-        "streamable-http": "https://mysql-redis-compose-generator.getvda.ai/mcp"
-      },
-      "packages": {},
-      "primary_remote_url": "https://mysql-redis-compose-generator.getvda.ai/mcp",
-      "primary_package": "",
-      "repository_url": "",
-      "website_url": "https://mysql-redis-compose-generator.getvda.ai",
-      "published_at": "2026-09-03T11:40:03.212631Z",
-      "updated_at": "2026-09-03T11:40:03.212631Z",
-      "is_featured": false,
-      "featured_url": "",
-      "featured_expires_at": "",
-      "mcp_snippets": {
-        "claude": {
-          "mcpServers": {
-            "ai-getvda-mysql-redis-compose-generator": {
-              "url": "https://mysql-redis-compose-generator.getvda.ai/mcp"
-            }
-          }
-        },
-        "cursor": {
-          "mcpServers": {
-            "ai-getvda-mysql-redis-compose-generator": {
-              "url": "https://mysql-redis-compose-generator.getvda.ai/mcp"
-            }
-          }
-        },
-        "vscode": {
-          "servers": {
-            "ai-getvda-mysql-redis-compose-generator": {
-              "type": "http",
-              "url": "https://mysql-redis-compose-generator.getvda.ai/mcp"
-            }
-          }
-        },
-        "entries": {
-          "claude": {
-            "url": "https://mysql-redis-compose-generator.getvda.ai/mcp"
-          },
-          "cursor": {
-            "url": "https://mysql-redis-compose-generator.getvda.ai/mcp"
-          },
-          "vscode": {
-            "type": "http",
-            "url": "https://mysql-redis-compose-generator.getvda.ai/mcp"
           }
         }
       }
@@ -94002,69 +94065,6 @@
           "vscode": {
             "type": "http",
             "url": "https://authenticated-llm-agent-cryptography.getvda.ai/mcp"
-          }
-        }
-      }
-    },
-    {
-      "slug": "ai-getvda-minio-and-redis-storage-stack",
-      "name": "ai.getvda/minio-and-redis-storage-stack",
-      "title": "ai.getvda/minio-and-redis-storage-stack",
-      "description": "MinIO and Redis Storage Stack",
-      "version": "1.0.0",
-      "status": "active",
-      "is_latest": true,
-      "category": "databases-data",
-      "transports": [
-        "streamable-http"
-      ],
-      "primary_transport": "streamable-http",
-      "remote_urls": {
-        "streamable-http": "https://redis-minio-stack-generator-minio-minio.getvda.ai/mcp"
-      },
-      "packages": {},
-      "primary_remote_url": "https://redis-minio-stack-generator-minio-minio.getvda.ai/mcp",
-      "primary_package": "",
-      "repository_url": "",
-      "website_url": "https://redis-minio-stack-generator-minio-minio.getvda.ai",
-      "published_at": "2026-09-03T11:40:41.947615Z",
-      "updated_at": "2026-09-03T11:40:41.947615Z",
-      "is_featured": false,
-      "featured_url": "",
-      "featured_expires_at": "",
-      "mcp_snippets": {
-        "claude": {
-          "mcpServers": {
-            "ai-getvda-minio-and-redis-storage-stack": {
-              "url": "https://redis-minio-stack-generator-minio-minio.getvda.ai/mcp"
-            }
-          }
-        },
-        "cursor": {
-          "mcpServers": {
-            "ai-getvda-minio-and-redis-storage-stack": {
-              "url": "https://redis-minio-stack-generator-minio-minio.getvda.ai/mcp"
-            }
-          }
-        },
-        "vscode": {
-          "servers": {
-            "ai-getvda-minio-and-redis-storage-stack": {
-              "type": "http",
-              "url": "https://redis-minio-stack-generator-minio-minio.getvda.ai/mcp"
-            }
-          }
-        },
-        "entries": {
-          "claude": {
-            "url": "https://redis-minio-stack-generator-minio-minio.getvda.ai/mcp"
-          },
-          "cursor": {
-            "url": "https://redis-minio-stack-generator-minio-minio.getvda.ai/mcp"
-          },
-          "vscode": {
-            "type": "http",
-            "url": "https://redis-minio-stack-generator-minio-minio.getvda.ai/mcp"
           }
         }
       }

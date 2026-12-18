@@ -1,8 +1,8 @@
 {
   "pipeline_id": "mcpatlas",
   "base_url": "https://leonard1021-bot.github.io/mcpatlas",
-  "generated_at": "2026-12-18T12:08:51Z",
-  "fetched_at": "2026-12-18T12:08:34Z",
+  "generated_at": "2026-12-18T20:12:39Z",
+  "fetched_at": "2026-12-18T20:12:21Z",
   "live_sources_ok": true,
   "source_mode": "live",
   "pages_fetched": 15,
@@ -11,14 +11,14 @@
   "featured_count": 0,
   "category_counts": {
     "ai-media": 181,
-    "coding-ide": 417,
-    "databases-data": 39,
+    "coding-ide": 418,
+    "databases-data": 34,
     "devops-cloud": 17,
-    "finance-commerce": 68,
-    "general-utilities": 486,
+    "finance-commerce": 69,
+    "general-utilities": 489,
     "productivity-docs": 80,
-    "security-auth": 69,
-    "web-search": 116
+    "security-auth": 70,
+    "web-search": 115
   },
   "transport_counts": {
     "oci-container": 4,
@@ -31,196 +31,196 @@
   "dist_file_count": 49,
   "artifacts": {
     "assets/app.js": {
-      "size_bytes": 12253,
-      "sha256": "f857cfca27b95a93188c156e646fcf5a38d97695137179473611f347cde518c9"
+      "size_bytes": 12233,
+      "sha256": "46b683093793e7a2773b379dba841e98c33e8e513262f9b049374b8fd1e2cc9f"
     },
     "assets/styles.css": {
       "size_bytes": 8694,
       "sha256": "79d05def5d2807946bf136ae56311e72ec713a73aa4ad299dbf85f4fabdc4671"
     },
     "categories/ai-media.html": {
-      "size_bytes": 83653,
-      "sha256": "9063d40278c2ede060459a9968162c80809bb0bc56342a243271e29fc2e95dd2"
+      "size_bytes": 83631,
+      "sha256": "60519a19761b164c706ffc4944acd90b8775a64bbc5ca9649f12b4d2de6948cc"
     },
     "categories/coding-ide.html": {
-      "size_bytes": 84557,
-      "sha256": "2353b2f1d112c0214f64b87e5cba9ca32ea4063c935770cdbfefe187414af478"
+      "size_bytes": 84554,
+      "sha256": "f5c0893e3217dc4c855a89da45f3f7ce9ba3ccdb0321c56ad142ed5f7cc6f490"
     },
     "categories/databases-data.html": {
-      "size_bytes": 34758,
-      "sha256": "546d9e56f138c2d95a761afbab435d7111253119436c6a36fffee61d18144bc3"
+      "size_bytes": 31480,
+      "sha256": "06c6f1e8a6a4a3cd5cb66d90f136bbb79b22dcb8b704a479c0f99f4695b4f134"
     },
     "categories/devops-cloud.html": {
-      "size_bytes": 18803,
-      "sha256": "1dff167450721c6d138214edfdc57eb0c6fee012e50f27b1ac0d4546fb6701b3"
+      "size_bytes": 18859,
+      "sha256": "fc25505380c89f3c016a5124802314e3c236c2933dc1f2015d31f861e74f55a7"
     },
     "categories/finance-commerce.html": {
-      "size_bytes": 53908,
-      "sha256": "1272a8e165d9de338fab9cde918361e27bcca5d105edaea68c8763ecad96f8e9"
+      "size_bytes": 54489,
+      "sha256": "3adaf5c9fc82557c001d106c9ef89aad8a47f2e21cee675b53615019a336a4eb"
     },
     "categories/general-utilities.html": {
-      "size_bytes": 84754,
-      "sha256": "13c026fcd5bb73a7b057dec18b7872570651abe06301e3e3db4f4e8986757f7d"
+      "size_bytes": 84815,
+      "sha256": "8394ccf1fa87811603fdb6e9acb539d52d09b1a25ac7b516a010d9e83a10886c"
     },
     "categories/productivity-docs.html": {
-      "size_bytes": 58940,
-      "sha256": "403cc9cfd12a8832e7402c17fc7f45880641721eb570df4f3e15255be1e79bd2"
+      "size_bytes": 58996,
+      "sha256": "2b7ff7072feb00f44d5bb7f63a3f6dc465327e9acbf22aca98cf7f6770ae9aa2"
     },
     "categories/security-auth.html": {
-      "size_bytes": 52272,
-      "sha256": "722a28364e2bde8282400fb6a8560a785a0b0a7c4979a58e1f7d11ffc7d3b005"
+      "size_bytes": 53050,
+      "sha256": "65e6ee34ea4b49ffca7efb42b0a304497c15e51ef2ef324efff7a33bea00a7e4"
     },
     "categories/web-search.html": {
-      "size_bytes": 85020,
-      "sha256": "7c9b4aa7dde16465dac5b9ca3442e69d764603c9916b5819f1c8bc367a98022a"
+      "size_bytes": 84478,
+      "sha256": "1790447fc32864415c685b9a720f6c072c86390f49a834ce68ee02d909a8113f"
     },
     "ce162ce508e44199a697c6b767bc8119.txt": {
       "size_bytes": 32,
       "sha256": "18a56379005ddb294d2923767ef40a90e5696dec040bd7b1c9169b6743f6f5fa"
     },
     "feeds/new-servers.xml": {
-      "size_bytes": 23508,
-      "sha256": "1b4f5be68fcbb4666d9209de00140e0406d193622e92b0c18393fbf3ffdcbaaf"
+      "size_bytes": 23537,
+      "sha256": "9e416841493f424d85499cb3adf6da2c4aa8d3b40952151f4ceed64e0f5e641e"
     },
     "index.html": {
-      "size_bytes": 17799,
-      "sha256": "4116eb258e0fe36341a93056eefded6d5f0c489fb83c1dc960b46b11999e0298"
+      "size_bytes": 17842,
+      "sha256": "3267b7261239e21559d7f61bb3d9c7d349ec1c2e065685f9d652e359d0db3d6f"
     },
     "packs/mcpatlas-pro-kit.zip": {
-      "size_bytes": 642085,
-      "sha256": "106e9e44a85e70fc324dd5b7cfb1cc9eac7d4a8476058f14ad802f4f715db314"
+      "size_bytes": 643193,
+      "sha256": "53b7c5435025d33983788a7153291d85f940eb898a645a6bf9fe8cf995728586"
     },
     "robots.txt": {
       "size_bytes": 90,
       "sha256": "d13c5c4f946acceb1d9b42f632e2569602f9978f94ad462abf83a04e720ff5d9"
     },
-    "servers/ai-1alexander-watchfire.html": {
-      "size_bytes": 9230,
-      "sha256": "8275db16b628cdb6998ca8afdc535bc41b45ca551b4c084ed69bfdf63cdb5e75"
-    },
     "servers/ai-a1lane-a1lane.html": {
-      "size_bytes": 9084,
-      "sha256": "928e31983ac9827931d9a9122345cf0ee00282812dbe1fc7f571b6c189ddbc9b"
-    },
-    "servers/ai-agentplaybooks-agentplaybooks.html": {
-      "size_bytes": 9429,
-      "sha256": "8e5927942eb58ee450d9ca6ec645fff29f0b1c38dff8221c34214d0ced64e4ae"
+      "size_bytes": 9149,
+      "sha256": "a8746b2565d0ea3adbf43bd7b7a955881ca0dbcc5ca3fc45bbf99952ff71710e"
     },
     "servers/ai-airshelf-mcp-toolbox.html": {
-      "size_bytes": 9411,
-      "sha256": "7d68a55d7a9696abedd214e9c6a7685ea5824993c90ab16cc620783ccf3d6ca7"
+      "size_bytes": 9523,
+      "sha256": "ad67851ac7f93548f69cb7d33dc83fece1f2359bc22e8d88531734c40a9550a4"
     },
     "servers/ai-aistlabs-aistlabs.html": {
-      "size_bytes": 9108,
-      "sha256": "a93fae3764ab93b05135d48f6a6c9ae6340f15fc9b2276cf8333b07ec6b65767"
+      "size_bytes": 9219,
+      "sha256": "0570dd3fb8603aef235d1fecaa3a93b5442ce725f94ab39af2e51896f21d9eb4"
     },
     "servers/ai-amz666-amz666-mcp.html": {
-      "size_bytes": 9234,
-      "sha256": "acc05290f691df2a179b06669e4008363e183cb391630018e4756e5343b26840"
+      "size_bytes": 9299,
+      "sha256": "b30d1564869d4c2ccb029c37be9d6788a163933de100f385ee8db2aa84387748"
+    },
+    "servers/ai-ankimcp-anki-mcp-server.html": {
+      "size_bytes": 9507,
+      "sha256": "ff9d602e9b82be0652e4352d92769d8ab868503fa5128684b5eb53517555ecc9"
+    },
+    "servers/ai-audiopod-audiopod.html": {
+      "size_bytes": 9187,
+      "sha256": "13010421f56e46597e3f5af7f8f0433e2ea59c96e6644be1ab1596c676deb920"
     },
     "servers/ai-augmentev-fabric-verify.html": {
-      "size_bytes": 9303,
-      "sha256": "1f7e53e910e97409651025092a43267e3b7350251e76b1ce3ae5c9f9424f7f48"
+      "size_bytes": 9376,
+      "sha256": "fdd1f0ef9736ec8c163ba37f6b1ef5a4819d6f465d4a6ab4bd8a494c22249db9"
     },
     "servers/ai-bowmark-bowmark.html": {
-      "size_bytes": 9759,
-      "sha256": "6d959028a4e67236d81b2d1aefa0a7abb62e51e637fc4efc0a97949e01f15d76"
+      "size_bytes": 9871,
+      "sha256": "9bfea41f57535f1f7eac89dbdf7025d71d4143bca764c23c74117029d9407b45"
     },
     "servers/ai-brainmemory-brain.html": {
-      "size_bytes": 9143,
-      "sha256": "189a50086bd85ec89384141f01e0e925e84b72046d64c7d7f919081860c87430"
+      "size_bytes": 9204,
+      "sha256": "8f857345f8dc2cace0b43eceba5666cc62e28c87ca8790e62377f3b543250c77"
     },
     "servers/ai-browse-browse-ai.html": {
-      "size_bytes": 9077,
-      "sha256": "e118a1baff8e5d232692762088555f862c5e75755cb64130cae23ab4bce7e68c"
-    },
-    "servers/ai-buivo-buivo.html": {
-      "size_bytes": 9046,
-      "sha256": "f31be9833727b6d4986c73a8c2a89192437e5df55d877018127df276c32d2183"
-    },
-    "servers/ai-cappz-cappz-market.html": {
-      "size_bytes": 9368,
-      "sha256": "c68e3c9ec1b3fe110542a481fd1b00901c05c225ebe242f07aa42f4a03ef639d"
+      "size_bytes": 9132,
+      "sha256": "831bfdd7400d1f360c2b06fc2b5f7c61854349076204bbe9d80121f658b586f4"
     },
     "servers/ai-cartesia-mcp.html": {
-      "size_bytes": 9145,
-      "sha256": "844ced1f949c280d87f62b329ed1a6200eb729fe5d08105d49f1ead6b07c74f9"
+      "size_bytes": 9207,
+      "sha256": "aaa8c056edb876d285d3546ec3ed4280af3c83ff16241c9a8a2d808fa2de6b6d"
     },
-    "servers/ai-chatimg-image-generator.html": {
-      "size_bytes": 9341,
-      "sha256": "5c4e33cb459eb1212be63761ce382d96c6c3ca66216445b5a7984171ee953469"
+    "servers/ai-chainhilt-wallet.html": {
+      "size_bytes": 9404,
+      "sha256": "35029f49b89be9e11d7de7df75cfeedd0f6a3577fbf1ad02a4b70163447e4be4"
     },
-    "servers/ai-cvil-deepchart.html": {
-      "size_bytes": 9216,
-      "sha256": "d8e1d4bc2f459b1efa100203f386b93c3cec80b1b2ad3640feeaf3d225277816"
+    "servers/ai-cuehuman-mcp.html": {
+      "size_bytes": 9337,
+      "sha256": "2eaa85adb7bccf0fe4c68baa484810924a21fe46ddc057671099d4e37f74669c"
+    },
+    "servers/ai-dinglebear-labby.html": {
+      "size_bytes": 9394,
+      "sha256": "4b1e670912f44cfe7723f4858487e54e71ef355e8dba2193aaf7a0f490ad25e9"
     },
     "servers/ai-dos-law.html": {
-      "size_bytes": 9350,
-      "sha256": "c8b4eb20bea2a921ab046d1bff7cf762b40662281ac9c11eeaf02a241ba4303c"
+      "size_bytes": 9467,
+      "sha256": "1e8e55cef6ea3f94dafbc2c11778ca0bd3692d7ccbae37d3cdb9db8cc35205b2"
     },
     "servers/ai-dubbly-dubbly.html": {
-      "size_bytes": 9065,
-      "sha256": "3e60945f03eb926bec6ee2cf97ed93a7699240949bab12ce0141ce013623412f"
+      "size_bytes": 9111,
+      "sha256": "ed22a72a6e126394b5c51cea39d714b571489780311f9dcac6fd3dc3e2bda2ab"
     },
     "servers/ai-echoteka-mastering.html": {
-      "size_bytes": 9252,
-      "sha256": "f695d16e8cb9f76731c98f20871df4abbb7ff3495535c75881f55924863565a6"
+      "size_bytes": 9364,
+      "sha256": "b83e4722acdd1f9dfe40cd0228af406dfd2203668b2f2838abc036b4cbe15f2d"
     },
     "servers/ai-elicitly-elicitly.html": {
-      "size_bytes": 9303,
-      "sha256": "1e1be520467d779cb946ac55e099315f7301dfb01ebbc88db6a0b162f0adbc5c"
+      "size_bytes": 9368,
+      "sha256": "4f1194f4c11e87459ebb179f94f9b9831b1d1094f7a05b1d1fff45eabc18cb7b"
     },
     "servers/ai-embodier-embodier-rails.html": {
-      "size_bytes": 9436,
-      "sha256": "24f45c312051f7208899842ad880aeb064fdb6f7513c3166e93c2e71ed01ef17"
+      "size_bytes": 9501,
+      "sha256": "910328d883793719a454c168ea39ea63478504446d7504deacd9a8261b86e0cb"
+    },
+    "servers/ai-flinger-mcp.html": {
+      "size_bytes": 9008,
+      "sha256": "edf46c1e10b7cb47317ab05cbe91c13ed17c5eebe8eb86cb414ecf5d6a74a20d"
     },
     "servers/ai-ganju-ganju.html": {
-      "size_bytes": 9134,
-      "sha256": "d2e31de9d7453ea98698060357f645118319cf0beb0c82a58c83d13a58e4f5bf"
+      "size_bytes": 9246,
+      "sha256": "8b56050d18844ddbe7a703e0231be9174f5b407e3efc939f804e692d9829e898"
     },
     "servers/ai-garmlink-garmlink.html": {
-      "size_bytes": 9122,
-      "sha256": "5424c46b09a3f148d4e5242696208297ed1688ca98d5719c9f8eac5205c03443"
+      "size_bytes": 9187,
+      "sha256": "0f116ca29db09b0ddf2e3c33d966ba7e3a10d0fa9fee315c3f009a8085958008"
     },
     "servers/ai-gateco-gateco.html": {
-      "size_bytes": 9196,
-      "sha256": "a0e2822b1f286883eeb756507a35122258caf3762d6d78acfd8e50f3e1bf130b"
+      "size_bytes": 9233,
+      "sha256": "61b119486a1cc072805ba033c578f9e6d66e9aecc40f51cd85055107db900cc5"
     },
     "servers/ai-getmarrow-marrow.html": {
-      "size_bytes": 9467,
-      "sha256": "3566319032259d9173c5e7a8630844bcbceef5fb9a5ee4c8f4a7696f0cfd0e6e"
+      "size_bytes": 9541,
+      "sha256": "c610f25d79f0f514c0199f05bdefb67705c07e9d56924807aac2f02307a9ac29"
     },
     "servers/ai-getperspective-mcp.html": {
-      "size_bytes": 9140,
-      "sha256": "4bdfc1f29ae2e57d8fe5ab6c2f00257825adf7542491e1676b8c5f35e903f788"
+      "size_bytes": 9205,
+      "sha256": "17e05ab891588c30933c9cbc135dc78f50e240e8f1c312768f9a9d7d46481adb"
     },
     "sitemap.xml": {
-      "size_bytes": 6156,
-      "sha256": "cf026db8178fe01f459981fdd3dd141eeddaae3103d1ccd68d470a8897d863c0"
+      "size_bytes": 6136,
+      "sha256": "ed1be965a5fb2b556db5fa0b927c7eba5c3fcac82825154ed77ed37a1ae97a9d"
     },
     "transports/oci-container.html": {
-      "size_bytes": 8012,
-      "sha256": "c6062d6bdcf6f37eb350850bd89d9591add75f975eb509b403cf1719d1bec2fb"
+      "size_bytes": 8068,
+      "sha256": "0959fab4371296d084cfd06693f300b73ab203923df5d62922481440be4a92ef"
     },
     "transports/sse.html": {
-      "size_bytes": 13990,
-      "sha256": "a55f480e1bdbcb000f58d9b5ba794d024b21f43875a54d550af160af2b134ee3"
+      "size_bytes": 14046,
+      "sha256": "0b344b29414df0cd13a6753337c659ec9b20a909bc0e448e3dd3eb0299f1ae1d"
     },
     "transports/stdio-npm.html": {
-      "size_bytes": 85314,
-      "sha256": "7a9d6af94ef2746b9b852b66609ccd4523206beb22c7a6163ac40edfb70444b7"
+      "size_bytes": 85377,
+      "sha256": "7b1021ef1c9b3f1b276d0ddfb2118a58b0beae75b08920931ddc036770707ce4"
     },
     "transports/stdio-pypi.html": {
-      "size_bytes": 24382,
-      "sha256": "19e4d6fb94cc648e030c182191ea9f6f0fba625c3a9fa266950387ac79bd2280"
+      "size_bytes": 24438,
+      "sha256": "f536ad40a71260da5e4b320ffa4a56cabc3e635a2d195ff0d57b4e709fa87664"
     },
     "transports/streamable-http.html": {
-      "size_bytes": 88214,
-      "sha256": "17631296c2a4f47159897c2ed122f9ec7fe454b93c54d498706d4cf6c30b73ad"
+      "size_bytes": 88235,
+      "sha256": "aefde1bdb380e3f345fdc2c672fe1c9b0cd0a8efa424e4a943e12391a29e0826"
     },
     "v1/catalog.json": {
-      "size_bytes": 2880317,
-      "sha256": "d6e2b4237da0696f6935b8397cf8be3631965764d5aebde5f412da39f608b014"
+      "size_bytes": 2878308,
+      "sha256": "ea5be48bf43633879330397e11dccbdc7440351cdeb40547e873bf331e9bf137"
     }
   }
 }
