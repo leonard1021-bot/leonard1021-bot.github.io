@@ -1,0 +1,226 @@
+{
+  "pipeline_id": "mcpatlas",
+  "base_url": "https://leonard1021-bot.github.io/mcpatlas",
+  "generated_at": "2026-12-18T12:08:51Z",
+  "fetched_at": "2026-12-18T12:08:34Z",
+  "live_sources_ok": true,
+  "source_mode": "live",
+  "pages_fetched": 15,
+  "total_servers": 1473,
+  "static_server_pages": 25,
+  "featured_count": 0,
+  "category_counts": {
+    "ai-media": 181,
+    "coding-ide": 417,
+    "databases-data": 39,
+    "devops-cloud": 17,
+    "finance-commerce": 68,
+    "general-utilities": 486,
+    "productivity-docs": 80,
+    "security-auth": 69,
+    "web-search": 116
+  },
+  "transport_counts": {
+    "oci-container": 4,
+    "sse": 11,
+    "stdio-npm": 117,
+    "stdio-pypi": 23,
+    "streamable-http": 1376
+  },
+  "indexnow_key": "ce162ce508e44199a697c6b767bc8119",
+  "dist_file_count": 49,
+  "artifacts": {
+    "assets/app.js": {
+      "size_bytes": 12253,
+      "sha256": "f857cfca27b95a93188c156e646fcf5a38d97695137179473611f347cde518c9"
+    },
+    "assets/styles.css": {
+      "size_bytes": 8694,
+      "sha256": "79d05def5d2807946bf136ae56311e72ec713a73aa4ad299dbf85f4fabdc4671"
+    },
+    "categories/ai-media.html": {
+      "size_bytes": 83653,
+      "sha256": "9063d40278c2ede060459a9968162c80809bb0bc56342a243271e29fc2e95dd2"
+    },
+    "categories/coding-ide.html": {
+      "size_bytes": 84557,
+      "sha256": "2353b2f1d112c0214f64b87e5cba9ca32ea4063c935770cdbfefe187414af478"
+    },
+    "categories/databases-data.html": {
+      "size_bytes": 34758,
+      "sha256": "546d9e56f138c2d95a761afbab435d7111253119436c6a36fffee61d18144bc3"
+    },
+    "categories/devops-cloud.html": {
+      "size_bytes": 18803,
+      "sha256": "1dff167450721c6d138214edfdc57eb0c6fee012e50f27b1ac0d4546fb6701b3"
+    },
+    "categories/finance-commerce.html": {
+      "size_bytes": 53908,
+      "sha256": "1272a8e165d9de338fab9cde918361e27bcca5d105edaea68c8763ecad96f8e9"
+    },
+    "categories/general-utilities.html": {
+      "size_bytes": 84754,
+      "sha256": "13c026fcd5bb73a7b057dec18b7872570651abe06301e3e3db4f4e8986757f7d"
+    },
+    "categories/productivity-docs.html": {
+      "size_bytes": 58940,
+      "sha256": "403cc9cfd12a8832e7402c17fc7f45880641721eb570df4f3e15255be1e79bd2"
+    },
+    "categories/security-auth.html": {
+      "size_bytes": 52272,
+      "sha256": "722a28364e2bde8282400fb6a8560a785a0b0a7c4979a58e1f7d11ffc7d3b005"
+    },
+    "categories/web-search.html": {
+      "size_bytes": 85020,
+      "sha256": "7c9b4aa7dde16465dac5b9ca3442e69d764603c9916b5819f1c8bc367a98022a"
+    },
+    "ce162ce508e44199a697c6b767bc8119.txt": {
+      "size_bytes": 32,
+      "sha256": "18a56379005ddb294d2923767ef40a90e5696dec040bd7b1c9169b6743f6f5fa"
+    },
+    "feeds/new-servers.xml": {
+      "size_bytes": 23508,
+      "sha256": "1b4f5be68fcbb4666d9209de00140e0406d193622e92b0c18393fbf3ffdcbaaf"
+    },
+    "index.html": {
+      "size_bytes": 17799,
+      "sha256": "4116eb258e0fe36341a93056eefded6d5f0c489fb83c1dc960b46b11999e0298"
+    },
+    "packs/mcpatlas-pro-kit.zip": {
+      "size_bytes": 642085,
+      "sha256": "106e9e44a85e70fc324dd5b7cfb1cc9eac7d4a8476058f14ad802f4f715db314"
+    },
+    "robots.txt": {
+      "size_bytes": 90,
+      "sha256": "d13c5c4f946acceb1d9b42f632e2569602f9978f94ad462abf83a04e720ff5d9"
+    },
+    "servers/ai-1alexander-watchfire.html": {
+      "size_bytes": 9230,
+      "sha256": "8275db16b628cdb6998ca8afdc535bc41b45ca551b4c084ed69bfdf63cdb5e75"
+    },
+    "servers/ai-a1lane-a1lane.html": {
+      "size_bytes": 9084,
+      "sha256": "928e31983ac9827931d9a9122345cf0ee00282812dbe1fc7f571b6c189ddbc9b"
+    },
+    "servers/ai-agentplaybooks-agentplaybooks.html": {
+      "size_bytes": 9429,
+      "sha256": "8e5927942eb58ee450d9ca6ec645fff29f0b1c38dff8221c34214d0ced64e4ae"
+    },
+    "servers/ai-airshelf-mcp-toolbox.html": {
+      "size_bytes": 9411,
+      "sha256": "7d68a55d7a9696abedd214e9c6a7685ea5824993c90ab16cc620783ccf3d6ca7"
+    },
+    "servers/ai-aistlabs-aistlabs.html": {
+      "size_bytes": 9108,
+      "sha256": "a93fae3764ab93b05135d48f6a6c9ae6340f15fc9b2276cf8333b07ec6b65767"
+    },
+    "servers/ai-amz666-amz666-mcp.html": {
+      "size_bytes": 9234,
+      "sha256": "acc05290f691df2a179b06669e4008363e183cb391630018e4756e5343b26840"
+    },
+    "servers/ai-augmentev-fabric-verify.html": {
+      "size_bytes": 9303,
+      "sha256": "1f7e53e910e97409651025092a43267e3b7350251e76b1ce3ae5c9f9424f7f48"
+    },
+    "servers/ai-bowmark-bowmark.html": {
+      "size_bytes": 9759,
+      "sha256": "6d959028a4e67236d81b2d1aefa0a7abb62e51e637fc4efc0a97949e01f15d76"
+    },
+    "servers/ai-brainmemory-brain.html": {
+      "size_bytes": 9143,
+      "sha256": "189a50086bd85ec89384141f01e0e925e84b72046d64c7d7f919081860c87430"
+    },
+    "servers/ai-browse-browse-ai.html": {
+      "size_bytes": 9077,
+      "sha256": "e118a1baff8e5d232692762088555f862c5e75755cb64130cae23ab4bce7e68c"
+    },
+    "servers/ai-buivo-buivo.html": {
+      "size_bytes": 9046,
+      "sha256": "f31be9833727b6d4986c73a8c2a89192437e5df55d877018127df276c32d2183"
+    },
+    "servers/ai-cappz-cappz-market.html": {
+      "size_bytes": 9368,
+      "sha256": "c68e3c9ec1b3fe110542a481fd1b00901c05c225ebe242f07aa42f4a03ef639d"
+    },
+    "servers/ai-cartesia-mcp.html": {
+      "size_bytes": 9145,
+      "sha256": "844ced1f949c280d87f62b329ed1a6200eb729fe5d08105d49f1ead6b07c74f9"
+    },
+    "servers/ai-chatimg-image-generator.html": {
+      "size_bytes": 9341,
+      "sha256": "5c4e33cb459eb1212be63761ce382d96c6c3ca66216445b5a7984171ee953469"
+    },
+    "servers/ai-cvil-deepchart.html": {
+      "size_bytes": 9216,
+      "sha256": "d8e1d4bc2f459b1efa100203f386b93c3cec80b1b2ad3640feeaf3d225277816"
+    },
+    "servers/ai-dos-law.html": {
+      "size_bytes": 9350,
+      "sha256": "c8b4eb20bea2a921ab046d1bff7cf762b40662281ac9c11eeaf02a241ba4303c"
+    },
+    "servers/ai-dubbly-dubbly.html": {
+      "size_bytes": 9065,
+      "sha256": "3e60945f03eb926bec6ee2cf97ed93a7699240949bab12ce0141ce013623412f"
+    },
+    "servers/ai-echoteka-mastering.html": {
+      "size_bytes": 9252,
+      "sha256": "f695d16e8cb9f76731c98f20871df4abbb7ff3495535c75881f55924863565a6"
+    },
+    "servers/ai-elicitly-elicitly.html": {
+      "size_bytes": 9303,
+      "sha256": "1e1be520467d779cb946ac55e099315f7301dfb01ebbc88db6a0b162f0adbc5c"
+    },
+    "servers/ai-embodier-embodier-rails.html": {
+      "size_bytes": 9436,
+      "sha256": "24f45c312051f7208899842ad880aeb064fdb6f7513c3166e93c2e71ed01ef17"
+    },
+    "servers/ai-ganju-ganju.html": {
+      "size_bytes": 9134,
+      "sha256": "d2e31de9d7453ea98698060357f645118319cf0beb0c82a58c83d13a58e4f5bf"
+    },
+    "servers/ai-garmlink-garmlink.html": {
+      "size_bytes": 9122,
+      "sha256": "5424c46b09a3f148d4e5242696208297ed1688ca98d5719c9f8eac5205c03443"
+    },
+    "servers/ai-gateco-gateco.html": {
+      "size_bytes": 9196,
+      "sha256": "a0e2822b1f286883eeb756507a35122258caf3762d6d78acfd8e50f3e1bf130b"
+    },
+    "servers/ai-getmarrow-marrow.html": {
+      "size_bytes": 9467,
+      "sha256": "3566319032259d9173c5e7a8630844bcbceef5fb9a5ee4c8f4a7696f0cfd0e6e"
+    },
+    "servers/ai-getperspective-mcp.html": {
+      "size_bytes": 9140,
+      "sha256": "4bdfc1f29ae2e57d8fe5ab6c2f00257825adf7542491e1676b8c5f35e903f788"
+    },
+    "sitemap.xml": {
+      "size_bytes": 6156,
+      "sha256": "cf026db8178fe01f459981fdd3dd141eeddaae3103d1ccd68d470a8897d863c0"
+    },
+    "transports/oci-container.html": {
+      "size_bytes": 8012,
+      "sha256": "c6062d6bdcf6f37eb350850bd89d9591add75f975eb509b403cf1719d1bec2fb"
+    },
+    "transports/sse.html": {
+      "size_bytes": 13990,
+      "sha256": "a55f480e1bdbcb000f58d9b5ba794d024b21f43875a54d550af160af2b134ee3"
+    },
+    "transports/stdio-npm.html": {
+      "size_bytes": 85314,
+      "sha256": "7a9d6af94ef2746b9b852b66609ccd4523206beb22c7a6163ac40edfb70444b7"
+    },
+    "transports/stdio-pypi.html": {
+      "size_bytes": 24382,
+      "sha256": "19e4d6fb94cc648e030c182191ea9f6f0fba625c3a9fa266950387ac79bd2280"
+    },
+    "transports/streamable-http.html": {
+      "size_bytes": 88214,
+      "sha256": "17631296c2a4f47159897c2ed122f9ec7fe454b93c54d498706d4cf6c30b73ad"
+    },
+    "v1/catalog.json": {
+      "size_bytes": 2880317,
+      "sha256": "d6e2b4237da0696f6935b8397cf8be3631965764d5aebde5f412da39f608b014"
+    }
+  }
+}
