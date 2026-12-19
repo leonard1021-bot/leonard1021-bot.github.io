@@ -1,0 +1,683 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ComfyNodeAtlas — ComfyUI Workflow Preflight, Node Directory &amp; Model Path Atlas</title>
+  <meta name="description" content="Audit ComfyUI workflow.json &amp; workflow_api.json locally. Search 6,115 custom nodes, 567 models, and 44,445 class_type mappings.">
+  <link rel="canonical" href="https://leonard1021-bot.github.io/comfynodeatlas/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="ComfyNodeAtlas — ComfyUI Workflow Preflight, Node Directory &amp; Model Path Atlas">
+  <meta property="og:description" content="Audit ComfyUI workflow.json &amp; workflow_api.json locally. Search 6,115 custom nodes, 567 models, and 44,445 class_type mappings.">
+  <meta property="og:url" content="https://leonard1021-bot.github.io/comfynodeatlas/">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="assets/styles.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "ComfyNodeAtlas — ComfyUI Workflow Preflight & Compatibility Hub",
+  "applicationCategory": "DeveloperApplication",
+  "operatingSystem": "Linux, Windows, macOS, Web Browser",
+  "url": "https://leonard1021-bot.github.io/comfynodeatlas/",
+  "description": "Zero-upload ComfyUI workflow.json and workflow_api.json preflight inspector covering 6115 custom nodes and 567 models.",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "ComfyNodeAtlas ComfyUI Custom Node & Model Compatibility Index",
+  "description": "Normalized directory joining 6115 ComfyUI custom node packages, 567 models, and class_type mappings.",
+  "url": "https://leonard1021-bot.github.io/comfynodeatlas/v1/search_index.json",
+  "license": "https://opensource.org/licenses/MIT"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How does ComfyNodeAtlas inspect my workflow without uploading it?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "All JSON parsing and class_type lookups run 100% in your browser against the static v1/search_index.json index."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does ComfyNodeAtlas support both workflow.json and workflow_api.json?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Both UI Graph exports (nodes[]) and API Prompt dictionaries (class_type + inputs) are automatically detected and audited."
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+  <header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">C</span>
+      <span>ComfyNodeAtlas</span>
+      <span class="brand-badge">Zero-Upload Preflight</span>
+    </a>
+    <nav class="main-nav" aria-label="Primary Navigation">
+      <a href="index.html">Preflight Studio</a>
+      <a href="index.html#catalog-hub">Search Index</a>
+      <a href="index.html#nodes-hub">Top Nodes</a>
+      <a href="index.html#models-hub">Models</a>
+      <a href="index.html#errors-hub">Missing Node Fixes</a>
+      <a href="https://leonard1021-bot.github.io/mcpatlas/">MCPAtlas</a>
+      <a href="https://leonard1021-bot.github.io/mcpconfigbridge/">MCPConfigBridge</a>
+      <a href="lite/comfynodeatlas_lite_pack.zip">Free Lite CLI</a>
+      <a class="nav-pro-btn" href="https://buy.polar.sh/polar_cl_coG9s4GZKieVGEkiGFHI5Tn8vmXIffkgw9Y2S1OIwzi" data-open-pro-modal="1">Pro Deploy Kit ($19)</a>
+    </nav>
+  </div>
+</header>
+  <main class="container">
+    
+<section class="hero">
+  <h1>Zero-Upload ComfyUI Workflow Preflight &amp; Node Compatibility Atlas</h1>
+  <p>
+    Drop any <code>workflow.json</code> (UI Graph) or <code>workflow_api.json</code> (API Prompt) to detect missing custom nodes,
+    verify <code>models/&lt;save_path&gt;</code> placements, estimate VRAM tiers, and generate ready-to-run installation scripts locally in your browser.
+  </p>
+  <div class="stats-bar">
+    <span class="stat-pill"><strong>6,115</strong> Custom Node Packages</span>
+    <span class="stat-pill"><strong>567</strong> Official Models</span>
+    <span class="stat-pill"><strong>44,445</strong> Mapped <code>class_type</code>s</span>
+    <span class="stat-pill"><strong>0%</strong> Server Upload (100% Client-Side)</span>
+  </div>
+</section>
+
+<div class="sponsor-banner">
+  <div>
+    <span class="badge badge-violet">Featured Sponsor Slot</span>
+    <strong style="margin-left:8px;">Featured ComfyUI Cloud GPU / Serverless API Sponsor ($29 / 30 days)</strong>
+    <span class="muted" style="margin-left:6px;">Reach ComfyUI builders auditing Flux, Wan2.1 &amp; SDXL pipelines daily.</span>
+  </div>
+  <a class="btn btn-sm" href="https://runpod.io/?ref=comfynodeatlas" target="_blank" rel="noopener sponsored">Sponsor / Cloud GPU Partner &rarr;</a>
+</div>
+
+<section class="studio-grid" aria-label="ComfyUI Workflow Preflight Studio">
+  <div class="panel">
+    <div class="panel-head">
+      <h2 class="panel-title">1. Load ComfyUI Workflow JSON</h2>
+      <span id="workflow-format-badge" class="badge">Ready</span>
+    </div>
+
+    <div id="workflow-dropzone" class="dropzone" tabindex="0" role="button" aria-label="Drop workflow JSON file">
+      <strong style="color:var(--text);">Drop <code>workflow.json</code> or <code>workflow_api.json</code> here</strong>
+      <p>or click to browse local file &mdash; nothing leaves your browser</p>
+      <input id="workflow-file-input" type="file" accept=".json,application/json" class="hidden">
+    </div>
+
+    <div class="controls-row">
+      <button type="button" class="btn btn-sm" id="sample-flux-btn">Sample: Flux.1 UI</button>
+      <button type="button" class="btn btn-sm" id="sample-wan-btn">Sample: Wan2.1 API</button>
+      <button type="button" class="btn btn-sm" id="sample-sdxl-btn">Sample: SDXL + IPAdapter</button>
+    </div>
+
+    <textarea id="workflow-editor" class="code-editor" spellcheck="false" aria-label="ComfyUI workflow JSON input"></textarea>
+  </div>
+
+  <div class="panel" id="preflight-results">
+    <div class="panel-head">
+      <h2 class="panel-title">2. Preflight Audit &amp; Deployment Export</h2>
+      <button type="button" class="btn btn-pro btn-sm" data-open-pro-modal="1">Export 1-Click install.sh + Dockerfile ZIP ($19 Pro)</button>
+    </div>
+
+    <div id="preflight-summary-grid" class="summary-grid"></div>
+    <div id="preflight-alert-banner" class="alert-box alert-ok">Analyzing workflow...</div>
+
+    <div class="tabs">
+      <button type="button" class="tab-btn active" data-pf-tab="nodes">Custom Nodes</button>
+      <button type="button" class="tab-btn" data-pf-tab="models">Models &amp; Paths</button>
+      <button type="button" class="tab-btn" data-pf-tab="script">install_nodes.sh Preview</button>
+    </div>
+
+    <div data-pf-panel="nodes">
+      <div id="preflight-nodes-list" class="result-list"></div>
+    </div>
+
+    <div data-pf-panel="models" class="hidden">
+      <div id="preflight-models-list" class="result-list"></div>
+    </div>
+
+    <div data-pf-panel="script" class="hidden">
+      <div class="controls-row" style="margin-bottom:8px;">
+        <button type="button" class="btn btn-sm" id="copy-install-btn">Copy Script</button>
+        <button type="button" class="btn btn-sm btn-pro" data-open-pro-modal="1">Unlock Full Bundle (download_models.sh + Dockerfile + RunPod)</button>
+      </div>
+      <pre id="install-preview-code" class="code-box"></pre>
+    </div>
+
+    <div id="gpu-affiliate-reco"><div class="affiliate-grid">
+  <div class="aff-card recommended">
+    <h4>RunPod Cloud GPU Pods &amp; Serverless (12GB–24GB+)</h4>
+    <p>Spin up an RTX 4090 (24GB) or A100 Pod in seconds and run your generated <code>install_nodes.sh</code> + <code>download_models.sh</code> directly.</p>
+    <a class="btn btn-sm btn-primary" href="https://runpod.io/?ref=comfynodeatlas" target="_blank" rel="noopener sponsored">Launch on RunPod &rarr;</a>
+  </div>
+  <div class="aff-card">
+    <h4>fal.ai Serverless ComfyUI &amp; Flux/Wan API</h4>
+    <p>Prefer zero-ops serverless GPU endpoints? Run Flux.1, Wan2.1, and custom ComfyUI pipelines on fal.ai with pay-per-second billing.</p>
+    <a class="btn btn-sm" href="https://fal.ai/?ref=comfynodeatlas" target="_blank" rel="noopener sponsored">Deploy on fal.ai &rarr;</a>
+  </div>
+</div></div>
+  </div>
+</section>
+
+<section class="section-block" id="catalog-hub">
+  <div class="section-head">
+    <h2>Live Full-Catalog Search (6,115 Custom Nodes &amp; 567 Models)</h2>
+    <p>Filter the entire ComfyUI-Manager index by repository, author, model base, VRAM tier, or install risk flag.</p>
+  </div>
+  <div class="panel">
+    <div class="controls-row">
+      <input id="catalog-search-input" class="input-text" style="flex:1;min-width:220px;" type="search" placeholder="Search node title, author, repo, or model filename (e.g. VHS, Flux, Wan2.1, Impact)...">
+      <select id="catalog-type-filter" class="select-box" aria-label="Filter by type">
+        <option value="all">Nodes &amp; Models</option>
+        <option value="nodes">Custom Nodes Only</option>
+        <option value="models">Models Only</option>
+      </select>
+      <select id="catalog-vram-filter" class="select-box" aria-label="Filter by VRAM tier">
+        <option value="all">All VRAM Tiers</option>
+        <option value="8GB">8GB</option>
+        <option value="12GB">12GB</option>
+        <option value="24GB+">24GB+</option>
+      </select>
+      <select id="catalog-risk-filter" class="select-box" aria-label="Filter by risk flag">
+        <option value="all">All Install Flags</option>
+        <option value="standard">Standard Git-Clone</option>
+        <option value="caution">Caution / Non-Standard</option>
+      </select>
+    </div>
+    <p id="catalog-search-stat" class="muted" style="font-size:0.82rem;margin:0 0 12px;">Loading search index...</p>
+    <div id="catalog-search-results" class="card-grid"></div>
+  </div>
+</section>
+
+<section class="section-block" id="nodes-hub">
+  <div class="section-head">
+    <h2>Top Custom Node Packages (60 Dedicated Guides)</h2>
+    <p>Inspect node <code>class_type</code> signatures, GitHub repositories, and install flags.</p>
+  </div>
+  <div class="card-grid"><article class="card">
+  <div>
+    <h3>ComfyUI_Yvann-Nodes</h3>
+    <div class="controls-row" style="margin-bottom:8px;">
+      <span class="badge">git-clone</span>
+      <span class="badge badge-emerald">13 classes</span>
+    </div>
+    <p>Audio Reactive nodes for AI animations 🔊 Analyze audio, extract drums, bass, vocals. Compatible with IPAdapter, Con</p>
+  </div>
+  <div class="controls-row" style="margin-bottom:0;">
+    <a class="btn btn-sm btn-primary" href="nodes/yvann-ba-comfyui-yvann-nodes.html">Node Guide</a>
+    <a class="btn btn-sm" href="https://github.com/yvann-ba/ComfyUI_Yvann-Nodes" target="_blank" rel="noopener noreferrer">GitHub</a>
+  </div>
+</article><article class="card">
+  <div>
+    <h3>ComfyUI-IPAnimate</h3>
+    <div class="controls-row" style="margin-bottom:8px;">
+      <span class="badge">git-clone</span>
+      <span class="badge badge-emerald">1 classes</span>
+    </div>
+    <p>This is a project that generates videos frame by frame based on IPAdapter+ControlNet. Unlike [a/Steerable-motion](h</p>
+  </div>
+  <div class="controls-row" style="margin-bottom:0;">
+    <a class="btn btn-sm btn-primary" href="nodes/chan-0312-comfyui-ipanimate.html">Node Guide</a>
+    <a class="btn btn-sm" href="https://github.com/Chan-0312/ComfyUI-IPAnimate" target="_blank" rel="noopener noreferrer">GitHub</a>
+  </div>
+</article><article class="card">
+  <div>
+    <h3>ComfyUI-SDupcaleTiledSize</h3>
+    <div class="controls-row" style="margin-bottom:8px;">
+      <span class="badge">git-clone</span>
+      <span class="badge badge-emerald">1 classes</span>
+    </div>
+    <p>Assist in determining reasonable input values for tiled_width/tiled_height in the UltimateSDUpscale node to improve</p>
+  </div>
+  <div class="controls-row" style="margin-bottom:0;">
+    <a class="btn btn-sm btn-primary" href="nodes/windecay-comfyui-sdupcaletiledsize.html">Node Guide</a>
+    <a class="btn btn-sm" href="https://github.com/Windecay/ComfyUI-SDupcaleTiledSize" target="_blank" rel="noopener noreferrer">GitHub</a>
+  </div>
+</article><article class="card">
+  <div>
+    <h3>ComfyUI-UltimateSDUpscale-GGUF</h3>
+    <div class="controls-row" style="margin-bottom:8px;">
+      <span class="badge">git-clone</span>
+      <span class="badge badge-emerald">1 classes</span>
+    </div>
+    <p>GGUF implementation for the ComfyUI Ultimate SD Upscale node.</p>
+  </div>
+  <div class="controls-row" style="margin-bottom:0;">
+    <a class="btn btn-sm btn-primary" href="nodes/quadmoon-comfyui-ultimatesdupscale-gguf.html">Node Guide</a>
+    <a class="btn btn-sm" href="https://github.com/traugdor/ComfyUI-UltimateSDUpscale-GGUF" target="_blank" rel="noopener noreferrer">GitHub</a>
+  </div>
+</article><article class="card">
+  <div>
+    <h3>IAMCCS-nodes</h3>
+    <div class="controls-row" style="margin-bottom:8px;">
+      <span class="badge">git-clone</span>
+      <span class="badge badge-emerald">607 classes</span>
+    </div>
+    <p>Custom nodes by IAMCCS, including a critical fix for LoRA loading in native WANAnimate workflows, especially useful</p>
+  </div>
+  <div class="controls-row" style="margin-bottom:0;">
+    <a class="btn btn-sm btn-primary" href="nodes/iamccs-iamccs-nodes.html">Node Guide</a>
+    <a class="btn btn-sm" href="https://github.com/IAMCCS/IAMCCS-nodes" target="_blank" rel="noopener noreferrer">GitHub</a>
+  </div>
+</article><article class="card">
+  <div>
+    <h3>KJNodes for ComfyUI</h3>
+    <div class="controls-row" style="margin-bottom:8px;">
+      <span class="badge">git-clone</span>
+      <span class="badge badge-emerald">271 classes</span>
+    </div>
+    <p>Various quality of life -nodes for ComfyUI, mostly just visual stuff to improve usability.</p>
+  </div>
+  <div class="controls-row" style="margin-bottom:0;">
+    <a class="btn btn-sm btn-primary" href="nodes/kijai-kjnodes-for-comfyui.html">Node Guide</a>
+    <a class="btn btn-sm" href="https://github.com/kijai/ComfyUI-KJNodes" target="_blank" rel="noopener noreferrer">GitHub</a>
+  </div>
+</article><article class="card">
+  <div>
+    <h3>WAS Node Suite (Revised)</h3>
+    <div class="controls-row" style="margin-bottom:8px;">
+      <span class="badge">git-clone</span>
+      <span class="badge badge-emerald">221 classes</span>
+    </div>
+    <p>A massive node pack consisting of over 200 nodes, including image processing, masking, text handling, and arithmeti</p>
+  </div>
+  <div class="controls-row" style="margin-bottom:0;">
+    <a class="btn btn-sm btn-primary" href="nodes/dr-lt-data-was-node-suite-revised.html">Node Guide</a>
+    <a class="btn btn-sm" href="https://github.com/ltdrdata/was-node-suite-comfyui" target="_blank" rel="noopener noreferrer">GitHub</a>
+  </div>
+</article><article class="card">
+  <div>
+    <h3>ComfyUI Impact Pack</h3>
+    <div class="controls-row" style="margin-bottom:8px;">
+      <span class="badge">git-clone</span>
+      <span class="badge badge-emerald">217 classes</span>
+    </div>
+    <p>This node pack offers various detector nodes and detailer nodes that allow you to configure a workflow that automat</p>
+  </div>
+  <div class="controls-row" style="margin-bottom:0;">
+    <a class="btn btn-sm btn-primary" href="nodes/dr-lt-data-comfyui-impact-pack.html">Node Guide</a>
+    <a class="btn btn-sm" href="https://github.com/ltdrdata/ComfyUI-Impact-Pack" target="_blank" rel="noopener noreferrer">GitHub</a>
+  </div>
+</article><article class="card">
+  <div>
+    <h3>ComfyUI-WanVideoWrapper</h3>
+    <div class="controls-row" style="margin-bottom:8px;">
+      <span class="badge">git-clone</span>
+      <span class="badge badge-emerald">148 classes</span>
+    </div>
+    <p>ComfyUI wrapper nodes for [a/WanVideo](https://github.com/Wan-Video/Wan2.1) and related models.</p>
+  </div>
+  <div class="controls-row" style="margin-bottom:0;">
+    <a class="btn btn-sm btn-primary" href="nodes/kijai-comfyui-wanvideowrapper.html">Node Guide</a>
+    <a class="btn btn-sm" href="https://github.com/kijai/ComfyUI-WanVideoWrapper" target="_blank" rel="noopener noreferrer">GitHub</a>
+  </div>
+</article><article class="card">
+  <div>
+    <h3>AnimateDiff Evolved</h3>
+    <div class="controls-row" style="margin-bottom:8px;">
+      <span class="badge">git-clone</span>
+      <span class="badge badge-emerald">145 classes</span>
+    </div>
+    <p>A forked repository that actively maintains [a/AnimateDiff](https://github.com/ArtVentureX/comfyui-animatediff), cr</p>
+  </div>
+  <div class="controls-row" style="margin-bottom:0;">
+    <a class="btn btn-sm btn-primary" href="nodes/kosinkadink-animatediff-evolved.html">Node Guide</a>
+    <a class="btn btn-sm" href="https://github.com/Kosinkadink/ComfyUI-AnimateDiff-Evolved" target="_blank" rel="noopener noreferrer">GitHub</a>
+  </div>
+</article><article class="card">
+  <div>
+    <h3>ComfyUI Inspire Pack</h3>
+    <div class="controls-row" style="margin-bottom:8px;">
+      <span class="badge">git-clone</span>
+      <span class="badge badge-emerald">117 classes</span>
+    </div>
+    <p>This extension provides various nodes to support Lora Block Weight and the Impact Pack. Provides many easily applic</p>
+  </div>
+  <div class="controls-row" style="margin-bottom:0;">
+    <a class="btn btn-sm btn-primary" href="nodes/dr-lt-data-comfyui-inspire-pack.html">Node Guide</a>
+    <a class="btn btn-sm" href="https://github.com/ltdrdata/ComfyUI-Inspire-Pack" target="_blank" rel="noopener noreferrer">GitHub</a>
+  </div>
+</article><article class="card">
+  <div>
+    <h3>Tenser Tensor</h3>
+    <div class="controls-row" style="margin-bottom:8px;">
+      <span class="badge">git-clone</span>
+      <span class="badge badge-emerald">112 classes</span>
+    </div>
+    <p>A collection of custom nodes for ComfyUI that streamline common workflows. — All-in-one model loaders: checkpoint, </p>
+  </div>
+  <div class="controls-row" style="margin-bottom:0;">
+    <a class="btn btn-sm btn-primary" href="nodes/tenser-tensor-tenser-tensor.html">Node Guide</a>
+    <a class="btn btn-sm" href="https://github.com/tenser-tensor/ComfyUI-TenserTensor" target="_blank" rel="noopener noreferrer">GitHub</a>
+  </div>
+</article></div>
+</section>
+
+<section class="section-block" id="models-hub">
+  <div class="section-head">
+    <h2>Popular ComfyUI Models &amp; Placement Paths (40 Guides)</h2>
+    <p>Verified <code>save_path</code> directories, file sizes, and VRAM recommendations for Flux.1, Wan2.1, SDXL, and LTX.</p>
+  </div>
+  <div class="card-grid"><article class="card">
+  <div>
+    <h3>city96/flux1-dev-F16.gguf</h3>
+    <div class="controls-row" style="margin-bottom:8px;">
+      <span class="badge badge-violet">24GB+</span>
+      <span class="badge">FLUX.1</span>
+    </div>
+    <p><code>flux1-dev-F16.gguf</code> &rarr; <code>models/diffusion_models/FLUX1/</code></p>
+  </div>
+  <div class="controls-row" style="margin-bottom:0;">
+    <a class="btn btn-sm btn-primary" href="models/flux-1-city96-flux1-dev-f16-gguf.html">Model Spec</a>
+  </div>
+</article><article class="card">
+  <div>
+    <h3>city96/flux1-schnell-F16.gguf</h3>
+    <div class="controls-row" style="margin-bottom:8px;">
+      <span class="badge badge-violet">24GB+</span>
+      <span class="badge">FLUX.1</span>
+    </div>
+    <p><code>flux1-schnell-F16.gguf</code> &rarr; <code>models/diffusion_models/FLUX1/</code></p>
+  </div>
+  <div class="controls-row" style="margin-bottom:0;">
+    <a class="btn btn-sm btn-primary" href="models/flux-1-city96-flux1-schnell-f16-gguf.html">Model Spec</a>
+  </div>
+</article><article class="card">
+  <div>
+    <h3>FLUX.1 [Schnell] Diffusion model</h3>
+    <div class="controls-row" style="margin-bottom:8px;">
+      <span class="badge badge-violet">24GB+</span>
+      <span class="badge">FLUX.1</span>
+    </div>
+    <p><code>flux1-schnell.safetensors</code> &rarr; <code>models/diffusion_models/FLUX1/</code></p>
+  </div>
+  <div class="controls-row" style="margin-bottom:0;">
+    <a class="btn btn-sm btn-primary" href="models/flux-1-flux-1-schnell-diffusion-model.html">Model Spec</a>
+  </div>
+</article><article class="card">
+  <div>
+    <h3>Comfy Org/FLUX.1 [dev] Checkpoint model (fp8)</h3>
+    <div class="controls-row" style="margin-bottom:8px;">
+      <span class="badge badge-violet">24GB+</span>
+      <span class="badge">FLUX.1</span>
+    </div>
+    <p><code>flux1-dev-fp8.safetensors</code> &rarr; <code>models/checkpoints/FLUX1/</code></p>
+  </div>
+  <div class="controls-row" style="margin-bottom:0;">
+    <a class="btn btn-sm btn-primary" href="models/flux-1-comfy-org-flux-1-dev-checkpoint-model-fp8.html">Model Spec</a>
+  </div>
+</article><article class="card">
+  <div>
+    <h3>Comfy Org/FLUX.1 [schnell] Checkpoint model (fp8)</h3>
+    <div class="controls-row" style="margin-bottom:8px;">
+      <span class="badge badge-violet">24GB+</span>
+      <span class="badge">FLUX.1</span>
+    </div>
+    <p><code>flux1-schnell-fp8.safetensors</code> &rarr; <code>models/checkpoints/FLUX1/</code></p>
+  </div>
+  <div class="controls-row" style="margin-bottom:0;">
+    <a class="btn btn-sm btn-primary" href="models/flux-1-comfy-org-flux-1-schnell-checkpoint-model-fp8.html">Model Spec</a>
+  </div>
+</article><article class="card">
+  <div>
+    <h3>city96/flux1-dev-Q8_0.gguf</h3>
+    <div class="controls-row" style="margin-bottom:8px;">
+      <span class="badge badge-violet">12GB</span>
+      <span class="badge">FLUX.1</span>
+    </div>
+    <p><code>flux1-dev-Q8_0.gguf</code> &rarr; <code>models/diffusion_models/FLUX1/</code></p>
+  </div>
+  <div class="controls-row" style="margin-bottom:0;">
+    <a class="btn btn-sm btn-primary" href="models/flux-1-city96-flux1-dev-q8-0-gguf.html">Model Spec</a>
+  </div>
+</article><article class="card">
+  <div>
+    <h3>city96/flux1-schnell-Q8_0.gguf</h3>
+    <div class="controls-row" style="margin-bottom:8px;">
+      <span class="badge badge-violet">12GB</span>
+      <span class="badge">FLUX.1</span>
+    </div>
+    <p><code>flux1-schnell-Q8_0.gguf</code> &rarr; <code>models/diffusion_models/FLUX1/</code></p>
+  </div>
+  <div class="controls-row" style="margin-bottom:0;">
+    <a class="btn btn-sm btn-primary" href="models/flux-1-city96-flux1-schnell-q8-0-gguf.html">Model Spec</a>
+  </div>
+</article><article class="card">
+  <div>
+    <h3>FLUX.1 [Dev] Diffusion model (scaled fp8)</h3>
+    <div class="controls-row" style="margin-bottom:8px;">
+      <span class="badge badge-violet">12GB</span>
+      <span class="badge">FLUX.1</span>
+    </div>
+    <p><code>flux_dev_fp8_scaled_diffusion_model.safetensors</code> &rarr; <code>models/diffusion_models/FLUX1/</code></p>
+  </div>
+  <div class="controls-row" style="margin-bottom:0;">
+    <a class="btn btn-sm btn-primary" href="models/flux-1-flux-1-dev-diffusion-model-scaled-fp8.html">Model Spec</a>
+  </div>
+</article><article class="card">
+  <div>
+    <h3>kijai/FLUX.1 [dev] Diffusion model (float8_e4m3fn)</h3>
+    <div class="controls-row" style="margin-bottom:8px;">
+      <span class="badge badge-violet">12GB</span>
+      <span class="badge">FLUX.1</span>
+    </div>
+    <p><code>flux1-dev-fp8.safetensors</code> &rarr; <code>models/diffusion_models/FLUX1/</code></p>
+  </div>
+  <div class="controls-row" style="margin-bottom:0;">
+    <a class="btn btn-sm btn-primary" href="models/flux-1-kijai-flux-1-dev-diffusion-model-float8-e4m3fn.html">Model Spec</a>
+  </div>
+</article><article class="card">
+  <div>
+    <h3>kijai/FLUX.1 [schnell] Diffusion model (float8_e4m3fn)</h3>
+    <div class="controls-row" style="margin-bottom:8px;">
+      <span class="badge badge-violet">12GB</span>
+      <span class="badge">FLUX.1</span>
+    </div>
+    <p><code>flux1-schnell-fp8.safetensors</code> &rarr; <code>models/diffusion_models/FLUX1/</code></p>
+  </div>
+  <div class="controls-row" style="margin-bottom:0;">
+    <a class="btn btn-sm btn-primary" href="models/flux-1-kijai-flux-1-schnell-diffusion-model-float8-e4m3fn.html">Model Spec</a>
+  </div>
+</article><article class="card">
+  <div>
+    <h3>city96/flux1-dev-Q6_K.gguf</h3>
+    <div class="controls-row" style="margin-bottom:8px;">
+      <span class="badge badge-violet">12GB</span>
+      <span class="badge">FLUX.1</span>
+    </div>
+    <p><code>flux1-dev-Q6_K.gguf</code> &rarr; <code>models/diffusion_models/FLUX1/</code></p>
+  </div>
+  <div class="controls-row" style="margin-bottom:0;">
+    <a class="btn btn-sm btn-primary" href="models/flux-1-city96-flux1-dev-q6-k-gguf.html">Model Spec</a>
+  </div>
+</article><article class="card">
+  <div>
+    <h3>city96/flux1-schnell-Q6_K.gguf</h3>
+    <div class="controls-row" style="margin-bottom:8px;">
+      <span class="badge badge-violet">12GB</span>
+      <span class="badge">FLUX.1</span>
+    </div>
+    <p><code>flux1-schnell-Q6_K.gguf</code> &rarr; <code>models/diffusion_models/FLUX1/</code></p>
+  </div>
+  <div class="controls-row" style="margin-bottom:0;">
+    <a class="btn btn-sm btn-primary" href="models/flux-1-city96-flux1-schnell-q6-k-gguf.html">Model Spec</a>
+  </div>
+</article></div>
+</section>
+
+<section class="section-block" id="errors-hub">
+  <div class="section-head">
+    <h2>Missing Node Error Troubleshooter (50 Error Guides)</h2>
+    <p>Instant fixes for <code>&ldquo;When loading the graph, the following node types were not found&rdquo;</code>.</p>
+  </div>
+  <div class="card-grid"><article class="card">
+  <div>
+    <h3><code>Audio Analysis</code></h3>
+    <p>Provided by <strong>ComfyUI_Yvann-Nodes</strong> (git-clone)</p>
+  </div>
+  <div class="controls-row" style="margin-bottom:0;">
+    <a class="btn btn-sm btn-primary" href="errors/audio-analysis.html">Fix Missing Node</a>
+  </div>
+</article><article class="card">
+  <div>
+    <h3><code>Audio IPAdapter Transitions</code></h3>
+    <p>Provided by <strong>ComfyUI_Yvann-Nodes</strong> (git-clone)</p>
+  </div>
+  <div class="controls-row" style="margin-bottom:0;">
+    <a class="btn btn-sm btn-primary" href="errors/audio-ipadapter-transitions.html">Fix Missing Node</a>
+  </div>
+</article><article class="card">
+  <div>
+    <h3><code>IPAdapterAnimate</code></h3>
+    <p>Provided by <strong>ComfyUI-IPAnimate</strong> (git-clone)</p>
+  </div>
+  <div class="controls-row" style="margin-bottom:0;">
+    <a class="btn btn-sm btn-primary" href="errors/ipadapteranimate.html">Fix Missing Node</a>
+  </div>
+</article><article class="card">
+  <div>
+    <h3><code>SDupscaleTiledSize</code></h3>
+    <p>Provided by <strong>ComfyUI-SDupcaleTiledSize</strong> (git-clone)</p>
+  </div>
+  <div class="controls-row" style="margin-bottom:0;">
+    <a class="btn btn-sm btn-primary" href="errors/sdupscaletiledsize.html">Fix Missing Node</a>
+  </div>
+</article><article class="card">
+  <div>
+    <h3><code>UltimateSDUpscaleGGUF</code></h3>
+    <p>Provided by <strong>ComfyUI-UltimateSDUpscale-GGUF</strong> (git-clone)</p>
+  </div>
+  <div class="controls-row" style="margin-bottom:0;">
+    <a class="btn btn-sm btn-primary" href="errors/ultimatesdupscalegguf.html">Fix Missing Node</a>
+  </div>
+</article><article class="card">
+  <div>
+    <h3><code>AIO_Preprocessor</code></h3>
+    <p>Provided by <strong>IAMCCS-nodes</strong> (git-clone)</p>
+  </div>
+  <div class="controls-row" style="margin-bottom:0;">
+    <a class="btn btn-sm btn-primary" href="errors/aio-preprocessor.html">Fix Missing Node</a>
+  </div>
+</article><article class="card">
+  <div>
+    <h3><code>ClipProjDeviceLoader</code></h3>
+    <p>Provided by <strong>IAMCCS-nodes</strong> (git-clone)</p>
+  </div>
+  <div class="controls-row" style="margin-bottom:0;">
+    <a class="btn btn-sm btn-primary" href="errors/clipprojdeviceloader.html">Fix Missing Node</a>
+  </div>
+</article><article class="card">
+  <div>
+    <h3><code>AddLabel</code></h3>
+    <p>Provided by <strong>KJNodes for ComfyUI</strong> (git-clone)</p>
+  </div>
+  <div class="controls-row" style="margin-bottom:0;">
+    <a class="btn btn-sm btn-primary" href="errors/addlabel.html">Fix Missing Node</a>
+  </div>
+</article><article class="card">
+  <div>
+    <h3><code>AddNoiseToTrackPath</code></h3>
+    <p>Provided by <strong>KJNodes for ComfyUI</strong> (git-clone)</p>
+  </div>
+  <div class="controls-row" style="margin-bottom:0;">
+    <a class="btn btn-sm btn-primary" href="errors/addnoisetotrackpath.html">Fix Missing Node</a>
+  </div>
+</article><article class="card">
+  <div>
+    <h3><code>BLIP Analyze Image</code></h3>
+    <p>Provided by <strong>WAS Node Suite (Revised)</strong> (git-clone)</p>
+  </div>
+  <div class="controls-row" style="margin-bottom:0;">
+    <a class="btn btn-sm btn-primary" href="errors/blip-analyze-image.html">Fix Missing Node</a>
+  </div>
+</article><article class="card">
+  <div>
+    <h3><code>BLIP Model Loader</code></h3>
+    <p>Provided by <strong>WAS Node Suite (Revised)</strong> (git-clone)</p>
+  </div>
+  <div class="controls-row" style="margin-bottom:0;">
+    <a class="btn btn-sm btn-primary" href="errors/blip-model-loader.html">Fix Missing Node</a>
+  </div>
+</article><article class="card">
+  <div>
+    <h3><code>AddMask</code></h3>
+    <p>Provided by <strong>ComfyUI Impact Pack</strong> (git-clone)</p>
+  </div>
+  <div class="controls-row" style="margin-bottom:0;">
+    <a class="btn btn-sm btn-primary" href="errors/addmask.html">Fix Missing Node</a>
+  </div>
+</article></div>
+</section>
+
+  </main>
+  <footer class="site-footer">
+  <div class="container footer-inner">
+    <div>
+      <strong style="color:var(--text);">ComfyNodeAtlas</strong> &mdash; ComfyUI Custom Node, Model &amp; Workflow Preflight Directory.
+      <div>Indexed Nodes: <strong>6,115</strong> &middot; Models: <strong>567</strong> &middot; Class Mappings: <strong>44,445</strong> &middot; Build: <code>2026-12-19T12:10:03Z</code></div>
+    </div>
+    <div class="footer-links">
+      <a href="index.html">Preflight Studio</a>
+      <a href="https://leonard1021-bot.github.io/mcpatlas/">MCPAtlas</a>
+      <a href="https://leonard1021-bot.github.io/mcpconfigbridge/">MCPConfigBridge</a>
+      <a href="https://leonard1021-bot.github.io/">AutoMint Labs</a>
+      <a href="v1/meta.json">v1/meta.json</a>
+      <a href="v1/search_index.json">v1/search_index.json</a>
+      <a href="sitemap.xml">Sitemap</a>
+    </div>
+  </div>
+</footer>
+  <div id="pro-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="pro-modal-title">
+  <div class="modal-card">
+    <div class="panel-head">
+      <h3 id="pro-modal-title">ComfyNodeAtlas Pro Preflight CLI &amp; Headless Deployment Kit ($19)</h3>
+      <button type="button" class="btn btn-sm" id="pro-modal-close" aria-label="Close modal">&times; Close</button>
+    </div>
+    <p class="muted" style="margin:0;font-size:0.88rem;">
+      Browser workflow inspection &amp; search are 100% free forever. Upgrade once to unlock 1-click deployment script ZIP exports and the offline SQLite/CLI kit:
+    </p>
+    <ul class="modal-list">
+      <li><strong>Instant Browser Deployment ZIP:</strong> Export <code>install_nodes.sh</code>, <code>download_models.sh</code> (<code>aria2c</code>), <code>Dockerfile</code>, and <code>runpod_start.sh</code> directly from your analyzed workflow.</li>
+      <li><strong>Offline Pro CLI &amp; SQLite Catalog (<code>pro/comfynodeatlas_pro_pack.zip</code>):</strong> Batch-scan workflow directories with Python 3.12 stdlib + bundled <code>comfy_catalog.sqlite</code> &amp; <code>comfy_catalog.json</code>.</li>
+    </ul>
+    <div class="controls-row">
+      <a class="btn btn-pro" href="https://buy.polar.sh/polar_cl_coG9s4GZKieVGEkiGFHI5Tn8vmXIffkgw9Y2S1OIwzi" target="_blank" rel="noopener noreferrer">Purchase Pro License on Polar ($19 One-Time)</a>
+      <a class="btn" href="lite/comfynodeatlas_lite_pack.zip">Download Free Lite CLI</a>
+    </div>
+
+    <div class="license-box">
+      <label for="polar-license-input" style="display:block;font-size:0.84rem;font-weight:600;margin-bottom:8px;">
+        Enter your Polar License Key to unlock instant ZIP export:
+      </label>
+      <div class="controls-row" style="margin-bottom:8px;">
+        <input id="polar-license-input" class="input-text" style="flex:1;min-width:220px;" type="text" placeholder="e.g. AM-XXXX-XXXX-XXXX-XXXX" autocomplete="off">
+        <button type="button" class="btn btn-primary" id="polar-verify-btn">Verify &amp; Unlock ZIP Export</button>
+      </div>
+      <div id="polar-verify-status" class="alert-box hidden"></div>
+      <div id="pro-pack-download-link" class="hidden" style="margin-top:10px;">
+        <a class="btn btn-primary" href="pro/comfynodeatlas_pro_pack.zip">Download Full Pro CLI &amp; SQLite Kit (ZIP)</a>
+      </div>
+    </div>
+  </div>
+</div>
+  <script src="assets/app.js" defer></script>
+</body>
+</html>
