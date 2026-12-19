@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Claude Code CLI MCP Config Path, Schema &amp; Generator — MCPConfigBridge</title>
+  <meta name="description" content="Official Claude Code CLI MCP config path (.mcp.json), mcpServers schema examples, Windows cmd /c fix, and 8-client converter.">
+  <link rel="canonical" href="https://leonard1021-bot.github.io/mcpconfigbridge/clients/claude-code.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Claude Code CLI MCP Config Path, Schema &amp; Generator — MCPConfigBridge">
+  <meta property="og:description" content="Official Claude Code CLI MCP config path (.mcp.json), mcpServers schema examples, Windows cmd /c fix, and 8-client converter.">
+  <meta property="og:url" content="https://leonard1021-bot.github.io/mcpconfigbridge/clients/claude-code.html">
+  <link rel="stylesheet" href="../assets/styles.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "name": "How to configure MCP servers in Claude Code CLI",
+  "description": "Step-by-step configuration path and JSON schema guide for Claude Code CLI.",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "name": "Locate the configuration file",
+      "text": "Open .mcp.json (project) or ~/.claude.json on macOS/Linux or .mcp.json (project) or %USERPROFILE%\\.claude.json on Windows."
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Add servers under mcpServers",
+      "text": "Define stdio or remote MCP endpoints using the JSON schema and replace raw API keys with ${ENV_VAR} placeholders."
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Where is the Claude Code CLI MCP config file located?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "On macOS it is at .mcp.json (project) or ~/.claude.json, on Windows at .mcp.json (project) or %USERPROFILE%\\.claude.json, and on Linux at .mcp.json (project) or ~/.claude.json."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How does Claude Code CLI connect to remote Streamable-HTTP MCP servers?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Claude Code CLI supports remote endpoints via Native type: http | sse + claude mcp add CLI."
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+  <header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="../index.html">
+      <span class="brand-mark">B</span>
+      <span>MCPConfigBridge</span>
+      <span class="brand-badge">8-Client Zero-Upload</span>
+    </a>
+    <nav class="main-nav" aria-label="Primary Navigation">
+      <a href="../index.html">8-Client Studio</a>
+      <a href="../index.html#stacks-hub">20 Role Stacks</a>
+      <a href="../index.html#clients-hub">Migrations</a>
+      <a href="https://leonard1021-bot.github.io/mcpatlas/">MCPAtlas Directory</a>
+      <a href="../lite/mcpconfigbridge_lite_pack.zip">Free Lite CLI</a>
+      <a class="nav-pro-btn" href="https://buy.polar.sh/polar_cl_svPqx6vubauiWQd2A4GShztLQL5kY8iDqNe1F38oZZu" data-open-pro-modal="1">Pro Sync Bundle ($19)</a>
+    </nav>
+  </div>
+</header>
+  <main class="container">
+    
+<nav class="muted" style="margin:18px 0 6px;font-size:0.85rem;">
+  <a href="../index.html">MCPConfigBridge Studio</a> / <a href="../index.html#clients-hub">Clients</a> / <span>Claude Code CLI</span>
+</nav>
+<section class="hero" style="padding-top:14px;">
+  <h1>Claude Code CLI MCP Configuration Guide &amp; Schema Reference</h1>
+  <p>Supports project-scoped .mcp.json with explicit transport type fields and one-line claude mcp add commands. Validate, sanitize plaintext secrets, or convert any existing config into <code>.mcp.json</code> locally in your browser.</p>
+  <div class="controls-row">
+    <a class="btn btn-primary" href="../index.html?to=claude-code">Open Claude Code in 8-Client Studio</a>
+    <button type="button" class="btn btn-pro" data-open-pro-modal="1">Export All 8 Clients + .env.example Bundle ($19 Pro)</button>
+  </div>
+</section>
+
+<section class="section-block" style="margin-top:12px;">
+  <table class="schema-table">
+    <tbody>
+      <tr><th>Client Name</th><td><strong>Claude Code CLI</strong> (<code>claude-code</code>)</td></tr>
+      <tr><th>Config Format &amp; Root Key</th><td><code>JSON</code> &middot; Top-level key: <code>mcpServers</code></td></tr>
+      <tr><th>macOS Config Path</th><td><code>.mcp.json (project) or ~/.claude.json</code></td></tr>
+      <tr><th>Windows Config Path</th><td><code>.mcp.json (project) or %USERPROFILE%\.claude.json</code></td></tr>
+      <tr><th>Linux Config Path</th><td><code>.mcp.json (project) or ~/.claude.json</code></td></tr>
+      <tr><th>Remote HTTP/SSE Support</th><td>Native type: http | sse + claude mcp add CLI</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<section class="section-block compare-2col">
+  <div class="panel">
+    <div class="panel-head">
+      <h2 class="panel-title">macOS / Linux (.mcp.json)</h2>
+      <button type="button" class="btn btn-sm btn-primary" data-copy-target="#client-norm-claude-code">Copy Config</button>
+    </div>
+    <pre class="code-box" id="client-norm-claude-code">{
+  &quot;mcpServers&quot;: {
+    &quot;filesystem-workspace&quot;: {
+      &quot;type&quot;: &quot;stdio&quot;,
+      &quot;command&quot;: &quot;npx&quot;,
+      &quot;args&quot;: [
+        &quot;-y&quot;,
+        &quot;@modelcontextprotocol/server-filesystem&quot;,
+        &quot;/workspace&quot;
+      ],
+      &quot;env&quot;: {
+        &quot;LOG_LEVEL&quot;: &quot;info&quot;
+      }
+    },
+    &quot;remote-mcp-api&quot;: {
+      &quot;type&quot;: &quot;http&quot;,
+      &quot;url&quot;: &quot;https://mcp.cartesia.ai/mcp&quot;,
+      &quot;headers&quot;: {
+        &quot;Authorization&quot;: &quot;Bearer ${MCP_BEARER_TOKEN}&quot;
+      }
+    }
+  }
+}
+</pre>
+  </div>
+  <div class="panel">
+    <div class="panel-head">
+      <h2 class="panel-title">Windows <code>cmd /c</code> Wrapped Variant</h2>
+      <button type="button" class="btn btn-sm" data-copy-target="#client-win-claude-code">Copy Windows Config</button>
+    </div>
+    <pre class="code-box" id="client-win-claude-code">{
+  &quot;mcpServers&quot;: {
+    &quot;filesystem-workspace&quot;: {
+      &quot;type&quot;: &quot;stdio&quot;,
+      &quot;command&quot;: &quot;cmd&quot;,
+      &quot;args&quot;: [
+        &quot;/c&quot;,
+        &quot;npx&quot;,
+        &quot;-y&quot;,
+        &quot;@modelcontextprotocol/server-filesystem&quot;,
+        &quot;/workspace&quot;
+      ],
+      &quot;env&quot;: {
+        &quot;LOG_LEVEL&quot;: &quot;info&quot;
+      }
+    },
+    &quot;remote-mcp-api&quot;: {
+      &quot;type&quot;: &quot;http&quot;,
+      &quot;url&quot;: &quot;https://mcp.cartesia.ai/mcp&quot;,
+      &quot;headers&quot;: {
+        &quot;Authorization&quot;: &quot;Bearer ${MCP_BEARER_TOKEN}&quot;
+      }
+    }
+  }
+}
+</pre>
+  </div>
+</section>
+
+<section class="section-block panel">
+  <h2 class="panel-title" style="margin-bottom:10px;">Migrate To or From Claude Code CLI</h2>
+  <div class="controls-row" style="margin-bottom:0;"><a class="btn btn-sm" href="claude-desktop-to-claude-code.html">Claude Desktop &rarr; Claude Code</a><a class="btn btn-sm" href="claude-code-to-claude-desktop.html">Claude Code &rarr; Claude Desktop</a><a class="btn btn-sm" href="cursor-to-claude-code.html">Cursor &rarr; Claude Code</a><a class="btn btn-sm" href="claude-code-to-cursor.html">Claude Code &rarr; Cursor</a><a class="btn btn-sm" href="vscode-to-claude-code.html">VS Code &rarr; Claude Code</a></div>
+</section>
+
+  </main>
+  <footer class="site-footer">
+  <div class="container footer-inner">
+    <div>
+      <strong style="color:var(--text);">MCPConfigBridge</strong> &mdash; Deterministic 8-Client MCP Config Transpiler &amp; Secret Hygiene Guard.
+      <div>Synced official servers: <strong>1473</strong> &middot; Curated stacks: <strong>20</strong> &middot; Last build: <code>2026-12-19T05:15:34Z</code></div>
+    </div>
+    <div class="footer-links">
+      <a href="../index.html">Transpiler Studio</a>
+      <a href="https://leonard1021-bot.github.io/mcpatlas/">MCPAtlas Registry</a>
+      <a href="https://leonard1021-bot.github.io/">AutoMint Developer Hub</a>
+      <a href="../v1/meta.json">v1/meta.json</a>
+      <a href="../v1/catalog.json">v1/catalog.json</a>
+      <a href="../sitemap.xml">Sitemap</a>
+    </div>
+  </div>
+</footer>
+  <div id="pro-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="pro-modal-title">
+  <div class="modal-card">
+    <div class="panel-head">
+      <h3 id="pro-modal-title">MCPConfigBridge Pro Sync CLI &amp; 8-Client Bundle ($19)</h3>
+      <button type="button" class="btn btn-sm" id="pro-modal-close" aria-label="Close modal">&times; Close</button>
+    </div>
+    <p class="muted" style="margin:0;font-size:0.88rem;">
+      Individual single-client tab copying is 100% free forever. Upgrade once to unlock instant multi-client team synchronization and offline bundles:
+    </p>
+    <ul class="modal-list">
+      <li><strong>Instant Browser 8-Client ZIP Export:</strong> Download all 8 client configs (<code>.cursor/mcp.json</code>, <code>.vscode/mcp.json</code>, <code>.mcp.json</code>, <code>claude_desktop_config.json</code>, <code>windsurf</code>, <code>zed</code>, <code>codex/config.toml</code>, <code>cline</code>) + extracted <code>.env.example</code> in one click.</li>
+      <li><strong>Pro CLI &amp; 20-Stack Pack (<code>pro/mcpconfigbridge_pro_pack.zip</code>):</strong> Python 3.12 stdlib <code>mcpbridge.py sync-all</code>, SARIF 2.1.0 CI secret scanner GitHub Action, and 20 pre-compiled stack bundles.</li>
+    </ul>
+    <div class="controls-row">
+      <a class="btn btn-pro" href="https://buy.polar.sh/polar_cl_svPqx6vubauiWQd2A4GShztLQL5kY8iDqNe1F38oZZu" target="_blank" rel="noopener noreferrer">Purchase Pro License on Polar ($19 One-Time)</a>
+      <a class="btn" href="../lite/mcpconfigbridge_lite_pack.zip">Download Free Lite CLI</a>
+    </div>
+
+    <div class="license-box">
+      <label for="polar-license-input" style="display:block;font-size:0.84rem;font-weight:600;margin-bottom:8px;">
+        Already purchased? Enter your Polar License Key to unlock immediately:
+      </label>
+      <div class="controls-row" style="margin-bottom:8px;">
+        <input id="polar-license-input" class="input-text" style="flex:1;min-width:220px;" type="text" placeholder="e.g. AM-XXXX-XXXX-XXXX-XXXX" autocomplete="off">
+        <button type="button" class="btn btn-primary" id="polar-verify-btn">Verify &amp; Unlock Export</button>
+      </div>
+      <div id="polar-verify-status" class="alert-box hidden"></div>
+      <div id="pro-pack-download-link" class="hidden" style="margin-top:10px;">
+        <a class="btn btn-primary" href="../pro/mcpconfigbridge_pro_pack.zip">Download Full Pro CLI &amp; 20-Stack Pack (ZIP)</a>
+      </div>
+    </div>
+  </div>
+</div>
+  <script src="../assets/app.js" defer></script>
+</body>
+</html>

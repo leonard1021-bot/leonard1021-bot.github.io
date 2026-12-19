@@ -1,0 +1,744 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MCP Gateway, Tool Routing &amp; Multi-Agent Hub Stack — 8-Client MCP Bundle | MCPConfigBridge</title>
+  <meta name="description" content="Centralized MCP gateways, authentication proxies, registry discovery, and multi-server tool routing hubs. Copy unified configs for Cursor, Claude Code, VS Code, Windsurf, Zed, Codex TOML, and Cline.">
+  <link rel="canonical" href="https://leonard1021-bot.github.io/mcpconfigbridge/stacks/api-gateway-orchestration-mcp.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="MCP Gateway, Tool Routing &amp; Multi-Agent Hub Stack — 8-Client MCP Bundle | MCPConfigBridge">
+  <meta property="og:description" content="Centralized MCP gateways, authentication proxies, registry discovery, and multi-server tool routing hubs. Copy unified configs for Cursor, Claude Code, VS Code, Windsurf, Zed, Codex TOML, and Cline.">
+  <meta property="og:url" content="https://leonard1021-bot.github.io/mcpconfigbridge/stacks/api-gateway-orchestration-mcp.html">
+  <link rel="stylesheet" href="../assets/styles.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "name": "MCP Gateway, Tool Routing & Multi-Agent Hub Stack",
+  "description": "Centralized MCP gateways, authentication proxies, registry discovery, and multi-server tool routing hubs.",
+  "numberOfItems": 6,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Labby",
+      "url": "https://leonard1021-bot.github.io/mcpatlas/servers/ai-dinglebear-labby.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "agent-bev",
+      "url": "https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-agent-bev-bev-door"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "AgentUtility Model Router",
+      "url": "https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-agentutility-mcp-model-router"
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "ChainHilt Wallet",
+      "url": "https://leonard1021-bot.github.io/mcpatlas/servers/ai-chainhilt-wallet.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "DecimalAI Skills Registry",
+      "url": "https://leonard1021-bot.github.io/mcpconfigbridge/integrations/ai-decimal-registry.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "ac.tandem/docs-mcp",
+      "url": "https://leonard1021-bot.github.io/mcpatlas/index.html?server=ac-tandem-docs-mcp"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "name": "How to install the MCP Gateway, Tool Routing & Multi-Agent Hub Stack across 8 AI clients",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "name": "Choose your AI client tab",
+      "text": "Select Claude Desktop, Claude Code, Cursor, VS Code, Windsurf, Zed, OpenAI Codex TOML, or Cline."
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Copy unified configuration and populate .env",
+      "text": "Copy the merged snippet and configure environment variables (GATEWAY_BEARER_TOKEN, DINGLEBEAR_API_KEY, BEV_BEARER_TOKEN, AGENTUTILITY_API_KEY, CHAINHILT_API_KEY, DECIMAL_API_KEY, TANDEM_BEARER_TOKEN) locally."
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Which MCP servers are bundled in MCP Gateway, Tool Routing & Multi-Agent Hub Stack?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It bundles 6 verified servers: Labby, agent-bev, AgentUtility Model Router, ChainHilt Wallet, DecimalAI Skills Registry, ac.tandem/docs-mcp."
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+  <header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="../index.html">
+      <span class="brand-mark">B</span>
+      <span>MCPConfigBridge</span>
+      <span class="brand-badge">8-Client Zero-Upload</span>
+    </a>
+    <nav class="main-nav" aria-label="Primary Navigation">
+      <a href="../index.html">8-Client Studio</a>
+      <a href="../index.html#stacks-hub">20 Role Stacks</a>
+      <a href="../index.html#clients-hub">Migrations</a>
+      <a href="https://leonard1021-bot.github.io/mcpatlas/">MCPAtlas Directory</a>
+      <a href="../lite/mcpconfigbridge_lite_pack.zip">Free Lite CLI</a>
+      <a class="nav-pro-btn" href="https://buy.polar.sh/polar_cl_svPqx6vubauiWQd2A4GShztLQL5kY8iDqNe1F38oZZu" data-open-pro-modal="1">Pro Sync Bundle ($19)</a>
+    </nav>
+  </div>
+</header>
+  <main class="container">
+    
+<nav class="muted" style="margin:18px 0 6px;font-size:0.85rem;">
+  <a href="../index.html">MCPConfigBridge Studio</a> / <a href="../index.html#stacks-hub">Curated Stacks</a> / <span>MCP Gateway, Tool Routing &amp; Multi-Agent Hub Stack</span>
+</nav>
+<section class="hero" style="padding-top:14px;">
+  <div class="controls-row" style="margin-bottom:8px;">
+    <span class="badge badge-emerald">AI Platform Architects</span>
+    <span class="badge badge-violet">6 Verified MCP Servers</span>
+  </div>
+  <h1>MCP Gateway, Tool Routing &amp; Multi-Agent Hub Stack</h1>
+  <p>Centralized MCP gateways, authentication proxies, registry discovery, and multi-server tool routing hubs.</p>
+  <div class="controls-row">
+    <a class="btn btn-primary" href="../index.html?stack=api-gateway-orchestration-mcp">Load Full Stack in Interactive Studio</a>
+    <button type="button" class="btn btn-pro" data-open-pro-modal="1">Export All 8 Clients + .env.example Bundle ($19 Pro)</button>
+  </div>
+</section>
+
+<section class="section-block panel">
+  <div class="panel-head">
+    <h2 class="panel-title">One-Click Unified 8-Client Stack Configuration</h2>
+    <span class="badge">6 Servers Merged</span>
+  </div>
+  <div class="tabs" data-tab-group="stack-api-gateway-orchestration-mcp"><button type="button" class="static-tab-btn active" data-target="stack-api-gateway-orchestration-mcp-panel-claude-desktop">Claude Desktop</button><button type="button" class="static-tab-btn " data-target="stack-api-gateway-orchestration-mcp-panel-claude-code">Claude Code</button><button type="button" class="static-tab-btn " data-target="stack-api-gateway-orchestration-mcp-panel-cursor">Cursor</button><button type="button" class="static-tab-btn " data-target="stack-api-gateway-orchestration-mcp-panel-vscode">VS Code</button><button type="button" class="static-tab-btn " data-target="stack-api-gateway-orchestration-mcp-panel-windsurf">Windsurf</button><button type="button" class="static-tab-btn " data-target="stack-api-gateway-orchestration-mcp-panel-zed">Zed</button><button type="button" class="static-tab-btn " data-target="stack-api-gateway-orchestration-mcp-panel-codex">Codex (TOML)</button><button type="button" class="static-tab-btn " data-target="stack-api-gateway-orchestration-mcp-panel-cline">Cline</button></div>
+<div id="stack-api-gateway-orchestration-mcp-panel-claude-desktop" data-tab-panel="stack-api-gateway-orchestration-mcp" class="">
+  <div class="path-hint">
+    <strong>Claude Desktop</strong> (JSON &middot; root <code>mcpServers</code>) &mdash;
+    macOS/Linux: <code>~/Library/Application Support/Claude/claude_desktop_config.json</code> | Windows: <code>%APPDATA%\Claude\claude_desktop_config.json</code>
+  </div>
+  <pre class="code-box" id="stack-api-gateway-orchestration-mcp-code-claude-desktop">{
+  &quot;mcpServers&quot;: {
+    &quot;ai-dinglebear-labby&quot;: {
+      &quot;command&quot;: &quot;npx&quot;,
+      &quot;args&quot;: [
+        &quot;-y&quot;,
+        &quot;@dinglebear/labby&quot;
+      ]
+    },
+    &quot;ai-agent-bev-bev-door&quot;: {
+      &quot;command&quot;: &quot;npx&quot;,
+      &quot;args&quot;: [
+        &quot;-y&quot;,
+        &quot;mcp-remote&quot;,
+        &quot;https://mcp.bev-buyer.ai/mcp&quot;
+      ]
+    },
+    &quot;ai-agentutility-mcp-model-router&quot;: {
+      &quot;command&quot;: &quot;npx&quot;,
+      &quot;args&quot;: [
+        &quot;-y&quot;,
+        &quot;@agentutility/mcp-model-router&quot;
+      ]
+    },
+    &quot;ai-chainhilt-wallet&quot;: {
+      &quot;command&quot;: &quot;npx&quot;,
+      &quot;args&quot;: [
+        &quot;-y&quot;,
+        &quot;chainhilt&quot;
+      ]
+    },
+    &quot;ai-decimal-registry&quot;: {
+      &quot;command&quot;: &quot;uvx&quot;,
+      &quot;args&quot;: [
+        &quot;decimalai-mcp&quot;
+      ]
+    },
+    &quot;ac-tandem-docs-mcp&quot;: {
+      &quot;command&quot;: &quot;npx&quot;,
+      &quot;args&quot;: [
+        &quot;-y&quot;,
+        &quot;mcp-remote&quot;,
+        &quot;https://tandem.ac/mcp&quot;
+      ]
+    }
+  }
+}
+</pre>
+  <div class="controls-row" style="margin-top:10px;margin-bottom:0;">
+    <button type="button" class="btn btn-primary" data-copy-target="#stack-api-gateway-orchestration-mcp-code-claude-desktop">Copy Claude Desktop Config (Free)</button>
+    <button type="button" class="btn btn-pro" data-open-pro-modal="1">Export All 8 Clients + .env.example Bundle ($19 Pro)</button>
+  </div>
+</div><div id="stack-api-gateway-orchestration-mcp-panel-claude-code" data-tab-panel="stack-api-gateway-orchestration-mcp" class="hidden">
+  <div class="path-hint">
+    <strong>Claude Code CLI</strong> (JSON &middot; root <code>mcpServers</code>) &mdash;
+    macOS/Linux: <code>.mcp.json (project) or ~/.claude.json</code> | Windows: <code>.mcp.json (project) or %USERPROFILE%\.claude.json</code>
+  </div>
+  <pre class="code-box" id="stack-api-gateway-orchestration-mcp-code-claude-code">{
+  &quot;mcpServers&quot;: {
+    &quot;ai-dinglebear-labby&quot;: {
+      &quot;type&quot;: &quot;stdio&quot;,
+      &quot;command&quot;: &quot;npx&quot;,
+      &quot;args&quot;: [
+        &quot;-y&quot;,
+        &quot;@dinglebear/labby&quot;
+      ]
+    },
+    &quot;ai-agent-bev-bev-door&quot;: {
+      &quot;type&quot;: &quot;http&quot;,
+      &quot;url&quot;: &quot;https://mcp.bev-buyer.ai/mcp&quot;
+    },
+    &quot;ai-agentutility-mcp-model-router&quot;: {
+      &quot;type&quot;: &quot;stdio&quot;,
+      &quot;command&quot;: &quot;npx&quot;,
+      &quot;args&quot;: [
+        &quot;-y&quot;,
+        &quot;@agentutility/mcp-model-router&quot;
+      ]
+    },
+    &quot;ai-chainhilt-wallet&quot;: {
+      &quot;type&quot;: &quot;stdio&quot;,
+      &quot;command&quot;: &quot;npx&quot;,
+      &quot;args&quot;: [
+        &quot;-y&quot;,
+        &quot;chainhilt&quot;
+      ]
+    },
+    &quot;ai-decimal-registry&quot;: {
+      &quot;type&quot;: &quot;stdio&quot;,
+      &quot;command&quot;: &quot;uvx&quot;,
+      &quot;args&quot;: [
+        &quot;decimalai-mcp&quot;
+      ]
+    },
+    &quot;ac-tandem-docs-mcp&quot;: {
+      &quot;type&quot;: &quot;http&quot;,
+      &quot;url&quot;: &quot;https://tandem.ac/mcp&quot;
+    }
+  }
+}
+</pre>
+  <div class="controls-row" style="margin-top:10px;margin-bottom:0;">
+    <button type="button" class="btn btn-primary" data-copy-target="#stack-api-gateway-orchestration-mcp-code-claude-code">Copy Claude Code Config (Free)</button>
+    <button type="button" class="btn btn-pro" data-open-pro-modal="1">Export All 8 Clients + .env.example Bundle ($19 Pro)</button>
+  </div>
+</div><div id="stack-api-gateway-orchestration-mcp-panel-cursor" data-tab-panel="stack-api-gateway-orchestration-mcp" class="hidden">
+  <div class="path-hint">
+    <strong>Cursor</strong> (JSON &middot; root <code>mcpServers</code>) &mdash;
+    macOS/Linux: <code>.cursor/mcp.json or ~/.cursor/mcp.json</code> | Windows: <code>.cursor\mcp.json or %USERPROFILE%\.cursor\mcp.json</code>
+  </div>
+  <pre class="code-box" id="stack-api-gateway-orchestration-mcp-code-cursor">{
+  &quot;mcpServers&quot;: {
+    &quot;ai-dinglebear-labby&quot;: {
+      &quot;command&quot;: &quot;npx&quot;,
+      &quot;args&quot;: [
+        &quot;-y&quot;,
+        &quot;@dinglebear/labby&quot;
+      ]
+    },
+    &quot;ai-agent-bev-bev-door&quot;: {
+      &quot;url&quot;: &quot;https://mcp.bev-buyer.ai/mcp&quot;
+    },
+    &quot;ai-agentutility-mcp-model-router&quot;: {
+      &quot;command&quot;: &quot;npx&quot;,
+      &quot;args&quot;: [
+        &quot;-y&quot;,
+        &quot;@agentutility/mcp-model-router&quot;
+      ]
+    },
+    &quot;ai-chainhilt-wallet&quot;: {
+      &quot;command&quot;: &quot;npx&quot;,
+      &quot;args&quot;: [
+        &quot;-y&quot;,
+        &quot;chainhilt&quot;
+      ]
+    },
+    &quot;ai-decimal-registry&quot;: {
+      &quot;command&quot;: &quot;uvx&quot;,
+      &quot;args&quot;: [
+        &quot;decimalai-mcp&quot;
+      ]
+    },
+    &quot;ac-tandem-docs-mcp&quot;: {
+      &quot;url&quot;: &quot;https://tandem.ac/mcp&quot;
+    }
+  }
+}
+</pre>
+  <div class="controls-row" style="margin-top:10px;margin-bottom:0;">
+    <button type="button" class="btn btn-primary" data-copy-target="#stack-api-gateway-orchestration-mcp-code-cursor">Copy Cursor Config (Free)</button>
+    <button type="button" class="btn btn-pro" data-open-pro-modal="1">Export All 8 Clients + .env.example Bundle ($19 Pro)</button>
+  </div>
+</div><div id="stack-api-gateway-orchestration-mcp-panel-vscode" data-tab-panel="stack-api-gateway-orchestration-mcp" class="hidden">
+  <div class="path-hint">
+    <strong>VS Code / Copilot</strong> (JSON &middot; root <code>servers</code>) &mdash;
+    macOS/Linux: <code>.vscode/mcp.json</code> | Windows: <code>.vscode\mcp.json</code>
+  </div>
+  <pre class="code-box" id="stack-api-gateway-orchestration-mcp-code-vscode">{
+  &quot;servers&quot;: {
+    &quot;ai-dinglebear-labby&quot;: {
+      &quot;type&quot;: &quot;stdio&quot;,
+      &quot;command&quot;: &quot;npx&quot;,
+      &quot;args&quot;: [
+        &quot;-y&quot;,
+        &quot;@dinglebear/labby&quot;
+      ]
+    },
+    &quot;ai-agent-bev-bev-door&quot;: {
+      &quot;type&quot;: &quot;http&quot;,
+      &quot;url&quot;: &quot;https://mcp.bev-buyer.ai/mcp&quot;
+    },
+    &quot;ai-agentutility-mcp-model-router&quot;: {
+      &quot;type&quot;: &quot;stdio&quot;,
+      &quot;command&quot;: &quot;npx&quot;,
+      &quot;args&quot;: [
+        &quot;-y&quot;,
+        &quot;@agentutility/mcp-model-router&quot;
+      ]
+    },
+    &quot;ai-chainhilt-wallet&quot;: {
+      &quot;type&quot;: &quot;stdio&quot;,
+      &quot;command&quot;: &quot;npx&quot;,
+      &quot;args&quot;: [
+        &quot;-y&quot;,
+        &quot;chainhilt&quot;
+      ]
+    },
+    &quot;ai-decimal-registry&quot;: {
+      &quot;type&quot;: &quot;stdio&quot;,
+      &quot;command&quot;: &quot;uvx&quot;,
+      &quot;args&quot;: [
+        &quot;decimalai-mcp&quot;
+      ]
+    },
+    &quot;ac-tandem-docs-mcp&quot;: {
+      &quot;type&quot;: &quot;http&quot;,
+      &quot;url&quot;: &quot;https://tandem.ac/mcp&quot;
+    }
+  }
+}
+</pre>
+  <div class="controls-row" style="margin-top:10px;margin-bottom:0;">
+    <button type="button" class="btn btn-primary" data-copy-target="#stack-api-gateway-orchestration-mcp-code-vscode">Copy VS Code Config (Free)</button>
+    <button type="button" class="btn btn-pro" data-open-pro-modal="1">Export All 8 Clients + .env.example Bundle ($19 Pro)</button>
+  </div>
+</div><div id="stack-api-gateway-orchestration-mcp-panel-windsurf" data-tab-panel="stack-api-gateway-orchestration-mcp" class="hidden">
+  <div class="path-hint">
+    <strong>Windsurf</strong> (JSON &middot; root <code>mcpServers</code>) &mdash;
+    macOS/Linux: <code>~/.codeium/windsurf/mcp_config.json</code> | Windows: <code>%USERPROFILE%\.codeium\windsurf\mcp_config.json</code>
+  </div>
+  <pre class="code-box" id="stack-api-gateway-orchestration-mcp-code-windsurf">{
+  &quot;mcpServers&quot;: {
+    &quot;ai-dinglebear-labby&quot;: {
+      &quot;command&quot;: &quot;npx&quot;,
+      &quot;args&quot;: [
+        &quot;-y&quot;,
+        &quot;@dinglebear/labby&quot;
+      ]
+    },
+    &quot;ai-agent-bev-bev-door&quot;: {
+      &quot;serverUrl&quot;: &quot;https://mcp.bev-buyer.ai/mcp&quot;
+    },
+    &quot;ai-agentutility-mcp-model-router&quot;: {
+      &quot;command&quot;: &quot;npx&quot;,
+      &quot;args&quot;: [
+        &quot;-y&quot;,
+        &quot;@agentutility/mcp-model-router&quot;
+      ]
+    },
+    &quot;ai-chainhilt-wallet&quot;: {
+      &quot;command&quot;: &quot;npx&quot;,
+      &quot;args&quot;: [
+        &quot;-y&quot;,
+        &quot;chainhilt&quot;
+      ]
+    },
+    &quot;ai-decimal-registry&quot;: {
+      &quot;command&quot;: &quot;uvx&quot;,
+      &quot;args&quot;: [
+        &quot;decimalai-mcp&quot;
+      ]
+    },
+    &quot;ac-tandem-docs-mcp&quot;: {
+      &quot;serverUrl&quot;: &quot;https://tandem.ac/mcp&quot;
+    }
+  }
+}
+</pre>
+  <div class="controls-row" style="margin-top:10px;margin-bottom:0;">
+    <button type="button" class="btn btn-primary" data-copy-target="#stack-api-gateway-orchestration-mcp-code-windsurf">Copy Windsurf Config (Free)</button>
+    <button type="button" class="btn btn-pro" data-open-pro-modal="1">Export All 8 Clients + .env.example Bundle ($19 Pro)</button>
+  </div>
+</div><div id="stack-api-gateway-orchestration-mcp-panel-zed" data-tab-panel="stack-api-gateway-orchestration-mcp" class="hidden">
+  <div class="path-hint">
+    <strong>Zed Editor</strong> (JSON &middot; root <code>context_servers</code>) &mdash;
+    macOS/Linux: <code>~/.config/zed/settings.json</code> | Windows: <code>%APPDATA%\Zed\settings.json</code>
+  </div>
+  <pre class="code-box" id="stack-api-gateway-orchestration-mcp-code-zed">{
+  &quot;context_servers&quot;: {
+    &quot;ai-dinglebear-labby&quot;: {
+      &quot;source&quot;: &quot;custom&quot;,
+      &quot;command&quot;: {
+        &quot;path&quot;: &quot;npx&quot;,
+        &quot;args&quot;: [
+          &quot;-y&quot;,
+          &quot;@dinglebear/labby&quot;
+        ],
+        &quot;env&quot;: {}
+      }
+    },
+    &quot;ai-agent-bev-bev-door&quot;: {
+      &quot;source&quot;: &quot;custom&quot;,
+      &quot;command&quot;: {
+        &quot;path&quot;: &quot;npx&quot;,
+        &quot;args&quot;: [
+          &quot;-y&quot;,
+          &quot;mcp-remote&quot;,
+          &quot;https://mcp.bev-buyer.ai/mcp&quot;
+        ],
+        &quot;env&quot;: {}
+      }
+    },
+    &quot;ai-agentutility-mcp-model-router&quot;: {
+      &quot;source&quot;: &quot;custom&quot;,
+      &quot;command&quot;: {
+        &quot;path&quot;: &quot;npx&quot;,
+        &quot;args&quot;: [
+          &quot;-y&quot;,
+          &quot;@agentutility/mcp-model-router&quot;
+        ],
+        &quot;env&quot;: {}
+      }
+    },
+    &quot;ai-chainhilt-wallet&quot;: {
+      &quot;source&quot;: &quot;custom&quot;,
+      &quot;command&quot;: {
+        &quot;path&quot;: &quot;npx&quot;,
+        &quot;args&quot;: [
+          &quot;-y&quot;,
+          &quot;chainhilt&quot;
+        ],
+        &quot;env&quot;: {}
+      }
+    },
+    &quot;ai-decimal-registry&quot;: {
+      &quot;source&quot;: &quot;custom&quot;,
+      &quot;command&quot;: {
+        &quot;path&quot;: &quot;uvx&quot;,
+        &quot;args&quot;: [
+          &quot;decimalai-mcp&quot;
+        ],
+        &quot;env&quot;: {}
+      }
+    },
+    &quot;ac-tandem-docs-mcp&quot;: {
+      &quot;source&quot;: &quot;custom&quot;,
+      &quot;command&quot;: {
+        &quot;path&quot;: &quot;npx&quot;,
+        &quot;args&quot;: [
+          &quot;-y&quot;,
+          &quot;mcp-remote&quot;,
+          &quot;https://tandem.ac/mcp&quot;
+        ],
+        &quot;env&quot;: {}
+      }
+    }
+  }
+}
+</pre>
+  <div class="controls-row" style="margin-top:10px;margin-bottom:0;">
+    <button type="button" class="btn btn-primary" data-copy-target="#stack-api-gateway-orchestration-mcp-code-zed">Copy Zed Config (Free)</button>
+    <button type="button" class="btn btn-pro" data-open-pro-modal="1">Export All 8 Clients + .env.example Bundle ($19 Pro)</button>
+  </div>
+</div><div id="stack-api-gateway-orchestration-mcp-panel-codex" data-tab-panel="stack-api-gateway-orchestration-mcp" class="hidden">
+  <div class="path-hint">
+    <strong>OpenAI Codex CLI</strong> (TOML &middot; root <code>mcp_servers</code>) &mdash;
+    macOS/Linux: <code>~/.codex/config.toml</code> | Windows: <code>%USERPROFILE%\.codex\config.toml</code>
+  </div>
+  <pre class="code-box" id="stack-api-gateway-orchestration-mcp-code-codex">[mcp_servers.ai-dinglebear-labby]
+command = &quot;npx&quot;
+args = [&quot;-y&quot;, &quot;@dinglebear/labby&quot;]
+
+[mcp_servers.ai-agent-bev-bev-door]
+url = &quot;https://mcp.bev-buyer.ai/mcp&quot;
+
+[mcp_servers.ai-agentutility-mcp-model-router]
+command = &quot;npx&quot;
+args = [&quot;-y&quot;, &quot;@agentutility/mcp-model-router&quot;]
+
+[mcp_servers.ai-chainhilt-wallet]
+command = &quot;npx&quot;
+args = [&quot;-y&quot;, &quot;chainhilt&quot;]
+
+[mcp_servers.ai-decimal-registry]
+command = &quot;uvx&quot;
+args = [&quot;decimalai-mcp&quot;]
+
+[mcp_servers.ac-tandem-docs-mcp]
+url = &quot;https://tandem.ac/mcp&quot;
+</pre>
+  <div class="controls-row" style="margin-top:10px;margin-bottom:0;">
+    <button type="button" class="btn btn-primary" data-copy-target="#stack-api-gateway-orchestration-mcp-code-codex">Copy Codex (TOML) Config (Free)</button>
+    <button type="button" class="btn btn-pro" data-open-pro-modal="1">Export All 8 Clients + .env.example Bundle ($19 Pro)</button>
+  </div>
+</div><div id="stack-api-gateway-orchestration-mcp-panel-cline" data-tab-panel="stack-api-gateway-orchestration-mcp" class="hidden">
+  <div class="path-hint">
+    <strong>Cline / Roo Code</strong> (JSON &middot; root <code>mcpServers</code>) &mdash;
+    macOS/Linux: <code>~/Library/Application Support/Code/User/globalStorage/saoudrizwan.claude-dev/settings/cline_mcp_settings.json</code> | Windows: <code>%APPDATA%\Code\User\globalStorage\saoudrizwan.claude-dev\settings\cline_mcp_settings.json</code>
+  </div>
+  <pre class="code-box" id="stack-api-gateway-orchestration-mcp-code-cline">{
+  &quot;mcpServers&quot;: {
+    &quot;ai-dinglebear-labby&quot;: {
+      &quot;command&quot;: &quot;npx&quot;,
+      &quot;args&quot;: [
+        &quot;-y&quot;,
+        &quot;@dinglebear/labby&quot;
+      ],
+      &quot;disabled&quot;: false,
+      &quot;alwaysAllow&quot;: []
+    },
+    &quot;ai-agent-bev-bev-door&quot;: {
+      &quot;type&quot;: &quot;streamableHttp&quot;,
+      &quot;url&quot;: &quot;https://mcp.bev-buyer.ai/mcp&quot;,
+      &quot;disabled&quot;: false,
+      &quot;alwaysAllow&quot;: []
+    },
+    &quot;ai-agentutility-mcp-model-router&quot;: {
+      &quot;command&quot;: &quot;npx&quot;,
+      &quot;args&quot;: [
+        &quot;-y&quot;,
+        &quot;@agentutility/mcp-model-router&quot;
+      ],
+      &quot;disabled&quot;: false,
+      &quot;alwaysAllow&quot;: []
+    },
+    &quot;ai-chainhilt-wallet&quot;: {
+      &quot;command&quot;: &quot;npx&quot;,
+      &quot;args&quot;: [
+        &quot;-y&quot;,
+        &quot;chainhilt&quot;
+      ],
+      &quot;disabled&quot;: false,
+      &quot;alwaysAllow&quot;: []
+    },
+    &quot;ai-decimal-registry&quot;: {
+      &quot;command&quot;: &quot;uvx&quot;,
+      &quot;args&quot;: [
+        &quot;decimalai-mcp&quot;
+      ],
+      &quot;disabled&quot;: false,
+      &quot;alwaysAllow&quot;: []
+    },
+    &quot;ac-tandem-docs-mcp&quot;: {
+      &quot;type&quot;: &quot;streamableHttp&quot;,
+      &quot;url&quot;: &quot;https://tandem.ac/mcp&quot;,
+      &quot;disabled&quot;: false,
+      &quot;alwaysAllow&quot;: []
+    }
+  }
+}
+</pre>
+  <div class="controls-row" style="margin-top:10px;margin-bottom:0;">
+    <button type="button" class="btn btn-primary" data-copy-target="#stack-api-gateway-orchestration-mcp-code-cline">Copy Cline Config (Free)</button>
+    <button type="button" class="btn btn-pro" data-open-pro-modal="1">Export All 8 Clients + .env.example Bundle ($19 Pro)</button>
+  </div>
+</div>
+</section>
+
+<section class="section-block compare-2col">
+  <div class="panel">
+    <div class="panel-head">
+      <h2 class="panel-title">Claude Code CLI Batch Install</h2>
+      <button type="button" class="btn btn-sm" data-copy-target="#stack-cli-api-gateway-orchestration-mcp">Copy CLI Script</button>
+    </div>
+    <pre class="code-box" id="stack-cli-api-gateway-orchestration-mcp" style="min-height:140px;">claude mcp add ai-dinglebear-labby -- npx -y @dinglebear/labby
+claude mcp add --transport http ai-agent-bev-bev-door https://mcp.bev-buyer.ai/mcp
+claude mcp add ai-agentutility-mcp-model-router -- npx -y @agentutility/mcp-model-router
+claude mcp add ai-chainhilt-wallet -- npx -y chainhilt
+claude mcp add ai-decimal-registry -- uvx decimalai-mcp
+claude mcp add --transport http ac-tandem-docs-mcp https://tandem.ac/mcp</pre>
+  </div>
+  <div class="panel">
+    <div class="panel-head">
+      <h2 class="panel-title">Recommended <code>.env.example</code> Checklist</h2>
+      <button type="button" class="btn btn-sm" data-copy-target="#stack-env-api-gateway-orchestration-mcp">Copy .env.example</button>
+    </div>
+    <pre class="code-box" id="stack-env-api-gateway-orchestration-mcp" style="min-height:140px;">GATEWAY_BEARER_TOKEN=your_gateway_bearer_token_here
+DINGLEBEAR_API_KEY=your_dinglebear_api_key_here
+BEV_BEARER_TOKEN=your_bev_bearer_token_here
+AGENTUTILITY_API_KEY=your_agentutility_api_key_here
+CHAINHILT_API_KEY=your_chainhilt_api_key_here
+DECIMAL_API_KEY=your_decimal_api_key_here
+TANDEM_BEARER_TOKEN=your_tandem_bearer_token_here</pre>
+  </div>
+</section>
+
+<section class="section-block">
+  <div class="section-head">
+    <h2>Included Official MCP Servers (6)</h2>
+    <p>Synced from the official MCP Registry and cross-linked with <a href="https://leonard1021-bot.github.io/mcpatlas/">MCPAtlas</a>.</p>
+  </div>
+  <div class="card-grid"><article class="card">
+  <div>
+    <div class="controls-row" style="margin-bottom:6px;">
+      <span class="badge">stdio-npm</span>
+      <span class="badge badge-muted">v2.11.0</span>
+    </div>
+    <h3><a href="https://leonard1021-bot.github.io/mcpatlas/servers/ai-dinglebear-labby.html">Labby</a></h3>
+    <div class="muted" style="font-family:var(--mono);font-size:0.76rem;margin-bottom:6px;">ai.dinglebear/labby</div>
+    <p>Rust MCP gateway with Code Mode, authentication, setup, logs, CLI, HTTP API, and operator web UI.</p>
+  </div>
+  <div class="controls-row" style="margin-bottom:0;">
+    <a class="btn btn-sm" href="../index.html?server=ai-dinglebear-labby">Customize in Studio</a>
+    <a class="btn btn-sm" href="https://leonard1021-bot.github.io/mcpatlas/servers/ai-dinglebear-labby.html" target="_blank" rel="noopener noreferrer">MCPAtlas Specs &nearr;</a>
+  </div>
+</article><article class="card">
+  <div>
+    <div class="controls-row" style="margin-bottom:6px;">
+      <span class="badge">streamable-http</span>
+      <span class="badge badge-muted">v0.2.9</span>
+    </div>
+    <h3><a href="https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-agent-bev-bev-door">agent-bev</a></h3>
+    <div class="muted" style="font-family:var(--mono);font-size:0.76rem;margin-bottom:6px;">ai.agent-bev/bev-door</div>
+    <p>The world&#x27;s largest agentic B2B hub for beer, wine and spirits. Powered by CUVEE. Trade only.</p>
+  </div>
+  <div class="controls-row" style="margin-bottom:0;">
+    <a class="btn btn-sm" href="../index.html?server=ai-agent-bev-bev-door">Customize in Studio</a>
+    <a class="btn btn-sm" href="https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-agent-bev-bev-door" target="_blank" rel="noopener noreferrer">MCPAtlas Specs &nearr;</a>
+  </div>
+</article><article class="card">
+  <div>
+    <div class="controls-row" style="margin-bottom:6px;">
+      <span class="badge">stdio-npm</span>
+      <span class="badge badge-muted">v0.1.1</span>
+    </div>
+    <h3><a href="https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-agentutility-mcp-model-router">AgentUtility Model Router</a></h3>
+    <div class="muted" style="font-family:var(--mono);font-size:0.76rem;margin-bottom:6px;">ai.agentutility/mcp-model-router</div>
+    <p>MCP server for the @agentutility model-router cluster — pay-per-call x402 tools, no API keys, USDC…</p>
+  </div>
+  <div class="controls-row" style="margin-bottom:0;">
+    <a class="btn btn-sm" href="../index.html?server=ai-agentutility-mcp-model-router">Customize in Studio</a>
+    <a class="btn btn-sm" href="https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-agentutility-mcp-model-router" target="_blank" rel="noopener noreferrer">MCPAtlas Specs &nearr;</a>
+  </div>
+</article><article class="card">
+  <div>
+    <div class="controls-row" style="margin-bottom:6px;">
+      <span class="badge">stdio-npm</span>
+      <span class="badge badge-muted">v0.0.5</span>
+    </div>
+    <h3><a href="https://leonard1021-bot.github.io/mcpatlas/servers/ai-chainhilt-wallet.html">ChainHilt Wallet</a></h3>
+    <div class="muted" style="font-family:var(--mono);font-size:0.76rem;margin-bottom:6px;">ai.chainhilt/wallet</div>
+    <p>MCP wallet for AI agents to swap, bridge and trade Hyperliquid and Polymarket via the ChainHilt API</p>
+  </div>
+  <div class="controls-row" style="margin-bottom:0;">
+    <a class="btn btn-sm" href="../index.html?server=ai-chainhilt-wallet">Customize in Studio</a>
+    <a class="btn btn-sm" href="https://leonard1021-bot.github.io/mcpatlas/servers/ai-chainhilt-wallet.html" target="_blank" rel="noopener noreferrer">MCPAtlas Specs &nearr;</a>
+  </div>
+</article><article class="card">
+  <div>
+    <div class="controls-row" style="margin-bottom:6px;">
+      <span class="badge">stdio-pypi</span>
+      <span class="badge badge-muted">v0.3.0</span>
+    </div>
+    <h3><a href="../integrations/ai-decimal-registry.html">DecimalAI Skills Registry</a></h3>
+    <div class="muted" style="font-family:var(--mono);font-size:0.76rem;margin-bottom:6px;">ai.decimal/registry</div>
+    <p>Search agent skills ranked by measured lift vs a no-skill baseline, with safety and rankings.</p>
+  </div>
+  <div class="controls-row" style="margin-bottom:0;">
+    <a class="btn btn-sm" href="../index.html?server=ai-decimal-registry">Customize in Studio</a>
+    <a class="btn btn-sm" href="https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-decimal-registry" target="_blank" rel="noopener noreferrer">MCPAtlas Specs &nearr;</a>
+  </div>
+</article><article class="card">
+  <div>
+    <div class="controls-row" style="margin-bottom:6px;">
+      <span class="badge">streamable-http</span>
+      <span class="badge badge-muted">v0.3.2</span>
+    </div>
+    <h3><a href="https://leonard1021-bot.github.io/mcpatlas/index.html?server=ac-tandem-docs-mcp">ac.tandem/docs-mcp</a></h3>
+    <div class="muted" style="font-family:var(--mono);font-size:0.76rem;margin-bottom:6px;">ac.tandem/docs-mcp</div>
+    <p>Remote MCP server for Tandem docs, install guides, SDKs, workflows, and agent setup help.</p>
+  </div>
+  <div class="controls-row" style="margin-bottom:0;">
+    <a class="btn btn-sm" href="../index.html?server=ac-tandem-docs-mcp">Customize in Studio</a>
+    <a class="btn btn-sm" href="https://leonard1021-bot.github.io/mcpatlas/index.html?server=ac-tandem-docs-mcp" target="_blank" rel="noopener noreferrer">MCPAtlas Specs &nearr;</a>
+  </div>
+</article></div>
+</section>
+
+  </main>
+  <footer class="site-footer">
+  <div class="container footer-inner">
+    <div>
+      <strong style="color:var(--text);">MCPConfigBridge</strong> &mdash; Deterministic 8-Client MCP Config Transpiler &amp; Secret Hygiene Guard.
+      <div>Synced official servers: <strong>1473</strong> &middot; Curated stacks: <strong>20</strong> &middot; Last build: <code>2026-12-19T05:15:34Z</code></div>
+    </div>
+    <div class="footer-links">
+      <a href="../index.html">Transpiler Studio</a>
+      <a href="https://leonard1021-bot.github.io/mcpatlas/">MCPAtlas Registry</a>
+      <a href="https://leonard1021-bot.github.io/">AutoMint Developer Hub</a>
+      <a href="../v1/meta.json">v1/meta.json</a>
+      <a href="../v1/catalog.json">v1/catalog.json</a>
+      <a href="../sitemap.xml">Sitemap</a>
+    </div>
+  </div>
+</footer>
+  <div id="pro-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="pro-modal-title">
+  <div class="modal-card">
+    <div class="panel-head">
+      <h3 id="pro-modal-title">MCPConfigBridge Pro Sync CLI &amp; 8-Client Bundle ($19)</h3>
+      <button type="button" class="btn btn-sm" id="pro-modal-close" aria-label="Close modal">&times; Close</button>
+    </div>
+    <p class="muted" style="margin:0;font-size:0.88rem;">
+      Individual single-client tab copying is 100% free forever. Upgrade once to unlock instant multi-client team synchronization and offline bundles:
+    </p>
+    <ul class="modal-list">
+      <li><strong>Instant Browser 8-Client ZIP Export:</strong> Download all 8 client configs (<code>.cursor/mcp.json</code>, <code>.vscode/mcp.json</code>, <code>.mcp.json</code>, <code>claude_desktop_config.json</code>, <code>windsurf</code>, <code>zed</code>, <code>codex/config.toml</code>, <code>cline</code>) + extracted <code>.env.example</code> in one click.</li>
+      <li><strong>Pro CLI &amp; 20-Stack Pack (<code>pro/mcpconfigbridge_pro_pack.zip</code>):</strong> Python 3.12 stdlib <code>mcpbridge.py sync-all</code>, SARIF 2.1.0 CI secret scanner GitHub Action, and 20 pre-compiled stack bundles.</li>
+    </ul>
+    <div class="controls-row">
+      <a class="btn btn-pro" href="https://buy.polar.sh/polar_cl_svPqx6vubauiWQd2A4GShztLQL5kY8iDqNe1F38oZZu" target="_blank" rel="noopener noreferrer">Purchase Pro License on Polar ($19 One-Time)</a>
+      <a class="btn" href="../lite/mcpconfigbridge_lite_pack.zip">Download Free Lite CLI</a>
+    </div>
+
+    <div class="license-box">
+      <label for="polar-license-input" style="display:block;font-size:0.84rem;font-weight:600;margin-bottom:8px;">
+        Already purchased? Enter your Polar License Key to unlock immediately:
+      </label>
+      <div class="controls-row" style="margin-bottom:8px;">
+        <input id="polar-license-input" class="input-text" style="flex:1;min-width:220px;" type="text" placeholder="e.g. AM-XXXX-XXXX-XXXX-XXXX" autocomplete="off">
+        <button type="button" class="btn btn-primary" id="polar-verify-btn">Verify &amp; Unlock Export</button>
+      </div>
+      <div id="polar-verify-status" class="alert-box hidden"></div>
+      <div id="pro-pack-download-link" class="hidden" style="margin-top:10px;">
+        <a class="btn btn-primary" href="../pro/mcpconfigbridge_pro_pack.zip">Download Full Pro CLI &amp; 20-Stack Pack (ZIP)</a>
+      </div>
+    </div>
+  </div>
+</div>
+  <script src="../assets/app.js" defer></script>
+</body>
+</html>

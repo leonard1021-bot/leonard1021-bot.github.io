@@ -1,0 +1,26 @@
+{
+  "status": "ok",
+  "pipeline_id": "mcpconfigbridge",
+  "site_name": "MCPConfigBridge",
+  "base_url": "https://leonard1021-bot.github.io/mcpconfigbridge",
+  "generated_at": "2026-12-19T05:15:34Z",
+  "source_mode": "mcpatlas_local",
+  "supported_clients": 8,
+  "clients": [
+    "claude-desktop",
+    "claude-code",
+    "cursor",
+    "vscode",
+    "windsurf",
+    "zed",
+    "codex",
+    "cline"
+  ],
+  "total_servers": 1473,
+  "total_stacks": 20,
+  "total_client_guides": 8,
+  "total_migration_guides": 24,
+  "total_integrations": 60,
+  "pro_product_name": "MCPConfigBridge Pro Sync CLI & 8-Client Bundle",
+  "pro_checkout_url": "https://buy.polar.sh/polar_cl_svPqx6vubauiWQd2A4GShztLQL5kY8iDqNe1F38oZZu"
+}

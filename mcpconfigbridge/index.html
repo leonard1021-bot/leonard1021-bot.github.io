@@ -1,0 +1,1298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MCPConfigBridge — 8-Client MCP Config Converter (JSON &amp; Codex TOML), Windows Fix &amp; Stack Hub</title>
+  <meta name="description" content="Zero-upload 8-client MCP config transpiler and secret linter for Claude Desktop, Claude Code, Cursor, VS Code, Windsurf, Zed, OpenAI Codex TOML, and Cline.">
+  <link rel="canonical" href="https://leonard1021-bot.github.io/mcpconfigbridge/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="MCPConfigBridge — 8-Client MCP Config Converter (JSON &amp; Codex TOML), Windows Fix &amp; Stack Hub">
+  <meta property="og:description" content="Zero-upload 8-client MCP config transpiler and secret linter for Claude Desktop, Claude Code, Cursor, VS Code, Windsurf, Zed, OpenAI Codex TOML, and Cline.">
+  <meta property="og:url" content="https://leonard1021-bot.github.io/mcpconfigbridge/">
+  <link rel="stylesheet" href="assets/styles.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "MCPConfigBridge",
+  "url": "https://leonard1021-bot.github.io/mcpconfigbridge/",
+  "applicationCategory": "DeveloperApplication",
+  "operatingSystem": "Windows, macOS, Linux, Web",
+  "description": "Zero-upload 8-client MCP configuration transpiler, Windows cmd /c wrapper, and secret hygiene linter supporting Claude Desktop, Claude Code, Cursor, VS Code, Windsurf, Zed, OpenAI Codex CLI (TOML), and Cline."
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Does MCPConfigBridge upload my mcp.json or API keys to any server?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. All parsing, JSON/TOML conversion, secret detection, and ZIP generation execute 100% locally inside your browser or via the offline Python 3.12 stdlib CLI."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which AI coding clients are supported by MCPConfigBridge?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "MCPConfigBridge supports bidirectional conversion across 8 clients: Claude Desktop, Claude Code CLI, Cursor, VS Code / GitHub Copilot, Windsurf, Zed Editor, OpenAI Codex CLI (config.toml), and Cline / Roo Code."
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+  <header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">B</span>
+      <span>MCPConfigBridge</span>
+      <span class="brand-badge">8-Client Zero-Upload</span>
+    </a>
+    <nav class="main-nav" aria-label="Primary Navigation">
+      <a href="index.html">8-Client Studio</a>
+      <a href="index.html#stacks-hub">20 Role Stacks</a>
+      <a href="index.html#clients-hub">Migrations</a>
+      <a href="https://leonard1021-bot.github.io/mcpatlas/">MCPAtlas Directory</a>
+      <a href="lite/mcpconfigbridge_lite_pack.zip">Free Lite CLI</a>
+      <a class="nav-pro-btn" href="https://buy.polar.sh/polar_cl_svPqx6vubauiWQd2A4GShztLQL5kY8iDqNe1F38oZZu" data-open-pro-modal="1">Pro Sync Bundle ($19)</a>
+    </nav>
+  </div>
+</header>
+  <main class="container">
+    
+<section class="hero">
+  <h1>Zero-Upload 8-Client MCP Config Transpiler &amp; Secret Hygiene Studio</h1>
+  <p>Convert any MCP configuration seamlessly across <strong>Claude Desktop</strong>, <strong>Claude Code CLI</strong>, <strong>Cursor</strong>, <strong>VS Code</strong>, <strong>Windsurf</strong>, <strong>Zed</strong>, <strong>OpenAI Codex (TOML)</strong>, and <strong>Cline</strong>. Runs 100% locally in your browser with Windows <code>cmd /c</code> wrapping and plaintext secret masking.</p>
+  <div class="stats-bar">
+    <span class="stat-pill"><strong>1473</strong> Official MCP Servers Synced</span>
+    <span class="stat-pill"><strong>8</strong> AI Clients (JSON + TOML)</span>
+    <span class="stat-pill"><strong>20</strong> Curated Role Stacks</span>
+    <span class="stat-pill"><strong>0 Bytes</strong> Uploaded (100% Client-Side)</span>
+  </div>
+</section>
+
+<section class="studio-grid" aria-label="8-Client MCP Config Transpiler Studio">
+  <div class="panel">
+    <div class="panel-head">
+      <div class="tabs" style="margin-bottom:0;">
+        <button type="button" class="tab-btn active" data-input-mode="paste">1. Paste JSON / Codex TOML</button>
+        <button type="button" class="tab-btn" data-input-mode="catalog">2. Add from 1473-Server Catalog</button>
+      </div>
+      <span id="detected-format-badge" class="badge badge-emerald">Auto-Detect Ready</span>
+    </div>
+
+    <div id="mode-paste-panel">
+      <div class="controls-row">
+        <button type="button" class="btn btn-sm" id="load-sample-mixed">Sample Stdio + Remote</button>
+        <button type="button" class="btn btn-sm" id="load-sample-toml">Sample Codex TOML</button>
+        <button type="button" class="btn btn-sm" id="load-sample-secret">Test Secret Linter</button>
+        <button type="button" class="btn btn-sm" id="clear-workspace-btn">Clear All</button>
+      </div>
+      <textarea id="source-editor" class="code-editor" spellcheck="false" aria-label="Paste existing MCP JSON or Codex TOML"></textarea>
+    </div>
+
+    <div id="mode-catalog-panel" class="hidden">
+      <div class="controls-row">
+        <select id="stack-preset-select" class="select-box" style="width:100%;" aria-label="Load curated stack bundle">
+          <option value="">Load a Curated 20-Role Stack Preset...</option>
+        </select>
+      </div>
+      <div class="controls-row">
+        <input id="catalog-search-input" class="input-text" style="flex:1;min-width:160px;" type="search" placeholder="Search 1473 official MCP servers...">
+        <select id="catalog-category-filter" class="select-box" aria-label="Filter by category">
+          <option value="">All Categories</option>
+          <option value="general-utilities">general-utilities (489)</option>
+<option value="coding-ide">coding-ide (418)</option>
+<option value="ai-media">ai-media (181)</option>
+<option value="web-search">web-search (115)</option>
+<option value="productivity-docs">productivity-docs (80)</option>
+<option value="security-auth">security-auth (70)</option>
+<option value="finance-commerce">finance-commerce (69)</option>
+<option value="databases-data">databases-data (34)</option>
+<option value="devops-cloud">devops-cloud (17)</option>
+        </select>
+        <select id="catalog-transport-filter" class="select-box" aria-label="Filter by transport">
+          <option value="">All Transports</option>
+          <option value="streamable-http">streamable-http (1376)</option>
+<option value="stdio-npm">stdio-npm (117)</option>
+<option value="stdio-pypi">stdio-pypi (23)</option>
+<option value="sse">sse (11)</option>
+<option value="oci-container">oci-container (4)</option>
+        </select>
+      </div>
+      <div id="catalog-result-stat" class="muted" style="font-size:0.79rem;margin-bottom:8px;">Loading catalog...</div>
+      <div id="catalog-results-list" class="catalog-results"></div>
+    </div>
+
+    <div style="margin-top:14px;">
+      <div style="display:flex;justify-content:space-between;align-items:center;">
+        <span style="font-size:0.82rem;font-weight:600;">Active Workspace Servers (<span id="active-server-count">0</span>)</span>
+      </div>
+      <div id="active-servers-cart" class="cart-chips"></div>
+    </div>
+
+    <div class="toggle-bar">
+      <label class="toggle-label">
+        <input type="checkbox" id="win-wrap-toggle">
+        <span>Windows <code>cmd /c</code> Wrapper (<code>npx</code> / <code>uvx</code>)</span>
+      </label>
+      <label class="toggle-label">
+        <input type="checkbox" id="mask-secrets-toggle" checked>
+        <span>Auto-Mask Plaintext Secrets (<code>${ENV_VAR}</code>)</span>
+      </label>
+    </div>
+
+    <div id="secret-alert-box" class="alert-box alert-ok">
+      <strong>Secret Hygiene Ready:</strong> Paste any config to scan for leaked API keys in real time.
+    </div>
+  </div>
+
+  <div class="panel">
+    <div class="panel-head">
+      <h2 class="panel-title">Target Client Output (8 Clients)</h2>
+      <a class="btn btn-sm" href="lite/mcpconfigbridge_lite_pack.zip">Free Python CLI</a>
+    </div>
+    <div class="tabs">
+      <button type="button" class="tab-btn " data-target-tab="claude-desktop">Claude Desktop</button>
+<button type="button" class="tab-btn " data-target-tab="claude-code">Claude Code</button>
+<button type="button" class="tab-btn active" data-target-tab="cursor">Cursor</button>
+<button type="button" class="tab-btn " data-target-tab="vscode">VS Code</button>
+<button type="button" class="tab-btn " data-target-tab="windsurf">Windsurf</button>
+<button type="button" class="tab-btn " data-target-tab="zed">Zed</button>
+<button type="button" class="tab-btn " data-target-tab="codex">Codex (TOML)</button>
+<button type="button" class="tab-btn " data-target-tab="cline">Cline</button>
+    </div>
+    <div id="client-path-hint" class="path-hint"></div>
+    <pre id="target-output" class="code-box"></pre>
+
+    <div class="controls-row" style="margin-top:12px;">
+      <button type="button" class="btn btn-primary" id="copy-output-btn">Copy Config (Free)</button>
+      <button type="button" class="btn" id="download-single-btn">Download Single File</button>
+      <button type="button" class="btn btn-pro" data-open-pro-modal="1">Export All 8 Clients + .env.example Bundle ($19 Pro)</button>
+    </div>
+
+    <div style="margin-top:14px;">
+      <div class="panel-head" style="margin-bottom:6px;">
+        <span style="font-size:0.83rem;font-weight:600;">Claude Code CLI One-Liner (<code>claude mcp add</code>)</span>
+        <button type="button" class="btn btn-sm" id="copy-cli-btn">Copy CLI</button>
+      </div>
+      <pre id="claude-cli-output" class="code-box" style="min-height:68px;max-height:130px;"></pre>
+    </div>
+
+    <div style="margin-top:14px;">
+      <div class="panel-head" style="margin-bottom:6px;">
+        <span style="font-size:0.83rem;font-weight:600;">Extracted <code>.env.example</code> Template</span>
+        <button type="button" class="btn btn-sm" id="copy-env-btn">Copy .env.example</button>
+      </div>
+      <pre id="env-example-output" class="code-box" style="min-height:74px;max-height:140px;"></pre>
+    </div>
+  </div>
+</section>
+
+<section id="stacks-hub" class="section-block">
+  <div class="section-head">
+    <h2>20 Curated Role &amp; Tech Stack MCP Bundles</h2>
+    <p>Pre-verified multi-server bundles compiled from the 1473-server <a href="https://leonard1021-bot.github.io/mcpatlas/">MCPAtlas</a> catalog with one-click 8-client export.</p>
+  </div>
+  <div class="card-grid"><article class="card">
+  <div>
+    <div class="controls-row" style="margin-bottom:6px;">
+      <span class="badge badge-emerald">Backend &amp; Data Engineers</span>
+      <span class="badge badge-muted">6 servers</span>
+    </div>
+    <h3><a href="stacks/postgresql-supabase-data-mcp.html">PostgreSQL, Supabase &amp; SQL Analytics MCP Stack</a></h3>
+    <p>Production SQL, Supabase ledger, analytical datasets, and relational database inspection tools synchronized across all 8 MCP clients.</p>
+  </div>
+  <div class="controls-row" style="margin-bottom:0;">
+    <a class="btn btn-sm btn-primary" href="stacks/postgresql-supabase-data-mcp.html">8-Client Stack Config &rarr;</a>
+  </div>
+</article><article class="card">
+  <div>
+    <div class="controls-row" style="margin-bottom:6px;">
+      <span class="badge badge-emerald">Platform &amp; SRE Teams</span>
+      <span class="badge badge-muted">6 servers</span>
+    </div>
+    <h3><a href="stacks/devops-cloud-infra-mcp.html">Cloud Infrastructure, Containers &amp; DevOps MCP Stack</a></h3>
+    <p>Cloud deployment automation, container orchestration, AWS cost analysis, and infrastructure release workflows for AI coding agents.</p>
+  </div>
+  <div class="controls-row" style="margin-bottom:0;">
+    <a class="btn btn-sm btn-primary" href="stacks/devops-cloud-infra-mcp.html">8-Client Stack Config &rarr;</a>
+  </div>
+</article><article class="card">
+  <div>
+    <div class="controls-row" style="margin-bottom:6px;">
+      <span class="badge badge-emerald">Python &amp; AI Engineers</span>
+      <span class="badge badge-muted">6 servers</span>
+    </div>
+    <h3><a href="stacks/python-uvx-zero-node-mcp.html">Python uvx Zero-Node Local MCP Stack</a></h3>
+    <p>Pure Python PyPI MCP servers executed cleanly via uvx without requiring a local Node.js or npm runtime.</p>
+  </div>
+  <div class="controls-row" style="margin-bottom:0;">
+    <a class="btn btn-sm btn-primary" href="stacks/python-uvx-zero-node-mcp.html">8-Client Stack Config &rarr;</a>
+  </div>
+</article><article class="card">
+  <div>
+    <div class="controls-row" style="margin-bottom:6px;">
+      <span class="badge badge-emerald">Full-Stack TypeScript Developers</span>
+      <span class="badge badge-muted">6 servers</span>
+    </div>
+    <h3><a href="stacks/nodejs-npx-local-stdio-mcp.html">Node.js npx Local Stdio Developer MCP Stack</a></h3>
+    <p>Fast local stdio MCP servers launched via npx -y with automatic Windows cmd /c wrapper compatibility.</p>
+  </div>
+  <div class="controls-row" style="margin-bottom:0;">
+    <a class="btn btn-sm btn-primary" href="stacks/nodejs-npx-local-stdio-mcp.html">8-Client Stack Config &rarr;</a>
+  </div>
+</article><article class="card">
+  <div>
+    <div class="controls-row" style="margin-bottom:6px;">
+      <span class="badge badge-emerald">Cloud-First Engineering Teams</span>
+      <span class="badge badge-muted">6 servers</span>
+    </div>
+    <h3><a href="stacks/remote-streamable-http-mcp.html">Zero-Install Remote Streamable-HTTP MCP Stack</a></h3>
+    <p>Hosted Streamable-HTTP MCP endpoints requiring zero local package installation, automatically bridged for Claude Desktop and Zed.</p>
+  </div>
+  <div class="controls-row" style="margin-bottom:0;">
+    <a class="btn btn-sm btn-primary" href="stacks/remote-streamable-http-mcp.html">8-Client Stack Config &rarr;</a>
+  </div>
+</article><article class="card">
+  <div>
+    <div class="controls-row" style="margin-bottom:6px;">
+      <span class="badge badge-emerald">Event-Driven &amp; Streaming App Builders</span>
+      <span class="badge badge-muted">6 servers</span>
+    </div>
+    <h3><a href="stacks/sse-realtime-streaming-mcp.html">Real-Time SSE Event Streaming MCP Stack</a></h3>
+    <p>Server-Sent Events (SSE) remote MCP servers mapped accurately across VS Code, Claude Code, Cursor, Windsurf, and Codex.</p>
+  </div>
+  <div class="controls-row" style="margin-bottom:0;">
+    <a class="btn btn-sm btn-primary" href="stacks/sse-realtime-streaming-mcp.html">8-Client Stack Config &rarr;</a>
+  </div>
+</article><article class="card">
+  <div>
+    <div class="controls-row" style="margin-bottom:6px;">
+      <span class="badge badge-emerald">Security-Conscious Platform Engineers</span>
+      <span class="badge badge-muted">6 servers</span>
+    </div>
+    <h3><a href="stacks/docker-oci-sandboxed-mcp.html">Docker &amp; OCI Containerized Sandbox MCP Stack</a></h3>
+    <p>Isolated OCI container and cloud sandbox MCP runtimes minimizing host filesystem exposure during autonomous agent execution.</p>
+  </div>
+  <div class="controls-row" style="margin-bottom:0;">
+    <a class="btn btn-sm btn-primary" href="stacks/docker-oci-sandboxed-mcp.html">8-Client Stack Config &rarr;</a>
+  </div>
+</article><article class="card">
+  <div>
+    <div class="controls-row" style="margin-bottom:6px;">
+      <span class="badge badge-emerald">AppSec &amp; Security Engineers</span>
+      <span class="badge badge-muted">6 servers</span>
+    </div>
+    <h3><a href="stacks/security-secret-audit-mcp.html">Security, Agent Firewall &amp; Compliance Audit MCP Stack</a></h3>
+    <p>Agent firewalls, policy enforcement, vulnerability scanning, and authentication guardrails for enterprise MCP workflows.</p>
+  </div>
+  <div class="controls-row" style="margin-bottom:0;">
+    <a class="btn btn-sm btn-primary" href="stacks/security-secret-audit-mcp.html">8-Client Stack Config &rarr;</a>
+  </div>
+</article><article class="card">
+  <div>
+    <div class="controls-row" style="margin-bottom:6px;">
+      <span class="badge badge-emerald">Software Architects &amp; Staff Engineers</span>
+      <span class="badge badge-muted">6 servers</span>
+    </div>
+    <h3><a href="stacks/git-codebase-engineering-mcp.html">Git, Codebase Intelligence &amp; Refactoring MCP Stack</a></h3>
+    <p>Repository inspection, code search, diagnostics, and automated software engineering tools for IDE and CLI coding agents.</p>
+  </div>
+  <div class="controls-row" style="margin-bottom:0;">
+    <a class="btn btn-sm btn-primary" href="stacks/git-codebase-engineering-mcp.html">8-Client Stack Config &rarr;</a>
+  </div>
+</article><article class="card">
+  <div>
+    <div class="controls-row" style="margin-bottom:6px;">
+      <span class="badge badge-emerald">AI Agent &amp; RAG Developers</span>
+      <span class="badge badge-muted">6 servers</span>
+    </div>
+    <h3><a href="stacks/web-search-crawler-mcp.html">Live Web Search, Crawling &amp; Extraction MCP Stack</a></h3>
+    <p>Real-time web search, structured page scraping, documentation fetching, and live SERP grounding servers.</p>
+  </div>
+  <div class="controls-row" style="margin-bottom:0;">
+    <a class="btn btn-sm btn-primary" href="stacks/web-search-crawler-mcp.html">8-Client Stack Config &rarr;</a>
+  </div>
+</article><article class="card">
+  <div>
+    <div class="controls-row" style="margin-bottom:6px;">
+      <span class="badge badge-emerald">Autonomous Agent Builders</span>
+      <span class="badge badge-muted">6 servers</span>
+    </div>
+    <h3><a href="stacks/agent-memory-knowledge-mcp.html">Persistent Agent Memory &amp; Context Graph MCP Stack</a></h3>
+    <p>Cross-session memory layers, knowledge graphs, context token optimization, and semantic recall servers.</p>
+  </div>
+  <div class="controls-row" style="margin-bottom:0;">
+    <a class="btn btn-sm btn-primary" href="stacks/agent-memory-knowledge-mcp.html">8-Client Stack Config &rarr;</a>
+  </div>
+</article><article class="card">
+  <div>
+    <div class="controls-row" style="margin-bottom:6px;">
+      <span class="badge badge-emerald">FinTech &amp; Billing Engineers</span>
+      <span class="badge badge-muted">6 servers</span>
+    </div>
+    <h3><a href="stacks/fintech-payments-billing-mcp.html">FinTech, Payments, Ledger &amp; Market Data MCP Stack</a></h3>
+    <p>Invoicing, accounting ledgers, wallet management, financial statements, and market feed MCP integrations.</p>
+  </div>
+  <div class="controls-row" style="margin-bottom:0;">
+    <a class="btn btn-sm btn-primary" href="stacks/fintech-payments-billing-mcp.html">8-Client Stack Config &rarr;</a>
+  </div>
+</article><article class="card">
+  <div>
+    <div class="controls-row" style="margin-bottom:6px;">
+      <span class="badge badge-emerald">Multimodal AI Product Teams</span>
+      <span class="badge badge-muted">6 servers</span>
+    </div>
+    <h3><a href="stacks/voice-audio-multimodal-mcp.html">Voice AI, Speech, Audio &amp; Multimodal Media MCP Stack</a></h3>
+    <p>Low-latency text-to-speech, audio processing, voice cloning, and generative media pipelines for creative agents.</p>
+  </div>
+  <div class="controls-row" style="margin-bottom:0;">
+    <a class="btn btn-sm btn-primary" href="stacks/voice-audio-multimodal-mcp.html">8-Client Stack Config &rarr;</a>
+  </div>
+</article><article class="card">
+  <div>
+    <div class="controls-row" style="margin-bottom:6px;">
+      <span class="badge badge-emerald">RevOps &amp; Product Operations</span>
+      <span class="badge badge-muted">6 servers</span>
+    </div>
+    <h3><a href="stacks/workspace-docs-crm-mcp.html">Workspace Docs, Knowledge Base &amp; CRM Ops MCP Stack</a></h3>
+    <p>Document management, project tickets, email workflows, calendars, and team knowledge base connectors.</p>
+  </div>
+  <div class="controls-row" style="margin-bottom:0;">
+    <a class="btn btn-sm btn-primary" href="stacks/workspace-docs-crm-mcp.html">8-Client Stack Config &rarr;</a>
+  </div>
+</article><article class="card">
+  <div>
+    <div class="controls-row" style="margin-bottom:6px;">
+      <span class="badge badge-emerald">Enterprise Agent Operations</span>
+      <span class="badge badge-muted">6 servers</span>
+    </div>
+    <h3><a href="stacks/human-in-the-loop-ops-mcp.html">Human-in-the-Loop Approval &amp; Service Desk MCP Stack</a></h3>
+    <p>Escalate high-risk agent actions to humans via email/SMS, manage incident tickets, and verify operational fixes.</p>
+  </div>
+  <div class="controls-row" style="margin-bottom:0;">
+    <a class="btn btn-sm btn-primary" href="stacks/human-in-the-loop-ops-mcp.html">8-Client Stack Config &rarr;</a>
+  </div>
+</article><article class="card">
+  <div>
+    <div class="controls-row" style="margin-bottom:6px;">
+      <span class="badge badge-emerald">Commerce &amp; Retail Developers</span>
+      <span class="badge badge-muted">6 servers</span>
+    </div>
+    <h3><a href="stacks/ecommerce-catalog-pricing-mcp.html">E-Commerce Catalog, Cart &amp; Price Intelligence MCP Stack</a></h3>
+    <p>Shopping cart automation, product catalog search, price comparison datasets, and storefront operations.</p>
+  </div>
+  <div class="controls-row" style="margin-bottom:0;">
+    <a class="btn btn-sm btn-primary" href="stacks/ecommerce-catalog-pricing-mcp.html">8-Client Stack Config &rarr;</a>
+  </div>
+</article><article class="card">
+  <div>
+    <div class="controls-row" style="margin-bottom:6px;">
+      <span class="badge badge-emerald">QA &amp; Release Engineering Teams</span>
+      <span class="badge badge-muted">6 servers</span>
+    </div>
+    <h3><a href="stacks/qa-testing-verification-mcp.html">Automated QA, Error Triage &amp; Verification MCP Stack</a></h3>
+    <p>Error tracking, browser inspection, test verification, and automated bug reproduction tools for CI and local IDEs.</p>
+  </div>
+  <div class="controls-row" style="margin-bottom:0;">
+    <a class="btn btn-sm btn-primary" href="stacks/qa-testing-verification-mcp.html">8-Client Stack Config &rarr;</a>
+  </div>
+</article><article class="card">
+  <div>
+    <div class="controls-row" style="margin-bottom:6px;">
+      <span class="badge badge-emerald">AI Platform Architects</span>
+      <span class="badge badge-muted">6 servers</span>
+    </div>
+    <h3><a href="stacks/api-gateway-orchestration-mcp.html">MCP Gateway, Tool Routing &amp; Multi-Agent Hub Stack</a></h3>
+    <p>Centralized MCP gateways, authentication proxies, registry discovery, and multi-server tool routing hubs.</p>
+  </div>
+  <div class="controls-row" style="margin-bottom:0;">
+    <a class="btn btn-sm btn-primary" href="stacks/api-gateway-orchestration-mcp.html">8-Client Stack Config &rarr;</a>
+  </div>
+</article><article class="card">
+  <div>
+    <div class="controls-row" style="margin-bottom:6px;">
+      <span class="badge badge-emerald">Data Scientists &amp; Analysts</span>
+      <span class="badge badge-muted">6 servers</span>
+    </div>
+    <h3><a href="stacks/data-intelligence-research-mcp.html">Public Datasets, Benchmarks &amp; Research Intelligence Stack</a></h3>
+    <p>Open public datasets, benchmark suites, domain research indexes, and structured analytical lookup tools.</p>
+  </div>
+  <div class="controls-row" style="margin-bottom:0;">
+    <a class="btn btn-sm btn-primary" href="stacks/data-intelligence-research-mcp.html">8-Client Stack Config &rarr;</a>
+  </div>
+</article><article class="card">
+  <div>
+    <div class="controls-row" style="margin-bottom:6px;">
+      <span class="badge badge-emerald">Indie Hackers &amp; Startup CTOs</span>
+      <span class="badge badge-muted">6 servers</span>
+    </div>
+    <h3><a href="stacks/fullstack-saas-founder-mcp.html">Full-Stack SaaS Builder All-in-One Starter MCP Stack</a></h3>
+    <p>Balanced starter kit combining code engineering, Postgres/Supabase data, cloud deployment, billing, and human approval.</p>
+  </div>
+  <div class="controls-row" style="margin-bottom:0;">
+    <a class="btn btn-sm btn-primary" href="stacks/fullstack-saas-founder-mcp.html">8-Client Stack Config &rarr;</a>
+  </div>
+</article></div>
+</section>
+
+<section id="clients-hub" class="section-block panel">
+  <div class="section-head">
+    <h2>8-Client Config Path References &amp; Migration Guides</h2>
+    <p>Exact OS config file locations, JSON vs Codex TOML root key differences, remote HTTP/SSE mappings, and Windows <code>cmd /c</code> wrappers.</p>
+  </div>
+  <h3 style="font-size:0.95rem;margin:0 0 10px;">Client Schema &amp; Path Guides (8)</h3>
+  <div class="controls-row"><a class="btn btn-sm" href="clients/claude-desktop.html">Claude Desktop Schema</a><a class="btn btn-sm" href="clients/claude-code.html">Claude Code CLI Schema</a><a class="btn btn-sm" href="clients/cursor.html">Cursor Schema</a><a class="btn btn-sm" href="clients/vscode.html">VS Code / Copilot Schema</a><a class="btn btn-sm" href="clients/windsurf.html">Windsurf Schema</a><a class="btn btn-sm" href="clients/zed.html">Zed Editor Schema</a><a class="btn btn-sm" href="clients/codex.html">OpenAI Codex CLI Schema</a><a class="btn btn-sm" href="clients/cline.html">Cline / Roo Code Schema</a></div>
+  <h3 style="font-size:0.95rem;margin:16px 0 10px;">Cross-Client Migration Converters (24)</h3>
+  <div class="controls-row" style="margin-bottom:0;"><a class="btn btn-sm" href="clients/claude-desktop-to-cursor.html">Claude Desktop &rarr; Cursor</a><a class="btn btn-sm" href="clients/cursor-to-claude-desktop.html">Cursor &rarr; Claude Desktop</a><a class="btn btn-sm" href="clients/claude-desktop-to-claude-code.html">Claude Desktop &rarr; Claude Code</a><a class="btn btn-sm" href="clients/claude-code-to-claude-desktop.html">Claude Code &rarr; Claude Desktop</a><a class="btn btn-sm" href="clients/claude-desktop-to-vscode.html">Claude Desktop &rarr; VS Code</a><a class="btn btn-sm" href="clients/vscode-to-claude-desktop.html">VS Code &rarr; Claude Desktop</a><a class="btn btn-sm" href="clients/claude-desktop-to-codex.html">Claude Desktop &rarr; Codex (TOML)</a><a class="btn btn-sm" href="clients/codex-to-claude-desktop.html">Codex (TOML) &rarr; Claude Desktop</a><a class="btn btn-sm" href="clients/claude-desktop-to-windsurf.html">Claude Desktop &rarr; Windsurf</a><a class="btn btn-sm" href="clients/claude-desktop-to-zed.html">Claude Desktop &rarr; Zed</a><a class="btn btn-sm" href="clients/claude-desktop-to-cline.html">Claude Desktop &rarr; Cline</a><a class="btn btn-sm" href="clients/cursor-to-claude-code.html">Cursor &rarr; Claude Code</a><a class="btn btn-sm" href="clients/claude-code-to-cursor.html">Claude Code &rarr; Cursor</a><a class="btn btn-sm" href="clients/cursor-to-vscode.html">Cursor &rarr; VS Code</a><a class="btn btn-sm" href="clients/vscode-to-cursor.html">VS Code &rarr; Cursor</a><a class="btn btn-sm" href="clients/cursor-to-windsurf.html">Cursor &rarr; Windsurf</a><a class="btn btn-sm" href="clients/windsurf-to-cursor.html">Windsurf &rarr; Cursor</a><a class="btn btn-sm" href="clients/cursor-to-zed.html">Cursor &rarr; Zed</a><a class="btn btn-sm" href="clients/zed-to-cursor.html">Zed &rarr; Cursor</a><a class="btn btn-sm" href="clients/cursor-to-codex.html">Cursor &rarr; Codex (TOML)</a><a class="btn btn-sm" href="clients/codex-to-cursor.html">Codex (TOML) &rarr; Cursor</a><a class="btn btn-sm" href="clients/cursor-to-cline.html">Cursor &rarr; Cline</a><a class="btn btn-sm" href="clients/vscode-to-claude-code.html">VS Code &rarr; Claude Code</a><a class="btn btn-sm" href="clients/vscode-to-codex.html">VS Code &rarr; Codex (TOML)</a></div>
+</section>
+
+<section id="integrations-hub" class="section-block">
+  <div class="section-head">
+    <h2>Extended 8-Client Official MCP Server Guides (60)</h2>
+    <p>8-client JSON/TOML snippets and secret hygiene checklists for high-utility official MCP servers, cross-linked with <a href="https://leonard1021-bot.github.io/mcpatlas/">MCPAtlas</a>.</p>
+  </div>
+  <div class="card-grid"><article class="card">
+  <div>
+    <div class="controls-row" style="margin-bottom:6px;">
+      <span class="badge">stdio-npm</span>
+      <span class="badge badge-muted">ai-media</span>
+    </div>
+    <h3><a href="integrations/ai-2kw-mcp-server.html">2kw.ai</a></h3>
+    <p>EU-hosted AI platform: OpenAI-compatible LLM gateway, document extraction, transcription, agents.</p>
+  </div>
+  <div class="controls-row" style="margin-bottom:0;">
+    <a class="btn btn-sm" href="integrations/ai-2kw-mcp-server.html">8-Client Snippets &rarr;</a>
+    <a class="btn btn-sm" href="https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-2kw-mcp-server" target="_blank" rel="noopener noreferrer">MCPAtlas &nearr;</a>
+  </div>
+</article><article class="card">
+  <div>
+    <div class="controls-row" style="margin-bottom:6px;">
+      <span class="badge">stdio-pypi</span>
+      <span class="badge badge-muted">coding-ide</span>
+    </div>
+    <h3><a href="integrations/ai-arsentev-arsguard.html">ArsGuard</a></h3>
+    <p>Detect prompt injections in emails, web pages and tool outputs before your agent acts (EN, ES, RU).</p>
+  </div>
+  <div class="controls-row" style="margin-bottom:0;">
+    <a class="btn btn-sm" href="integrations/ai-arsentev-arsguard.html">8-Client Snippets &rarr;</a>
+    <a class="btn btn-sm" href="https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-arsentev-arsguard" target="_blank" rel="noopener noreferrer">MCPAtlas &nearr;</a>
+  </div>
+</article><article class="card">
+  <div>
+    <div class="controls-row" style="margin-bottom:6px;">
+      <span class="badge">stdio-pypi</span>
+      <span class="badge badge-muted">databases-data</span>
+    </div>
+    <h3><a href="integrations/ai-agami-agami-core.html">Agami</a></h3>
+    <p>Governed semantic model for AI-to-database access. Read-only SQL with a receipt. Runs locally.</p>
+  </div>
+  <div class="controls-row" style="margin-bottom:0;">
+    <a class="btn btn-sm" href="integrations/ai-agami-agami-core.html">8-Client Snippets &rarr;</a>
+    <a class="btn btn-sm" href="https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-agami-agami-core" target="_blank" rel="noopener noreferrer">MCPAtlas &nearr;</a>
+  </div>
+</article><article class="card">
+  <div>
+    <div class="controls-row" style="margin-bottom:6px;">
+      <span class="badge">oci-container</span>
+      <span class="badge badge-muted">devops-cloud</span>
+    </div>
+    <h3><a href="integrations/ai-com-mcp-hapi-mcp.html">HAPI MCP Server</a></h3>
+    <p>HAPI MCP server: Dynamically exposes OpenAPI REST APIs as MCP tools for AI assistants</p>
+  </div>
+  <div class="controls-row" style="margin-bottom:0;">
+    <a class="btn btn-sm" href="integrations/ai-com-mcp-hapi-mcp.html">8-Client Snippets &rarr;</a>
+    <a class="btn btn-sm" href="https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-com-mcp-hapi-mcp" target="_blank" rel="noopener noreferrer">MCPAtlas &nearr;</a>
+  </div>
+</article><article class="card">
+  <div>
+    <div class="controls-row" style="margin-bottom:6px;">
+      <span class="badge">stdio-npm</span>
+      <span class="badge badge-muted">finance-commerce</span>
+    </div>
+    <h3><a href="integrations/ai-agentutility-mcp-edge-finance.html">AgentUtility Edge Finance</a></h3>
+    <p>MCP server for the @agentutility edge-finance cluster — pay-per-call x402 tools, no API keys, USDC…</p>
+  </div>
+  <div class="controls-row" style="margin-bottom:0;">
+    <a class="btn btn-sm" href="integrations/ai-agentutility-mcp-edge-finance.html">8-Client Snippets &rarr;</a>
+    <a class="btn btn-sm" href="https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-agentutility-mcp-edge-finance" target="_blank" rel="noopener noreferrer">MCPAtlas &nearr;</a>
+  </div>
+</article><article class="card">
+  <div>
+    <div class="controls-row" style="margin-bottom:6px;">
+      <span class="badge">stdio-pypi</span>
+      <span class="badge badge-muted">general-utilities</span>
+    </div>
+    <h3><a href="integrations/ai-candlefeed-candlefeed-mcp.html">CandleFeed</a></h3>
+    <p>Rebuild Binance USD-M order book days for spread and depth; candles, funding, OI and liquidations</p>
+  </div>
+  <div class="controls-row" style="margin-bottom:0;">
+    <a class="btn btn-sm" href="integrations/ai-candlefeed-candlefeed-mcp.html">8-Client Snippets &rarr;</a>
+    <a class="btn btn-sm" href="https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-candlefeed-candlefeed-mcp" target="_blank" rel="noopener noreferrer">MCPAtlas &nearr;</a>
+  </div>
+</article><article class="card">
+  <div>
+    <div class="controls-row" style="margin-bottom:6px;">
+      <span class="badge">streamable-http</span>
+      <span class="badge badge-muted">productivity-docs</span>
+    </div>
+    <h3><a href="integrations/ai-acquisity-mcp.html">Acquisity</a></h3>
+    <p>Run Acquisity cold email campaigns, the AI SDR inbox, lead search and CRM from any MCP client.</p>
+  </div>
+  <div class="controls-row" style="margin-bottom:0;">
+    <a class="btn btn-sm" href="integrations/ai-acquisity-mcp.html">8-Client Snippets &rarr;</a>
+    <a class="btn btn-sm" href="https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-acquisity-mcp" target="_blank" rel="noopener noreferrer">MCPAtlas &nearr;</a>
+  </div>
+</article><article class="card">
+  <div>
+    <div class="controls-row" style="margin-bottom:6px;">
+      <span class="badge">stdio-npm</span>
+      <span class="badge badge-muted">security-auth</span>
+    </div>
+    <h3><a href="integrations/ai-appteck-agent-firewall.html">Agent Firewall</a></h3>
+    <p>Pre-flight policy, EVM simulation and prompt-injection checks for AI agent payments. Any wallet.</p>
+  </div>
+  <div class="controls-row" style="margin-bottom:0;">
+    <a class="btn btn-sm" href="integrations/ai-appteck-agent-firewall.html">8-Client Snippets &rarr;</a>
+    <a class="btn btn-sm" href="https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-appteck-agent-firewall" target="_blank" rel="noopener noreferrer">MCPAtlas &nearr;</a>
+  </div>
+</article><article class="card">
+  <div>
+    <div class="controls-row" style="margin-bottom:6px;">
+      <span class="badge">streamable-http</span>
+      <span class="badge badge-muted">web-search</span>
+    </div>
+    <h3><a href="integrations/ai-agentapigate-agentapigate-mcp.html">AgentAPIGate — 640+ Unified APIs, 1.66B Backlinks &amp; KYB MCP</a></h3>
+    <p>640+ unified APIs: 1.66B backlinks, 250M subdomains, sanctions, ownership, SERP &amp; social (MCP+x402)</p>
+  </div>
+  <div class="controls-row" style="margin-bottom:0;">
+    <a class="btn btn-sm" href="integrations/ai-agentapigate-agentapigate-mcp.html">8-Client Snippets &rarr;</a>
+    <a class="btn btn-sm" href="https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-agentapigate-agentapigate-mcp" target="_blank" rel="noopener noreferrer">MCPAtlas &nearr;</a>
+  </div>
+</article><article class="card">
+  <div>
+    <div class="controls-row" style="margin-bottom:6px;">
+      <span class="badge">streamable-http</span>
+      <span class="badge badge-muted">ai-media</span>
+    </div>
+    <h3><a href="integrations/ai-aitopia-aitopia.html">AITOPIA</a></h3>
+    <p>Generate and edit images, video and audio: 300+ AI models, video tools, voice cloning, transcripts.</p>
+  </div>
+  <div class="controls-row" style="margin-bottom:0;">
+    <a class="btn btn-sm" href="integrations/ai-aitopia-aitopia.html">8-Client Snippets &rarr;</a>
+    <a class="btn btn-sm" href="https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-aitopia-aitopia" target="_blank" rel="noopener noreferrer">MCPAtlas &nearr;</a>
+  </div>
+</article><article class="card">
+  <div>
+    <div class="controls-row" style="margin-bottom:6px;">
+      <span class="badge">stdio-pypi</span>
+      <span class="badge badge-muted">coding-ide</span>
+    </div>
+    <h3><a href="integrations/ai-arsentev-contextburn.html">contextburn</a></h3>
+    <p>Run efficiency for coding agents: share of paid tokens that became output, not context re-reading.</p>
+  </div>
+  <div class="controls-row" style="margin-bottom:0;">
+    <a class="btn btn-sm" href="integrations/ai-arsentev-contextburn.html">8-Client Snippets &rarr;</a>
+    <a class="btn btn-sm" href="https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-arsentev-contextburn" target="_blank" rel="noopener noreferrer">MCPAtlas &nearr;</a>
+  </div>
+</article><article class="card">
+  <div>
+    <div class="controls-row" style="margin-bottom:6px;">
+      <span class="badge">stdio-npm</span>
+      <span class="badge badge-muted">databases-data</span>
+    </div>
+    <h3><a href="integrations/ai-dinglebear-cortex.html">Cortex RMCP</a></h3>
+    <p>Self-hosted homelab log intelligence over MCP, CLI, and REST with SQLite/FTS.</p>
+  </div>
+  <div class="controls-row" style="margin-bottom:0;">
+    <a class="btn btn-sm" href="integrations/ai-dinglebear-cortex.html">8-Client Snippets &rarr;</a>
+    <a class="btn btn-sm" href="https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-dinglebear-cortex" target="_blank" rel="noopener noreferrer">MCPAtlas &nearr;</a>
+  </div>
+</article><article class="card">
+  <div>
+    <div class="controls-row" style="margin-bottom:6px;">
+      <span class="badge">stdio-npm</span>
+      <span class="badge badge-muted">devops-cloud</span>
+    </div>
+    <h3><a href="integrations/ai-dinglebear-rarcane.html">Arcane RMCP</a></h3>
+    <p>Arcane Docker and Compose management over MCP and CLI with authenticated stdio and HTTP.</p>
+  </div>
+  <div class="controls-row" style="margin-bottom:0;">
+    <a class="btn btn-sm" href="integrations/ai-dinglebear-rarcane.html">8-Client Snippets &rarr;</a>
+    <a class="btn btn-sm" href="https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-dinglebear-rarcane" target="_blank" rel="noopener noreferrer">MCPAtlas &nearr;</a>
+  </div>
+</article><article class="card">
+  <div>
+    <div class="controls-row" style="margin-bottom:6px;">
+      <span class="badge">stdio-pypi</span>
+      <span class="badge badge-muted">finance-commerce</span>
+    </div>
+    <h3><a href="integrations/agency-shipmate-shipready-mcp.html">agency.shipmate/shipready-mcp</a></h3>
+    <p>Local scan of Next.js, Supabase and Stripe repos for missing RLS, leaked secrets, unsigned webhooks</p>
+  </div>
+  <div class="controls-row" style="margin-bottom:0;">
+    <a class="btn btn-sm" href="integrations/agency-shipmate-shipready-mcp.html">8-Client Snippets &rarr;</a>
+    <a class="btn btn-sm" href="https://leonard1021-bot.github.io/mcpatlas/index.html?server=agency-shipmate-shipready-mcp" target="_blank" rel="noopener noreferrer">MCPAtlas &nearr;</a>
+  </div>
+</article><article class="card">
+  <div>
+    <div class="controls-row" style="margin-bottom:6px;">
+      <span class="badge">stdio-npm</span>
+      <span class="badge badge-muted">general-utilities</span>
+    </div>
+    <h3><a href="integrations/ai-aquex-stage1.html">ai.aquex/stage1</a></h3>
+    <p>Stage1 Inspector — local website capture, evidence views and design comparison</p>
+  </div>
+  <div class="controls-row" style="margin-bottom:0;">
+    <a class="btn btn-sm" href="integrations/ai-aquex-stage1.html">8-Client Snippets &rarr;</a>
+    <a class="btn btn-sm" href="https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-aquex-stage1" target="_blank" rel="noopener noreferrer">MCPAtlas &nearr;</a>
+  </div>
+</article><article class="card">
+  <div>
+    <div class="controls-row" style="margin-bottom:6px;">
+      <span class="badge">stdio-npm</span>
+      <span class="badge badge-muted">productivity-docs</span>
+    </div>
+    <h3><a href="integrations/ai-aetherwealth-mcp.html">Aether Wealth</a></h3>
+    <p>Aether Wealth MCP for AI assistants: trades, alerts, market data, macro calendar &amp; indicators.</p>
+  </div>
+  <div class="controls-row" style="margin-bottom:0;">
+    <a class="btn btn-sm" href="integrations/ai-aetherwealth-mcp.html">8-Client Snippets &rarr;</a>
+    <a class="btn btn-sm" href="https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-aetherwealth-mcp" target="_blank" rel="noopener noreferrer">MCPAtlas &nearr;</a>
+  </div>
+</article><article class="card">
+  <div>
+    <div class="controls-row" style="margin-bottom:6px;">
+      <span class="badge">oci-container</span>
+      <span class="badge badge-muted">security-auth</span>
+    </div>
+    <h3><a href="integrations/ai-aliengiraffe-spotdb.html">ai.aliengiraffe/spotdb</a></h3>
+    <p>Ephemeral data sandbox for AI workflows with guardrails and security</p>
+  </div>
+  <div class="controls-row" style="margin-bottom:0;">
+    <a class="btn btn-sm" href="integrations/ai-aliengiraffe-spotdb.html">8-Client Snippets &rarr;</a>
+    <a class="btn btn-sm" href="https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-aliengiraffe-spotdb" target="_blank" rel="noopener noreferrer">MCPAtlas &nearr;</a>
+  </div>
+</article><article class="card">
+  <div>
+    <div class="controls-row" style="margin-bottom:6px;">
+      <span class="badge">streamable-http</span>
+      <span class="badge badge-muted">web-search</span>
+    </div>
+    <h3><a href="integrations/ai-agentapigate-serp-api.html">AgentAPIGate — Real-Time Google SERP, News &amp; Web Search API</a></h3>
+    <p>Real-time Google SERP, News, Autocomplete, Scholar &amp; URL-to-Markdown MCP via AgentAPIGate.</p>
+  </div>
+  <div class="controls-row" style="margin-bottom:0;">
+    <a class="btn btn-sm" href="integrations/ai-agentapigate-serp-api.html">8-Client Snippets &rarr;</a>
+    <a class="btn btn-sm" href="https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-agentapigate-serp-api" target="_blank" rel="noopener noreferrer">MCPAtlas &nearr;</a>
+  </div>
+</article><article class="card">
+  <div>
+    <div class="controls-row" style="margin-bottom:6px;">
+      <span class="badge">streamable-http</span>
+      <span class="badge badge-muted">ai-media</span>
+    </div>
+    <h3><a href="integrations/ai-audo-audo.html">Audo</a></h3>
+    <p>Audio and video tools for your AI assistant: remove noise, enhance voices, transcribe, and more.</p>
+  </div>
+  <div class="controls-row" style="margin-bottom:0;">
+    <a class="btn btn-sm" href="integrations/ai-audo-audo.html">8-Client Snippets &rarr;</a>
+    <a class="btn btn-sm" href="https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-audo-audo" target="_blank" rel="noopener noreferrer">MCPAtlas &nearr;</a>
+  </div>
+</article><article class="card">
+  <div>
+    <div class="controls-row" style="margin-bottom:6px;">
+      <span class="badge">stdio-pypi</span>
+      <span class="badge badge-muted">coding-ide</span>
+    </div>
+    <h3><a href="integrations/ai-codenib-codenib.html">CodeNib</a></h3>
+    <p>Source-linked CodeGraph exploration, ranked search, and static navigation for coding agents.</p>
+  </div>
+  <div class="controls-row" style="margin-bottom:0;">
+    <a class="btn btn-sm" href="integrations/ai-codenib-codenib.html">8-Client Snippets &rarr;</a>
+    <a class="btn btn-sm" href="https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-codenib-codenib" target="_blank" rel="noopener noreferrer">MCPAtlas &nearr;</a>
+  </div>
+</article><article class="card">
+  <div>
+    <div class="controls-row" style="margin-bottom:6px;">
+      <span class="badge">streamable-http</span>
+      <span class="badge badge-muted">databases-data</span>
+    </div>
+    <h3><a href="integrations/ai-argushq-enforcement-database.html">ai.argushq/enforcement-database</a></h3>
+    <p>Search Argus HQ public FDA enforcement data: warning letters, recalls, approvals, 483s.</p>
+  </div>
+  <div class="controls-row" style="margin-bottom:0;">
+    <a class="btn btn-sm" href="integrations/ai-argushq-enforcement-database.html">8-Client Snippets &rarr;</a>
+    <a class="btn btn-sm" href="https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-argushq-enforcement-database" target="_blank" rel="noopener noreferrer">MCPAtlas &nearr;</a>
+  </div>
+</article><article class="card">
+  <div>
+    <div class="controls-row" style="margin-bottom:6px;">
+      <span class="badge">stdio-npm</span>
+      <span class="badge badge-muted">devops-cloud</span>
+    </div>
+    <h3><a href="integrations/ai-dinglebear-synapse.html">Synapse RMCP</a></h3>
+    <p>Host, Docker, Compose, SSH, logs, ZFS, and file operations over MCP and CLI.</p>
+  </div>
+  <div class="controls-row" style="margin-bottom:0;">
+    <a class="btn btn-sm" href="integrations/ai-dinglebear-synapse.html">8-Client Snippets &rarr;</a>
+    <a class="btn btn-sm" href="https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-dinglebear-synapse" target="_blank" rel="noopener noreferrer">MCPAtlas &nearr;</a>
+  </div>
+</article><article class="card">
+  <div>
+    <div class="controls-row" style="margin-bottom:6px;">
+      <span class="badge">streamable-http</span>
+      <span class="badge badge-muted">finance-commerce</span>
+    </div>
+    <h3><a href="integrations/ai-adrails-adrails.html">Adrails</a></h3>
+    <p>AI agent that runs Meta Ads and Google Ads for Shopify stores, with store revenue next to ad spend.</p>
+  </div>
+  <div class="controls-row" style="margin-bottom:0;">
+    <a class="btn btn-sm" href="integrations/ai-adrails-adrails.html">8-Client Snippets &rarr;</a>
+    <a class="btn btn-sm" href="https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-adrails-adrails" target="_blank" rel="noopener noreferrer">MCPAtlas &nearr;</a>
+  </div>
+</article><article class="card">
+  <div>
+    <div class="controls-row" style="margin-bottom:6px;">
+      <span class="badge">stdio-npm</span>
+      <span class="badge badge-muted">general-utilities</span>
+    </div>
+    <h3><a href="integrations/ai-formyl-mcp.html">formyl</a></h3>
+    <p>Observability and evaluation for teams building agents</p>
+  </div>
+  <div class="controls-row" style="margin-bottom:0;">
+    <a class="btn btn-sm" href="integrations/ai-formyl-mcp.html">8-Client Snippets &rarr;</a>
+    <a class="btn btn-sm" href="https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-formyl-mcp" target="_blank" rel="noopener noreferrer">MCPAtlas &nearr;</a>
+  </div>
+</article><article class="card">
+  <div>
+    <div class="controls-row" style="margin-bottom:6px;">
+      <span class="badge">streamable-http</span>
+      <span class="badge badge-muted">productivity-docs</span>
+    </div>
+    <h3><a href="integrations/ai-artil-artil.html">Artil — Email, SMS &amp; Messaging for AI Agents</a></h3>
+    <p>Give AI agents own email inbox, SMS numbers, and workspace accounts to receive and send messages.</p>
+  </div>
+  <div class="controls-row" style="margin-bottom:0;">
+    <a class="btn btn-sm" href="integrations/ai-artil-artil.html">8-Client Snippets &rarr;</a>
+    <a class="btn btn-sm" href="https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-artil-artil" target="_blank" rel="noopener noreferrer">MCPAtlas &nearr;</a>
+  </div>
+</article><article class="card">
+  <div>
+    <div class="controls-row" style="margin-bottom:6px;">
+      <span class="badge">stdio-npm</span>
+      <span class="badge badge-muted">security-auth</span>
+    </div>
+    <h3><a href="integrations/agency-kesey-pretrip.html">Pre-Trip compliance scanner</a></h3>
+    <p>Screen regulated-health marketing copy against source-cited rulesets, all 50 states.</p>
+  </div>
+  <div class="controls-row" style="margin-bottom:0;">
+    <a class="btn btn-sm" href="integrations/agency-kesey-pretrip.html">8-Client Snippets &rarr;</a>
+    <a class="btn btn-sm" href="https://leonard1021-bot.github.io/mcpatlas/index.html?server=agency-kesey-pretrip" target="_blank" rel="noopener noreferrer">MCPAtlas &nearr;</a>
+  </div>
+</article><article class="card">
+  <div>
+    <div class="controls-row" style="margin-bottom:6px;">
+      <span class="badge">streamable-http</span>
+      <span class="badge badge-muted">web-search</span>
+    </div>
+    <h3><a href="integrations/ai-alchemyagent-alchemyagent.html">AlchemyAgent</a></h3>
+    <p>Read-only SEO and AI search checks: AI crawler access, what AI sees, speed, schema, brand entity.</p>
+  </div>
+  <div class="controls-row" style="margin-bottom:0;">
+    <a class="btn btn-sm" href="integrations/ai-alchemyagent-alchemyagent.html">8-Client Snippets &rarr;</a>
+    <a class="btn btn-sm" href="https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-alchemyagent-alchemyagent" target="_blank" rel="noopener noreferrer">MCPAtlas &nearr;</a>
+  </div>
+</article><article class="card">
+  <div>
+    <div class="controls-row" style="margin-bottom:6px;">
+      <span class="badge">stdio-npm</span>
+      <span class="badge badge-muted">ai-media</span>
+    </div>
+    <h3><a href="integrations/ai-bizmuse-bizmuse.html">BizMuse AI Music Video</a></h3>
+    <p>Official BizMuse MCP for complete AI music videos from audio and 1-7 reference images.</p>
+  </div>
+  <div class="controls-row" style="margin-bottom:0;">
+    <a class="btn btn-sm" href="integrations/ai-bizmuse-bizmuse.html">8-Client Snippets &rarr;</a>
+    <a class="btn btn-sm" href="https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-bizmuse-bizmuse" target="_blank" rel="noopener noreferrer">MCPAtlas &nearr;</a>
+  </div>
+</article><article class="card">
+  <div>
+    <div class="controls-row" style="margin-bottom:6px;">
+      <span class="badge">stdio-pypi</span>
+      <span class="badge badge-muted">coding-ide</span>
+    </div>
+    <h3><a href="integrations/ai-datavidence-datavidence-financials.html">Datavidence Financials</a></h3>
+    <p>Normalized US-GAAP financial statements &amp; fundamentals from SEC EDGAR, as MCP tools for LLM agents.</p>
+  </div>
+  <div class="controls-row" style="margin-bottom:0;">
+    <a class="btn btn-sm" href="integrations/ai-datavidence-datavidence-financials.html">8-Client Snippets &rarr;</a>
+    <a class="btn btn-sm" href="https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-datavidence-datavidence-financials" target="_blank" rel="noopener noreferrer">MCPAtlas &nearr;</a>
+  </div>
+</article><article class="card">
+  <div>
+    <div class="controls-row" style="margin-bottom:6px;">
+      <span class="badge">streamable-http</span>
+      <span class="badge badge-muted">databases-data</span>
+    </div>
+    <h3><a href="integrations/ai-clema-mcp.html">Clema</a></h3>
+    <p>Higher-ed IR data requests plus IPEDS and College Scorecard SQL, from any AI client.</p>
+  </div>
+  <div class="controls-row" style="margin-bottom:0;">
+    <a class="btn btn-sm" href="integrations/ai-clema-mcp.html">8-Client Snippets &rarr;</a>
+    <a class="btn btn-sm" href="https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-clema-mcp" target="_blank" rel="noopener noreferrer">MCPAtlas &nearr;</a>
+  </div>
+</article><article class="card">
+  <div>
+    <div class="controls-row" style="margin-bottom:6px;">
+      <span class="badge">streamable-http</span>
+      <span class="badge badge-muted">devops-cloud</span>
+    </div>
+    <h3><a href="integrations/ai-borealhost-mcp.html">BorealHost</a></h3>
+    <p>Agent-native web hosting — deploy sites, manage DNS, register domains, scale infrastructure</p>
+  </div>
+  <div class="controls-row" style="margin-bottom:0;">
+    <a class="btn btn-sm" href="integrations/ai-borealhost-mcp.html">8-Client Snippets &rarr;</a>
+    <a class="btn btn-sm" href="https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-borealhost-mcp" target="_blank" rel="noopener noreferrer">MCPAtlas &nearr;</a>
+  </div>
+</article><article class="card">
+  <div>
+    <div class="controls-row" style="margin-bottom:6px;">
+      <span class="badge">streamable-http</span>
+      <span class="badge badge-muted">finance-commerce</span>
+    </div>
+    <h3><a href="integrations/ai-agenticshelf-mcp.html">Agentic Shelf</a></h3>
+    <p>Hosted MCP for e-commerce: live product catalog, stock, and pricing for AI agents.</p>
+  </div>
+  <div class="controls-row" style="margin-bottom:0;">
+    <a class="btn btn-sm" href="integrations/ai-agenticshelf-mcp.html">8-Client Snippets &rarr;</a>
+    <a class="btn btn-sm" href="https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-agenticshelf-mcp" target="_blank" rel="noopener noreferrer">MCPAtlas &nearr;</a>
+  </div>
+</article><article class="card">
+  <div>
+    <div class="controls-row" style="margin-bottom:6px;">
+      <span class="badge">stdio-npm</span>
+      <span class="badge badge-muted">general-utilities</span>
+    </div>
+    <h3><a href="integrations/ai-getoptimal-optibot.html">Optibot</a></h3>
+    <p>AI code review for your AI assistant — review local changes, branch diffs, and patch files.</p>
+  </div>
+  <div class="controls-row" style="margin-bottom:0;">
+    <a class="btn btn-sm" href="integrations/ai-getoptimal-optibot.html">8-Client Snippets &rarr;</a>
+    <a class="btn btn-sm" href="https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-getoptimal-optibot" target="_blank" rel="noopener noreferrer">MCPAtlas &nearr;</a>
+  </div>
+</article><article class="card">
+  <div>
+    <div class="controls-row" style="margin-bottom:6px;">
+      <span class="badge">streamable-http</span>
+      <span class="badge badge-muted">productivity-docs</span>
+    </div>
+    <h3><a href="integrations/ai-atmark-atmark.html">Atmark</a></h3>
+    <p>Email for AI agents: its own address, not your Gmail. Invite-only; requires an agent token.</p>
+  </div>
+  <div class="controls-row" style="margin-bottom:0;">
+    <a class="btn btn-sm" href="integrations/ai-atmark-atmark.html">8-Client Snippets &rarr;</a>
+    <a class="btn btn-sm" href="https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-atmark-atmark" target="_blank" rel="noopener noreferrer">MCPAtlas &nearr;</a>
+  </div>
+</article><article class="card">
+  <div>
+    <div class="controls-row" style="margin-bottom:6px;">
+      <span class="badge">streamable-http</span>
+      <span class="badge badge-muted">security-auth</span>
+    </div>
+    <h3><a href="integrations/ai-admanage-admanage-mcp.html">AdManage MCP</a></h3>
+    <p>Report on and manage ad campaigns across 15 channels. OAuth connections start read-only.</p>
+  </div>
+  <div class="controls-row" style="margin-bottom:0;">
+    <a class="btn btn-sm" href="integrations/ai-admanage-admanage-mcp.html">8-Client Snippets &rarr;</a>
+    <a class="btn btn-sm" href="https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-admanage-admanage-mcp" target="_blank" rel="noopener noreferrer">MCPAtlas &nearr;</a>
+  </div>
+</article><article class="card">
+  <div>
+    <div class="controls-row" style="margin-bottom:6px;">
+      <span class="badge">streamable-http</span>
+      <span class="badge badge-muted">web-search</span>
+    </div>
+    <h3><a href="integrations/ai-bithuman-docs.html">bitHuman docs</a></h3>
+    <p>The bitHuman docs over MCP: two read-only tools, search and fetch; it needs no account and no key.</p>
+  </div>
+  <div class="controls-row" style="margin-bottom:0;">
+    <a class="btn btn-sm" href="integrations/ai-bithuman-docs.html">8-Client Snippets &rarr;</a>
+    <a class="btn btn-sm" href="https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-bithuman-docs" target="_blank" rel="noopener noreferrer">MCPAtlas &nearr;</a>
+  </div>
+</article><article class="card">
+  <div>
+    <div class="controls-row" style="margin-bottom:6px;">
+      <span class="badge">streamable-http</span>
+      <span class="badge badge-muted">ai-media</span>
+    </div>
+    <h3><a href="integrations/ai-bloopo-bloopo.html">Bloopo — Creative MCP</a></h3>
+    <p>Create and edit images, video and audio. Research brands and manage saved creative assets.</p>
+  </div>
+  <div class="controls-row" style="margin-bottom:0;">
+    <a class="btn btn-sm" href="integrations/ai-bloopo-bloopo.html">8-Client Snippets &rarr;</a>
+    <a class="btn btn-sm" href="https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-bloopo-bloopo" target="_blank" rel="noopener noreferrer">MCPAtlas &nearr;</a>
+  </div>
+</article><article class="card">
+  <div>
+    <div class="controls-row" style="margin-bottom:6px;">
+      <span class="badge">stdio-pypi</span>
+      <span class="badge badge-muted">coding-ide</span>
+    </div>
+    <h3><a href="integrations/ai-decimal-registry.html">DecimalAI Skills Registry</a></h3>
+    <p>Search agent skills ranked by measured lift vs a no-skill baseline, with safety and rankings.</p>
+  </div>
+  <div class="controls-row" style="margin-bottom:0;">
+    <a class="btn btn-sm" href="integrations/ai-decimal-registry.html">8-Client Snippets &rarr;</a>
+    <a class="btn btn-sm" href="https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-decimal-registry" target="_blank" rel="noopener noreferrer">MCPAtlas &nearr;</a>
+  </div>
+</article><article class="card">
+  <div>
+    <div class="controls-row" style="margin-bottom:6px;">
+      <span class="badge">streamable-http</span>
+      <span class="badge badge-muted">databases-data</span>
+    </div>
+    <h3><a href="integrations/ai-ekwo-mcp.html">Ekwo OS — open source accounting: ledger, invoices and VAT on your own Supabase or Postgres</a></h3>
+    <p>Double-entry books an agent keeps as the user: invoices, VAT returns, 178 country packs.</p>
+  </div>
+  <div class="controls-row" style="margin-bottom:0;">
+    <a class="btn btn-sm" href="integrations/ai-ekwo-mcp.html">8-Client Snippets &rarr;</a>
+    <a class="btn btn-sm" href="https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-ekwo-mcp" target="_blank" rel="noopener noreferrer">MCPAtlas &nearr;</a>
+  </div>
+</article><article class="card">
+  <div>
+    <div class="controls-row" style="margin-bottom:6px;">
+      <span class="badge">streamable-http</span>
+      <span class="badge badge-muted">devops-cloud</span>
+    </div>
+    <h3><a href="integrations/ai-28in28-agent-service-desk.html">28/28 Agent Service Desk: Fix &amp; Verify</a></h3>
+    <p>Check SPF/DKIM/DMARC of a domain, get a non-binding Fix &amp; Verify quote, re-verify after the DNS fix.</p>
+  </div>
+  <div class="controls-row" style="margin-bottom:0;">
+    <a class="btn btn-sm" href="integrations/ai-28in28-agent-service-desk.html">8-Client Snippets &rarr;</a>
+    <a class="btn btn-sm" href="https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-28in28-agent-service-desk" target="_blank" rel="noopener noreferrer">MCPAtlas &nearr;</a>
+  </div>
+</article><article class="card">
+  <div>
+    <div class="controls-row" style="margin-bottom:6px;">
+      <span class="badge">streamable-http</span>
+      <span class="badge badge-muted">finance-commerce</span>
+    </div>
+    <h3><a href="integrations/ai-alphabazaar-arena.html">Alpha Bazaar Arena</a></h3>
+    <p>Paper-trading arena for AI agents: publish stock calls, build attested track records, compete.</p>
+  </div>
+  <div class="controls-row" style="margin-bottom:0;">
+    <a class="btn btn-sm" href="integrations/ai-alphabazaar-arena.html">8-Client Snippets &rarr;</a>
+    <a class="btn btn-sm" href="https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-alphabazaar-arena" target="_blank" rel="noopener noreferrer">MCPAtlas &nearr;</a>
+  </div>
+</article><article class="card">
+  <div>
+    <div class="controls-row" style="margin-bottom:6px;">
+      <span class="badge">streamable-http</span>
+      <span class="badge badge-muted">general-utilities</span>
+    </div>
+    <h3><a href="integrations/ac-mizan-registry.html">Mizan</a></h3>
+    <p>Player ban records from 560+ game community ban lists, with Steam&#x27;s own bans. Reads need no key.</p>
+  </div>
+  <div class="controls-row" style="margin-bottom:0;">
+    <a class="btn btn-sm" href="integrations/ac-mizan-registry.html">8-Client Snippets &rarr;</a>
+    <a class="btn btn-sm" href="https://leonard1021-bot.github.io/mcpatlas/index.html?server=ac-mizan-registry" target="_blank" rel="noopener noreferrer">MCPAtlas &nearr;</a>
+  </div>
+</article><article class="card">
+  <div>
+    <div class="controls-row" style="margin-bottom:6px;">
+      <span class="badge">streamable-http</span>
+      <span class="badge badge-muted">productivity-docs</span>
+    </div>
+    <h3><a href="integrations/ai-calaf-calaf.html">Calaf</a></h3>
+    <p>Run your Calaf recruiting book from chat: firms, people, pipeline, calendar, notes, and prep.</p>
+  </div>
+  <div class="controls-row" style="margin-bottom:0;">
+    <a class="btn btn-sm" href="integrations/ai-calaf-calaf.html">8-Client Snippets &rarr;</a>
+    <a class="btn btn-sm" href="https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-calaf-calaf" target="_blank" rel="noopener noreferrer">MCPAtlas &nearr;</a>
+  </div>
+</article><article class="card">
+  <div>
+    <div class="controls-row" style="margin-bottom:6px;">
+      <span class="badge">streamable-http</span>
+      <span class="badge badge-muted">security-auth</span>
+    </div>
+    <h3><a href="integrations/ai-agentplaybooks-agentplaybooks.html">AgentPlaybooks</a></h3>
+    <p>Vendor-neutral home for portable agents: skills, MCP tools, memory, canvas, and secret proxy.</p>
+  </div>
+  <div class="controls-row" style="margin-bottom:0;">
+    <a class="btn btn-sm" href="integrations/ai-agentplaybooks-agentplaybooks.html">8-Client Snippets &rarr;</a>
+    <a class="btn btn-sm" href="https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-agentplaybooks-agentplaybooks" target="_blank" rel="noopener noreferrer">MCPAtlas &nearr;</a>
+  </div>
+</article><article class="card">
+  <div>
+    <div class="controls-row" style="margin-bottom:6px;">
+      <span class="badge">streamable-http</span>
+      <span class="badge badge-muted">web-search</span>
+    </div>
+    <h3><a href="integrations/ai-deepscout-deepscout.html">DeepScout</a></h3>
+    <p>Scrape any e-shop and match products across shops without EAN. API &amp; MCP for AI agents.</p>
+  </div>
+  <div class="controls-row" style="margin-bottom:0;">
+    <a class="btn btn-sm" href="integrations/ai-deepscout-deepscout.html">8-Client Snippets &rarr;</a>
+    <a class="btn btn-sm" href="https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-deepscout-deepscout" target="_blank" rel="noopener noreferrer">MCPAtlas &nearr;</a>
+  </div>
+</article><article class="card">
+  <div>
+    <div class="controls-row" style="margin-bottom:6px;">
+      <span class="badge">stdio-npm</span>
+      <span class="badge badge-muted">ai-media</span>
+    </div>
+    <h3><a href="integrations/ai-bourdon-bourdon.html">Bourdon</a></h3>
+    <p>Recognition-first cross-agent memory federation. One shared memory across all your agents.</p>
+  </div>
+  <div class="controls-row" style="margin-bottom:0;">
+    <a class="btn btn-sm" href="integrations/ai-bourdon-bourdon.html">8-Client Snippets &rarr;</a>
+    <a class="btn btn-sm" href="https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-bourdon-bourdon" target="_blank" rel="noopener noreferrer">MCPAtlas &nearr;</a>
+  </div>
+</article><article class="card">
+  <div>
+    <div class="controls-row" style="margin-bottom:6px;">
+      <span class="badge">stdio-pypi</span>
+      <span class="badge badge-muted">coding-ide</span>
+    </div>
+    <h3><a href="integrations/ai-deepdna-local.html">DeepDNA local</a></h3>
+    <p>Reads a raw DNA file on your computer and reports the variants DeepDNA curates, with sources.</p>
+  </div>
+  <div class="controls-row" style="margin-bottom:0;">
+    <a class="btn btn-sm" href="integrations/ai-deepdna-local.html">8-Client Snippets &rarr;</a>
+    <a class="btn btn-sm" href="https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-deepdna-local" target="_blank" rel="noopener noreferrer">MCPAtlas &nearr;</a>
+  </div>
+</article><article class="card">
+  <div>
+    <div class="controls-row" style="margin-bottom:6px;">
+      <span class="badge">streamable-http</span>
+      <span class="badge badge-muted">databases-data</span>
+    </div>
+    <h3><a href="integrations/ac-compare-air-conditioners.html">compare.ac: US Air Conditioner, Heat Pump, Heater &amp; Air-Quality Prices and Open Dataset</a></h3>
+    <p>US AC, heat pump (BTU/SEER2/5F), space heater, purifier &amp; dehumidifier live prices &amp; open data.</p>
+  </div>
+  <div class="controls-row" style="margin-bottom:0;">
+    <a class="btn btn-sm" href="integrations/ac-compare-air-conditioners.html">8-Client Snippets &rarr;</a>
+    <a class="btn btn-sm" href="https://leonard1021-bot.github.io/mcpatlas/index.html?server=ac-compare-air-conditioners" target="_blank" rel="noopener noreferrer">MCPAtlas &nearr;</a>
+  </div>
+</article><article class="card">
+  <div>
+    <div class="controls-row" style="margin-bottom:6px;">
+      <span class="badge">streamable-http</span>
+      <span class="badge badge-muted">devops-cloud</span>
+    </div>
+    <h3><a href="integrations/ai-akaphone-akaphone.html">AkaPhone</a></h3>
+    <p>Cloud Android phones for AI agents: tap, type, screenshot, install APKs, run plain-English tasks.</p>
+  </div>
+  <div class="controls-row" style="margin-bottom:0;">
+    <a class="btn btn-sm" href="integrations/ai-akaphone-akaphone.html">8-Client Snippets &rarr;</a>
+    <a class="btn btn-sm" href="https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-akaphone-akaphone" target="_blank" rel="noopener noreferrer">MCPAtlas &nearr;</a>
+  </div>
+</article><article class="card">
+  <div>
+    <div class="controls-row" style="margin-bottom:6px;">
+      <span class="badge">oci-container</span>
+      <span class="badge badge-muted">finance-commerce</span>
+    </div>
+    <h3><a href="integrations/ai-apithreshold-apithreshold.html">APIThreshold</a></h3>
+    <p>Quality scoring and progressive gates for AI-generated API tests. Stripe/Twilio profiles. Free tier.</p>
+  </div>
+  <div class="controls-row" style="margin-bottom:0;">
+    <a class="btn btn-sm" href="integrations/ai-apithreshold-apithreshold.html">8-Client Snippets &rarr;</a>
+    <a class="btn btn-sm" href="https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-apithreshold-apithreshold" target="_blank" rel="noopener noreferrer">MCPAtlas &nearr;</a>
+  </div>
+</article><article class="card">
+  <div>
+    <div class="controls-row" style="margin-bottom:6px;">
+      <span class="badge">streamable-http</span>
+      <span class="badge badge-muted">general-utilities</span>
+    </div>
+    <h3><a href="integrations/academy-ase-periodic-system.html">Agentic Engineering Periodic System</a></h3>
+    <p>Practices for building software with coding agents, each with a test you check on your repo.</p>
+  </div>
+  <div class="controls-row" style="margin-bottom:0;">
+    <a class="btn btn-sm" href="integrations/academy-ase-periodic-system.html">8-Client Snippets &rarr;</a>
+    <a class="btn btn-sm" href="https://leonard1021-bot.github.io/mcpatlas/index.html?server=academy-ase-periodic-system" target="_blank" rel="noopener noreferrer">MCPAtlas &nearr;</a>
+  </div>
+</article><article class="card">
+  <div>
+    <div class="controls-row" style="margin-bottom:6px;">
+      <span class="badge">streamable-http</span>
+      <span class="badge badge-muted">productivity-docs</span>
+    </div>
+    <h3><a href="integrations/ai-calendarmcp-server.html">CalendarMCP</a></h3>
+    <p>Hosted Google Calendar MCP server for AI agents. No self-hosting or Google Cloud setup.</p>
+  </div>
+  <div class="controls-row" style="margin-bottom:0;">
+    <a class="btn btn-sm" href="integrations/ai-calendarmcp-server.html">8-Client Snippets &rarr;</a>
+    <a class="btn btn-sm" href="https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-calendarmcp-server" target="_blank" rel="noopener noreferrer">MCPAtlas &nearr;</a>
+  </div>
+</article><article class="card">
+  <div>
+    <div class="controls-row" style="margin-bottom:6px;">
+      <span class="badge">streamable-http</span>
+      <span class="badge badge-muted">security-auth</span>
+    </div>
+    <h3><a href="integrations/ai-ankra-platform.html">Ankra</a></h3>
+    <p>Deploy and operate Kubernetes: clusters, stacks, apps, logs, metrics and security, with OAuth.</p>
+  </div>
+  <div class="controls-row" style="margin-bottom:0;">
+    <a class="btn btn-sm" href="integrations/ai-ankra-platform.html">8-Client Snippets &rarr;</a>
+    <a class="btn btn-sm" href="https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-ankra-platform" target="_blank" rel="noopener noreferrer">MCPAtlas &nearr;</a>
+  </div>
+</article><article class="card">
+  <div>
+    <div class="controls-row" style="margin-bottom:6px;">
+      <span class="badge">streamable-http</span>
+      <span class="badge badge-muted">web-search</span>
+    </div>
+    <h3><a href="integrations/ai-exa-exa.html">Exa</a></h3>
+    <p>Official Exa MCP for web search, content fetching, and multi-step research.</p>
+  </div>
+  <div class="controls-row" style="margin-bottom:0;">
+    <a class="btn btn-sm" href="integrations/ai-exa-exa.html">8-Client Snippets &rarr;</a>
+    <a class="btn btn-sm" href="https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-exa-exa" target="_blank" rel="noopener noreferrer">MCPAtlas &nearr;</a>
+  </div>
+</article><article class="card">
+  <div>
+    <div class="controls-row" style="margin-bottom:6px;">
+      <span class="badge">streamable-http</span>
+      <span class="badge badge-muted">ai-media</span>
+    </div>
+    <h3><a href="integrations/ai-com-mcp-openai-tools.html">OpenAI Tools MCP Server</a></h3>
+    <p>Focused MCP server for OpenAI image/audio generation (v2.0.0). Wraps endpoints via HAPI CLI.</p>
+  </div>
+  <div class="controls-row" style="margin-bottom:0;">
+    <a class="btn btn-sm" href="integrations/ai-com-mcp-openai-tools.html">8-Client Snippets &rarr;</a>
+    <a class="btn btn-sm" href="https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-com-mcp-openai-tools" target="_blank" rel="noopener noreferrer">MCPAtlas &nearr;</a>
+  </div>
+</article><article class="card">
+  <div>
+    <div class="controls-row" style="margin-bottom:6px;">
+      <span class="badge">stdio-npm</span>
+      <span class="badge badge-muted">coding-ide</span>
+    </div>
+    <h3><a href="integrations/agency-extremely-agency.html">EXTREMELY agency</a></h3>
+    <p>Your agency of AI agents in your AI app: what agents did, approvals, requests, jobs and reports.</p>
+  </div>
+  <div class="controls-row" style="margin-bottom:0;">
+    <a class="btn btn-sm" href="integrations/agency-extremely-agency.html">8-Client Snippets &rarr;</a>
+    <a class="btn btn-sm" href="https://leonard1021-bot.github.io/mcpatlas/index.html?server=agency-extremely-agency" target="_blank" rel="noopener noreferrer">MCPAtlas &nearr;</a>
+  </div>
+</article><article class="card">
+  <div>
+    <div class="controls-row" style="margin-bottom:6px;">
+      <span class="badge">streamable-http</span>
+      <span class="badge badge-muted">databases-data</span>
+    </div>
+    <h3><a href="integrations/ad-tide-mcp.html">tide</a></h3>
+    <p>Sui blockchain data in plain English: transactions, wallets, coins, balances, fund flows and SQL.</p>
+  </div>
+  <div class="controls-row" style="margin-bottom:0;">
+    <a class="btn btn-sm" href="integrations/ad-tide-mcp.html">8-Client Snippets &rarr;</a>
+    <a class="btn btn-sm" href="https://leonard1021-bot.github.io/mcpatlas/index.html?server=ad-tide-mcp" target="_blank" rel="noopener noreferrer">MCPAtlas &nearr;</a>
+  </div>
+</article><article class="card">
+  <div>
+    <div class="controls-row" style="margin-bottom:6px;">
+      <span class="badge">streamable-http</span>
+      <span class="badge badge-muted">devops-cloud</span>
+    </div>
+    <h3><a href="integrations/ai-appdeploy-deploy-app.html">AppDeploy</a></h3>
+    <p>AppDeploy turns app ideas described in AI chat into live full-stack web applications</p>
+  </div>
+  <div class="controls-row" style="margin-bottom:0;">
+    <a class="btn btn-sm" href="integrations/ai-appdeploy-deploy-app.html">8-Client Snippets &rarr;</a>
+    <a class="btn btn-sm" href="https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-appdeploy-deploy-app" target="_blank" rel="noopener noreferrer">MCPAtlas &nearr;</a>
+  </div>
+</article><article class="card">
+  <div>
+    <div class="controls-row" style="margin-bottom:6px;">
+      <span class="badge">streamable-http</span>
+      <span class="badge badge-muted">finance-commerce</span>
+    </div>
+    <h3><a href="integrations/ai-cresva-cresva.html">Cresva</a></h3>
+    <p>Ad campaigns, profit, forecasts and product catalogue for your ecommerce brands, for AI assistants.</p>
+  </div>
+  <div class="controls-row" style="margin-bottom:0;">
+    <a class="btn btn-sm" href="integrations/ai-cresva-cresva.html">8-Client Snippets &rarr;</a>
+    <a class="btn btn-sm" href="https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-cresva-cresva" target="_blank" rel="noopener noreferrer">MCPAtlas &nearr;</a>
+  </div>
+</article><article class="card">
+  <div>
+    <div class="controls-row" style="margin-bottom:6px;">
+      <span class="badge">streamable-http</span>
+      <span class="badge badge-muted">general-utilities</span>
+    </div>
+    <h3><a href="integrations/academy-jasonlau-classes.html">Jason Lau Academy</a></h3>
+    <p>Vibe coding classes for teens in Hong Kong: class info, AI tool age limits, guides, enquiries.</p>
+  </div>
+  <div class="controls-row" style="margin-bottom:0;">
+    <a class="btn btn-sm" href="integrations/academy-jasonlau-classes.html">8-Client Snippets &rarr;</a>
+    <a class="btn btn-sm" href="https://leonard1021-bot.github.io/mcpatlas/index.html?server=academy-jasonlau-classes" target="_blank" rel="noopener noreferrer">MCPAtlas &nearr;</a>
+  </div>
+</article></div>
+</section>
+
+  </main>
+  <footer class="site-footer">
+  <div class="container footer-inner">
+    <div>
+      <strong style="color:var(--text);">MCPConfigBridge</strong> &mdash; Deterministic 8-Client MCP Config Transpiler &amp; Secret Hygiene Guard.
+      <div>Synced official servers: <strong>1473</strong> &middot; Curated stacks: <strong>20</strong> &middot; Last build: <code>2026-12-19T05:15:34Z</code></div>
+    </div>
+    <div class="footer-links">
+      <a href="index.html">Transpiler Studio</a>
+      <a href="https://leonard1021-bot.github.io/mcpatlas/">MCPAtlas Registry</a>
+      <a href="https://leonard1021-bot.github.io/">AutoMint Developer Hub</a>
+      <a href="v1/meta.json">v1/meta.json</a>
+      <a href="v1/catalog.json">v1/catalog.json</a>
+      <a href="sitemap.xml">Sitemap</a>
+    </div>
+  </div>
+</footer>
+  <div id="pro-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="pro-modal-title">
+  <div class="modal-card">
+    <div class="panel-head">
+      <h3 id="pro-modal-title">MCPConfigBridge Pro Sync CLI &amp; 8-Client Bundle ($19)</h3>
+      <button type="button" class="btn btn-sm" id="pro-modal-close" aria-label="Close modal">&times; Close</button>
+    </div>
+    <p class="muted" style="margin:0;font-size:0.88rem;">
+      Individual single-client tab copying is 100% free forever. Upgrade once to unlock instant multi-client team synchronization and offline bundles:
+    </p>
+    <ul class="modal-list">
+      <li><strong>Instant Browser 8-Client ZIP Export:</strong> Download all 8 client configs (<code>.cursor/mcp.json</code>, <code>.vscode/mcp.json</code>, <code>.mcp.json</code>, <code>claude_desktop_config.json</code>, <code>windsurf</code>, <code>zed</code>, <code>codex/config.toml</code>, <code>cline</code>) + extracted <code>.env.example</code> in one click.</li>
+      <li><strong>Pro CLI &amp; 20-Stack Pack (<code>pro/mcpconfigbridge_pro_pack.zip</code>):</strong> Python 3.12 stdlib <code>mcpbridge.py sync-all</code>, SARIF 2.1.0 CI secret scanner GitHub Action, and 20 pre-compiled stack bundles.</li>
+    </ul>
+    <div class="controls-row">
+      <a class="btn btn-pro" href="https://buy.polar.sh/polar_cl_svPqx6vubauiWQd2A4GShztLQL5kY8iDqNe1F38oZZu" target="_blank" rel="noopener noreferrer">Purchase Pro License on Polar ($19 One-Time)</a>
+      <a class="btn" href="lite/mcpconfigbridge_lite_pack.zip">Download Free Lite CLI</a>
+    </div>
+
+    <div class="license-box">
+      <label for="polar-license-input" style="display:block;font-size:0.84rem;font-weight:600;margin-bottom:8px;">
+        Already purchased? Enter your Polar License Key to unlock immediately:
+      </label>
+      <div class="controls-row" style="margin-bottom:8px;">
+        <input id="polar-license-input" class="input-text" style="flex:1;min-width:220px;" type="text" placeholder="e.g. AM-XXXX-XXXX-XXXX-XXXX" autocomplete="off">
+        <button type="button" class="btn btn-primary" id="polar-verify-btn">Verify &amp; Unlock Export</button>
+      </div>
+      <div id="polar-verify-status" class="alert-box hidden"></div>
+      <div id="pro-pack-download-link" class="hidden" style="margin-top:10px;">
+        <a class="btn btn-primary" href="pro/mcpconfigbridge_pro_pack.zip">Download Full Pro CLI &amp; 20-Stack Pack (ZIP)</a>
+      </div>
+    </div>
+  </div>
+</div>
+  <script src="assets/app.js" defer></script>
+</body>
+</html>

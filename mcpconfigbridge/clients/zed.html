@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zed Editor MCP Config Path, Schema &amp; Generator — MCPConfigBridge</title>
+  <meta name="description" content="Official Zed Editor MCP config path (settings.json), context_servers schema examples, Windows cmd /c fix, and 8-client converter.">
+  <link rel="canonical" href="https://leonard1021-bot.github.io/mcpconfigbridge/clients/zed.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Zed Editor MCP Config Path, Schema &amp; Generator — MCPConfigBridge">
+  <meta property="og:description" content="Official Zed Editor MCP config path (settings.json), context_servers schema examples, Windows cmd /c fix, and 8-client converter.">
+  <meta property="og:url" content="https://leonard1021-bot.github.io/mcpconfigbridge/clients/zed.html">
+  <link rel="stylesheet" href="../assets/styles.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "name": "How to configure MCP servers in Zed Editor",
+  "description": "Step-by-step configuration path and JSON schema guide for Zed Editor.",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "name": "Locate the configuration file",
+      "text": "Open ~/.config/zed/settings.json on macOS/Linux or %APPDATA%\\Zed\\settings.json on Windows."
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Add servers under context_servers",
+      "text": "Define stdio or remote MCP endpoints using the JSON schema and replace raw API keys with ${ENV_VAR} placeholders."
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Where is the Zed Editor MCP config file located?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "On macOS it is at ~/.config/zed/settings.json, on Windows at %APPDATA%\\Zed\\settings.json, and on Linux at ~/.config/zed/settings.json."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How does Zed Editor connect to remote Streamable-HTTP MCP servers?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Zed Editor supports remote endpoints via Custom command path/args/env (with mcp-remote bridge for HTTP)."
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+  <header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="../index.html">
+      <span class="brand-mark">B</span>
+      <span>MCPConfigBridge</span>
+      <span class="brand-badge">8-Client Zero-Upload</span>
+    </a>
+    <nav class="main-nav" aria-label="Primary Navigation">
+      <a href="../index.html">8-Client Studio</a>
+      <a href="../index.html#stacks-hub">20 Role Stacks</a>
+      <a href="../index.html#clients-hub">Migrations</a>
+      <a href="https://leonard1021-bot.github.io/mcpatlas/">MCPAtlas Directory</a>
+      <a href="../lite/mcpconfigbridge_lite_pack.zip">Free Lite CLI</a>
+      <a class="nav-pro-btn" href="https://buy.polar.sh/polar_cl_svPqx6vubauiWQd2A4GShztLQL5kY8iDqNe1F38oZZu" data-open-pro-modal="1">Pro Sync Bundle ($19)</a>
+    </nav>
+  </div>
+</header>
+  <main class="container">
+    
+<nav class="muted" style="margin:18px 0 6px;font-size:0.85rem;">
+  <a href="../index.html">MCPConfigBridge Studio</a> / <a href="../index.html#clients-hub">Clients</a> / <span>Zed Editor</span>
+</nav>
+<section class="hero" style="padding-top:14px;">
+  <h1>Zed Editor MCP Configuration Guide &amp; Schema Reference</h1>
+  <p>Embeds MCP servers inside settings.json under context_servers with source: custom and nested command.path. Validate, sanitize plaintext secrets, or convert any existing config into <code>settings.json</code> locally in your browser.</p>
+  <div class="controls-row">
+    <a class="btn btn-primary" href="../index.html?to=zed">Open Zed in 8-Client Studio</a>
+    <button type="button" class="btn btn-pro" data-open-pro-modal="1">Export All 8 Clients + .env.example Bundle ($19 Pro)</button>
+  </div>
+</section>
+
+<section class="section-block" style="margin-top:12px;">
+  <table class="schema-table">
+    <tbody>
+      <tr><th>Client Name</th><td><strong>Zed Editor</strong> (<code>zed</code>)</td></tr>
+      <tr><th>Config Format &amp; Root Key</th><td><code>JSON</code> &middot; Top-level key: <code>context_servers</code></td></tr>
+      <tr><th>macOS Config Path</th><td><code>~/.config/zed/settings.json</code></td></tr>
+      <tr><th>Windows Config Path</th><td><code>%APPDATA%\Zed\settings.json</code></td></tr>
+      <tr><th>Linux Config Path</th><td><code>~/.config/zed/settings.json</code></td></tr>
+      <tr><th>Remote HTTP/SSE Support</th><td>Custom command path/args/env (with mcp-remote bridge for HTTP)</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<section class="section-block compare-2col">
+  <div class="panel">
+    <div class="panel-head">
+      <h2 class="panel-title">macOS / Linux (settings.json)</h2>
+      <button type="button" class="btn btn-sm btn-primary" data-copy-target="#client-norm-zed">Copy Config</button>
+    </div>
+    <pre class="code-box" id="client-norm-zed">{
+  &quot;context_servers&quot;: {
+    &quot;filesystem-workspace&quot;: {
+      &quot;source&quot;: &quot;custom&quot;,
+      &quot;command&quot;: {
+        &quot;path&quot;: &quot;npx&quot;,
+        &quot;args&quot;: [
+          &quot;-y&quot;,
+          &quot;@modelcontextprotocol/server-filesystem&quot;,
+          &quot;/workspace&quot;
+        ],
+        &quot;env&quot;: {
+          &quot;LOG_LEVEL&quot;: &quot;info&quot;
+        }
+      }
+    },
+    &quot;remote-mcp-api&quot;: {
+      &quot;source&quot;: &quot;custom&quot;,
+      &quot;command&quot;: {
+        &quot;path&quot;: &quot;npx&quot;,
+        &quot;args&quot;: [
+          &quot;-y&quot;,
+          &quot;mcp-remote&quot;,
+          &quot;https://mcp.cartesia.ai/mcp&quot;,
+          &quot;--header&quot;,
+          &quot;Authorization: Bearer ${MCP_BEARER_TOKEN}&quot;
+        ],
+        &quot;env&quot;: {}
+      }
+    }
+  }
+}
+</pre>
+  </div>
+  <div class="panel">
+    <div class="panel-head">
+      <h2 class="panel-title">Windows <code>cmd /c</code> Wrapped Variant</h2>
+      <button type="button" class="btn btn-sm" data-copy-target="#client-win-zed">Copy Windows Config</button>
+    </div>
+    <pre class="code-box" id="client-win-zed">{
+  &quot;context_servers&quot;: {
+    &quot;filesystem-workspace&quot;: {
+      &quot;source&quot;: &quot;custom&quot;,
+      &quot;command&quot;: {
+        &quot;path&quot;: &quot;cmd&quot;,
+        &quot;args&quot;: [
+          &quot;/c&quot;,
+          &quot;npx&quot;,
+          &quot;-y&quot;,
+          &quot;@modelcontextprotocol/server-filesystem&quot;,
+          &quot;/workspace&quot;
+        ],
+        &quot;env&quot;: {
+          &quot;LOG_LEVEL&quot;: &quot;info&quot;
+        }
+      }
+    },
+    &quot;remote-mcp-api&quot;: {
+      &quot;source&quot;: &quot;custom&quot;,
+      &quot;command&quot;: {
+        &quot;path&quot;: &quot;cmd&quot;,
+        &quot;args&quot;: [
+          &quot;/c&quot;,
+          &quot;npx&quot;,
+          &quot;-y&quot;,
+          &quot;mcp-remote&quot;,
+          &quot;https://mcp.cartesia.ai/mcp&quot;,
+          &quot;--header&quot;,
+          &quot;Authorization: Bearer ${MCP_BEARER_TOKEN}&quot;
+        ],
+        &quot;env&quot;: {}
+      }
+    }
+  }
+}
+</pre>
+  </div>
+</section>
+
+<section class="section-block panel">
+  <h2 class="panel-title" style="margin-bottom:10px;">Migrate To or From Zed Editor</h2>
+  <div class="controls-row" style="margin-bottom:0;"><a class="btn btn-sm" href="claude-desktop-to-zed.html">Claude Desktop &rarr; Zed</a><a class="btn btn-sm" href="cursor-to-zed.html">Cursor &rarr; Zed</a><a class="btn btn-sm" href="zed-to-cursor.html">Zed &rarr; Cursor</a></div>
+</section>
+
+  </main>
+  <footer class="site-footer">
+  <div class="container footer-inner">
+    <div>
+      <strong style="color:var(--text);">MCPConfigBridge</strong> &mdash; Deterministic 8-Client MCP Config Transpiler &amp; Secret Hygiene Guard.
+      <div>Synced official servers: <strong>1473</strong> &middot; Curated stacks: <strong>20</strong> &middot; Last build: <code>2026-12-19T05:15:34Z</code></div>
+    </div>
+    <div class="footer-links">
+      <a href="../index.html">Transpiler Studio</a>
+      <a href="https://leonard1021-bot.github.io/mcpatlas/">MCPAtlas Registry</a>
+      <a href="https://leonard1021-bot.github.io/">AutoMint Developer Hub</a>
+      <a href="../v1/meta.json">v1/meta.json</a>
+      <a href="../v1/catalog.json">v1/catalog.json</a>
+      <a href="../sitemap.xml">Sitemap</a>
+    </div>
+  </div>
+</footer>
+  <div id="pro-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="pro-modal-title">
+  <div class="modal-card">
+    <div class="panel-head">
+      <h3 id="pro-modal-title">MCPConfigBridge Pro Sync CLI &amp; 8-Client Bundle ($19)</h3>
+      <button type="button" class="btn btn-sm" id="pro-modal-close" aria-label="Close modal">&times; Close</button>
+    </div>
+    <p class="muted" style="margin:0;font-size:0.88rem;">
+      Individual single-client tab copying is 100% free forever. Upgrade once to unlock instant multi-client team synchronization and offline bundles:
+    </p>
+    <ul class="modal-list">
+      <li><strong>Instant Browser 8-Client ZIP Export:</strong> Download all 8 client configs (<code>.cursor/mcp.json</code>, <code>.vscode/mcp.json</code>, <code>.mcp.json</code>, <code>claude_desktop_config.json</code>, <code>windsurf</code>, <code>zed</code>, <code>codex/config.toml</code>, <code>cline</code>) + extracted <code>.env.example</code> in one click.</li>
+      <li><strong>Pro CLI &amp; 20-Stack Pack (<code>pro/mcpconfigbridge_pro_pack.zip</code>):</strong> Python 3.12 stdlib <code>mcpbridge.py sync-all</code>, SARIF 2.1.0 CI secret scanner GitHub Action, and 20 pre-compiled stack bundles.</li>
+    </ul>
+    <div class="controls-row">
+      <a class="btn btn-pro" href="https://buy.polar.sh/polar_cl_svPqx6vubauiWQd2A4GShztLQL5kY8iDqNe1F38oZZu" target="_blank" rel="noopener noreferrer">Purchase Pro License on Polar ($19 One-Time)</a>
+      <a class="btn" href="../lite/mcpconfigbridge_lite_pack.zip">Download Free Lite CLI</a>
+    </div>
+
+    <div class="license-box">
+      <label for="polar-license-input" style="display:block;font-size:0.84rem;font-weight:600;margin-bottom:8px;">
+        Already purchased? Enter your Polar License Key to unlock immediately:
+      </label>
+      <div class="controls-row" style="margin-bottom:8px;">
+        <input id="polar-license-input" class="input-text" style="flex:1;min-width:220px;" type="text" placeholder="e.g. AM-XXXX-XXXX-XXXX-XXXX" autocomplete="off">
+        <button type="button" class="btn btn-primary" id="polar-verify-btn">Verify &amp; Unlock Export</button>
+      </div>
+      <div id="polar-verify-status" class="alert-box hidden"></div>
+      <div id="pro-pack-download-link" class="hidden" style="margin-top:10px;">
+        <a class="btn btn-primary" href="../pro/mcpconfigbridge_pro_pack.zip">Download Full Pro CLI &amp; 20-Stack Pack (ZIP)</a>
+      </div>
+    </div>
+  </div>
+</div>
+  <script src="../assets/app.js" defer></script>
+</body>
+</html>

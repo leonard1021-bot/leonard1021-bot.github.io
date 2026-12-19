@@ -1,0 +1,678 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Live Web Search, Crawling &amp; Extraction MCP Stack — 8-Client MCP Bundle | MCPConfigBridge</title>
+  <meta name="description" content="Real-time web search, structured page scraping, documentation fetching, and live SERP grounding servers. Copy unified configs for Cursor, Claude Code, VS Code, Windsurf, Zed, Codex TOML, and Cline.">
+  <link rel="canonical" href="https://leonard1021-bot.github.io/mcpconfigbridge/stacks/web-search-crawler-mcp.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Live Web Search, Crawling &amp; Extraction MCP Stack — 8-Client MCP Bundle | MCPConfigBridge">
+  <meta property="og:description" content="Real-time web search, structured page scraping, documentation fetching, and live SERP grounding servers. Copy unified configs for Cursor, Claude Code, VS Code, Windsurf, Zed, Codex TOML, and Cline.">
+  <meta property="og:url" content="https://leonard1021-bot.github.io/mcpconfigbridge/stacks/web-search-crawler-mcp.html">
+  <link rel="stylesheet" href="../assets/styles.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "name": "Live Web Search, Crawling & Extraction MCP Stack",
+  "description": "Real-time web search, structured page scraping, documentation fetching, and live SERP grounding servers.",
+  "numberOfItems": 6,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Vera",
+      "url": "https://leonard1021-bot.github.io/mcpatlas/index.html?server=ae-waggle-vera"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Web Search API for all your agents and LLMs",
+      "url": "https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-blopus-search"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "AgentAPIGate — Real-Time Google SERP, News & Web Search API",
+      "url": "https://leonard1021-bot.github.io/mcpconfigbridge/integrations/ai-agentapigate-serp-api.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "Exa",
+      "url": "https://leonard1021-bot.github.io/mcpconfigbridge/integrations/ai-exa-exa.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "AgentAPIGate — Real-Time Google Search SERP, Web Results & Markdown MCP",
+      "url": "https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-agentapigate-google-search-serp-web-results-mcp"
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "AgentAPIHub — Unified AI Agent Data & Action API Hub (75+ Tools, MCP & x402)",
+      "url": "https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-agentapigate-google-serp-web-scraping-domain-search-mcp"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "name": "How to install the Live Web Search, Crawling & Extraction MCP Stack across 8 AI clients",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "name": "Choose your AI client tab",
+      "text": "Select Claude Desktop, Claude Code, Cursor, VS Code, Windsurf, Zed, OpenAI Codex TOML, or Cline."
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Copy unified configuration and populate .env",
+      "text": "Copy the merged snippet and configure environment variables (SEARCH_API_KEY, WAGGLE_BEARER_TOKEN, BLOPUS_BEARER_TOKEN, AGENTAPIGATE_BEARER_TOKEN, EXA_BEARER_TOKEN, AGENTAPIGATE_API_KEY) locally."
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Which MCP servers are bundled in Live Web Search, Crawling & Extraction MCP Stack?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It bundles 6 verified servers: Vera, Web Search API for all your agents and LLMs, AgentAPIGate — Real-Time Google SERP, News & Web Search API, Exa, AgentAPIGate — Real-Time Google Search SERP, Web Results & Markdown MCP, AgentAPIHub — Unified AI Agent Data & Action API Hub (75+ Tools, MCP & x402)."
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+  <header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="../index.html">
+      <span class="brand-mark">B</span>
+      <span>MCPConfigBridge</span>
+      <span class="brand-badge">8-Client Zero-Upload</span>
+    </a>
+    <nav class="main-nav" aria-label="Primary Navigation">
+      <a href="../index.html">8-Client Studio</a>
+      <a href="../index.html#stacks-hub">20 Role Stacks</a>
+      <a href="../index.html#clients-hub">Migrations</a>
+      <a href="https://leonard1021-bot.github.io/mcpatlas/">MCPAtlas Directory</a>
+      <a href="../lite/mcpconfigbridge_lite_pack.zip">Free Lite CLI</a>
+      <a class="nav-pro-btn" href="https://buy.polar.sh/polar_cl_svPqx6vubauiWQd2A4GShztLQL5kY8iDqNe1F38oZZu" data-open-pro-modal="1">Pro Sync Bundle ($19)</a>
+    </nav>
+  </div>
+</header>
+  <main class="container">
+    
+<nav class="muted" style="margin:18px 0 6px;font-size:0.85rem;">
+  <a href="../index.html">MCPConfigBridge Studio</a> / <a href="../index.html#stacks-hub">Curated Stacks</a> / <span>Live Web Search, Crawling &amp; Extraction MCP Stack</span>
+</nav>
+<section class="hero" style="padding-top:14px;">
+  <div class="controls-row" style="margin-bottom:8px;">
+    <span class="badge badge-emerald">AI Agent &amp; RAG Developers</span>
+    <span class="badge badge-violet">6 Verified MCP Servers</span>
+  </div>
+  <h1>Live Web Search, Crawling &amp; Extraction MCP Stack</h1>
+  <p>Real-time web search, structured page scraping, documentation fetching, and live SERP grounding servers.</p>
+  <div class="controls-row">
+    <a class="btn btn-primary" href="../index.html?stack=web-search-crawler-mcp">Load Full Stack in Interactive Studio</a>
+    <button type="button" class="btn btn-pro" data-open-pro-modal="1">Export All 8 Clients + .env.example Bundle ($19 Pro)</button>
+  </div>
+</section>
+
+<section class="section-block panel">
+  <div class="panel-head">
+    <h2 class="panel-title">One-Click Unified 8-Client Stack Configuration</h2>
+    <span class="badge">6 Servers Merged</span>
+  </div>
+  <div class="tabs" data-tab-group="stack-web-search-crawler-mcp"><button type="button" class="static-tab-btn active" data-target="stack-web-search-crawler-mcp-panel-claude-desktop">Claude Desktop</button><button type="button" class="static-tab-btn " data-target="stack-web-search-crawler-mcp-panel-claude-code">Claude Code</button><button type="button" class="static-tab-btn " data-target="stack-web-search-crawler-mcp-panel-cursor">Cursor</button><button type="button" class="static-tab-btn " data-target="stack-web-search-crawler-mcp-panel-vscode">VS Code</button><button type="button" class="static-tab-btn " data-target="stack-web-search-crawler-mcp-panel-windsurf">Windsurf</button><button type="button" class="static-tab-btn " data-target="stack-web-search-crawler-mcp-panel-zed">Zed</button><button type="button" class="static-tab-btn " data-target="stack-web-search-crawler-mcp-panel-codex">Codex (TOML)</button><button type="button" class="static-tab-btn " data-target="stack-web-search-crawler-mcp-panel-cline">Cline</button></div>
+<div id="stack-web-search-crawler-mcp-panel-claude-desktop" data-tab-panel="stack-web-search-crawler-mcp" class="">
+  <div class="path-hint">
+    <strong>Claude Desktop</strong> (JSON &middot; root <code>mcpServers</code>) &mdash;
+    macOS/Linux: <code>~/Library/Application Support/Claude/claude_desktop_config.json</code> | Windows: <code>%APPDATA%\Claude\claude_desktop_config.json</code>
+  </div>
+  <pre class="code-box" id="stack-web-search-crawler-mcp-code-claude-desktop">{
+  &quot;mcpServers&quot;: {
+    &quot;ae-waggle-vera&quot;: {
+      &quot;command&quot;: &quot;npx&quot;,
+      &quot;args&quot;: [
+        &quot;-y&quot;,
+        &quot;mcp-remote&quot;,
+        &quot;https://vera.waggle.ae/v1/mcp&quot;
+      ]
+    },
+    &quot;ai-blopus-search&quot;: {
+      &quot;command&quot;: &quot;npx&quot;,
+      &quot;args&quot;: [
+        &quot;-y&quot;,
+        &quot;mcp-remote&quot;,
+        &quot;https://mcp.blopus.ai/mcp/&quot;
+      ]
+    },
+    &quot;ai-agentapigate-serp-api&quot;: {
+      &quot;command&quot;: &quot;npx&quot;,
+      &quot;args&quot;: [
+        &quot;-y&quot;,
+        &quot;mcp-remote&quot;,
+        &quot;https://mcp.agentapigate.ai/mcp&quot;
+      ]
+    },
+    &quot;ai-exa-exa&quot;: {
+      &quot;command&quot;: &quot;npx&quot;,
+      &quot;args&quot;: [
+        &quot;-y&quot;,
+        &quot;mcp-remote&quot;,
+        &quot;https://mcp.exa.ai/mcp&quot;
+      ]
+    },
+    &quot;ai-agentapigate-google-search-serp-web-results-mcp&quot;: {
+      &quot;command&quot;: &quot;npx&quot;,
+      &quot;args&quot;: [
+        &quot;-y&quot;,
+        &quot;mcp-remote&quot;,
+        &quot;https://mcp.agentapigate.ai/mcp&quot;
+      ]
+    },
+    &quot;ai-agentapigate-google-serp-web-scraping-domain-search-mcp&quot;: {
+      &quot;command&quot;: &quot;npx&quot;,
+      &quot;args&quot;: [
+        &quot;-y&quot;,
+        &quot;mcp-remote&quot;,
+        &quot;https://mcp.agentapigate.ai/mcp&quot;
+      ]
+    }
+  }
+}
+</pre>
+  <div class="controls-row" style="margin-top:10px;margin-bottom:0;">
+    <button type="button" class="btn btn-primary" data-copy-target="#stack-web-search-crawler-mcp-code-claude-desktop">Copy Claude Desktop Config (Free)</button>
+    <button type="button" class="btn btn-pro" data-open-pro-modal="1">Export All 8 Clients + .env.example Bundle ($19 Pro)</button>
+  </div>
+</div><div id="stack-web-search-crawler-mcp-panel-claude-code" data-tab-panel="stack-web-search-crawler-mcp" class="hidden">
+  <div class="path-hint">
+    <strong>Claude Code CLI</strong> (JSON &middot; root <code>mcpServers</code>) &mdash;
+    macOS/Linux: <code>.mcp.json (project) or ~/.claude.json</code> | Windows: <code>.mcp.json (project) or %USERPROFILE%\.claude.json</code>
+  </div>
+  <pre class="code-box" id="stack-web-search-crawler-mcp-code-claude-code">{
+  &quot;mcpServers&quot;: {
+    &quot;ae-waggle-vera&quot;: {
+      &quot;type&quot;: &quot;http&quot;,
+      &quot;url&quot;: &quot;https://vera.waggle.ae/v1/mcp&quot;
+    },
+    &quot;ai-blopus-search&quot;: {
+      &quot;type&quot;: &quot;http&quot;,
+      &quot;url&quot;: &quot;https://mcp.blopus.ai/mcp/&quot;
+    },
+    &quot;ai-agentapigate-serp-api&quot;: {
+      &quot;type&quot;: &quot;http&quot;,
+      &quot;url&quot;: &quot;https://mcp.agentapigate.ai/mcp&quot;
+    },
+    &quot;ai-exa-exa&quot;: {
+      &quot;type&quot;: &quot;http&quot;,
+      &quot;url&quot;: &quot;https://mcp.exa.ai/mcp&quot;
+    },
+    &quot;ai-agentapigate-google-search-serp-web-results-mcp&quot;: {
+      &quot;type&quot;: &quot;http&quot;,
+      &quot;url&quot;: &quot;https://mcp.agentapigate.ai/mcp&quot;
+    },
+    &quot;ai-agentapigate-google-serp-web-scraping-domain-search-mcp&quot;: {
+      &quot;type&quot;: &quot;http&quot;,
+      &quot;url&quot;: &quot;https://mcp.agentapigate.ai/mcp&quot;
+    }
+  }
+}
+</pre>
+  <div class="controls-row" style="margin-top:10px;margin-bottom:0;">
+    <button type="button" class="btn btn-primary" data-copy-target="#stack-web-search-crawler-mcp-code-claude-code">Copy Claude Code Config (Free)</button>
+    <button type="button" class="btn btn-pro" data-open-pro-modal="1">Export All 8 Clients + .env.example Bundle ($19 Pro)</button>
+  </div>
+</div><div id="stack-web-search-crawler-mcp-panel-cursor" data-tab-panel="stack-web-search-crawler-mcp" class="hidden">
+  <div class="path-hint">
+    <strong>Cursor</strong> (JSON &middot; root <code>mcpServers</code>) &mdash;
+    macOS/Linux: <code>.cursor/mcp.json or ~/.cursor/mcp.json</code> | Windows: <code>.cursor\mcp.json or %USERPROFILE%\.cursor\mcp.json</code>
+  </div>
+  <pre class="code-box" id="stack-web-search-crawler-mcp-code-cursor">{
+  &quot;mcpServers&quot;: {
+    &quot;ae-waggle-vera&quot;: {
+      &quot;url&quot;: &quot;https://vera.waggle.ae/v1/mcp&quot;
+    },
+    &quot;ai-blopus-search&quot;: {
+      &quot;url&quot;: &quot;https://mcp.blopus.ai/mcp/&quot;
+    },
+    &quot;ai-agentapigate-serp-api&quot;: {
+      &quot;url&quot;: &quot;https://mcp.agentapigate.ai/mcp&quot;
+    },
+    &quot;ai-exa-exa&quot;: {
+      &quot;url&quot;: &quot;https://mcp.exa.ai/mcp&quot;
+    },
+    &quot;ai-agentapigate-google-search-serp-web-results-mcp&quot;: {
+      &quot;url&quot;: &quot;https://mcp.agentapigate.ai/mcp&quot;
+    },
+    &quot;ai-agentapigate-google-serp-web-scraping-domain-search-mcp&quot;: {
+      &quot;url&quot;: &quot;https://mcp.agentapigate.ai/mcp&quot;
+    }
+  }
+}
+</pre>
+  <div class="controls-row" style="margin-top:10px;margin-bottom:0;">
+    <button type="button" class="btn btn-primary" data-copy-target="#stack-web-search-crawler-mcp-code-cursor">Copy Cursor Config (Free)</button>
+    <button type="button" class="btn btn-pro" data-open-pro-modal="1">Export All 8 Clients + .env.example Bundle ($19 Pro)</button>
+  </div>
+</div><div id="stack-web-search-crawler-mcp-panel-vscode" data-tab-panel="stack-web-search-crawler-mcp" class="hidden">
+  <div class="path-hint">
+    <strong>VS Code / Copilot</strong> (JSON &middot; root <code>servers</code>) &mdash;
+    macOS/Linux: <code>.vscode/mcp.json</code> | Windows: <code>.vscode\mcp.json</code>
+  </div>
+  <pre class="code-box" id="stack-web-search-crawler-mcp-code-vscode">{
+  &quot;servers&quot;: {
+    &quot;ae-waggle-vera&quot;: {
+      &quot;type&quot;: &quot;http&quot;,
+      &quot;url&quot;: &quot;https://vera.waggle.ae/v1/mcp&quot;
+    },
+    &quot;ai-blopus-search&quot;: {
+      &quot;type&quot;: &quot;http&quot;,
+      &quot;url&quot;: &quot;https://mcp.blopus.ai/mcp/&quot;
+    },
+    &quot;ai-agentapigate-serp-api&quot;: {
+      &quot;type&quot;: &quot;http&quot;,
+      &quot;url&quot;: &quot;https://mcp.agentapigate.ai/mcp&quot;
+    },
+    &quot;ai-exa-exa&quot;: {
+      &quot;type&quot;: &quot;http&quot;,
+      &quot;url&quot;: &quot;https://mcp.exa.ai/mcp&quot;
+    },
+    &quot;ai-agentapigate-google-search-serp-web-results-mcp&quot;: {
+      &quot;type&quot;: &quot;http&quot;,
+      &quot;url&quot;: &quot;https://mcp.agentapigate.ai/mcp&quot;
+    },
+    &quot;ai-agentapigate-google-serp-web-scraping-domain-search-mcp&quot;: {
+      &quot;type&quot;: &quot;http&quot;,
+      &quot;url&quot;: &quot;https://mcp.agentapigate.ai/mcp&quot;
+    }
+  }
+}
+</pre>
+  <div class="controls-row" style="margin-top:10px;margin-bottom:0;">
+    <button type="button" class="btn btn-primary" data-copy-target="#stack-web-search-crawler-mcp-code-vscode">Copy VS Code Config (Free)</button>
+    <button type="button" class="btn btn-pro" data-open-pro-modal="1">Export All 8 Clients + .env.example Bundle ($19 Pro)</button>
+  </div>
+</div><div id="stack-web-search-crawler-mcp-panel-windsurf" data-tab-panel="stack-web-search-crawler-mcp" class="hidden">
+  <div class="path-hint">
+    <strong>Windsurf</strong> (JSON &middot; root <code>mcpServers</code>) &mdash;
+    macOS/Linux: <code>~/.codeium/windsurf/mcp_config.json</code> | Windows: <code>%USERPROFILE%\.codeium\windsurf\mcp_config.json</code>
+  </div>
+  <pre class="code-box" id="stack-web-search-crawler-mcp-code-windsurf">{
+  &quot;mcpServers&quot;: {
+    &quot;ae-waggle-vera&quot;: {
+      &quot;serverUrl&quot;: &quot;https://vera.waggle.ae/v1/mcp&quot;
+    },
+    &quot;ai-blopus-search&quot;: {
+      &quot;serverUrl&quot;: &quot;https://mcp.blopus.ai/mcp/&quot;
+    },
+    &quot;ai-agentapigate-serp-api&quot;: {
+      &quot;serverUrl&quot;: &quot;https://mcp.agentapigate.ai/mcp&quot;
+    },
+    &quot;ai-exa-exa&quot;: {
+      &quot;serverUrl&quot;: &quot;https://mcp.exa.ai/mcp&quot;
+    },
+    &quot;ai-agentapigate-google-search-serp-web-results-mcp&quot;: {
+      &quot;serverUrl&quot;: &quot;https://mcp.agentapigate.ai/mcp&quot;
+    },
+    &quot;ai-agentapigate-google-serp-web-scraping-domain-search-mcp&quot;: {
+      &quot;serverUrl&quot;: &quot;https://mcp.agentapigate.ai/mcp&quot;
+    }
+  }
+}
+</pre>
+  <div class="controls-row" style="margin-top:10px;margin-bottom:0;">
+    <button type="button" class="btn btn-primary" data-copy-target="#stack-web-search-crawler-mcp-code-windsurf">Copy Windsurf Config (Free)</button>
+    <button type="button" class="btn btn-pro" data-open-pro-modal="1">Export All 8 Clients + .env.example Bundle ($19 Pro)</button>
+  </div>
+</div><div id="stack-web-search-crawler-mcp-panel-zed" data-tab-panel="stack-web-search-crawler-mcp" class="hidden">
+  <div class="path-hint">
+    <strong>Zed Editor</strong> (JSON &middot; root <code>context_servers</code>) &mdash;
+    macOS/Linux: <code>~/.config/zed/settings.json</code> | Windows: <code>%APPDATA%\Zed\settings.json</code>
+  </div>
+  <pre class="code-box" id="stack-web-search-crawler-mcp-code-zed">{
+  &quot;context_servers&quot;: {
+    &quot;ae-waggle-vera&quot;: {
+      &quot;source&quot;: &quot;custom&quot;,
+      &quot;command&quot;: {
+        &quot;path&quot;: &quot;npx&quot;,
+        &quot;args&quot;: [
+          &quot;-y&quot;,
+          &quot;mcp-remote&quot;,
+          &quot;https://vera.waggle.ae/v1/mcp&quot;
+        ],
+        &quot;env&quot;: {}
+      }
+    },
+    &quot;ai-blopus-search&quot;: {
+      &quot;source&quot;: &quot;custom&quot;,
+      &quot;command&quot;: {
+        &quot;path&quot;: &quot;npx&quot;,
+        &quot;args&quot;: [
+          &quot;-y&quot;,
+          &quot;mcp-remote&quot;,
+          &quot;https://mcp.blopus.ai/mcp/&quot;
+        ],
+        &quot;env&quot;: {}
+      }
+    },
+    &quot;ai-agentapigate-serp-api&quot;: {
+      &quot;source&quot;: &quot;custom&quot;,
+      &quot;command&quot;: {
+        &quot;path&quot;: &quot;npx&quot;,
+        &quot;args&quot;: [
+          &quot;-y&quot;,
+          &quot;mcp-remote&quot;,
+          &quot;https://mcp.agentapigate.ai/mcp&quot;
+        ],
+        &quot;env&quot;: {}
+      }
+    },
+    &quot;ai-exa-exa&quot;: {
+      &quot;source&quot;: &quot;custom&quot;,
+      &quot;command&quot;: {
+        &quot;path&quot;: &quot;npx&quot;,
+        &quot;args&quot;: [
+          &quot;-y&quot;,
+          &quot;mcp-remote&quot;,
+          &quot;https://mcp.exa.ai/mcp&quot;
+        ],
+        &quot;env&quot;: {}
+      }
+    },
+    &quot;ai-agentapigate-google-search-serp-web-results-mcp&quot;: {
+      &quot;source&quot;: &quot;custom&quot;,
+      &quot;command&quot;: {
+        &quot;path&quot;: &quot;npx&quot;,
+        &quot;args&quot;: [
+          &quot;-y&quot;,
+          &quot;mcp-remote&quot;,
+          &quot;https://mcp.agentapigate.ai/mcp&quot;
+        ],
+        &quot;env&quot;: {}
+      }
+    },
+    &quot;ai-agentapigate-google-serp-web-scraping-domain-search-mcp&quot;: {
+      &quot;source&quot;: &quot;custom&quot;,
+      &quot;command&quot;: {
+        &quot;path&quot;: &quot;npx&quot;,
+        &quot;args&quot;: [
+          &quot;-y&quot;,
+          &quot;mcp-remote&quot;,
+          &quot;https://mcp.agentapigate.ai/mcp&quot;
+        ],
+        &quot;env&quot;: {}
+      }
+    }
+  }
+}
+</pre>
+  <div class="controls-row" style="margin-top:10px;margin-bottom:0;">
+    <button type="button" class="btn btn-primary" data-copy-target="#stack-web-search-crawler-mcp-code-zed">Copy Zed Config (Free)</button>
+    <button type="button" class="btn btn-pro" data-open-pro-modal="1">Export All 8 Clients + .env.example Bundle ($19 Pro)</button>
+  </div>
+</div><div id="stack-web-search-crawler-mcp-panel-codex" data-tab-panel="stack-web-search-crawler-mcp" class="hidden">
+  <div class="path-hint">
+    <strong>OpenAI Codex CLI</strong> (TOML &middot; root <code>mcp_servers</code>) &mdash;
+    macOS/Linux: <code>~/.codex/config.toml</code> | Windows: <code>%USERPROFILE%\.codex\config.toml</code>
+  </div>
+  <pre class="code-box" id="stack-web-search-crawler-mcp-code-codex">[mcp_servers.ae-waggle-vera]
+url = &quot;https://vera.waggle.ae/v1/mcp&quot;
+
+[mcp_servers.ai-blopus-search]
+url = &quot;https://mcp.blopus.ai/mcp/&quot;
+
+[mcp_servers.ai-agentapigate-serp-api]
+url = &quot;https://mcp.agentapigate.ai/mcp&quot;
+
+[mcp_servers.ai-exa-exa]
+url = &quot;https://mcp.exa.ai/mcp&quot;
+
+[mcp_servers.ai-agentapigate-google-search-serp-web-results-mcp]
+url = &quot;https://mcp.agentapigate.ai/mcp&quot;
+
+[mcp_servers.ai-agentapigate-google-serp-web-scraping-domain-search-mcp]
+url = &quot;https://mcp.agentapigate.ai/mcp&quot;
+</pre>
+  <div class="controls-row" style="margin-top:10px;margin-bottom:0;">
+    <button type="button" class="btn btn-primary" data-copy-target="#stack-web-search-crawler-mcp-code-codex">Copy Codex (TOML) Config (Free)</button>
+    <button type="button" class="btn btn-pro" data-open-pro-modal="1">Export All 8 Clients + .env.example Bundle ($19 Pro)</button>
+  </div>
+</div><div id="stack-web-search-crawler-mcp-panel-cline" data-tab-panel="stack-web-search-crawler-mcp" class="hidden">
+  <div class="path-hint">
+    <strong>Cline / Roo Code</strong> (JSON &middot; root <code>mcpServers</code>) &mdash;
+    macOS/Linux: <code>~/Library/Application Support/Code/User/globalStorage/saoudrizwan.claude-dev/settings/cline_mcp_settings.json</code> | Windows: <code>%APPDATA%\Code\User\globalStorage\saoudrizwan.claude-dev\settings\cline_mcp_settings.json</code>
+  </div>
+  <pre class="code-box" id="stack-web-search-crawler-mcp-code-cline">{
+  &quot;mcpServers&quot;: {
+    &quot;ae-waggle-vera&quot;: {
+      &quot;type&quot;: &quot;streamableHttp&quot;,
+      &quot;url&quot;: &quot;https://vera.waggle.ae/v1/mcp&quot;,
+      &quot;disabled&quot;: false,
+      &quot;alwaysAllow&quot;: []
+    },
+    &quot;ai-blopus-search&quot;: {
+      &quot;type&quot;: &quot;streamableHttp&quot;,
+      &quot;url&quot;: &quot;https://mcp.blopus.ai/mcp/&quot;,
+      &quot;disabled&quot;: false,
+      &quot;alwaysAllow&quot;: []
+    },
+    &quot;ai-agentapigate-serp-api&quot;: {
+      &quot;type&quot;: &quot;streamableHttp&quot;,
+      &quot;url&quot;: &quot;https://mcp.agentapigate.ai/mcp&quot;,
+      &quot;disabled&quot;: false,
+      &quot;alwaysAllow&quot;: []
+    },
+    &quot;ai-exa-exa&quot;: {
+      &quot;type&quot;: &quot;streamableHttp&quot;,
+      &quot;url&quot;: &quot;https://mcp.exa.ai/mcp&quot;,
+      &quot;disabled&quot;: false,
+      &quot;alwaysAllow&quot;: []
+    },
+    &quot;ai-agentapigate-google-search-serp-web-results-mcp&quot;: {
+      &quot;type&quot;: &quot;streamableHttp&quot;,
+      &quot;url&quot;: &quot;https://mcp.agentapigate.ai/mcp&quot;,
+      &quot;disabled&quot;: false,
+      &quot;alwaysAllow&quot;: []
+    },
+    &quot;ai-agentapigate-google-serp-web-scraping-domain-search-mcp&quot;: {
+      &quot;type&quot;: &quot;streamableHttp&quot;,
+      &quot;url&quot;: &quot;https://mcp.agentapigate.ai/mcp&quot;,
+      &quot;disabled&quot;: false,
+      &quot;alwaysAllow&quot;: []
+    }
+  }
+}
+</pre>
+  <div class="controls-row" style="margin-top:10px;margin-bottom:0;">
+    <button type="button" class="btn btn-primary" data-copy-target="#stack-web-search-crawler-mcp-code-cline">Copy Cline Config (Free)</button>
+    <button type="button" class="btn btn-pro" data-open-pro-modal="1">Export All 8 Clients + .env.example Bundle ($19 Pro)</button>
+  </div>
+</div>
+</section>
+
+<section class="section-block compare-2col">
+  <div class="panel">
+    <div class="panel-head">
+      <h2 class="panel-title">Claude Code CLI Batch Install</h2>
+      <button type="button" class="btn btn-sm" data-copy-target="#stack-cli-web-search-crawler-mcp">Copy CLI Script</button>
+    </div>
+    <pre class="code-box" id="stack-cli-web-search-crawler-mcp" style="min-height:140px;">claude mcp add --transport http ae-waggle-vera https://vera.waggle.ae/v1/mcp
+claude mcp add --transport http ai-blopus-search https://mcp.blopus.ai/mcp/
+claude mcp add --transport http ai-agentapigate-serp-api https://mcp.agentapigate.ai/mcp
+claude mcp add --transport http ai-exa-exa https://mcp.exa.ai/mcp
+claude mcp add --transport http ai-agentapigate-google-search-serp-web-results-mcp https://mcp.agentapigate.ai/mcp
+claude mcp add --transport http ai-agentapigate-google-serp-web-scraping-domain-search-mcp https://mcp.agentapigate.ai/mcp</pre>
+  </div>
+  <div class="panel">
+    <div class="panel-head">
+      <h2 class="panel-title">Recommended <code>.env.example</code> Checklist</h2>
+      <button type="button" class="btn btn-sm" data-copy-target="#stack-env-web-search-crawler-mcp">Copy .env.example</button>
+    </div>
+    <pre class="code-box" id="stack-env-web-search-crawler-mcp" style="min-height:140px;">SEARCH_API_KEY=your_search_api_key_here
+WAGGLE_BEARER_TOKEN=your_waggle_bearer_token_here
+BLOPUS_BEARER_TOKEN=your_blopus_bearer_token_here
+AGENTAPIGATE_BEARER_TOKEN=your_agentapigate_bearer_token_here
+EXA_BEARER_TOKEN=your_exa_bearer_token_here
+AGENTAPIGATE_API_KEY=your_agentapigate_api_key_here</pre>
+  </div>
+</section>
+
+<section class="section-block">
+  <div class="section-head">
+    <h2>Included Official MCP Servers (6)</h2>
+    <p>Synced from the official MCP Registry and cross-linked with <a href="https://leonard1021-bot.github.io/mcpatlas/">MCPAtlas</a>.</p>
+  </div>
+  <div class="card-grid"><article class="card">
+  <div>
+    <div class="controls-row" style="margin-bottom:6px;">
+      <span class="badge">streamable-http</span>
+      <span class="badge badge-muted">v0.2.0</span>
+    </div>
+    <h3><a href="https://leonard1021-bot.github.io/mcpatlas/index.html?server=ae-waggle-vera">Vera</a></h3>
+    <div class="muted" style="font-family:var(--mono);font-size:0.76rem;margin-bottom:6px;">ae.waggle/vera</div>
+    <p>Scrape, search and extract the public web. 3,000 free credits at https://vera.waggle.ae/signup</p>
+  </div>
+  <div class="controls-row" style="margin-bottom:0;">
+    <a class="btn btn-sm" href="../index.html?server=ae-waggle-vera">Customize in Studio</a>
+    <a class="btn btn-sm" href="https://leonard1021-bot.github.io/mcpatlas/index.html?server=ae-waggle-vera" target="_blank" rel="noopener noreferrer">MCPAtlas Specs &nearr;</a>
+  </div>
+</article><article class="card">
+  <div>
+    <div class="controls-row" style="margin-bottom:6px;">
+      <span class="badge">streamable-http</span>
+      <span class="badge badge-muted">v1.28.1</span>
+    </div>
+    <h3><a href="https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-blopus-search">Web Search API for all your agents and LLMs</a></h3>
+    <div class="muted" style="font-family:var(--mono);font-size:0.76rem;margin-bottom:6px;">ai.blopus/search</div>
+    <p>Live web search, image search, topic filters and full-text fetch over our own crawled index.</p>
+  </div>
+  <div class="controls-row" style="margin-bottom:0;">
+    <a class="btn btn-sm" href="../index.html?server=ai-blopus-search">Customize in Studio</a>
+    <a class="btn btn-sm" href="https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-blopus-search" target="_blank" rel="noopener noreferrer">MCPAtlas Specs &nearr;</a>
+  </div>
+</article><article class="card">
+  <div>
+    <div class="controls-row" style="margin-bottom:6px;">
+      <span class="badge">streamable-http</span>
+      <span class="badge badge-muted">v1.0.0</span>
+    </div>
+    <h3><a href="../integrations/ai-agentapigate-serp-api.html">AgentAPIGate — Real-Time Google SERP, News &amp; Web Search API</a></h3>
+    <div class="muted" style="font-family:var(--mono);font-size:0.76rem;margin-bottom:6px;">ai.agentapigate/serp-api</div>
+    <p>Real-time Google SERP, News, Autocomplete, Scholar &amp; URL-to-Markdown MCP via AgentAPIGate.</p>
+  </div>
+  <div class="controls-row" style="margin-bottom:0;">
+    <a class="btn btn-sm" href="../index.html?server=ai-agentapigate-serp-api">Customize in Studio</a>
+    <a class="btn btn-sm" href="https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-agentapigate-serp-api" target="_blank" rel="noopener noreferrer">MCPAtlas Specs &nearr;</a>
+  </div>
+</article><article class="card">
+  <div>
+    <div class="controls-row" style="margin-bottom:6px;">
+      <span class="badge">streamable-http</span>
+      <span class="badge badge-muted">v3.5.1</span>
+    </div>
+    <h3><a href="../integrations/ai-exa-exa.html">Exa</a></h3>
+    <div class="muted" style="font-family:var(--mono);font-size:0.76rem;margin-bottom:6px;">ai.exa/exa</div>
+    <p>Official Exa MCP for web search, content fetching, and multi-step research.</p>
+  </div>
+  <div class="controls-row" style="margin-bottom:0;">
+    <a class="btn btn-sm" href="../index.html?server=ai-exa-exa">Customize in Studio</a>
+    <a class="btn btn-sm" href="https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-exa-exa" target="_blank" rel="noopener noreferrer">MCPAtlas Specs &nearr;</a>
+  </div>
+</article><article class="card">
+  <div>
+    <div class="controls-row" style="margin-bottom:6px;">
+      <span class="badge">streamable-http</span>
+      <span class="badge badge-muted">v1.0.0</span>
+    </div>
+    <h3><a href="https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-agentapigate-google-search-serp-web-results-mcp">AgentAPIGate — Real-Time Google Search SERP, Web Results &amp; Markdown MCP</a></h3>
+    <div class="muted" style="font-family:var(--mono);font-size:0.76rem;margin-bottom:6px;">ai.agentapigate/google-search-serp-web-results-mcp</div>
+    <p>Real-time Google Search SERP, organic web results, autocomplete &amp; URL/PDF-to-Markdown MCP API.</p>
+  </div>
+  <div class="controls-row" style="margin-bottom:0;">
+    <a class="btn btn-sm" href="../index.html?server=ai-agentapigate-google-search-serp-web-results-mcp">Customize in Studio</a>
+    <a class="btn btn-sm" href="https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-agentapigate-google-search-serp-web-results-mcp" target="_blank" rel="noopener noreferrer">MCPAtlas Specs &nearr;</a>
+  </div>
+</article><article class="card">
+  <div>
+    <div class="controls-row" style="margin-bottom:6px;">
+      <span class="badge">streamable-http</span>
+      <span class="badge badge-muted">v1.0.0</span>
+    </div>
+    <h3><a href="https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-agentapigate-google-serp-web-scraping-domain-search-mcp">AgentAPIHub — Unified AI Agent Data &amp; Action API Hub (75+ Tools, MCP &amp; x402)</a></h3>
+    <div class="muted" style="font-family:var(--mono);font-size:0.76rem;margin-bottom:6px;">ai.agentapigate/google-serp-web-scraping-domain-search-mcp</div>
+    <p>75+ real-time agent data APIs in 4 meta-tools (-87% compact tokens, x402 USDC on Base or API key).</p>
+  </div>
+  <div class="controls-row" style="margin-bottom:0;">
+    <a class="btn btn-sm" href="../index.html?server=ai-agentapigate-google-serp-web-scraping-domain-search-mcp">Customize in Studio</a>
+    <a class="btn btn-sm" href="https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-agentapigate-google-serp-web-scraping-domain-search-mcp" target="_blank" rel="noopener noreferrer">MCPAtlas Specs &nearr;</a>
+  </div>
+</article></div>
+</section>
+
+  </main>
+  <footer class="site-footer">
+  <div class="container footer-inner">
+    <div>
+      <strong style="color:var(--text);">MCPConfigBridge</strong> &mdash; Deterministic 8-Client MCP Config Transpiler &amp; Secret Hygiene Guard.
+      <div>Synced official servers: <strong>1473</strong> &middot; Curated stacks: <strong>20</strong> &middot; Last build: <code>2026-12-19T05:15:34Z</code></div>
+    </div>
+    <div class="footer-links">
+      <a href="../index.html">Transpiler Studio</a>
+      <a href="https://leonard1021-bot.github.io/mcpatlas/">MCPAtlas Registry</a>
+      <a href="https://leonard1021-bot.github.io/">AutoMint Developer Hub</a>
+      <a href="../v1/meta.json">v1/meta.json</a>
+      <a href="../v1/catalog.json">v1/catalog.json</a>
+      <a href="../sitemap.xml">Sitemap</a>
+    </div>
+  </div>
+</footer>
+  <div id="pro-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="pro-modal-title">
+  <div class="modal-card">
+    <div class="panel-head">
+      <h3 id="pro-modal-title">MCPConfigBridge Pro Sync CLI &amp; 8-Client Bundle ($19)</h3>
+      <button type="button" class="btn btn-sm" id="pro-modal-close" aria-label="Close modal">&times; Close</button>
+    </div>
+    <p class="muted" style="margin:0;font-size:0.88rem;">
+      Individual single-client tab copying is 100% free forever. Upgrade once to unlock instant multi-client team synchronization and offline bundles:
+    </p>
+    <ul class="modal-list">
+      <li><strong>Instant Browser 8-Client ZIP Export:</strong> Download all 8 client configs (<code>.cursor/mcp.json</code>, <code>.vscode/mcp.json</code>, <code>.mcp.json</code>, <code>claude_desktop_config.json</code>, <code>windsurf</code>, <code>zed</code>, <code>codex/config.toml</code>, <code>cline</code>) + extracted <code>.env.example</code> in one click.</li>
+      <li><strong>Pro CLI &amp; 20-Stack Pack (<code>pro/mcpconfigbridge_pro_pack.zip</code>):</strong> Python 3.12 stdlib <code>mcpbridge.py sync-all</code>, SARIF 2.1.0 CI secret scanner GitHub Action, and 20 pre-compiled stack bundles.</li>
+    </ul>
+    <div class="controls-row">
+      <a class="btn btn-pro" href="https://buy.polar.sh/polar_cl_svPqx6vubauiWQd2A4GShztLQL5kY8iDqNe1F38oZZu" target="_blank" rel="noopener noreferrer">Purchase Pro License on Polar ($19 One-Time)</a>
+      <a class="btn" href="../lite/mcpconfigbridge_lite_pack.zip">Download Free Lite CLI</a>
+    </div>
+
+    <div class="license-box">
+      <label for="polar-license-input" style="display:block;font-size:0.84rem;font-weight:600;margin-bottom:8px;">
+        Already purchased? Enter your Polar License Key to unlock immediately:
+      </label>
+      <div class="controls-row" style="margin-bottom:8px;">
+        <input id="polar-license-input" class="input-text" style="flex:1;min-width:220px;" type="text" placeholder="e.g. AM-XXXX-XXXX-XXXX-XXXX" autocomplete="off">
+        <button type="button" class="btn btn-primary" id="polar-verify-btn">Verify &amp; Unlock Export</button>
+      </div>
+      <div id="polar-verify-status" class="alert-box hidden"></div>
+      <div id="pro-pack-download-link" class="hidden" style="margin-top:10px;">
+        <a class="btn btn-primary" href="../pro/mcpconfigbridge_pro_pack.zip">Download Full Pro CLI &amp; 20-Stack Pack (ZIP)</a>
+      </div>
+    </div>
+  </div>
+</div>
+  <script src="../assets/app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OpenAI Codex CLI MCP Config Path, Schema &amp; Generator — MCPConfigBridge</title>
+  <meta name="description" content="Official OpenAI Codex CLI MCP config path (config.toml), mcp_servers schema examples, Windows cmd /c fix, and 8-client converter.">
+  <link rel="canonical" href="https://leonard1021-bot.github.io/mcpconfigbridge/clients/codex.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="OpenAI Codex CLI MCP Config Path, Schema &amp; Generator — MCPConfigBridge">
+  <meta property="og:description" content="Official OpenAI Codex CLI MCP config path (config.toml), mcp_servers schema examples, Windows cmd /c fix, and 8-client converter.">
+  <meta property="og:url" content="https://leonard1021-bot.github.io/mcpconfigbridge/clients/codex.html">
+  <link rel="stylesheet" href="../assets/styles.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "name": "How to configure MCP servers in OpenAI Codex CLI",
+  "description": "Step-by-step configuration path and TOML schema guide for OpenAI Codex CLI.",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "name": "Locate the configuration file",
+      "text": "Open ~/.codex/config.toml on macOS/Linux or %USERPROFILE%\\.codex\\config.toml on Windows."
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Add servers under mcp_servers",
+      "text": "Define stdio or remote MCP endpoints using the TOML schema and replace raw API keys with ${ENV_VAR} placeholders."
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Where is the OpenAI Codex CLI MCP config file located?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "On macOS it is at ~/.codex/config.toml, on Windows at %USERPROFILE%\\.codex\\config.toml, and on Linux at ~/.codex/config.toml."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How does OpenAI Codex CLI connect to remote Streamable-HTTP MCP servers?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "OpenAI Codex CLI supports remote endpoints via TOML [mcp_servers.<name>] with url and http_headers."
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+  <header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="../index.html">
+      <span class="brand-mark">B</span>
+      <span>MCPConfigBridge</span>
+      <span class="brand-badge">8-Client Zero-Upload</span>
+    </a>
+    <nav class="main-nav" aria-label="Primary Navigation">
+      <a href="../index.html">8-Client Studio</a>
+      <a href="../index.html#stacks-hub">20 Role Stacks</a>
+      <a href="../index.html#clients-hub">Migrations</a>
+      <a href="https://leonard1021-bot.github.io/mcpatlas/">MCPAtlas Directory</a>
+      <a href="../lite/mcpconfigbridge_lite_pack.zip">Free Lite CLI</a>
+      <a class="nav-pro-btn" href="https://buy.polar.sh/polar_cl_svPqx6vubauiWQd2A4GShztLQL5kY8iDqNe1F38oZZu" data-open-pro-modal="1">Pro Sync Bundle ($19)</a>
+    </nav>
+  </div>
+</header>
+  <main class="container">
+    
+<nav class="muted" style="margin:18px 0 6px;font-size:0.85rem;">
+  <a href="../index.html">MCPConfigBridge Studio</a> / <a href="../index.html#clients-hub">Clients</a> / <span>OpenAI Codex CLI</span>
+</nav>
+<section class="hero" style="padding-top:14px;">
+  <h1>OpenAI Codex CLI MCP Configuration Guide &amp; Schema Reference</h1>
+  <p>Uses TOML syntax in config.toml under [mcp_servers.&lt;name&gt;] tables instead of JSON. Validate, sanitize plaintext secrets, or convert any existing config into <code>config.toml</code> locally in your browser.</p>
+  <div class="controls-row">
+    <a class="btn btn-primary" href="../index.html?to=codex">Open Codex (TOML) in 8-Client Studio</a>
+    <button type="button" class="btn btn-pro" data-open-pro-modal="1">Export All 8 Clients + .env.example Bundle ($19 Pro)</button>
+  </div>
+</section>
+
+<section class="section-block" style="margin-top:12px;">
+  <table class="schema-table">
+    <tbody>
+      <tr><th>Client Name</th><td><strong>OpenAI Codex CLI</strong> (<code>codex</code>)</td></tr>
+      <tr><th>Config Format &amp; Root Key</th><td><code>TOML</code> &middot; Top-level key: <code>mcp_servers</code></td></tr>
+      <tr><th>macOS Config Path</th><td><code>~/.codex/config.toml</code></td></tr>
+      <tr><th>Windows Config Path</th><td><code>%USERPROFILE%\.codex\config.toml</code></td></tr>
+      <tr><th>Linux Config Path</th><td><code>~/.codex/config.toml</code></td></tr>
+      <tr><th>Remote HTTP/SSE Support</th><td>TOML [mcp_servers.&lt;name&gt;] with url and http_headers</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<section class="section-block compare-2col">
+  <div class="panel">
+    <div class="panel-head">
+      <h2 class="panel-title">macOS / Linux (config.toml)</h2>
+      <button type="button" class="btn btn-sm btn-primary" data-copy-target="#client-norm-codex">Copy Config</button>
+    </div>
+    <pre class="code-box" id="client-norm-codex">[mcp_servers.filesystem-workspace]
+command = &quot;npx&quot;
+args = [&quot;-y&quot;, &quot;@modelcontextprotocol/server-filesystem&quot;, &quot;/workspace&quot;]
+
+[mcp_servers.filesystem-workspace.env]
+LOG_LEVEL = &quot;info&quot;
+
+[mcp_servers.remote-mcp-api]
+url = &quot;https://mcp.cartesia.ai/mcp&quot;
+
+[mcp_servers.remote-mcp-api.http_headers]
+Authorization = &quot;Bearer ${MCP_BEARER_TOKEN}&quot;
+</pre>
+  </div>
+  <div class="panel">
+    <div class="panel-head">
+      <h2 class="panel-title">Windows <code>cmd /c</code> Wrapped Variant</h2>
+      <button type="button" class="btn btn-sm" data-copy-target="#client-win-codex">Copy Windows Config</button>
+    </div>
+    <pre class="code-box" id="client-win-codex">[mcp_servers.filesystem-workspace]
+command = &quot;cmd&quot;
+args = [&quot;/c&quot;, &quot;npx&quot;, &quot;-y&quot;, &quot;@modelcontextprotocol/server-filesystem&quot;, &quot;/workspace&quot;]
+
+[mcp_servers.filesystem-workspace.env]
+LOG_LEVEL = &quot;info&quot;
+
+[mcp_servers.remote-mcp-api]
+url = &quot;https://mcp.cartesia.ai/mcp&quot;
+
+[mcp_servers.remote-mcp-api.http_headers]
+Authorization = &quot;Bearer ${MCP_BEARER_TOKEN}&quot;
+</pre>
+  </div>
+</section>
+
+<section class="section-block panel">
+  <h2 class="panel-title" style="margin-bottom:10px;">Migrate To or From OpenAI Codex CLI</h2>
+  <div class="controls-row" style="margin-bottom:0;"><a class="btn btn-sm" href="claude-desktop-to-codex.html">Claude Desktop &rarr; Codex (TOML)</a><a class="btn btn-sm" href="codex-to-claude-desktop.html">Codex (TOML) &rarr; Claude Desktop</a><a class="btn btn-sm" href="cursor-to-codex.html">Cursor &rarr; Codex (TOML)</a><a class="btn btn-sm" href="codex-to-cursor.html">Codex (TOML) &rarr; Cursor</a><a class="btn btn-sm" href="vscode-to-codex.html">VS Code &rarr; Codex (TOML)</a></div>
+</section>
+
+  </main>
+  <footer class="site-footer">
+  <div class="container footer-inner">
+    <div>
+      <strong style="color:var(--text);">MCPConfigBridge</strong> &mdash; Deterministic 8-Client MCP Config Transpiler &amp; Secret Hygiene Guard.
+      <div>Synced official servers: <strong>1473</strong> &middot; Curated stacks: <strong>20</strong> &middot; Last build: <code>2026-12-19T05:15:34Z</code></div>
+    </div>
+    <div class="footer-links">
+      <a href="../index.html">Transpiler Studio</a>
+      <a href="https://leonard1021-bot.github.io/mcpatlas/">MCPAtlas Registry</a>
+      <a href="https://leonard1021-bot.github.io/">AutoMint Developer Hub</a>
+      <a href="../v1/meta.json">v1/meta.json</a>
+      <a href="../v1/catalog.json">v1/catalog.json</a>
+      <a href="../sitemap.xml">Sitemap</a>
+    </div>
+  </div>
+</footer>
+  <div id="pro-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="pro-modal-title">
+  <div class="modal-card">
+    <div class="panel-head">
+      <h3 id="pro-modal-title">MCPConfigBridge Pro Sync CLI &amp; 8-Client Bundle ($19)</h3>
+      <button type="button" class="btn btn-sm" id="pro-modal-close" aria-label="Close modal">&times; Close</button>
+    </div>
+    <p class="muted" style="margin:0;font-size:0.88rem;">
+      Individual single-client tab copying is 100% free forever. Upgrade once to unlock instant multi-client team synchronization and offline bundles:
+    </p>
+    <ul class="modal-list">
+      <li><strong>Instant Browser 8-Client ZIP Export:</strong> Download all 8 client configs (<code>.cursor/mcp.json</code>, <code>.vscode/mcp.json</code>, <code>.mcp.json</code>, <code>claude_desktop_config.json</code>, <code>windsurf</code>, <code>zed</code>, <code>codex/config.toml</code>, <code>cline</code>) + extracted <code>.env.example</code> in one click.</li>
+      <li><strong>Pro CLI &amp; 20-Stack Pack (<code>pro/mcpconfigbridge_pro_pack.zip</code>):</strong> Python 3.12 stdlib <code>mcpbridge.py sync-all</code>, SARIF 2.1.0 CI secret scanner GitHub Action, and 20 pre-compiled stack bundles.</li>
+    </ul>
+    <div class="controls-row">
+      <a class="btn btn-pro" href="https://buy.polar.sh/polar_cl_svPqx6vubauiWQd2A4GShztLQL5kY8iDqNe1F38oZZu" target="_blank" rel="noopener noreferrer">Purchase Pro License on Polar ($19 One-Time)</a>
+      <a class="btn" href="../lite/mcpconfigbridge_lite_pack.zip">Download Free Lite CLI</a>
+    </div>
+
+    <div class="license-box">
+      <label for="polar-license-input" style="display:block;font-size:0.84rem;font-weight:600;margin-bottom:8px;">
+        Already purchased? Enter your Polar License Key to unlock immediately:
+      </label>
+      <div class="controls-row" style="margin-bottom:8px;">
+        <input id="polar-license-input" class="input-text" style="flex:1;min-width:220px;" type="text" placeholder="e.g. AM-XXXX-XXXX-XXXX-XXXX" autocomplete="off">
+        <button type="button" class="btn btn-primary" id="polar-verify-btn">Verify &amp; Unlock Export</button>
+      </div>
+      <div id="polar-verify-status" class="alert-box hidden"></div>
+      <div id="pro-pack-download-link" class="hidden" style="margin-top:10px;">
+        <a class="btn btn-primary" href="../pro/mcpconfigbridge_pro_pack.zip">Download Full Pro CLI &amp; 20-Stack Pack (ZIP)</a>
+      </div>
+    </div>
+  </div>
+</div>
+  <script src="../assets/app.js" defer></script>
+</body>
+</html>
