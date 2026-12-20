@@ -3,41 +3,41 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>tide (ad.tide/mcp) — 8-Client MCP Config &amp; TOML | MCPConfigBridge</title>
-  <meta name="description" content="Copy tide MCP configs for Claude Desktop, Claude Code, Cursor, VS Code, Windsurf, Zed, OpenAI Codex TOML, and Cline.">
-  <link rel="canonical" href="https://leonard1021-bot.github.io/mcpconfigbridge/integrations/ad-tide-mcp.html">
+  <title>Gateco (ai.gateco/gateco) — 8-Client MCP Config &amp; TOML | MCPConfigBridge</title>
+  <meta name="description" content="Copy Gateco MCP configs for Claude Desktop, Claude Code, Cursor, VS Code, Windsurf, Zed, OpenAI Codex TOML, and Cline.">
+  <link rel="canonical" href="https://leonard1021-bot.github.io/mcpconfigbridge/integrations/ai-gateco-gateco.html">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="tide (ad.tide/mcp) — 8-Client MCP Config &amp; TOML | MCPConfigBridge">
-  <meta property="og:description" content="Copy tide MCP configs for Claude Desktop, Claude Code, Cursor, VS Code, Windsurf, Zed, OpenAI Codex TOML, and Cline.">
-  <meta property="og:url" content="https://leonard1021-bot.github.io/mcpconfigbridge/integrations/ad-tide-mcp.html">
+  <meta property="og:title" content="Gateco (ai.gateco/gateco) — 8-Client MCP Config &amp; TOML | MCPConfigBridge">
+  <meta property="og:description" content="Copy Gateco MCP configs for Claude Desktop, Claude Code, Cursor, VS Code, Windsurf, Zed, OpenAI Codex TOML, and Cline.">
+  <meta property="og:url" content="https://leonard1021-bot.github.io/mcpconfigbridge/integrations/ai-gateco-gateco.html">
   <link rel="stylesheet" href="../assets/styles.css">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "SoftwareApplication",
-  "name": "tide",
-  "alternateName": "ad.tide/mcp",
-  "softwareVersion": "2.0.0",
+  "name": "Gateco",
+  "alternateName": "ai.gateco/gateco",
+  "softwareVersion": "1.15.1",
   "applicationCategory": "DeveloperApplication",
-  "description": "Sui blockchain data in plain English: transactions, wallets, coins, balances, fund flows and SQL.",
-  "url": "https://leonard1021-bot.github.io/mcpconfigbridge/integrations/ad-tide-mcp.html"
+  "description": "Permission-aware retrieval for AI systems: policy-enforced access to organizational knowledge.",
+  "url": "https://leonard1021-bot.github.io/mcpconfigbridge/integrations/ai-gateco-gateco.html"
 }
 </script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "HowTo",
-  "name": "How to configure tide across Cursor, Claude Code, VS Code, Windsurf, Zed, and Codex",
+  "name": "How to configure Gateco across Cursor, Claude Code, VS Code, Windsurf, Zed, and Codex",
   "step": [
     {
       "@type": "HowToStep",
       "name": "Select your target AI client format",
-      "text": "Pick your client tab to get the exact JSON or Codex TOML entry for https://api.tide.ad/mcp."
+      "text": "Pick your client tab to get the exact JSON or Codex TOML entry for gateco."
     },
     {
       "@type": "HowToStep",
       "name": "Configure environment secrets safely",
-      "text": "Store DATABASE_URL in your local environment rather than hardcoding plaintext keys."
+      "text": "Store GATECO_API_KEY in your local environment rather than hardcoding plaintext keys."
     }
   ]
 }
@@ -49,10 +49,10 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How do I add tide to OpenAI Codex CLI or Claude Code?",
+      "name": "How do I add Gateco to OpenAI Codex CLI or Claude Code?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "For Claude Code run `claude mcp add --transport http ad-tide-mcp https://api.tide.ad/mcp`. For OpenAI Codex CLI copy the `[mcp_servers.ad-tide-mcp]` TOML block into `~/.codex/config.toml`."
+        "text": "For Claude Code run `claude mcp add ai-gateco-gateco -- uvx gateco`. For OpenAI Codex CLI copy the `[mcp_servers.ai-gateco-gateco]` TOML block into `~/.codex/config.toml`."
       }
     }
   ]
@@ -80,135 +80,143 @@
   <main class="container">
     
 <nav class="muted" style="margin:18px 0 6px;font-size:0.85rem;">
-  <a href="../index.html">MCPConfigBridge Studio</a> / <a href="../index.html#integrations-hub">8-Client Integrations</a> / <span>tide</span>
+  <a href="../index.html">MCPConfigBridge Studio</a> / <a href="../index.html#integrations-hub">8-Client Integrations</a> / <span>Gateco</span>
 </nav>
 <section class="hero" style="padding-top:14px;">
   <div class="controls-row" style="margin-bottom:8px;">
-    <span class="badge">streamable-http</span>
-    <span class="badge badge-violet">databases-data</span>
-    <span class="badge badge-muted">v2.0.0</span>
+    <span class="badge">stdio-pypi</span>
+    <span class="badge badge-violet">coding-ide</span>
+    <span class="badge badge-muted">v1.15.1</span>
   </div>
-  <h1>tide (<code>ad.tide/mcp</code>) &mdash; 8-Client MCP Config</h1>
-  <p>Sui blockchain data in plain English: transactions, wallets, coins, balances, fund flows and SQL.</p>
+  <h1>Gateco (<code>ai.gateco/gateco</code>) &mdash; 8-Client MCP Config</h1>
+  <p>Permission-aware retrieval for AI systems: policy-enforced access to organizational knowledge.</p>
   <div class="controls-row">
-    <a class="btn btn-primary" href="../index.html?server=ad-tide-mcp">Customize in 8-Client Studio</a>
-    <a class="btn btn-sm" href="https://leonard1021-bot.github.io/mcpatlas/index.html?server=ad-tide-mcp" target="_blank" rel="noopener noreferrer">View on MCPAtlas Directory &nearr;</a><a class="btn btn-sm" href="https://leonard1021-bot.github.io/mcpatlas/categories/databases-data.html" target="_blank" rel="noopener noreferrer">MCPAtlas databases-data Hub &nearr;</a>
+    <a class="btn btn-primary" href="../index.html?server=ai-gateco-gateco">Customize in 8-Client Studio</a>
+    <a class="btn btn-sm" href="https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-gateco-gateco" target="_blank" rel="noopener noreferrer">View on MCPAtlas Directory &nearr;</a><a class="btn btn-sm" href="https://leonard1021-bot.github.io/mcpatlas/categories/coding-ide.html" target="_blank" rel="noopener noreferrer">MCPAtlas coding-ide Hub &nearr;</a><a class="btn btn-sm" href="https://github.com/fortisil/gateco-sdk-python" target="_blank" rel="noopener noreferrer">Source Repo &nearr;</a>
   </div>
 </section>
 
 <section class="section-block panel">
   <div class="panel-head">
     <h2 class="panel-title">Ready-to-Copy Config Across All 8 AI Clients</h2>
-    <span class="muted" style="font-size:0.8rem;">Package / Endpoint: <code>https://api.tide.ad/mcp</code></span>
+    <span class="muted" style="font-size:0.8rem;">Package / Endpoint: <code>gateco</code></span>
   </div>
-  <div class="tabs" data-tab-group="int-ad-tide-mcp"><button type="button" class="static-tab-btn active" data-target="int-ad-tide-mcp-panel-claude-desktop">Claude Desktop</button><button type="button" class="static-tab-btn " data-target="int-ad-tide-mcp-panel-claude-code">Claude Code</button><button type="button" class="static-tab-btn " data-target="int-ad-tide-mcp-panel-cursor">Cursor</button><button type="button" class="static-tab-btn " data-target="int-ad-tide-mcp-panel-vscode">VS Code</button><button type="button" class="static-tab-btn " data-target="int-ad-tide-mcp-panel-windsurf">Windsurf</button><button type="button" class="static-tab-btn " data-target="int-ad-tide-mcp-panel-zed">Zed</button><button type="button" class="static-tab-btn " data-target="int-ad-tide-mcp-panel-codex">Codex (TOML)</button><button type="button" class="static-tab-btn " data-target="int-ad-tide-mcp-panel-cline">Cline</button></div>
-<div id="int-ad-tide-mcp-panel-claude-desktop" data-tab-panel="int-ad-tide-mcp" class="">
+  <div class="tabs" data-tab-group="int-ai-gateco-gateco"><button type="button" class="static-tab-btn active" data-target="int-ai-gateco-gateco-panel-claude-desktop">Claude Desktop</button><button type="button" class="static-tab-btn " data-target="int-ai-gateco-gateco-panel-claude-code">Claude Code</button><button type="button" class="static-tab-btn " data-target="int-ai-gateco-gateco-panel-cursor">Cursor</button><button type="button" class="static-tab-btn " data-target="int-ai-gateco-gateco-panel-vscode">VS Code</button><button type="button" class="static-tab-btn " data-target="int-ai-gateco-gateco-panel-windsurf">Windsurf</button><button type="button" class="static-tab-btn " data-target="int-ai-gateco-gateco-panel-zed">Zed</button><button type="button" class="static-tab-btn " data-target="int-ai-gateco-gateco-panel-codex">Codex (TOML)</button><button type="button" class="static-tab-btn " data-target="int-ai-gateco-gateco-panel-cline">Cline</button></div>
+<div id="int-ai-gateco-gateco-panel-claude-desktop" data-tab-panel="int-ai-gateco-gateco" class="">
   <div class="path-hint">
     <strong>Claude Desktop</strong> (JSON &middot; root <code>mcpServers</code>) &mdash;
     macOS/Linux: <code>~/Library/Application Support/Claude/claude_desktop_config.json</code> | Windows: <code>%APPDATA%\Claude\claude_desktop_config.json</code>
   </div>
-  <pre class="code-box" id="int-ad-tide-mcp-code-claude-desktop">{
+  <pre class="code-box" id="int-ai-gateco-gateco-code-claude-desktop">{
   &quot;mcpServers&quot;: {
-    &quot;ad-tide-mcp&quot;: {
-      &quot;command&quot;: &quot;npx&quot;,
+    &quot;ai-gateco-gateco&quot;: {
+      &quot;command&quot;: &quot;uvx&quot;,
       &quot;args&quot;: [
-        &quot;-y&quot;,
-        &quot;mcp-remote&quot;,
-        &quot;https://api.tide.ad/mcp&quot;
+        &quot;gateco&quot;
       ]
     }
   }
 }
 </pre>
   <div class="controls-row" style="margin-top:10px;margin-bottom:0;">
-    <button type="button" class="btn btn-primary" data-copy-target="#int-ad-tide-mcp-code-claude-desktop">Copy Claude Desktop Config (Free)</button>
+    <button type="button" class="btn btn-primary" data-copy-target="#int-ai-gateco-gateco-code-claude-desktop">Copy Claude Desktop Config (Free)</button>
     <button type="button" class="btn btn-pro" data-open-pro-modal="1">Export All 8 Clients + .env.example Bundle ($19 Pro)</button>
   </div>
-</div><div id="int-ad-tide-mcp-panel-claude-code" data-tab-panel="int-ad-tide-mcp" class="hidden">
+</div><div id="int-ai-gateco-gateco-panel-claude-code" data-tab-panel="int-ai-gateco-gateco" class="hidden">
   <div class="path-hint">
     <strong>Claude Code CLI</strong> (JSON &middot; root <code>mcpServers</code>) &mdash;
     macOS/Linux: <code>.mcp.json (project) or ~/.claude.json</code> | Windows: <code>.mcp.json (project) or %USERPROFILE%\.claude.json</code>
   </div>
-  <pre class="code-box" id="int-ad-tide-mcp-code-claude-code">{
+  <pre class="code-box" id="int-ai-gateco-gateco-code-claude-code">{
   &quot;mcpServers&quot;: {
-    &quot;ad-tide-mcp&quot;: {
-      &quot;type&quot;: &quot;http&quot;,
-      &quot;url&quot;: &quot;https://api.tide.ad/mcp&quot;
+    &quot;ai-gateco-gateco&quot;: {
+      &quot;type&quot;: &quot;stdio&quot;,
+      &quot;command&quot;: &quot;uvx&quot;,
+      &quot;args&quot;: [
+        &quot;gateco&quot;
+      ]
     }
   }
 }
 </pre>
   <div class="controls-row" style="margin-top:10px;margin-bottom:0;">
-    <button type="button" class="btn btn-primary" data-copy-target="#int-ad-tide-mcp-code-claude-code">Copy Claude Code Config (Free)</button>
+    <button type="button" class="btn btn-primary" data-copy-target="#int-ai-gateco-gateco-code-claude-code">Copy Claude Code Config (Free)</button>
     <button type="button" class="btn btn-pro" data-open-pro-modal="1">Export All 8 Clients + .env.example Bundle ($19 Pro)</button>
   </div>
-</div><div id="int-ad-tide-mcp-panel-cursor" data-tab-panel="int-ad-tide-mcp" class="hidden">
+</div><div id="int-ai-gateco-gateco-panel-cursor" data-tab-panel="int-ai-gateco-gateco" class="hidden">
   <div class="path-hint">
     <strong>Cursor</strong> (JSON &middot; root <code>mcpServers</code>) &mdash;
     macOS/Linux: <code>.cursor/mcp.json or ~/.cursor/mcp.json</code> | Windows: <code>.cursor\mcp.json or %USERPROFILE%\.cursor\mcp.json</code>
   </div>
-  <pre class="code-box" id="int-ad-tide-mcp-code-cursor">{
+  <pre class="code-box" id="int-ai-gateco-gateco-code-cursor">{
   &quot;mcpServers&quot;: {
-    &quot;ad-tide-mcp&quot;: {
-      &quot;url&quot;: &quot;https://api.tide.ad/mcp&quot;
+    &quot;ai-gateco-gateco&quot;: {
+      &quot;command&quot;: &quot;uvx&quot;,
+      &quot;args&quot;: [
+        &quot;gateco&quot;
+      ]
     }
   }
 }
 </pre>
   <div class="controls-row" style="margin-top:10px;margin-bottom:0;">
-    <button type="button" class="btn btn-primary" data-copy-target="#int-ad-tide-mcp-code-cursor">Copy Cursor Config (Free)</button>
+    <button type="button" class="btn btn-primary" data-copy-target="#int-ai-gateco-gateco-code-cursor">Copy Cursor Config (Free)</button>
     <button type="button" class="btn btn-pro" data-open-pro-modal="1">Export All 8 Clients + .env.example Bundle ($19 Pro)</button>
   </div>
-</div><div id="int-ad-tide-mcp-panel-vscode" data-tab-panel="int-ad-tide-mcp" class="hidden">
+</div><div id="int-ai-gateco-gateco-panel-vscode" data-tab-panel="int-ai-gateco-gateco" class="hidden">
   <div class="path-hint">
     <strong>VS Code / Copilot</strong> (JSON &middot; root <code>servers</code>) &mdash;
     macOS/Linux: <code>.vscode/mcp.json</code> | Windows: <code>.vscode\mcp.json</code>
   </div>
-  <pre class="code-box" id="int-ad-tide-mcp-code-vscode">{
+  <pre class="code-box" id="int-ai-gateco-gateco-code-vscode">{
   &quot;servers&quot;: {
-    &quot;ad-tide-mcp&quot;: {
-      &quot;type&quot;: &quot;http&quot;,
-      &quot;url&quot;: &quot;https://api.tide.ad/mcp&quot;
+    &quot;ai-gateco-gateco&quot;: {
+      &quot;type&quot;: &quot;stdio&quot;,
+      &quot;command&quot;: &quot;uvx&quot;,
+      &quot;args&quot;: [
+        &quot;gateco&quot;
+      ]
     }
   }
 }
 </pre>
   <div class="controls-row" style="margin-top:10px;margin-bottom:0;">
-    <button type="button" class="btn btn-primary" data-copy-target="#int-ad-tide-mcp-code-vscode">Copy VS Code Config (Free)</button>
+    <button type="button" class="btn btn-primary" data-copy-target="#int-ai-gateco-gateco-code-vscode">Copy VS Code Config (Free)</button>
     <button type="button" class="btn btn-pro" data-open-pro-modal="1">Export All 8 Clients + .env.example Bundle ($19 Pro)</button>
   </div>
-</div><div id="int-ad-tide-mcp-panel-windsurf" data-tab-panel="int-ad-tide-mcp" class="hidden">
+</div><div id="int-ai-gateco-gateco-panel-windsurf" data-tab-panel="int-ai-gateco-gateco" class="hidden">
   <div class="path-hint">
     <strong>Windsurf</strong> (JSON &middot; root <code>mcpServers</code>) &mdash;
     macOS/Linux: <code>~/.codeium/windsurf/mcp_config.json</code> | Windows: <code>%USERPROFILE%\.codeium\windsurf\mcp_config.json</code>
   </div>
-  <pre class="code-box" id="int-ad-tide-mcp-code-windsurf">{
+  <pre class="code-box" id="int-ai-gateco-gateco-code-windsurf">{
   &quot;mcpServers&quot;: {
-    &quot;ad-tide-mcp&quot;: {
-      &quot;serverUrl&quot;: &quot;https://api.tide.ad/mcp&quot;
+    &quot;ai-gateco-gateco&quot;: {
+      &quot;command&quot;: &quot;uvx&quot;,
+      &quot;args&quot;: [
+        &quot;gateco&quot;
+      ]
     }
   }
 }
 </pre>
   <div class="controls-row" style="margin-top:10px;margin-bottom:0;">
-    <button type="button" class="btn btn-primary" data-copy-target="#int-ad-tide-mcp-code-windsurf">Copy Windsurf Config (Free)</button>
+    <button type="button" class="btn btn-primary" data-copy-target="#int-ai-gateco-gateco-code-windsurf">Copy Windsurf Config (Free)</button>
     <button type="button" class="btn btn-pro" data-open-pro-modal="1">Export All 8 Clients + .env.example Bundle ($19 Pro)</button>
   </div>
-</div><div id="int-ad-tide-mcp-panel-zed" data-tab-panel="int-ad-tide-mcp" class="hidden">
+</div><div id="int-ai-gateco-gateco-panel-zed" data-tab-panel="int-ai-gateco-gateco" class="hidden">
   <div class="path-hint">
     <strong>Zed Editor</strong> (JSON &middot; root <code>context_servers</code>) &mdash;
     macOS/Linux: <code>~/.config/zed/settings.json</code> | Windows: <code>%APPDATA%\Zed\settings.json</code>
   </div>
-  <pre class="code-box" id="int-ad-tide-mcp-code-zed">{
+  <pre class="code-box" id="int-ai-gateco-gateco-code-zed">{
   &quot;context_servers&quot;: {
-    &quot;ad-tide-mcp&quot;: {
+    &quot;ai-gateco-gateco&quot;: {
       &quot;source&quot;: &quot;custom&quot;,
       &quot;command&quot;: {
-        &quot;path&quot;: &quot;npx&quot;,
+        &quot;path&quot;: &quot;uvx&quot;,
         &quot;args&quot;: [
-          &quot;-y&quot;,
-          &quot;mcp-remote&quot;,
-          &quot;https://api.tide.ad/mcp&quot;
+          &quot;gateco&quot;
         ],
         &quot;env&quot;: {}
       }
@@ -217,31 +225,34 @@
 }
 </pre>
   <div class="controls-row" style="margin-top:10px;margin-bottom:0;">
-    <button type="button" class="btn btn-primary" data-copy-target="#int-ad-tide-mcp-code-zed">Copy Zed Config (Free)</button>
+    <button type="button" class="btn btn-primary" data-copy-target="#int-ai-gateco-gateco-code-zed">Copy Zed Config (Free)</button>
     <button type="button" class="btn btn-pro" data-open-pro-modal="1">Export All 8 Clients + .env.example Bundle ($19 Pro)</button>
   </div>
-</div><div id="int-ad-tide-mcp-panel-codex" data-tab-panel="int-ad-tide-mcp" class="hidden">
+</div><div id="int-ai-gateco-gateco-panel-codex" data-tab-panel="int-ai-gateco-gateco" class="hidden">
   <div class="path-hint">
     <strong>OpenAI Codex CLI</strong> (TOML &middot; root <code>mcp_servers</code>) &mdash;
     macOS/Linux: <code>~/.codex/config.toml</code> | Windows: <code>%USERPROFILE%\.codex\config.toml</code>
   </div>
-  <pre class="code-box" id="int-ad-tide-mcp-code-codex">[mcp_servers.ad-tide-mcp]
-url = &quot;https://api.tide.ad/mcp&quot;
+  <pre class="code-box" id="int-ai-gateco-gateco-code-codex">[mcp_servers.ai-gateco-gateco]
+command = &quot;uvx&quot;
+args = [&quot;gateco&quot;]
 </pre>
   <div class="controls-row" style="margin-top:10px;margin-bottom:0;">
-    <button type="button" class="btn btn-primary" data-copy-target="#int-ad-tide-mcp-code-codex">Copy Codex (TOML) Config (Free)</button>
+    <button type="button" class="btn btn-primary" data-copy-target="#int-ai-gateco-gateco-code-codex">Copy Codex (TOML) Config (Free)</button>
     <button type="button" class="btn btn-pro" data-open-pro-modal="1">Export All 8 Clients + .env.example Bundle ($19 Pro)</button>
   </div>
-</div><div id="int-ad-tide-mcp-panel-cline" data-tab-panel="int-ad-tide-mcp" class="hidden">
+</div><div id="int-ai-gateco-gateco-panel-cline" data-tab-panel="int-ai-gateco-gateco" class="hidden">
   <div class="path-hint">
     <strong>Cline / Roo Code</strong> (JSON &middot; root <code>mcpServers</code>) &mdash;
     macOS/Linux: <code>~/Library/Application Support/Code/User/globalStorage/saoudrizwan.claude-dev/settings/cline_mcp_settings.json</code> | Windows: <code>%APPDATA%\Code\User\globalStorage\saoudrizwan.claude-dev\settings\cline_mcp_settings.json</code>
   </div>
-  <pre class="code-box" id="int-ad-tide-mcp-code-cline">{
+  <pre class="code-box" id="int-ai-gateco-gateco-code-cline">{
   &quot;mcpServers&quot;: {
-    &quot;ad-tide-mcp&quot;: {
-      &quot;type&quot;: &quot;streamableHttp&quot;,
-      &quot;url&quot;: &quot;https://api.tide.ad/mcp&quot;,
+    &quot;ai-gateco-gateco&quot;: {
+      &quot;command&quot;: &quot;uvx&quot;,
+      &quot;args&quot;: [
+        &quot;gateco&quot;
+      ],
       &quot;disabled&quot;: false,
       &quot;alwaysAllow&quot;: []
     }
@@ -249,7 +260,7 @@ url = &quot;https://api.tide.ad/mcp&quot;
 }
 </pre>
   <div class="controls-row" style="margin-top:10px;margin-bottom:0;">
-    <button type="button" class="btn btn-primary" data-copy-target="#int-ad-tide-mcp-code-cline">Copy Cline Config (Free)</button>
+    <button type="button" class="btn btn-primary" data-copy-target="#int-ai-gateco-gateco-code-cline">Copy Cline Config (Free)</button>
     <button type="button" class="btn btn-pro" data-open-pro-modal="1">Export All 8 Clients + .env.example Bundle ($19 Pro)</button>
   </div>
 </div>
@@ -259,14 +270,19 @@ url = &quot;https://api.tide.ad/mcp&quot;
   <div class="panel">
     <div class="panel-head">
       <h2 class="panel-title">Claude Code CLI &amp; Windows <code>cmd /c</code></h2>
-      <button type="button" class="btn btn-sm" data-copy-target="#int-cli-ad-tide-mcp">Copy CLI</button>
+      <button type="button" class="btn btn-sm" data-copy-target="#int-cli-ai-gateco-gateco">Copy CLI</button>
     </div>
-    <pre class="code-box" id="int-cli-ad-tide-mcp" style="min-height:90px;">claude mcp add --transport http ad-tide-mcp https://api.tide.ad/mcp</pre>
+    <pre class="code-box" id="int-cli-ai-gateco-gateco" style="min-height:90px;">claude mcp add ai-gateco-gateco -- uvx gateco</pre>
     <div class="muted" style="font-size:0.78rem;margin:10px 0 6px;">Windows <code>cmd /c</code> Cursor/Claude snippet:</div>
     <pre class="code-box" style="min-height:120px;">{
   &quot;mcpServers&quot;: {
-    &quot;ad-tide-mcp&quot;: {
-      &quot;url&quot;: &quot;https://api.tide.ad/mcp&quot;
+    &quot;ai-gateco-gateco&quot;: {
+      &quot;command&quot;: &quot;cmd&quot;,
+      &quot;args&quot;: [
+        &quot;/c&quot;,
+        &quot;uvx&quot;,
+        &quot;gateco&quot;
+      ]
     }
   }
 }
@@ -275,43 +291,43 @@ url = &quot;https://api.tide.ad/mcp&quot;
   <div class="panel">
     <div class="panel-head">
       <h2 class="panel-title">Secret Hygiene &amp; <code>.env.example</code> Checklist</h2>
-      <button type="button" class="btn btn-sm" data-copy-target="#int-env-ad-tide-mcp">Copy .env.example</button>
+      <button type="button" class="btn btn-sm" data-copy-target="#int-env-ai-gateco-gateco">Copy .env.example</button>
     </div>
     <p class="muted" style="font-size:0.83rem;margin-top:0;">
       Never hardcode plaintext tokens inside committed <code>.mcp.json</code> or <code>config.toml</code> files. Reference environment placeholders instead:
     </p>
-    <pre class="code-box" id="int-env-ad-tide-mcp" style="min-height:120px;">DATABASE_URL=your_database_url_here</pre>
+    <pre class="code-box" id="int-env-ai-gateco-gateco" style="min-height:120px;">GATECO_API_KEY=your_gateco_api_key_here</pre>
   </div>
 </section>
 
-<section class="section-block"><div class="section-head"><h2>Related databases-data 8-Client Guides</h2></div><div class="card-grid"><article class="card">
+<section class="section-block"><div class="section-head"><h2>Related coding-ide 8-Client Guides</h2></div><div class="card-grid"><article class="card">
   <div>
     <span class="badge">stdio-pypi</span>
-    <h3 style="margin-top:8px;"><a href="ai-agami-agami-core.html">Agami</a></h3>
-    <p>Governed semantic model for AI-to-database access. Read-only SQL with a receipt. Runs locally.</p>
+    <h3 style="margin-top:8px;"><a href="ai-arsentev-arsguard.html">ArsGuard</a></h3>
+    <p>Detect prompt injections in emails, web pages and tool outputs before your agent acts (EN, ES, RU).</p>
   </div>
-  <a href="ai-agami-agami-core.html">8-Client Snippets &rarr;</a>
+  <a href="ai-arsentev-arsguard.html">8-Client Snippets &rarr;</a>
 </article><article class="card">
   <div>
-    <span class="badge">stdio-npm</span>
-    <h3 style="margin-top:8px;"><a href="ai-dinglebear-cortex.html">Cortex RMCP</a></h3>
-    <p>Self-hosted homelab log intelligence over MCP, CLI, and REST with SQLite/FTS.</p>
+    <span class="badge">stdio-pypi</span>
+    <h3 style="margin-top:8px;"><a href="ai-arsentev-contextburn.html">contextburn</a></h3>
+    <p>Run efficiency for coding agents: share of paid tokens that became output, not context re-reading.</p>
   </div>
-  <a href="ai-dinglebear-cortex.html">8-Client Snippets &rarr;</a>
+  <a href="ai-arsentev-contextburn.html">8-Client Snippets &rarr;</a>
 </article><article class="card">
   <div>
-    <span class="badge">streamable-http</span>
-    <h3 style="margin-top:8px;"><a href="ai-argushq-enforcement-database.html">ai.argushq/enforcement-database</a></h3>
-    <p>Search Argus HQ public FDA enforcement data: warning letters, recalls, approvals, 483s.</p>
+    <span class="badge">stdio-pypi</span>
+    <h3 style="margin-top:8px;"><a href="ai-codenib-codenib.html">CodeNib</a></h3>
+    <p>Source-linked CodeGraph exploration, ranked search, and static navigation for coding agents.</p>
   </div>
-  <a href="ai-argushq-enforcement-database.html">8-Client Snippets &rarr;</a>
+  <a href="ai-codenib-codenib.html">8-Client Snippets &rarr;</a>
 </article><article class="card">
   <div>
-    <span class="badge">streamable-http</span>
-    <h3 style="margin-top:8px;"><a href="ai-clema-mcp.html">Clema</a></h3>
-    <p>Higher-ed IR data requests plus IPEDS and College Scorecard SQL, from any AI client.</p>
+    <span class="badge">stdio-pypi</span>
+    <h3 style="margin-top:8px;"><a href="ai-datavidence-datavidence-financials.html">Datavidence Financials</a></h3>
+    <p>Normalized US-GAAP financial statements &amp; fundamentals from SEC EDGAR, as MCP tools for LLM agents.</p>
   </div>
-  <a href="ai-clema-mcp.html">8-Client Snippets &rarr;</a>
+  <a href="ai-datavidence-datavidence-financials.html">8-Client Snippets &rarr;</a>
 </article></div></section>
 
   </main>
@@ -319,7 +335,7 @@ url = &quot;https://api.tide.ad/mcp&quot;
   <div class="container footer-inner">
     <div>
       <strong style="color:var(--text);">MCPConfigBridge</strong> &mdash; Deterministic 8-Client MCP Config Transpiler &amp; Secret Hygiene Guard.
-      <div>Synced official servers: <strong>1473</strong> &middot; Curated stacks: <strong>20</strong> &middot; Last build: <code>2026-12-19T23:31:52Z</code></div>
+      <div>Synced official servers: <strong>1471</strong> &middot; Curated stacks: <strong>20</strong> &middot; Last build: <code>2026-12-20T23:35:43Z</code></div>
     </div>
     <div class="footer-links">
       <a href="../index.html">Transpiler Studio</a>

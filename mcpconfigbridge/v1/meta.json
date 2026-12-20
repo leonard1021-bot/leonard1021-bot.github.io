@@ -3,7 +3,7 @@
   "pipeline_id": "mcpconfigbridge",
   "site_name": "MCPConfigBridge",
   "base_url": "https://leonard1021-bot.github.io/mcpconfigbridge",
-  "generated_at": "2026-12-19T23:31:52Z",
+  "generated_at": "2026-12-20T23:35:43Z",
   "source_mode": "mcpatlas_local",
   "supported_clients": 8,
   "clients": [
@@ -16,7 +16,7 @@
     "codex",
     "cline"
   ],
-  "total_servers": 1473,
+  "total_servers": 1471,
   "total_stacks": 20,
   "total_client_guides": 8,
   "total_migration_guides": 24,

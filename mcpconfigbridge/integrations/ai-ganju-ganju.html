@@ -3,41 +3,41 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>EXTREMELY agency (agency.extremely/agency) — 8-Client MCP Config &amp; TOML | MCPConfigBridge</title>
-  <meta name="description" content="Copy EXTREMELY agency MCP configs for Claude Desktop, Claude Code, Cursor, VS Code, Windsurf, Zed, OpenAI Codex TOML, and Cline.">
-  <link rel="canonical" href="https://leonard1021-bot.github.io/mcpconfigbridge/integrations/agency-extremely-agency.html">
+  <title>Ganju (ai.ganju/ganju) — 8-Client MCP Config &amp; TOML | MCPConfigBridge</title>
+  <meta name="description" content="Copy Ganju MCP configs for Claude Desktop, Claude Code, Cursor, VS Code, Windsurf, Zed, OpenAI Codex TOML, and Cline.">
+  <link rel="canonical" href="https://leonard1021-bot.github.io/mcpconfigbridge/integrations/ai-ganju-ganju.html">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="EXTREMELY agency (agency.extremely/agency) — 8-Client MCP Config &amp; TOML | MCPConfigBridge">
-  <meta property="og:description" content="Copy EXTREMELY agency MCP configs for Claude Desktop, Claude Code, Cursor, VS Code, Windsurf, Zed, OpenAI Codex TOML, and Cline.">
-  <meta property="og:url" content="https://leonard1021-bot.github.io/mcpconfigbridge/integrations/agency-extremely-agency.html">
+  <meta property="og:title" content="Ganju (ai.ganju/ganju) — 8-Client MCP Config &amp; TOML | MCPConfigBridge">
+  <meta property="og:description" content="Copy Ganju MCP configs for Claude Desktop, Claude Code, Cursor, VS Code, Windsurf, Zed, OpenAI Codex TOML, and Cline.">
+  <meta property="og:url" content="https://leonard1021-bot.github.io/mcpconfigbridge/integrations/ai-ganju-ganju.html">
   <link rel="stylesheet" href="../assets/styles.css">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "SoftwareApplication",
-  "name": "EXTREMELY agency",
-  "alternateName": "agency.extremely/agency",
-  "softwareVersion": "0.1.1",
+  "name": "Ganju",
+  "alternateName": "ai.ganju/ganju",
+  "softwareVersion": "1.0.0",
   "applicationCategory": "DeveloperApplication",
-  "description": "Your agency of AI agents in your AI app: what agents did, approvals, requests, jobs and reports.",
-  "url": "https://leonard1021-bot.github.io/mcpconfigbridge/integrations/agency-extremely-agency.html"
+  "description": "Your files, tools, database and apps in one hosted MCP server per project. No code.",
+  "url": "https://leonard1021-bot.github.io/mcpconfigbridge/integrations/ai-ganju-ganju.html"
 }
 </script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "HowTo",
-  "name": "How to configure EXTREMELY agency across Cursor, Claude Code, VS Code, Windsurf, Zed, and Codex",
+  "name": "How to configure Ganju across Cursor, Claude Code, VS Code, Windsurf, Zed, and Codex",
   "step": [
     {
       "@type": "HowToStep",
       "name": "Select your target AI client format",
-      "text": "Pick your client tab to get the exact JSON or Codex TOML entry for @extremely-agency/mcp."
+      "text": "Pick your client tab to get the exact JSON or Codex TOML entry for https://mcp.ganju.ai/{project_slug}."
     },
     {
       "@type": "HowToStep",
       "name": "Configure environment secrets safely",
-      "text": "Store EXTREMELY_API_KEY in your local environment rather than hardcoding plaintext keys."
+      "text": "Store GANJU_BEARER_TOKEN in your local environment rather than hardcoding plaintext keys."
     }
   ]
 }
@@ -49,10 +49,10 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How do I add EXTREMELY agency to OpenAI Codex CLI or Claude Code?",
+      "name": "How do I add Ganju to OpenAI Codex CLI or Claude Code?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "For Claude Code run `claude mcp add agency-extremely-agency -- npx -y @extremely-agency/mcp`. For OpenAI Codex CLI copy the `[mcp_servers.agency-extremely-agency]` TOML block into `~/.codex/config.toml`."
+        "text": "For Claude Code run `claude mcp add --transport http ai-ganju-ganju 'https://mcp.ganju.ai/{project_slug}'`. For OpenAI Codex CLI copy the `[mcp_servers.ai-ganju-ganju]` TOML block into `~/.codex/config.toml`."
       }
     }
   ]
@@ -80,149 +80,135 @@
   <main class="container">
     
 <nav class="muted" style="margin:18px 0 6px;font-size:0.85rem;">
-  <a href="../index.html">MCPConfigBridge Studio</a> / <a href="../index.html#integrations-hub">8-Client Integrations</a> / <span>EXTREMELY agency</span>
+  <a href="../index.html">MCPConfigBridge Studio</a> / <a href="../index.html#integrations-hub">8-Client Integrations</a> / <span>Ganju</span>
 </nav>
 <section class="hero" style="padding-top:14px;">
   <div class="controls-row" style="margin-bottom:8px;">
-    <span class="badge">stdio-npm</span>
-    <span class="badge badge-violet">coding-ide</span>
-    <span class="badge badge-muted">v0.1.1</span>
+    <span class="badge">streamable-http</span>
+    <span class="badge badge-violet">databases-data</span>
+    <span class="badge badge-muted">v1.0.0</span>
   </div>
-  <h1>EXTREMELY agency (<code>agency.extremely/agency</code>) &mdash; 8-Client MCP Config</h1>
-  <p>Your agency of AI agents in your AI app: what agents did, approvals, requests, jobs and reports.</p>
+  <h1>Ganju (<code>ai.ganju/ganju</code>) &mdash; 8-Client MCP Config</h1>
+  <p>Your files, tools, database and apps in one hosted MCP server per project. No code.</p>
   <div class="controls-row">
-    <a class="btn btn-primary" href="../index.html?server=agency-extremely-agency">Customize in 8-Client Studio</a>
-    <a class="btn btn-sm" href="https://leonard1021-bot.github.io/mcpatlas/index.html?server=agency-extremely-agency" target="_blank" rel="noopener noreferrer">View on MCPAtlas Directory &nearr;</a><a class="btn btn-sm" href="https://leonard1021-bot.github.io/mcpatlas/categories/coding-ide.html" target="_blank" rel="noopener noreferrer">MCPAtlas coding-ide Hub &nearr;</a><a class="btn btn-sm" href="https://github.com/maxkxd/extremely-autonomous-agents" target="_blank" rel="noopener noreferrer">Source Repo &nearr;</a>
+    <a class="btn btn-primary" href="../index.html?server=ai-ganju-ganju">Customize in 8-Client Studio</a>
+    <a class="btn btn-sm" href="https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-ganju-ganju" target="_blank" rel="noopener noreferrer">View on MCPAtlas Directory &nearr;</a><a class="btn btn-sm" href="https://leonard1021-bot.github.io/mcpatlas/categories/databases-data.html" target="_blank" rel="noopener noreferrer">MCPAtlas databases-data Hub &nearr;</a><a class="btn btn-sm" href="https://github.com/MontoyaAndres/ganju" target="_blank" rel="noopener noreferrer">Source Repo &nearr;</a>
   </div>
 </section>
 
 <section class="section-block panel">
   <div class="panel-head">
     <h2 class="panel-title">Ready-to-Copy Config Across All 8 AI Clients</h2>
-    <span class="muted" style="font-size:0.8rem;">Package / Endpoint: <code>@extremely-agency/mcp</code></span>
+    <span class="muted" style="font-size:0.8rem;">Package / Endpoint: <code>https://mcp.ganju.ai/{project_slug}</code></span>
   </div>
-  <div class="tabs" data-tab-group="int-agency-extremely-agency"><button type="button" class="static-tab-btn active" data-target="int-agency-extremely-agency-panel-claude-desktop">Claude Desktop</button><button type="button" class="static-tab-btn " data-target="int-agency-extremely-agency-panel-claude-code">Claude Code</button><button type="button" class="static-tab-btn " data-target="int-agency-extremely-agency-panel-cursor">Cursor</button><button type="button" class="static-tab-btn " data-target="int-agency-extremely-agency-panel-vscode">VS Code</button><button type="button" class="static-tab-btn " data-target="int-agency-extremely-agency-panel-windsurf">Windsurf</button><button type="button" class="static-tab-btn " data-target="int-agency-extremely-agency-panel-zed">Zed</button><button type="button" class="static-tab-btn " data-target="int-agency-extremely-agency-panel-codex">Codex (TOML)</button><button type="button" class="static-tab-btn " data-target="int-agency-extremely-agency-panel-cline">Cline</button></div>
-<div id="int-agency-extremely-agency-panel-claude-desktop" data-tab-panel="int-agency-extremely-agency" class="">
+  <div class="tabs" data-tab-group="int-ai-ganju-ganju"><button type="button" class="static-tab-btn active" data-target="int-ai-ganju-ganju-panel-claude-desktop">Claude Desktop</button><button type="button" class="static-tab-btn " data-target="int-ai-ganju-ganju-panel-claude-code">Claude Code</button><button type="button" class="static-tab-btn " data-target="int-ai-ganju-ganju-panel-cursor">Cursor</button><button type="button" class="static-tab-btn " data-target="int-ai-ganju-ganju-panel-vscode">VS Code</button><button type="button" class="static-tab-btn " data-target="int-ai-ganju-ganju-panel-windsurf">Windsurf</button><button type="button" class="static-tab-btn " data-target="int-ai-ganju-ganju-panel-zed">Zed</button><button type="button" class="static-tab-btn " data-target="int-ai-ganju-ganju-panel-codex">Codex (TOML)</button><button type="button" class="static-tab-btn " data-target="int-ai-ganju-ganju-panel-cline">Cline</button></div>
+<div id="int-ai-ganju-ganju-panel-claude-desktop" data-tab-panel="int-ai-ganju-ganju" class="">
   <div class="path-hint">
     <strong>Claude Desktop</strong> (JSON &middot; root <code>mcpServers</code>) &mdash;
     macOS/Linux: <code>~/Library/Application Support/Claude/claude_desktop_config.json</code> | Windows: <code>%APPDATA%\Claude\claude_desktop_config.json</code>
   </div>
-  <pre class="code-box" id="int-agency-extremely-agency-code-claude-desktop">{
+  <pre class="code-box" id="int-ai-ganju-ganju-code-claude-desktop">{
   &quot;mcpServers&quot;: {
-    &quot;agency-extremely-agency&quot;: {
+    &quot;ai-ganju-ganju&quot;: {
       &quot;command&quot;: &quot;npx&quot;,
       &quot;args&quot;: [
         &quot;-y&quot;,
-        &quot;@extremely-agency/mcp&quot;
+        &quot;mcp-remote&quot;,
+        &quot;https://mcp.ganju.ai/{project_slug}&quot;
       ]
     }
   }
 }
 </pre>
   <div class="controls-row" style="margin-top:10px;margin-bottom:0;">
-    <button type="button" class="btn btn-primary" data-copy-target="#int-agency-extremely-agency-code-claude-desktop">Copy Claude Desktop Config (Free)</button>
+    <button type="button" class="btn btn-primary" data-copy-target="#int-ai-ganju-ganju-code-claude-desktop">Copy Claude Desktop Config (Free)</button>
     <button type="button" class="btn btn-pro" data-open-pro-modal="1">Export All 8 Clients + .env.example Bundle ($19 Pro)</button>
   </div>
-</div><div id="int-agency-extremely-agency-panel-claude-code" data-tab-panel="int-agency-extremely-agency" class="hidden">
+</div><div id="int-ai-ganju-ganju-panel-claude-code" data-tab-panel="int-ai-ganju-ganju" class="hidden">
   <div class="path-hint">
     <strong>Claude Code CLI</strong> (JSON &middot; root <code>mcpServers</code>) &mdash;
     macOS/Linux: <code>.mcp.json (project) or ~/.claude.json</code> | Windows: <code>.mcp.json (project) or %USERPROFILE%\.claude.json</code>
   </div>
-  <pre class="code-box" id="int-agency-extremely-agency-code-claude-code">{
+  <pre class="code-box" id="int-ai-ganju-ganju-code-claude-code">{
   &quot;mcpServers&quot;: {
-    &quot;agency-extremely-agency&quot;: {
-      &quot;type&quot;: &quot;stdio&quot;,
-      &quot;command&quot;: &quot;npx&quot;,
-      &quot;args&quot;: [
-        &quot;-y&quot;,
-        &quot;@extremely-agency/mcp&quot;
-      ]
+    &quot;ai-ganju-ganju&quot;: {
+      &quot;type&quot;: &quot;http&quot;,
+      &quot;url&quot;: &quot;https://mcp.ganju.ai/{project_slug}&quot;
     }
   }
 }
 </pre>
   <div class="controls-row" style="margin-top:10px;margin-bottom:0;">
-    <button type="button" class="btn btn-primary" data-copy-target="#int-agency-extremely-agency-code-claude-code">Copy Claude Code Config (Free)</button>
+    <button type="button" class="btn btn-primary" data-copy-target="#int-ai-ganju-ganju-code-claude-code">Copy Claude Code Config (Free)</button>
     <button type="button" class="btn btn-pro" data-open-pro-modal="1">Export All 8 Clients + .env.example Bundle ($19 Pro)</button>
   </div>
-</div><div id="int-agency-extremely-agency-panel-cursor" data-tab-panel="int-agency-extremely-agency" class="hidden">
+</div><div id="int-ai-ganju-ganju-panel-cursor" data-tab-panel="int-ai-ganju-ganju" class="hidden">
   <div class="path-hint">
     <strong>Cursor</strong> (JSON &middot; root <code>mcpServers</code>) &mdash;
     macOS/Linux: <code>.cursor/mcp.json or ~/.cursor/mcp.json</code> | Windows: <code>.cursor\mcp.json or %USERPROFILE%\.cursor\mcp.json</code>
   </div>
-  <pre class="code-box" id="int-agency-extremely-agency-code-cursor">{
+  <pre class="code-box" id="int-ai-ganju-ganju-code-cursor">{
   &quot;mcpServers&quot;: {
-    &quot;agency-extremely-agency&quot;: {
-      &quot;command&quot;: &quot;npx&quot;,
-      &quot;args&quot;: [
-        &quot;-y&quot;,
-        &quot;@extremely-agency/mcp&quot;
-      ]
+    &quot;ai-ganju-ganju&quot;: {
+      &quot;url&quot;: &quot;https://mcp.ganju.ai/{project_slug}&quot;
     }
   }
 }
 </pre>
   <div class="controls-row" style="margin-top:10px;margin-bottom:0;">
-    <button type="button" class="btn btn-primary" data-copy-target="#int-agency-extremely-agency-code-cursor">Copy Cursor Config (Free)</button>
+    <button type="button" class="btn btn-primary" data-copy-target="#int-ai-ganju-ganju-code-cursor">Copy Cursor Config (Free)</button>
     <button type="button" class="btn btn-pro" data-open-pro-modal="1">Export All 8 Clients + .env.example Bundle ($19 Pro)</button>
   </div>
-</div><div id="int-agency-extremely-agency-panel-vscode" data-tab-panel="int-agency-extremely-agency" class="hidden">
+</div><div id="int-ai-ganju-ganju-panel-vscode" data-tab-panel="int-ai-ganju-ganju" class="hidden">
   <div class="path-hint">
     <strong>VS Code / Copilot</strong> (JSON &middot; root <code>servers</code>) &mdash;
     macOS/Linux: <code>.vscode/mcp.json</code> | Windows: <code>.vscode\mcp.json</code>
   </div>
-  <pre class="code-box" id="int-agency-extremely-agency-code-vscode">{
+  <pre class="code-box" id="int-ai-ganju-ganju-code-vscode">{
   &quot;servers&quot;: {
-    &quot;agency-extremely-agency&quot;: {
-      &quot;type&quot;: &quot;stdio&quot;,
-      &quot;command&quot;: &quot;npx&quot;,
-      &quot;args&quot;: [
-        &quot;-y&quot;,
-        &quot;@extremely-agency/mcp&quot;
-      ]
+    &quot;ai-ganju-ganju&quot;: {
+      &quot;type&quot;: &quot;http&quot;,
+      &quot;url&quot;: &quot;https://mcp.ganju.ai/{project_slug}&quot;
     }
   }
 }
 </pre>
   <div class="controls-row" style="margin-top:10px;margin-bottom:0;">
-    <button type="button" class="btn btn-primary" data-copy-target="#int-agency-extremely-agency-code-vscode">Copy VS Code Config (Free)</button>
+    <button type="button" class="btn btn-primary" data-copy-target="#int-ai-ganju-ganju-code-vscode">Copy VS Code Config (Free)</button>
     <button type="button" class="btn btn-pro" data-open-pro-modal="1">Export All 8 Clients + .env.example Bundle ($19 Pro)</button>
   </div>
-</div><div id="int-agency-extremely-agency-panel-windsurf" data-tab-panel="int-agency-extremely-agency" class="hidden">
+</div><div id="int-ai-ganju-ganju-panel-windsurf" data-tab-panel="int-ai-ganju-ganju" class="hidden">
   <div class="path-hint">
     <strong>Windsurf</strong> (JSON &middot; root <code>mcpServers</code>) &mdash;
     macOS/Linux: <code>~/.codeium/windsurf/mcp_config.json</code> | Windows: <code>%USERPROFILE%\.codeium\windsurf\mcp_config.json</code>
   </div>
-  <pre class="code-box" id="int-agency-extremely-agency-code-windsurf">{
+  <pre class="code-box" id="int-ai-ganju-ganju-code-windsurf">{
   &quot;mcpServers&quot;: {
-    &quot;agency-extremely-agency&quot;: {
-      &quot;command&quot;: &quot;npx&quot;,
-      &quot;args&quot;: [
-        &quot;-y&quot;,
-        &quot;@extremely-agency/mcp&quot;
-      ]
+    &quot;ai-ganju-ganju&quot;: {
+      &quot;serverUrl&quot;: &quot;https://mcp.ganju.ai/{project_slug}&quot;
     }
   }
 }
 </pre>
   <div class="controls-row" style="margin-top:10px;margin-bottom:0;">
-    <button type="button" class="btn btn-primary" data-copy-target="#int-agency-extremely-agency-code-windsurf">Copy Windsurf Config (Free)</button>
+    <button type="button" class="btn btn-primary" data-copy-target="#int-ai-ganju-ganju-code-windsurf">Copy Windsurf Config (Free)</button>
     <button type="button" class="btn btn-pro" data-open-pro-modal="1">Export All 8 Clients + .env.example Bundle ($19 Pro)</button>
   </div>
-</div><div id="int-agency-extremely-agency-panel-zed" data-tab-panel="int-agency-extremely-agency" class="hidden">
+</div><div id="int-ai-ganju-ganju-panel-zed" data-tab-panel="int-ai-ganju-ganju" class="hidden">
   <div class="path-hint">
     <strong>Zed Editor</strong> (JSON &middot; root <code>context_servers</code>) &mdash;
     macOS/Linux: <code>~/.config/zed/settings.json</code> | Windows: <code>%APPDATA%\Zed\settings.json</code>
   </div>
-  <pre class="code-box" id="int-agency-extremely-agency-code-zed">{
+  <pre class="code-box" id="int-ai-ganju-ganju-code-zed">{
   &quot;context_servers&quot;: {
-    &quot;agency-extremely-agency&quot;: {
+    &quot;ai-ganju-ganju&quot;: {
       &quot;source&quot;: &quot;custom&quot;,
       &quot;command&quot;: {
         &quot;path&quot;: &quot;npx&quot;,
         &quot;args&quot;: [
           &quot;-y&quot;,
-          &quot;@extremely-agency/mcp&quot;
+          &quot;mcp-remote&quot;,
+          &quot;https://mcp.ganju.ai/{project_slug}&quot;
         ],
         &quot;env&quot;: {}
       }
@@ -231,35 +217,31 @@
 }
 </pre>
   <div class="controls-row" style="margin-top:10px;margin-bottom:0;">
-    <button type="button" class="btn btn-primary" data-copy-target="#int-agency-extremely-agency-code-zed">Copy Zed Config (Free)</button>
+    <button type="button" class="btn btn-primary" data-copy-target="#int-ai-ganju-ganju-code-zed">Copy Zed Config (Free)</button>
     <button type="button" class="btn btn-pro" data-open-pro-modal="1">Export All 8 Clients + .env.example Bundle ($19 Pro)</button>
   </div>
-</div><div id="int-agency-extremely-agency-panel-codex" data-tab-panel="int-agency-extremely-agency" class="hidden">
+</div><div id="int-ai-ganju-ganju-panel-codex" data-tab-panel="int-ai-ganju-ganju" class="hidden">
   <div class="path-hint">
     <strong>OpenAI Codex CLI</strong> (TOML &middot; root <code>mcp_servers</code>) &mdash;
     macOS/Linux: <code>~/.codex/config.toml</code> | Windows: <code>%USERPROFILE%\.codex\config.toml</code>
   </div>
-  <pre class="code-box" id="int-agency-extremely-agency-code-codex">[mcp_servers.agency-extremely-agency]
-command = &quot;npx&quot;
-args = [&quot;-y&quot;, &quot;@extremely-agency/mcp&quot;]
+  <pre class="code-box" id="int-ai-ganju-ganju-code-codex">[mcp_servers.ai-ganju-ganju]
+url = &quot;https://mcp.ganju.ai/{project_slug}&quot;
 </pre>
   <div class="controls-row" style="margin-top:10px;margin-bottom:0;">
-    <button type="button" class="btn btn-primary" data-copy-target="#int-agency-extremely-agency-code-codex">Copy Codex (TOML) Config (Free)</button>
+    <button type="button" class="btn btn-primary" data-copy-target="#int-ai-ganju-ganju-code-codex">Copy Codex (TOML) Config (Free)</button>
     <button type="button" class="btn btn-pro" data-open-pro-modal="1">Export All 8 Clients + .env.example Bundle ($19 Pro)</button>
   </div>
-</div><div id="int-agency-extremely-agency-panel-cline" data-tab-panel="int-agency-extremely-agency" class="hidden">
+</div><div id="int-ai-ganju-ganju-panel-cline" data-tab-panel="int-ai-ganju-ganju" class="hidden">
   <div class="path-hint">
     <strong>Cline / Roo Code</strong> (JSON &middot; root <code>mcpServers</code>) &mdash;
     macOS/Linux: <code>~/Library/Application Support/Code/User/globalStorage/saoudrizwan.claude-dev/settings/cline_mcp_settings.json</code> | Windows: <code>%APPDATA%\Code\User\globalStorage\saoudrizwan.claude-dev\settings\cline_mcp_settings.json</code>
   </div>
-  <pre class="code-box" id="int-agency-extremely-agency-code-cline">{
+  <pre class="code-box" id="int-ai-ganju-ganju-code-cline">{
   &quot;mcpServers&quot;: {
-    &quot;agency-extremely-agency&quot;: {
-      &quot;command&quot;: &quot;npx&quot;,
-      &quot;args&quot;: [
-        &quot;-y&quot;,
-        &quot;@extremely-agency/mcp&quot;
-      ],
+    &quot;ai-ganju-ganju&quot;: {
+      &quot;type&quot;: &quot;streamableHttp&quot;,
+      &quot;url&quot;: &quot;https://mcp.ganju.ai/{project_slug}&quot;,
       &quot;disabled&quot;: false,
       &quot;alwaysAllow&quot;: []
     }
@@ -267,7 +249,7 @@ args = [&quot;-y&quot;, &quot;@extremely-agency/mcp&quot;]
 }
 </pre>
   <div class="controls-row" style="margin-top:10px;margin-bottom:0;">
-    <button type="button" class="btn btn-primary" data-copy-target="#int-agency-extremely-agency-code-cline">Copy Cline Config (Free)</button>
+    <button type="button" class="btn btn-primary" data-copy-target="#int-ai-ganju-ganju-code-cline">Copy Cline Config (Free)</button>
     <button type="button" class="btn btn-pro" data-open-pro-modal="1">Export All 8 Clients + .env.example Bundle ($19 Pro)</button>
   </div>
 </div>
@@ -277,20 +259,14 @@ args = [&quot;-y&quot;, &quot;@extremely-agency/mcp&quot;]
   <div class="panel">
     <div class="panel-head">
       <h2 class="panel-title">Claude Code CLI &amp; Windows <code>cmd /c</code></h2>
-      <button type="button" class="btn btn-sm" data-copy-target="#int-cli-agency-extremely-agency">Copy CLI</button>
+      <button type="button" class="btn btn-sm" data-copy-target="#int-cli-ai-ganju-ganju">Copy CLI</button>
     </div>
-    <pre class="code-box" id="int-cli-agency-extremely-agency" style="min-height:90px;">claude mcp add agency-extremely-agency -- npx -y @extremely-agency/mcp</pre>
+    <pre class="code-box" id="int-cli-ai-ganju-ganju" style="min-height:90px;">claude mcp add --transport http ai-ganju-ganju &#x27;https://mcp.ganju.ai/{project_slug}&#x27;</pre>
     <div class="muted" style="font-size:0.78rem;margin:10px 0 6px;">Windows <code>cmd /c</code> Cursor/Claude snippet:</div>
     <pre class="code-box" style="min-height:120px;">{
   &quot;mcpServers&quot;: {
-    &quot;agency-extremely-agency&quot;: {
-      &quot;command&quot;: &quot;cmd&quot;,
-      &quot;args&quot;: [
-        &quot;/c&quot;,
-        &quot;npx&quot;,
-        &quot;-y&quot;,
-        &quot;@extremely-agency/mcp&quot;
-      ]
+    &quot;ai-ganju-ganju&quot;: {
+      &quot;url&quot;: &quot;https://mcp.ganju.ai/{project_slug}&quot;
     }
   }
 }
@@ -299,43 +275,43 @@ args = [&quot;-y&quot;, &quot;@extremely-agency/mcp&quot;]
   <div class="panel">
     <div class="panel-head">
       <h2 class="panel-title">Secret Hygiene &amp; <code>.env.example</code> Checklist</h2>
-      <button type="button" class="btn btn-sm" data-copy-target="#int-env-agency-extremely-agency">Copy .env.example</button>
+      <button type="button" class="btn btn-sm" data-copy-target="#int-env-ai-ganju-ganju">Copy .env.example</button>
     </div>
     <p class="muted" style="font-size:0.83rem;margin-top:0;">
       Never hardcode plaintext tokens inside committed <code>.mcp.json</code> or <code>config.toml</code> files. Reference environment placeholders instead:
     </p>
-    <pre class="code-box" id="int-env-agency-extremely-agency" style="min-height:120px;">EXTREMELY_API_KEY=your_extremely_api_key_here</pre>
+    <pre class="code-box" id="int-env-ai-ganju-ganju" style="min-height:120px;">GANJU_BEARER_TOKEN=your_ganju_bearer_token_here</pre>
   </div>
 </section>
 
-<section class="section-block"><div class="section-head"><h2>Related coding-ide 8-Client Guides</h2></div><div class="card-grid"><article class="card">
+<section class="section-block"><div class="section-head"><h2>Related databases-data 8-Client Guides</h2></div><div class="card-grid"><article class="card">
   <div>
     <span class="badge">stdio-pypi</span>
-    <h3 style="margin-top:8px;"><a href="ai-arsentev-arsguard.html">ArsGuard</a></h3>
-    <p>Detect prompt injections in emails, web pages and tool outputs before your agent acts (EN, ES, RU).</p>
+    <h3 style="margin-top:8px;"><a href="ai-agami-agami-core.html">Agami</a></h3>
+    <p>Governed semantic model for AI-to-database access. Read-only SQL with a receipt. Runs locally.</p>
   </div>
-  <a href="ai-arsentev-arsguard.html">8-Client Snippets &rarr;</a>
+  <a href="ai-agami-agami-core.html">8-Client Snippets &rarr;</a>
 </article><article class="card">
   <div>
-    <span class="badge">stdio-pypi</span>
-    <h3 style="margin-top:8px;"><a href="ai-arsentev-contextburn.html">contextburn</a></h3>
-    <p>Run efficiency for coding agents: share of paid tokens that became output, not context re-reading.</p>
+    <span class="badge">stdio-npm</span>
+    <h3 style="margin-top:8px;"><a href="ai-dinglebear-cortex.html">Cortex RMCP</a></h3>
+    <p>Self-hosted homelab log intelligence over MCP, CLI, and REST with SQLite/FTS.</p>
   </div>
-  <a href="ai-arsentev-contextburn.html">8-Client Snippets &rarr;</a>
+  <a href="ai-dinglebear-cortex.html">8-Client Snippets &rarr;</a>
 </article><article class="card">
   <div>
-    <span class="badge">stdio-pypi</span>
-    <h3 style="margin-top:8px;"><a href="ai-codenib-codenib.html">CodeNib</a></h3>
-    <p>Source-linked CodeGraph exploration, ranked search, and static navigation for coding agents.</p>
+    <span class="badge">streamable-http</span>
+    <h3 style="margin-top:8px;"><a href="ai-argushq-enforcement-database.html">ai.argushq/enforcement-database</a></h3>
+    <p>Search Argus HQ public FDA enforcement data: warning letters, recalls, approvals, 483s.</p>
   </div>
-  <a href="ai-codenib-codenib.html">8-Client Snippets &rarr;</a>
+  <a href="ai-argushq-enforcement-database.html">8-Client Snippets &rarr;</a>
 </article><article class="card">
   <div>
-    <span class="badge">stdio-pypi</span>
-    <h3 style="margin-top:8px;"><a href="ai-datavidence-datavidence-financials.html">Datavidence Financials</a></h3>
-    <p>Normalized US-GAAP financial statements &amp; fundamentals from SEC EDGAR, as MCP tools for LLM agents.</p>
+    <span class="badge">streamable-http</span>
+    <h3 style="margin-top:8px;"><a href="ai-clema-mcp.html">Clema</a></h3>
+    <p>Higher-ed IR data requests plus IPEDS and College Scorecard SQL, from any AI client.</p>
   </div>
-  <a href="ai-datavidence-datavidence-financials.html">8-Client Snippets &rarr;</a>
+  <a href="ai-clema-mcp.html">8-Client Snippets &rarr;</a>
 </article></div></section>
 
   </main>
@@ -343,7 +319,7 @@ args = [&quot;-y&quot;, &quot;@extremely-agency/mcp&quot;]
   <div class="container footer-inner">
     <div>
       <strong style="color:var(--text);">MCPConfigBridge</strong> &mdash; Deterministic 8-Client MCP Config Transpiler &amp; Secret Hygiene Guard.
-      <div>Synced official servers: <strong>1473</strong> &middot; Curated stacks: <strong>20</strong> &middot; Last build: <code>2026-12-19T23:31:52Z</code></div>
+      <div>Synced official servers: <strong>1471</strong> &middot; Curated stacks: <strong>20</strong> &middot; Last build: <code>2026-12-20T23:35:43Z</code></div>
     </div>
     <div class="footer-links">
       <a href="../index.html">Transpiler Studio</a>
