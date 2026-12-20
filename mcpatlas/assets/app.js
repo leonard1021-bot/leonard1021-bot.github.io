@@ -1,7 +1,7 @@
 (function () {
   "use strict";
 
-  const STATIC_SLUGS = new Set(["ai-aistlabs-aistlabs", "ai-amz666-amz666-mcp", "ai-ankimcp-anki-mcp-server", "ai-audiopod-audiopod", "ai-augmentev-fabric-verify", "ai-bowmark-bowmark", "ai-brainmemory-brain", "ai-browse-browse-ai", "ai-cartesia-mcp", "ai-chainhilt-wallet", "ai-chronary-mcp", "ai-cuehuman-mcp", "ai-customergpt-customergpt", "ai-dashlink-dashlink-mcp", "ai-dinglebear-labby", "ai-dos-law", "ai-dubbly-dubbly", "ai-elicitly-elicitly", "ai-epicaeo-epicaeo", "ai-exa-exa", "ai-flinger-mcp", "ai-ganju-ganju", "ai-gateco-gateco", "ai-getmarrow-marrow", "ai-getperspective-mcp"]);
+  const STATIC_SLUGS = new Set(["ai-aistlabs-aistlabs", "ai-allgas-mcp", "ai-ankimcp-anki-mcp-server", "ai-audiopod-audiopod", "ai-borealhost-mcp", "ai-bowmark-bowmark", "ai-cartesia-mcp", "ai-chainhilt-wallet", "ai-chronary-mcp", "ai-cpabrain-cpa-brain", "ai-cuehuman-mcp", "ai-customergpt-customergpt", "ai-dablock-visibility-index", "ai-dabyte-visibility-index", "ai-dashlink-dashlink-mcp", "ai-dinglebear-labby", "ai-dos-law", "ai-echoteka-mastering", "ai-epicaeo-epicaeo", "ai-exa-exa", "ai-foreverlearning-conversations", "ai-foreverlearning-learn", "ai-foreverlearning-memory", "ai-foreverlearning-safety", "ai-foura-mcp"]);
   const PAGE_SIZE = 30;
 
   const state = {
