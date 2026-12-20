@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>unsloth/Qwen3.5-9B-GGUF GGUF Quantizations, VRAM Fit &amp; Ollama Commands | GGUFAtlas</title>
+  <meta name="description" content="Compare 22 GGUF quantizations for unsloth/Qwen3.5-9B-GGUF (9.0B, qwen35) with exact 8K/32K VRAM estimates and 1-click Ollama commands.">
+  <link rel="canonical" href="https://leonard1021-bot.github.io/ggufatlas/models/unsloth-qwen3-5-9b-gguf.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="unsloth/Qwen3.5-9B-GGUF GGUF Quantizations, VRAM Fit &amp; Ollama Commands | GGUFAtlas">
+  <meta property="og:description" content="Compare 22 GGUF quantizations for unsloth/Qwen3.5-9B-GGUF (9.0B, qwen35) with exact 8K/32K VRAM estimates and 1-click Ollama commands.">
+  <meta property="og:url" content="https://leonard1021-bot.github.io/ggufatlas/models/unsloth-qwen3-5-9b-gguf.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="../assets/styles.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "unsloth/Qwen3.5-9B-GGUF GGUF",
+  "applicationCategory": "DeveloperApplication",
+  "operatingSystem": "Linux, macOS, Windows",
+  "url": "https://leonard1021-bot.github.io/ggufatlas/models/unsloth-qwen3-5-9b-gguf.html",
+  "downloadUrl": "https://huggingface.co/unsloth/Qwen3.5-9B-GGUF",
+  "softwareVersion": "Q4_K_M",
+  "description": "Quantized GGUF weights and VRAM compatibility guide for unsloth/Qwen3.5-9B-GGUF (qwen35, 9.0B)."
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is the best GGUF quantization for unsloth/Qwen3.5-9B-GGUF?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Q4_K_M offers the best speed-to-perplexity balance for most local GPUs, requiring roughly 8GB VRAM at 8K context."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I run unsloth/Qwen3.5-9B-GGUF directly in Ollama?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Run `ollama run hf.co/unsloth/Qwen3.5-9B-GGUF:Q4_K_M` in your terminal with Ollama v0.3+ installed to stream the exact Hugging Face GGUF quantization."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What architecture and context window does unsloth/Qwen3.5-9B-GGUF use?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It uses the qwen35 architecture (9.0B parameters) with a native max context length of 262,144 tokens."
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+  <header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="../index.html">
+      <span class="brand-mark">G</span>
+      <span>GGUFAtlas</span>
+      <span class="brand-badge">Zero-Upload VRAM Fit</span>
+    </a>
+    <nav class="main-nav" aria-label="Primary Navigation">
+      <a href="../index.html">VRAM Fit Matrix</a>
+      <a href="../index.html#vram-tiers-hub">VRAM Tiers</a>
+      <a href="../index.html#arch-hub">Architectures</a>
+      <a href="../index.html#models-hub">Top Models</a>
+      <a href="https://leonard1021-bot.github.io/mcpatlas/">MCPAtlas</a>
+      <a href="https://leonard1021-bot.github.io/mcpconfigbridge/">MCPConfigBridge</a>
+      <a href="https://leonard1021-bot.github.io/comfynodeatlas/">ComfyNodeAtlas</a>
+      <a href="https://leonard1021-bot.github.io/">AutoMint Labs</a>
+      <a href="../lite/ggufatlas_lite_pack.zip">Free Lite CLI</a>
+      <a class="nav-pro-btn" href="https://buy.polar.sh/polar_cl_7vooEcFNYqeBvaoRI29Quzj9IY7Zdxapn3Slm1LoveX" data-open-pro-modal="1">Pro Fleet Pack ($19)</a>
+    </nav>
+  </div>
+</header>
+  <main class="container">
+    <nav class="breadcrumbs" aria-label="Breadcrumb">
+  <a href="../index.html">GGUFAtlas</a> &rsaquo; <a href="../architectures/qwen35.html">qwen35</a> &rsaquo; <span>unsloth/Qwen3.5-9B-GGUF</span>
+</nav>
+
+<section class="hero" style="padding-top:10px;">
+  <h1>unsloth/Qwen3.5-9B-GGUF &mdash; GGUF Quantization &amp; VRAM Fit Guide</h1>
+  <p>
+    Complete quantization matrix for <strong>unsloth/Qwen3.5-9B-GGUF</strong> (9.0B, architecture <code>qwen35</code>,
+    license <code>apache-2.0</code>). All sharded GGUF weights and KV cache estimates are precomputed for 8K &amp; 32K contexts.
+  </p>
+  <div class="stats-bar">
+    <span class="stat-pill">Architecture: <strong>qwen35</strong></span>
+    <span class="stat-pill">Parameters: <strong>9.0B</strong></span>
+    <span class="stat-pill">Max Context: <strong>262,144</strong></span>
+    <span class="stat-pill">Variants: <strong>22</strong></span>
+    <span class="stat-pill">Downloads: <strong>3,743,637</strong></span>
+  </div>
+</section>
+
+<section class="panel" style="margin-bottom:24px;">
+  <div class="panel-head">
+    <h2>Quick-Run Commands (Q4_K_M Recommended)</h2>
+    <div class="controls-row" style="margin-bottom:0;">
+      <a class="btn btn-sm" href="https://huggingface.co/unsloth/Qwen3.5-9B-GGUF" target="_blank" rel="noopener noreferrer">Open on Hugging Face</a>
+      <button type="button" class="btn btn-sm btn-primary" data-open-pro-modal="1">Export Modelfile + Docker Compose ($19)</button>
+    </div>
+  </div>
+  <div class="cmd-box"><code>ollama run hf.co/unsloth/Qwen3.5-9B-GGUF:Q4_K_M</code><button type="button" class="btn btn-sm" data-copy-text="ollama run hf.co/unsloth/Qwen3.5-9B-GGUF:Q4_K_M">Copy Ollama</button></div>
+  <div class="cmd-box"><code>llama-server -hf unsloth/Qwen3.5-9B-GGUF:Q4_K_M -c 8192</code><button type="button" class="btn btn-sm" data-copy-text="llama-server -hf unsloth/Qwen3.5-9B-GGUF:Q4_K_M -c 8192">Copy llama-server</button></div>
+</section>
+
+<section class="section-block">
+  <div class="section-head">
+    <h2>All GGUF Quantizations &amp; Estimated VRAM (22 Variants)</h2>
+    <span class="muted">Includes 10% runtime overhead + 0.6 GB CUDA context buffer</span>
+  </div>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>Quantization</th>
+          <th>Weights Size</th>
+          <th>Est. VRAM (8K)</th>
+          <th>Est. VRAM (32K)</th>
+          <th>Min GPU Tier</th>
+          <th>Ollama Command</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td><strong>UD-IQ2_XXS</strong><div class="muted" style="font-size:0.75rem;">Qwen3.5-9B-UD-IQ2_XXS.gguf</div></td><td><code>2.97 GB</code></td><td><code>4.97 GB</code></td><td><code>8.27 GB</code></td><td><span class="badge badge-fit">8GB</span></td><td><div class="cmd-box" style="margin-top:0;"><code>ollama run hf.co/unsloth/Qwen3.5-9B-GGUF:UD-IQ2_XXS</code><button type="button" class="btn btn-sm" data-copy-text="ollama run hf.co/unsloth/Qwen3.5-9B-GGUF:UD-IQ2_XXS">Copy</button></div></td></tr><tr><td><strong>UD-IQ2_M</strong><div class="muted" style="font-size:0.75rem;">Qwen3.5-9B-UD-IQ2_M.gguf</div></td><td><code>3.40 GB</code></td><td><code>5.44 GB</code></td><td><code>8.74 GB</code></td><td><span class="badge badge-fit">8GB</span></td><td><div class="cmd-box" style="margin-top:0;"><code>ollama run hf.co/unsloth/Qwen3.5-9B-GGUF:UD-IQ2_M</code><button type="button" class="btn btn-sm" data-copy-text="ollama run hf.co/unsloth/Qwen3.5-9B-GGUF:UD-IQ2_M">Copy</button></div></td></tr><tr><td><strong>UD-IQ3_XXS</strong><div class="muted" style="font-size:0.75rem;">Qwen3.5-9B-UD-IQ3_XXS.gguf</div></td><td><code>3.74 GB</code></td><td><code>5.81 GB</code></td><td><code>9.11 GB</code></td><td><span class="badge badge-fit">8GB</span></td><td><div class="cmd-box" style="margin-top:0;"><code>ollama run hf.co/unsloth/Qwen3.5-9B-GGUF:UD-IQ3_XXS</code><button type="button" class="btn btn-sm" data-copy-text="ollama run hf.co/unsloth/Qwen3.5-9B-GGUF:UD-IQ3_XXS">Copy</button></div></td></tr><tr><td><strong>Q3_K_S</strong><div class="muted" style="font-size:0.75rem;">Qwen3.5-9B-Q3_K_S.gguf</div></td><td><code>4.02 GB</code></td><td><code>6.12 GB</code></td><td><code>9.42 GB</code></td><td><span class="badge badge-fit">8GB</span></td><td><div class="cmd-box" style="margin-top:0;"><code>ollama run hf.co/unsloth/Qwen3.5-9B-GGUF:Q3_K_S</code><button type="button" class="btn btn-sm" data-copy-text="ollama run hf.co/unsloth/Qwen3.5-9B-GGUF:Q3_K_S">Copy</button></div></td></tr><tr><td><strong>UD-Q2_K_XL</strong><div class="muted" style="font-size:0.75rem;">Qwen3.5-9B-UD-Q2_K_XL.gguf</div></td><td><code>3.84 GB</code></td><td><code>5.92 GB</code></td><td><code>9.22 GB</code></td><td><span class="badge badge-fit">8GB</span></td><td><div class="cmd-box" style="margin-top:0;"><code>ollama run hf.co/unsloth/Qwen3.5-9B-GGUF:UD-Q2_K_XL</code><button type="button" class="btn btn-sm" data-copy-text="ollama run hf.co/unsloth/Qwen3.5-9B-GGUF:UD-Q2_K_XL">Copy</button></div></td></tr><tr><td><strong>Q3_K_M</strong><div class="muted" style="font-size:0.75rem;">Qwen3.5-9B-Q3_K_M.gguf</div></td><td><code>4.35 GB</code></td><td><code>6.49 GB</code></td><td><code>9.79 GB</code></td><td><span class="badge badge-fit">8GB</span></td><td><div class="cmd-box" style="margin-top:0;"><code>ollama run hf.co/unsloth/Qwen3.5-9B-GGUF:Q3_K_M</code><button type="button" class="btn btn-sm" data-copy-text="ollama run hf.co/unsloth/Qwen3.5-9B-GGUF:Q3_K_M">Copy</button></div></td></tr><tr><td><strong>IQ4_XS</strong><div class="muted" style="font-size:0.75rem;">Qwen3.5-9B-IQ4_XS.gguf</div></td><td><code>4.81 GB</code></td><td><code>7.00 GB</code></td><td><code>10.30 GB</code></td><td><span class="badge badge-fit">8GB</span></td><td><div class="cmd-box" style="margin-top:0;"><code>ollama run hf.co/unsloth/Qwen3.5-9B-GGUF:IQ4_XS</code><button type="button" class="btn btn-sm" data-copy-text="ollama run hf.co/unsloth/Qwen3.5-9B-GGUF:IQ4_XS">Copy</button></div></td></tr><tr><td><strong>UD-Q3_K_XL</strong><div class="muted" style="font-size:0.75rem;">Qwen3.5-9B-UD-Q3_K_XL.gguf</div></td><td><code>4.71 GB</code></td><td><code>6.88 GB</code></td><td><code>10.18 GB</code></td><td><span class="badge badge-fit">8GB</span></td><td><div class="cmd-box" style="margin-top:0;"><code>ollama run hf.co/unsloth/Qwen3.5-9B-GGUF:UD-Q3_K_XL</code><button type="button" class="btn btn-sm" data-copy-text="ollama run hf.co/unsloth/Qwen3.5-9B-GGUF:UD-Q3_K_XL">Copy</button></div></td></tr><tr><td><strong>IQ4_NL</strong><div class="muted" style="font-size:0.75rem;">Qwen3.5-9B-IQ4_NL.gguf</div></td><td><code>5.00 GB</code></td><td><code>7.20 GB</code></td><td><code>10.50 GB</code></td><td><span class="badge badge-fit">8GB</span></td><td><div class="cmd-box" style="margin-top:0;"><code>ollama run hf.co/unsloth/Qwen3.5-9B-GGUF:IQ4_NL</code><button type="button" class="btn btn-sm" data-copy-text="ollama run hf.co/unsloth/Qwen3.5-9B-GGUF:IQ4_NL">Copy</button></div></td></tr><tr><td><strong>Q4_0</strong><div class="muted" style="font-size:0.75rem;">Qwen3.5-9B-Q4_0.gguf</div></td><td><code>5.01 GB</code></td><td><code>7.21 GB</code></td><td><code>10.51 GB</code></td><td><span class="badge badge-fit">8GB</span></td><td><div class="cmd-box" style="margin-top:0;"><code>ollama run hf.co/unsloth/Qwen3.5-9B-GGUF:Q4_0</code><button type="button" class="btn btn-sm" data-copy-text="ollama run hf.co/unsloth/Qwen3.5-9B-GGUF:Q4_0">Copy</button></div></td></tr><tr><td><strong>Q4_K_S</strong><div class="muted" style="font-size:0.75rem;">Qwen3.5-9B-Q4_K_S.gguf</div></td><td><code>5.02 GB</code></td><td><code>7.23 GB</code></td><td><code>10.53 GB</code></td><td><span class="badge badge-fit">8GB</span></td><td><div class="cmd-box" style="margin-top:0;"><code>ollama run hf.co/unsloth/Qwen3.5-9B-GGUF:Q4_K_S</code><button type="button" class="btn btn-sm" data-copy-text="ollama run hf.co/unsloth/Qwen3.5-9B-GGUF:Q4_K_S">Copy</button></div></td></tr><tr><td><strong>Q4_K_M</strong><div class="muted" style="font-size:0.75rem;">Qwen3.5-9B-Q4_K_M.gguf</div></td><td><code>5.29 GB</code></td><td><code>7.52 GB</code></td><td><code>10.82 GB</code></td><td><span class="badge badge-fit">8GB</span></td><td><div class="cmd-box" style="margin-top:0;"><code>ollama run hf.co/unsloth/Qwen3.5-9B-GGUF:Q4_K_M</code><button type="button" class="btn btn-sm" data-copy-text="ollama run hf.co/unsloth/Qwen3.5-9B-GGUF:Q4_K_M">Copy</button></div></td></tr><tr><td><strong>Q4_1</strong><div class="muted" style="font-size:0.75rem;">Qwen3.5-9B-Q4_1.gguf</div></td><td><code>5.44 GB</code></td><td><code>7.68 GB</code></td><td><code>10.98 GB</code></td><td><span class="badge badge-fit">8GB</span></td><td><div class="cmd-box" style="margin-top:0;"><code>ollama run hf.co/unsloth/Qwen3.5-9B-GGUF:Q4_1</code><button type="button" class="btn btn-sm" data-copy-text="ollama run hf.co/unsloth/Qwen3.5-9B-GGUF:Q4_1">Copy</button></div></td></tr><tr><td><strong>UD-Q4_K_XL</strong><div class="muted" style="font-size:0.75rem;">Qwen3.5-9B-UD-Q4_K_XL.gguf</div></td><td><code>5.56 GB</code></td><td><code>7.81 GB</code></td><td><code>11.11 GB</code></td><td><span class="badge badge-fit">8GB</span></td><td><div class="cmd-box" style="margin-top:0;"><code>ollama run hf.co/unsloth/Qwen3.5-9B-GGUF:UD-Q4_K_XL</code><button type="button" class="btn btn-sm" data-copy-text="ollama run hf.co/unsloth/Qwen3.5-9B-GGUF:UD-Q4_K_XL">Copy</button></div></td></tr><tr><td><strong>Q5_K_S</strong><div class="muted" style="font-size:0.75rem;">Qwen3.5-9B-Q5_K_S.gguf</div></td><td><code>5.92 GB</code></td><td><code>8.22 GB</code></td><td><code>11.52 GB</code></td><td><span class="badge badge-fit">12GB</span></td><td><div class="cmd-box" style="margin-top:0;"><code>ollama run hf.co/unsloth/Qwen3.5-9B-GGUF:Q5_K_S</code><button type="button" class="btn btn-sm" data-copy-text="ollama run hf.co/unsloth/Qwen3.5-9B-GGUF:Q5_K_S">Copy</button></div></td></tr><tr><td><strong>Q5_K_M</strong><div class="muted" style="font-size:0.75rem;">Qwen3.5-9B-Q5_K_M.gguf</div></td><td><code>6.13 GB</code></td><td><code>8.44 GB</code></td><td><code>11.74 GB</code></td><td><span class="badge badge-fit">12GB</span></td><td><div class="cmd-box" style="margin-top:0;"><code>ollama run hf.co/unsloth/Qwen3.5-9B-GGUF:Q5_K_M</code><button type="button" class="btn btn-sm" data-copy-text="ollama run hf.co/unsloth/Qwen3.5-9B-GGUF:Q5_K_M">Copy</button></div></td></tr><tr><td><strong>UD-Q5_K_XL</strong><div class="muted" style="font-size:0.75rem;">Qwen3.5-9B-UD-Q5_K_XL.gguf</div></td><td><code>6.28 GB</code></td><td><code>8.61 GB</code></td><td><code>11.91 GB</code></td><td><span class="badge badge-fit">12GB</span></td><td><div class="cmd-box" style="margin-top:0;"><code>ollama run hf.co/unsloth/Qwen3.5-9B-GGUF:UD-Q5_K_XL</code><button type="button" class="btn btn-sm" data-copy-text="ollama run hf.co/unsloth/Qwen3.5-9B-GGUF:UD-Q5_K_XL">Copy</button></div></td></tr><tr><td><strong>Q6_K</strong><div class="muted" style="font-size:0.75rem;">Qwen3.5-9B-Q6_K.gguf</div></td><td><code>6.95 GB</code></td><td><code>9.34 GB</code></td><td><code>12.64 GB</code></td><td><span class="badge badge-fit">12GB</span></td><td><div class="cmd-box" style="margin-top:0;"><code>ollama run hf.co/unsloth/Qwen3.5-9B-GGUF:Q6_K</code><button type="button" class="btn btn-sm" data-copy-text="ollama run hf.co/unsloth/Qwen3.5-9B-GGUF:Q6_K">Copy</button></div></td></tr><tr><td><strong>UD-Q6_K_XL</strong><div class="muted" style="font-size:0.75rem;">Qwen3.5-9B-UD-Q6_K_XL.gguf</div></td><td><code>8.16 GB</code></td><td><code>10.67 GB</code></td><td><code>13.97 GB</code></td><td><span class="badge badge-fit">12GB</span></td><td><div class="cmd-box" style="margin-top:0;"><code>ollama run hf.co/unsloth/Qwen3.5-9B-GGUF:UD-Q6_K_XL</code><button type="button" class="btn btn-sm" data-copy-text="ollama run hf.co/unsloth/Qwen3.5-9B-GGUF:UD-Q6_K_XL">Copy</button></div></td></tr><tr><td><strong>Q8_0</strong><div class="muted" style="font-size:0.75rem;">Qwen3.5-9B-Q8_0.gguf</div></td><td><code>8.87 GB</code></td><td><code>11.46 GB</code></td><td><code>14.76 GB</code></td><td><span class="badge badge-fit">12GB</span></td><td><div class="cmd-box" style="margin-top:0;"><code>ollama run hf.co/unsloth/Qwen3.5-9B-GGUF:Q8_0</code><button type="button" class="btn btn-sm" data-copy-text="ollama run hf.co/unsloth/Qwen3.5-9B-GGUF:Q8_0">Copy</button></div></td></tr><tr><td><strong>UD-Q8_K_XL</strong><div class="muted" style="font-size:0.75rem;">Qwen3.5-9B-UD-Q8_K_XL.gguf</div></td><td><code>12.08 GB</code></td><td><code>14.99 GB</code></td><td><code>18.29 GB</code></td><td><span class="badge badge-fit">16GB</span></td><td><div class="cmd-box" style="margin-top:0;"><code>ollama run hf.co/unsloth/Qwen3.5-9B-GGUF:UD-Q8_K_XL</code><button type="button" class="btn btn-sm" data-copy-text="ollama run hf.co/unsloth/Qwen3.5-9B-GGUF:UD-Q8_K_XL">Copy</button></div></td></tr><tr><td><strong>BF16</strong><div class="muted" style="font-size:0.75rem;">Qwen3.5-9B-BF16.gguf</div></td><td><code>16.69 GB</code></td><td><code>20.06 GB</code></td><td><code>23.36 GB</code></td><td><span class="badge badge-tight">24GB</span></td><td><div class="cmd-box" style="margin-top:0;"><code>ollama run hf.co/unsloth/Qwen3.5-9B-GGUF:BF16</code><button type="button" class="btn btn-sm" data-copy-text="ollama run hf.co/unsloth/Qwen3.5-9B-GGUF:BF16">Copy</button></div></td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="section-block">
+  <div class="section-head">
+    <h2>Need Larger VRAM for High-Precision Quants (Q6_K / Q8_0 / BF16)?</h2>
+    <span class="muted">Spin up 24GB&ndash;80GB cloud GPUs in seconds</span>
+  </div>
+  <div class="affiliate-grid">
+  <div class="aff-card recommended">
+    <h4>Vast.ai Cloud GPU Marketplace (8GB)</h4>
+    <p>Rent RTX 4090, A6000, or H100 instances on-demand and pull GGUF weights directly with Ollama or <code>llama-server</code>.</p>
+    <a class="btn btn-sm btn-primary" href="https://cloud.vast.ai/?ref=ggufatlas" target="_blank" rel="noopener sponsored">Launch on Vast.ai &rarr;</a>
+  </div>
+  <div class="aff-card">
+    <h4>RunPod Cloud GPU Pods</h4>
+    <p>Spin up dedicated CUDA pods with persistent NVMe storage for multi-shard 70B+ GGUF inference.</p>
+    <a class="btn btn-sm" href="https://runpod.io/?ref=ggufatlas" target="_blank" rel="noopener sponsored">Launch on RunPod &rarr;</a>
+  </div>
+  <div class="aff-card">
+    <h4>DigitalOcean GPU Droplets</h4>
+    <p>Predictable enterprise H100 &amp; L40S GPU droplets ready for private team Ollama endpoints.</p>
+    <a class="btn btn-sm" href="https://www.digitalocean.com/products/gpu-droplets?ref=ggufatlas" target="_blank" rel="noopener sponsored">Deploy Droplet &rarr;</a>
+  </div>
+</div>
+</section>
+
+<section class="section-block">
+  <div class="section-head"><h2>Frequently Asked Questions</h2></div>
+  <div class="faq-list"><details><summary>What is the best GGUF quantization for unsloth/Qwen3.5-9B-GGUF?</summary><p>Q4_K_M offers the best speed-to-perplexity balance for most local GPUs, requiring roughly 8GB VRAM at 8K context.</p></details><details><summary>How do I run unsloth/Qwen3.5-9B-GGUF directly in Ollama?</summary><p>Run `ollama run hf.co/unsloth/Qwen3.5-9B-GGUF:Q4_K_M` in your terminal with Ollama v0.3+ installed to stream the exact Hugging Face GGUF quantization.</p></details><details><summary>What architecture and context window does unsloth/Qwen3.5-9B-GGUF use?</summary><p>It uses the qwen35 architecture (9.0B parameters) with a native max context length of 262,144 tokens.</p></details></div>
+</section>
+
+  </main>
+  <footer class="site-footer">
+  <div class="container footer-inner">
+    <div>
+      <strong style="color:var(--text);">GGUFAtlas</strong> &mdash; Local LLM GGUF Quantization, VRAM Compatibility &amp; Ollama Execution Hub.
+      <div>Indexed Repos: <strong>140</strong> &middot; GGUF Variants: <strong>1,941</strong> &middot; Architectures: <strong>36</strong> &middot; Build: <code>2026-12-20T12:11:04Z</code></div>
+    </div>
+    <div class="footer-links">
+      <a href="../index.html">VRAM Matrix</a>
+      <a href="https://leonard1021-bot.github.io/">AutoMint Labs</a>
+      <a href="https://leonard1021-bot.github.io/mcpatlas/">MCPAtlas</a>
+      <a href="https://leonard1021-bot.github.io/mcpconfigbridge/">MCPConfigBridge</a>
+      <a href="https://leonard1021-bot.github.io/comfynodeatlas/">ComfyNodeAtlas</a>
+      <a href="../v1/meta.json">v1/meta.json</a>
+      <a href="../v1/models.json">v1/models.json</a>
+      <a href="../v1/search_index.json">v1/search_index.json</a>
+      <a href="../sitemap.xml">Sitemap</a>
+    </div>
+  </div>
+</footer>
+  <div id="pro-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="pro-modal-title">
+  <div class="modal-card">
+    <div class="panel-head">
+      <h3 id="pro-modal-title">GGUFAtlas Pro Local AI Fleet Pack ($19)</h3>
+      <button type="button" class="btn btn-sm" id="pro-modal-close" aria-label="Close modal">&times; Close</button>
+    </div>
+    <p class="muted" style="margin:0;font-size:0.88rem;">
+      Browser VRAM fit checks &amp; command generation are 100% free forever. Upgrade once to export custom
+      <code>Modelfile</code> + <code>docker-compose.ollama.yml</code> ZIPs and unlock the offline CLI + SQLite catalog:
+    </p>
+    <ul class="modal-list">
+      <li><strong>Instant Custom Fleet ZIP:</strong> Export tailored <code>Modelfile</code>, <code>docker-compose.ollama.yml</code> (Ollama + Open WebUI), and preflight JSON from the browser.</li>
+      <li><strong>Offline Pro CLI &amp; SQLite Catalog (<code>pro/ggufatlas_pro_pack.zip</code>):</strong> Zero-dependency Python 3.12 <code>gguf_preflight.py</code> + bundled <code>gguf_catalog.json</code> &amp; <code>gguf_catalog.sqlite</code>.</li>
+    </ul>
+    <div class="controls-row">
+      <a class="btn btn-pro" href="https://buy.polar.sh/polar_cl_7vooEcFNYqeBvaoRI29Quzj9IY7Zdxapn3Slm1LoveX" target="_blank" rel="noopener noreferrer">Purchase Pro License on Polar ($19 One-Time)</a>
+      <a class="btn" href="../lite/ggufatlas_lite_pack.zip">Download Free Lite CLI</a>
+    </div>
+
+    <div class="license-box">
+      <label for="polar-license-input" style="display:block;font-size:0.84rem;font-weight:600;margin-bottom:8px;">
+        Enter your Polar Customer Portal License Key to unlock instant export:
+      </label>
+      <div class="controls-row" style="margin-bottom:8px;">
+        <input id="polar-license-input" class="input-text" style="flex:1;min-width:220px;" type="text" placeholder="e.g. AM-XXXX-XXXX-XXXX-XXXX" autocomplete="off">
+        <button type="button" class="btn btn-primary" id="polar-verify-btn">Verify &amp; Unlock Fleet Export</button>
+      </div>
+      <div id="polar-verify-status" class="alert-box hidden"></div>
+      <div id="pro-pack-download-link" class="hidden" style="margin-top:10px;">
+        <a class="btn btn-primary" href="../pro/ggufatlas_pro_pack.zip">Download Full Pro CLI &amp; SQLite Pack (ZIP)</a>
+      </div>
+    </div>
+  </div>
+</div>
+  <script src="../assets/app.js" defer></script>
+</body>
+</html>

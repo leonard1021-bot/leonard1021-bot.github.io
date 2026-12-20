@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>dflash GGUF Models, Quantizations &amp; VRAM Requirements | GGUFAtlas</title>
+  <meta name="description" content="Browse 2 dflash GGUF models on Hugging Face with exact VRAM tiers and Ollama run commands.">
+  <link rel="canonical" href="https://leonard1021-bot.github.io/ggufatlas/architectures/dflash.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="dflash GGUF Models, Quantizations &amp; VRAM Requirements | GGUFAtlas">
+  <meta property="og:description" content="Browse 2 dflash GGUF models on Hugging Face with exact VRAM tiers and Ollama run commands.">
+  <meta property="og:url" content="https://leonard1021-bot.github.io/ggufatlas/architectures/dflash.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="../assets/styles.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "dflash GGUF Models Directory",
+  "description": "Normalized directory of 2 dflash GGUF models with VRAM estimates.",
+  "url": "https://leonard1021-bot.github.io/ggufatlas/architectures/dflash.html"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How many dflash GGUF repositories are indexed in GGUFAtlas?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Currently 2 active dflash-architecture Hugging Face GGUF repositories are normalized with exact file sizes and VRAM tiers."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I run dflash GGUF models with Ollama and llama.cpp?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Copy any `ollama run hf.co/...` command from the table above or export a custom `Modelfile` using GGUFAtlas."
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+  <header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="../index.html">
+      <span class="brand-mark">G</span>
+      <span>GGUFAtlas</span>
+      <span class="brand-badge">Zero-Upload VRAM Fit</span>
+    </a>
+    <nav class="main-nav" aria-label="Primary Navigation">
+      <a href="../index.html">VRAM Fit Matrix</a>
+      <a href="../index.html#vram-tiers-hub">VRAM Tiers</a>
+      <a href="../index.html#arch-hub">Architectures</a>
+      <a href="../index.html#models-hub">Top Models</a>
+      <a href="https://leonard1021-bot.github.io/mcpatlas/">MCPAtlas</a>
+      <a href="https://leonard1021-bot.github.io/mcpconfigbridge/">MCPConfigBridge</a>
+      <a href="https://leonard1021-bot.github.io/comfynodeatlas/">ComfyNodeAtlas</a>
+      <a href="https://leonard1021-bot.github.io/">AutoMint Labs</a>
+      <a href="../lite/ggufatlas_lite_pack.zip">Free Lite CLI</a>
+      <a class="nav-pro-btn" href="https://buy.polar.sh/polar_cl_7vooEcFNYqeBvaoRI29Quzj9IY7Zdxapn3Slm1LoveX" data-open-pro-modal="1">Pro Fleet Pack ($19)</a>
+    </nav>
+  </div>
+</header>
+  <main class="container">
+    <nav class="breadcrumbs" aria-label="Breadcrumb">
+  <a href="../index.html">GGUFAtlas</a> &rsaquo; <span>Architecture: dflash</span>
+</nav>
+
+<section class="hero" style="padding-top:10px;">
+  <h1>dflash Architecture &mdash; GGUF Models &amp; VRAM Directory</h1>
+  <p>
+    Compare all <strong>2</strong> indexed <code>dflash</code> GGUF models on Hugging Face by parameter count,
+    context window, recommended quantization, and minimum GPU VRAM tier.
+  </p>
+</section>
+
+<section class="section-block">
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>Repository</th>
+          <th>Params</th>
+          <th>Max Ctx</th>
+          <th>Recommended Quant</th>
+          <th>Min VRAM</th>
+          <th>Ollama Command</th>
+        </tr>
+      </thead>
+      <tbody><tr><td><a href="../models/prism-ml-ternary-bonsai-2-9b-gguf.html"><strong>prism-ml/Ternary-Bonsai-2-9B-gguf</strong></a></td><td>1.5B</td><td><code>262,144</code></td><td><code>UNKNOWN</code> (2.25 GB)</td><td><span class="badge badge-violet">8GB</span></td><td><div class="cmd-box" style="margin-top:0;"><code>ollama run hf.co/prism-ml/Ternary-Bonsai-2-9B-gguf:Ternary-Bonsai-2-9B-PQ2_0.gguf</code><button type="button" class="btn btn-sm" data-copy-text="ollama run hf.co/prism-ml/Ternary-Bonsai-2-9B-gguf:Ternary-Bonsai-2-9B-PQ2_0.gguf">Copy</button></div></td></tr><tr><td><a href="../models/peasantsmith-glm-5-3-flash-maya-gguf.html"><strong>peasantsmith/GLM-5.3-Flash-Maya-GGUF</strong></a></td><td>1.2B</td><td><code>1,048,576</code></td><td><code>UNKNOWN</code> (0.00 GB)</td><td><span class="badge badge-violet">8GB</span></td><td><div class="cmd-box" style="margin-top:0;"><code>ollama run hf.co/peasantsmith/GLM-5.3-Flash-Maya-GGUF:GLM-5.3-Flash-refusal-direction.gguf</code><button type="button" class="btn btn-sm" data-copy-text="ollama run hf.co/peasantsmith/GLM-5.3-Flash-Maya-GGUF:GLM-5.3-Flash-refusal-direction.gguf">Copy</button></div></td></tr></tbody>
+    </table>
+  </div>
+</section>
+
+<section class="section-block">
+  <div class="section-head"><h2>FAQ</h2></div>
+  <div class="faq-list"><details><summary>How many dflash GGUF repositories are indexed in GGUFAtlas?</summary><p>Currently 2 active dflash-architecture Hugging Face GGUF repositories are normalized with exact file sizes and VRAM tiers.</p></details><details><summary>Can I run dflash GGUF models with Ollama and llama.cpp?</summary><p>Yes. Copy any `ollama run hf.co/...` command from the table above or export a custom `Modelfile` using GGUFAtlas.</p></details></div>
+</section>
+
+  </main>
+  <footer class="site-footer">
+  <div class="container footer-inner">
+    <div>
+      <strong style="color:var(--text);">GGUFAtlas</strong> &mdash; Local LLM GGUF Quantization, VRAM Compatibility &amp; Ollama Execution Hub.
+      <div>Indexed Repos: <strong>140</strong> &middot; GGUF Variants: <strong>1,941</strong> &middot; Architectures: <strong>36</strong> &middot; Build: <code>2026-12-20T12:11:04Z</code></div>
+    </div>
+    <div class="footer-links">
+      <a href="../index.html">VRAM Matrix</a>
+      <a href="https://leonard1021-bot.github.io/">AutoMint Labs</a>
+      <a href="https://leonard1021-bot.github.io/mcpatlas/">MCPAtlas</a>
+      <a href="https://leonard1021-bot.github.io/mcpconfigbridge/">MCPConfigBridge</a>
+      <a href="https://leonard1021-bot.github.io/comfynodeatlas/">ComfyNodeAtlas</a>
+      <a href="../v1/meta.json">v1/meta.json</a>
+      <a href="../v1/models.json">v1/models.json</a>
+      <a href="../v1/search_index.json">v1/search_index.json</a>
+      <a href="../sitemap.xml">Sitemap</a>
+    </div>
+  </div>
+</footer>
+  <div id="pro-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="pro-modal-title">
+  <div class="modal-card">
+    <div class="panel-head">
+      <h3 id="pro-modal-title">GGUFAtlas Pro Local AI Fleet Pack ($19)</h3>
+      <button type="button" class="btn btn-sm" id="pro-modal-close" aria-label="Close modal">&times; Close</button>
+    </div>
+    <p class="muted" style="margin:0;font-size:0.88rem;">
+      Browser VRAM fit checks &amp; command generation are 100% free forever. Upgrade once to export custom
+      <code>Modelfile</code> + <code>docker-compose.ollama.yml</code> ZIPs and unlock the offline CLI + SQLite catalog:
+    </p>
+    <ul class="modal-list">
+      <li><strong>Instant Custom Fleet ZIP:</strong> Export tailored <code>Modelfile</code>, <code>docker-compose.ollama.yml</code> (Ollama + Open WebUI), and preflight JSON from the browser.</li>
+      <li><strong>Offline Pro CLI &amp; SQLite Catalog (<code>pro/ggufatlas_pro_pack.zip</code>):</strong> Zero-dependency Python 3.12 <code>gguf_preflight.py</code> + bundled <code>gguf_catalog.json</code> &amp; <code>gguf_catalog.sqlite</code>.</li>
+    </ul>
+    <div class="controls-row">
+      <a class="btn btn-pro" href="https://buy.polar.sh/polar_cl_7vooEcFNYqeBvaoRI29Quzj9IY7Zdxapn3Slm1LoveX" target="_blank" rel="noopener noreferrer">Purchase Pro License on Polar ($19 One-Time)</a>
+      <a class="btn" href="../lite/ggufatlas_lite_pack.zip">Download Free Lite CLI</a>
+    </div>
+
+    <div class="license-box">
+      <label for="polar-license-input" style="display:block;font-size:0.84rem;font-weight:600;margin-bottom:8px;">
+        Enter your Polar Customer Portal License Key to unlock instant export:
+      </label>
+      <div class="controls-row" style="margin-bottom:8px;">
+        <input id="polar-license-input" class="input-text" style="flex:1;min-width:220px;" type="text" placeholder="e.g. AM-XXXX-XXXX-XXXX-XXXX" autocomplete="off">
+        <button type="button" class="btn btn-primary" id="polar-verify-btn">Verify &amp; Unlock Fleet Export</button>
+      </div>
+      <div id="polar-verify-status" class="alert-box hidden"></div>
+      <div id="pro-pack-download-link" class="hidden" style="margin-top:10px;">
+        <a class="btn btn-primary" href="../pro/ggufatlas_pro_pack.zip">Download Full Pro CLI &amp; SQLite Pack (ZIP)</a>
+      </div>
+    </div>
+  </div>
+</div>
+  <script src="../assets/app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GGUFAtlas — Hugging Face GGUF Quantization, VRAM Fit &amp; Ollama Hub</title>
+  <meta name="description" content="Zero-upload GGUF VRAM compatibility matrix covering 140 Hugging Face repos and 1941 quantization variants with 1-click Ollama &amp; llama.cpp commands.">
+  <link rel="canonical" href="https://leonard1021-bot.github.io/ggufatlas/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="GGUFAtlas — Hugging Face GGUF Quantization, VRAM Fit &amp; Ollama Hub">
+  <meta property="og:description" content="Zero-upload GGUF VRAM compatibility matrix covering 140 Hugging Face repos and 1941 quantization variants with 1-click Ollama &amp; llama.cpp commands.">
+  <meta property="og:url" content="https://leonard1021-bot.github.io/ggufatlas/">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="assets/styles.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "GGUFAtlas",
+  "applicationCategory": "DeveloperApplication",
+  "operatingSystem": "Web, Linux, macOS, Windows",
+  "url": "https://leonard1021-bot.github.io/ggufatlas/",
+  "description": "Zero-Upload Hugging Face GGUF Quantization, VRAM Fit Matrix & Ollama Execution Hub",
+  "offers": {
+    "@type": "Offer",
+    "price": "19.00",
+    "priceCurrency": "USD",
+    "name": "GGUFAtlas Pro Local AI Fleet Pack"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "GGUFAtlas Hugging Face GGUF Quantization & VRAM Index",
+  "description": "Normalized directory of 140 Hugging Face GGUF repositories and 1941 quantization variants.",
+  "url": "https://leonard1021-bot.github.io/ggufatlas/v1/models.json"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How does GGUFAtlas calculate VRAM requirements?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "We sum exact Hugging Face .gguf shard byte sizes with deterministic FP16 KV cache memory derived from block count, embedding dimension, and target context length, plus a 10% runtime multiplier and 0.6 GB CUDA base overhead."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I run any Hugging Face GGUF model in Ollama?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Use Ollama's native Hugging Face bridge: `ollama run hf.co/<owner>/<repo>:<quant_tag>`, or click Copy on any row in the VRAM Fit Matrix."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is included in GGUFAtlas Pro ($19 one-time)?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "You unlock instant browser export of custom Modelfile + docker-compose.ollama.yml (Ollama + Open WebUI) ZIP kits plus the offline Python 3.12 stdlib CLI and indexed SQLite + JSON catalog."
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+  <header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">G</span>
+      <span>GGUFAtlas</span>
+      <span class="brand-badge">Zero-Upload VRAM Fit</span>
+    </a>
+    <nav class="main-nav" aria-label="Primary Navigation">
+      <a href="index.html">VRAM Fit Matrix</a>
+      <a href="index.html#vram-tiers-hub">VRAM Tiers</a>
+      <a href="index.html#arch-hub">Architectures</a>
+      <a href="index.html#models-hub">Top Models</a>
+      <a href="https://leonard1021-bot.github.io/mcpatlas/">MCPAtlas</a>
+      <a href="https://leonard1021-bot.github.io/mcpconfigbridge/">MCPConfigBridge</a>
+      <a href="https://leonard1021-bot.github.io/comfynodeatlas/">ComfyNodeAtlas</a>
+      <a href="https://leonard1021-bot.github.io/">AutoMint Labs</a>
+      <a href="lite/ggufatlas_lite_pack.zip">Free Lite CLI</a>
+      <a class="nav-pro-btn" href="https://buy.polar.sh/polar_cl_7vooEcFNYqeBvaoRI29Quzj9IY7Zdxapn3Slm1LoveX" data-open-pro-modal="1">Pro Fleet Pack ($19)</a>
+    </nav>
+  </div>
+</header>
+  <main class="container">
+    <section class="hero">
+  <h1>GGUFAtlas &mdash; Local LLM Quantization, VRAM Fit Matrix &amp; Ollama Hub</h1>
+  <p>
+    Instantly check which Hugging Face GGUF quantizations (<code>Q4_K_M</code>, <code>Q5_K_M</code>, <code>Q8_0</code>, <code>IQ4_XS</code>)
+    fit your GPU VRAM without OOM, copy exact <code>ollama run hf.co/...</code> commands, and export ready-to-deploy Docker fleets.
+  </p>
+  <div class="stats-bar">
+    <span class="stat-pill">GGUF Repos: <strong>140</strong></span>
+    <span class="stat-pill">Exact-Size Variants: <strong>1,941</strong></span>
+    <span class="stat-pill">Architectures: <strong>36</strong></span>
+    <span class="stat-pill">Data Source: <strong>Hugging Face Hub REST API</strong></span>
+  </div>
+</section>
+
+<div class="sponsor-banner">
+  <div>
+    <strong>Featured Inference / Cloud GPU / AI Workstation Sponsor ($29 / 30 days)</strong> &mdash;
+    <span class="muted">Reach local AI engineers deploying Ollama &amp; llama.cpp fleets.</span>
+  </div>
+  <div class="controls-row" style="margin-bottom:0;">
+    <a class="btn btn-sm" href="https://cloud.vast.ai/?ref=ggufatlas" target="_blank" rel="noopener sponsored">Vast.ai Cloud GPUs</a>
+    <a class="btn btn-sm" href="https://runpod.io/?ref=ggufatlas" target="_blank" rel="noopener sponsored">RunPod Pods</a>
+    <a class="btn btn-sm" href="https://www.digitalocean.com/products/gpu-droplets?ref=ggufatlas" target="_blank" rel="noopener sponsored">DigitalOcean GPU</a>
+  </div>
+</div>
+
+<section class="studio-grid" aria-label="Interactive VRAM Fit Matrix">
+  <div class="panel">
+    <div class="panel-head">
+      <h2>1. Select Your GPU VRAM &amp; Filter Models</h2>
+      <span class="muted" id="matrix-count-stat" style="font-size:0.8rem;">Loading search index...</span>
+    </div>
+    <div class="controls-row" role="group" aria-label="GPU VRAM Tier"><button type="button" class="btn" data-vram-tier="8">8GB VRAM</button><button type="button" class="btn" data-vram-tier="12">12GB VRAM</button><button type="button" class="btn active" data-vram-tier="16">16GB VRAM</button><button type="button" class="btn" data-vram-tier="24">24GB VRAM</button><button type="button" class="btn" data-vram-tier="48">48GB VRAM</button><button type="button" class="btn" data-vram-tier="80">80GB VRAM</button></div>
+    <div class="controls-row">
+      <input id="matrix-search-input" class="input-text" style="flex:1;min-width:190px;" type="search" placeholder="Search repo, model, or quant (e.g. qwen, llama, IQ4_XS)...">
+      <select id="matrix-ctx-select" class="select-box" aria-label="Target Context">
+        <option value="4096">4K Context (4,096)</option>
+        <option value="8192" selected>8K Context (8,192)</option>
+        <option value="32768">32K Context (32,768)</option>
+        <option value="131072">128K Context (131,072)</option>
+      </select>
+      <select id="matrix-arch-filter" class="select-box" aria-label="Architecture Filter">
+        <option value="all">All Architectures</option>
+      </select>
+      <select id="matrix-fit-filter" class="select-box" aria-label="Fit Filter">
+        <option value="all">All Fit Status</option>
+        <option value="runnable">Runnable (FIT + TIGHT)</option>
+        <option value="fit_only">FIT Only</option>
+        <option value="cloud">CLOUD_ONLY</option>
+      </select>
+    </div>
+    <div id="vram-matrix-results" class="result-list">
+      <div class="result-item"><p>Loading 140 GGUF models and 1,941 quant variants...</p></div>
+    </div>
+  </div>
+
+  <div class="panel" id="selected-model-inspector">
+    <div class="panel-head">
+      <h3>2. Command &amp; Fleet Builder</h3>
+    </div>
+    <p class="muted">Select any model from the matrix to inspect all quantizations, copy Ollama / llama-server commands, and export a custom Modelfile + Docker Compose kit.</p>
+  </div>
+</section>
+
+<section class="section-block" id="vram-tiers-hub">
+  <div class="section-head">
+    <h2>Browse by GPU VRAM Tier</h2>
+    <span class="muted">Long-tail compatibility directories (8GB &ndash; 80GB)</span>
+  </div>
+  <div class="cards-grid"><div class="card"><div><h3>8GB VRAM GPUs</h3><p>Models with verified quants fitting inside 8GB VRAM at 8K context.</p></div><a class="btn btn-sm btn-primary" href="vram/8gb-vram.html">Browse 8GB Models &rarr;</a></div><div class="card"><div><h3>12GB VRAM GPUs</h3><p>Models with verified quants fitting inside 12GB VRAM at 8K context.</p></div><a class="btn btn-sm btn-primary" href="vram/12gb-vram.html">Browse 12GB Models &rarr;</a></div><div class="card"><div><h3>16GB VRAM GPUs</h3><p>Models with verified quants fitting inside 16GB VRAM at 8K context.</p></div><a class="btn btn-sm btn-primary" href="vram/16gb-vram.html">Browse 16GB Models &rarr;</a></div><div class="card"><div><h3>24GB VRAM GPUs</h3><p>Models with verified quants fitting inside 24GB VRAM at 8K context.</p></div><a class="btn btn-sm btn-primary" href="vram/24gb-vram.html">Browse 24GB Models &rarr;</a></div><div class="card"><div><h3>48GB VRAM GPUs</h3><p>Models with verified quants fitting inside 48GB VRAM at 8K context.</p></div><a class="btn btn-sm btn-primary" href="vram/48gb-vram.html">Browse 48GB Models &rarr;</a></div><div class="card"><div><h3>80GB VRAM GPUs</h3><p>Models with verified quants fitting inside 80GB VRAM at 8K context.</p></div><a class="btn btn-sm btn-primary" href="vram/80gb-vram.html">Browse 80GB Models &rarr;</a></div></div>
+</section>
+
+<section class="section-block" id="arch-hub">
+  <div class="section-head">
+    <h2>Browse by Model Architecture</h2>
+    <span class="muted">Top 20 GGUF model families</span>
+  </div>
+  <div class="cards-grid"><div class="card"><div><h3><code>qwen35</code></h3><p>42 indexed GGUF repositories</p></div><a class="btn btn-sm" href="architectures/qwen35.html">View 42 Models &rarr;</a></div><div class="card"><div><h3><code>qwen4exp</code></h3><p>23 indexed GGUF repositories</p></div><a class="btn btn-sm" href="architectures/qwen4exp.html">View 23 Models &rarr;</a></div><div class="card"><div><h3><code>gemma4</code></h3><p>10 indexed GGUF repositories</p></div><a class="btn btn-sm" href="architectures/gemma4.html">View 10 Models &rarr;</a></div><div class="card"><div><h3><code>qwen35moe</code></h3><p>9 indexed GGUF repositories</p></div><a class="btn btn-sm" href="architectures/qwen35moe.html">View 9 Models &rarr;</a></div><div class="card"><div><h3><code>llama</code></h3><p>7 indexed GGUF repositories</p></div><a class="btn btn-sm" href="architectures/llama.html">View 7 Models &rarr;</a></div><div class="card"><div><h3><code>bert</code></h3><p>4 indexed GGUF repositories</p></div><a class="btn btn-sm" href="architectures/bert.html">View 4 Models &rarr;</a></div><div class="card"><div><h3><code>qwen3</code></h3><p>4 indexed GGUF repositories</p></div><a class="btn btn-sm" href="architectures/qwen3.html">View 4 Models &rarr;</a></div><div class="card"><div><h3><code>inkling2_loop</code></h3><p>3 indexed GGUF repositories</p></div><a class="btn btn-sm" href="architectures/inkling2-loop.html">View 3 Models &rarr;</a></div><div class="card"><div><h3><code>strata-ple</code></h3><p>3 indexed GGUF repositories</p></div><a class="btn btn-sm" href="architectures/strata-ple.html">View 3 Models &rarr;</a></div><div class="card"><div><h3><code>audiocpp</code></h3><p>2 indexed GGUF repositories</p></div><a class="btn btn-sm" href="architectures/audiocpp.html">View 2 Models &rarr;</a></div><div class="card"><div><h3><code>clip</code></h3><p>2 indexed GGUF repositories</p></div><a class="btn btn-sm" href="architectures/clip.html">View 2 Models &rarr;</a></div><div class="card"><div><h3><code>dflash</code></h3><p>2 indexed GGUF repositories</p></div><a class="btn btn-sm" href="architectures/dflash.html">View 2 Models &rarr;</a></div><div class="card"><div><h3><code>lfm2moe</code></h3><p>2 indexed GGUF repositories</p></div><a class="btn btn-sm" href="architectures/lfm2moe.html">View 2 Models &rarr;</a></div><div class="card"><div><h3><code>parakeet</code></h3><p>2 indexed GGUF repositories</p></div><a class="btn btn-sm" href="architectures/parakeet.html">View 2 Models &rarr;</a></div><div class="card"><div><h3><code>qwen3vl</code></h3><p>2 indexed GGUF repositories</p></div><a class="btn btn-sm" href="architectures/qwen3vl.html">View 2 Models &rarr;</a></div><div class="card"><div><h3><code>qwen_image</code></h3><p>2 indexed GGUF repositories</p></div><a class="btn btn-sm" href="architectures/qwen-image.html">View 2 Models &rarr;</a></div><div class="card"><div><h3><code>spark2_5</code></h3><p>2 indexed GGUF repositories</p></div><a class="btn btn-sm" href="architectures/spark2-5.html">View 2 Models &rarr;</a></div><div class="card"><div><h3><code>acestep-lm</code></h3><p>1 indexed GGUF repositories</p></div><a class="btn btn-sm" href="architectures/acestep-lm.html">View 1 Models &rarr;</a></div><div class="card"><div><h3><code>cohere_v2</code></h3><p>1 indexed GGUF repositories</p></div><a class="btn btn-sm" href="architectures/cohere-v2.html">View 1 Models &rarr;</a></div><div class="card"><div><h3><code>deepseek4</code></h3><p>1 indexed GGUF repositories</p></div><a class="btn btn-sm" href="architectures/deepseek4.html">View 1 Models &rarr;</a></div></div>
+</section>
+
+<section class="section-block" id="models-hub">
+  <div class="section-head">
+    <h2>Top Downloaded Hugging Face GGUF Models</h2>
+    <span class="muted">60 dedicated quantization pages indexed</span>
+  </div>
+  <div class="cards-grid"><div class="card"><div><h3>unsloth/Qwen4-35B-A3B-GGUF</h3><div class="controls-row" style="margin-bottom:6px;"><span class="badge badge-violet">qwen4exp</span><span class="badge">56.4B</span><span class="badge badge-fit">UD-Q4_K_M</span></div><p>23 quants &middot; 38,873,202 downloads &middot; Min 48GB</p></div><a class="btn btn-sm" href="models/unsloth-qwen4-35b-a3b-gguf.html">Quant Matrix &rarr;</a></div><div class="card"><div><h3>AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF</h3><div class="controls-row" style="margin-bottom:6px;"><span class="badge badge-violet">qwen4exp</span><span class="badge">35.0B</span><span class="badge badge-fit">Q4_K_M</span></div><p>10 quants &middot; 15,903,735 downloads &middot; Min 48GB</p></div><a class="btn btn-sm" href="models/atomicchat-qwen4-35b-a3b-uncensored-gguf.html">Quant Matrix &rarr;</a></div><div class="card"><div><h3>audio-cpp/audio.cpp-gguf</h3><div class="controls-row" style="margin-bottom:6px;"><span class="badge badge-violet">audiocpp</span><span class="badge">5.0B</span><span class="badge badge-fit">UNKNOWN</span></div><p>314 quants &middot; 11,711,891 downloads &middot; Min 8GB</p></div><a class="btn btn-sm" href="models/audio-cpp-audio-cpp-gguf.html">Quant Matrix &rarr;</a></div><div class="card"><div><h3>unsloth/Inkling-2-Mini-GGUF</h3><div class="controls-row" style="margin-bottom:6px;"><span class="badge badge-violet">inkling2_loop</span><span class="badge">26.1B</span><span class="badge badge-fit">UD-Q4_K_M</span></div><p>10 quants &middot; 10,657,900 downloads &middot; Min 24GB</p></div><a class="btn btn-sm" href="models/unsloth-inkling-2-mini-gguf.html">Quant Matrix &rarr;</a></div><div class="card"><div><h3>unsloth/Qwen3.8-Flash-Next-GGUF</h3><div class="controls-row" style="margin-bottom:6px;"><span class="badge badge-violet">qwen4exp</span><span class="badge">176.9B</span><span class="badge badge-fit">UNKNOWN</span></div><p>13 quants &middot; 9,379,864 downloads &middot; Min 80GB</p></div><a class="btn btn-sm" href="models/unsloth-qwen3-8-flash-next-gguf.html">Quant Matrix &rarr;</a></div><div class="card"><div><h3>SC117/Qwen4-35B-A3B-abliterated-UD-GGUF</h3><div class="controls-row" style="margin-bottom:6px;"><span class="badge badge-violet">qwen4exp</span><span class="badge">35.0B</span><span class="badge badge-fit">UD-Q4_K_M</span></div><p>9 quants &middot; 9,246,648 downloads &middot; Min 48GB</p></div><a class="btn btn-sm" href="models/sc117-qwen4-35b-a3b-abliterated-ud-gguf.html">Quant Matrix &rarr;</a></div><div class="card"><div><h3>unsloth/Qwen3.8-27B-GGUF</h3><div class="controls-row" style="margin-bottom:6px;"><span class="badge badge-violet">qwen35</span><span class="badge">27.3B</span><span class="badge badge-fit">UD-Q4_K_M</span></div><p>26 quants &middot; 8,953,972 downloads &middot; Min 24GB</p></div><a class="btn btn-sm" href="models/unsloth-qwen3-8-27b-gguf.html">Quant Matrix &rarr;</a></div><div class="card"><div><h3>ISTA-DASLab/Qwen3.8-Flash-Next-GSQ-RCO-GGUF</h3><div class="controls-row" style="margin-bottom:6px;"><span class="badge badge-violet">qwen4exp</span><span class="badge">176.9B</span><span class="badge badge-fit">UNKNOWN</span></div><p>4 quants &middot; 8,290,442 downloads &middot; Min 80GB</p></div><a class="btn btn-sm" href="models/ista-daslab-qwen3-8-flash-next-gsq-rco-gguf.html">Quant Matrix &rarr;</a></div><div class="card"><div><h3>OpenUncensored/Qwen4-35B-A3B-Uncensored-GGUF</h3><div class="controls-row" style="margin-bottom:6px;"><span class="badge badge-violet">qwen4exp</span><span class="badge">55.5B</span><span class="badge badge-fit">Q4_K_M</span></div><p>3 quants &middot; 8,189,838 downloads &middot; Min 48GB</p></div><a class="btn btn-sm" href="models/openuncensored-qwen4-35b-a3b-uncensored-gguf.html">Quant Matrix &rarr;</a></div><div class="card"><div><h3>AtomicChat/Inkling-2-Mini-Uncensored-GGUF</h3><div class="controls-row" style="margin-bottom:6px;"><span class="badge badge-violet">inkling2_loop</span><span class="badge">26.1B</span><span class="badge badge-fit">IQ4_XS</span></div><p>16 quants &middot; 6,537,981 downloads &middot; Min 24GB</p></div><a class="btn btn-sm" href="models/atomicchat-inkling-2-mini-uncensored-gguf.html">Quant Matrix &rarr;</a></div><div class="card"><div><h3>ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF</h3><div class="controls-row" style="margin-bottom:6px;"><span class="badge badge-violet">llama</span><span class="badge">20.5B</span><span class="badge badge-fit">Q4_K_S</span></div><p>10 quants &middot; 6,218,214 downloads &middot; Min 48GB</p></div><a class="btn btn-sm" href="models/ista-daslab-qwen4-35b-a3b-gsq-rco-gguf.html">Quant Matrix &rarr;</a></div><div class="card"><div><h3>unsloth/gemma-4-26B-A4B-it-GGUF</h3><div class="controls-row" style="margin-bottom:6px;"><span class="badge badge-violet">gemma4</span><span class="badge">25.2B</span><span class="badge badge-fit">UNKNOWN</span></div><p>21 quants &middot; 5,750,734 downloads &middot; Min 24GB</p></div><a class="btn btn-sm" href="models/unsloth-gemma-4-26b-a4b-it-gguf.html">Quant Matrix &rarr;</a></div><div class="card"><div><h3>huihui-ai/Huihui-Qwen3.8-27B-abliterated-GGUF</h3><div class="controls-row" style="margin-bottom:6px;"><span class="badge badge-violet">qwen35</span><span class="badge">27.3B</span><span class="badge badge-fit">Q4_K_M</span></div><p>48 quants &middot; 5,569,060 downloads &middot; Min 24GB</p></div><a class="btn btn-sm" href="models/huihui-ai-huihui-qwen3-8-27b-abliterated-gguf.html">Quant Matrix &rarr;</a></div><div class="card"><div><h3>0bserverx/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF</h3><div class="controls-row" style="margin-bottom:6px;"><span class="badge badge-violet">qwen35</span><span class="badge">26.9B</span><span class="badge badge-fit">Q4_K_M</span></div><p>103 quants &middot; 5,499,558 downloads &middot; Min 24GB</p></div><a class="btn btn-sm" href="models/0bserverx-qwen3-8-27b-heretic-abliterated-uncensored-gguf.html">Quant Matrix &rarr;</a></div><div class="card"><div><h3>synthetic0x/Qwen4-35B-A3B-Heretic-GGUF</h3><div class="controls-row" style="margin-bottom:6px;"><span class="badge badge-violet">qwen4exp</span><span class="badge">55.5B</span><span class="badge badge-fit">Q4_K_M</span></div><p>21 quants &middot; 5,374,792 downloads &middot; Min 48GB</p></div><a class="btn btn-sm" href="models/synthetic0x-qwen4-35b-a3b-heretic-gguf.html">Quant Matrix &rarr;</a></div><div class="card"><div><h3>ornith-ai/Ornith-1.5-9B-GGUF</h3><div class="controls-row" style="margin-bottom:6px;"><span class="badge badge-violet">qwen35</span><span class="badge">9.2B</span><span class="badge badge-fit">Q4_K_M</span></div><p>5 quants &middot; 5,255,419 downloads &middot; Min 8GB</p></div><a class="btn btn-sm" href="models/ornith-ai-ornith-1-5-9b-gguf.html">Quant Matrix &rarr;</a></div><div class="card"><div><h3>ornith-ai/Ornith-1.5-35B-A3B-GGUF</h3><div class="controls-row" style="margin-bottom:6px;"><span class="badge badge-violet">qwen35moe</span><span class="badge">35.5B</span><span class="badge badge-fit">Q4_K_M</span></div><p>5 quants &middot; 4,201,109 downloads &middot; Min 48GB</p></div><a class="btn btn-sm" href="models/ornith-ai-ornith-1-5-35b-a3b-gguf.html">Quant Matrix &rarr;</a></div><div class="card"><div><h3>turintech/Nemotron-3.5-Bolt-E4B-Artemis-GGUF</h3><div class="controls-row" style="margin-bottom:6px;"><span class="badge badge-violet">gemma4</span><span class="badge">7.5B</span><span class="badge badge-fit">Q4_K_XL</span></div><p>9 quants &middot; 4,010,794 downloads &middot; Min 8GB</p></div><a class="btn btn-sm" href="models/turintech-nemotron-3-5-bolt-e4b-artemis-gguf.html">Quant Matrix &rarr;</a></div><div class="card"><div><h3>bartowski/TheDrummer_Artemis-31B-v1.2-GGUF</h3><div class="controls-row" style="margin-bottom:6px;"><span class="badge badge-violet">gemma4</span><span class="badge">30.7B</span><span class="badge badge-fit">Q4_K_M</span></div><p>25 quants &middot; 3,789,910 downloads &middot; Min 24GB</p></div><a class="btn btn-sm" href="models/bartowski-thedrummer-artemis-31b-v1-2-gguf.html">Quant Matrix &rarr;</a></div><div class="card"><div><h3>handy-computer/Qwen3-ASR-1.7B-gguf</h3><div class="controls-row" style="margin-bottom:6px;"><span class="badge badge-violet">qwen3_asr</span><span class="badge">2.0B</span><span class="badge badge-fit">Q4_K_M</span></div><p>6 quants &middot; 3,757,629 downloads &middot; Min 8GB</p></div><a class="btn btn-sm" href="models/handy-computer-qwen3-asr-1-7b-gguf.html">Quant Matrix &rarr;</a></div><div class="card"><div><h3>unsloth/Qwen3.5-9B-GGUF</h3><div class="controls-row" style="margin-bottom:6px;"><span class="badge badge-violet">qwen35</span><span class="badge">9.0B</span><span class="badge badge-fit">Q4_K_M</span></div><p>22 quants &middot; 3,743,637 downloads &middot; Min 8GB</p></div><a class="btn btn-sm" href="models/unsloth-qwen3-5-9b-gguf.html">Quant Matrix &rarr;</a></div><div class="card"><div><h3>unsloth/MiniMax-H3-GGUF</h3><div class="controls-row" style="margin-bottom:6px;"><span class="badge badge-violet">llama</span><span class="badge">20.1B</span><span class="badge badge-fit">Q4_K_M</span></div><p>16 quants &middot; 3,550,889 downloads &middot; Min 24GB</p></div><a class="btn btn-sm" href="models/unsloth-minimax-h3-gguf.html">Quant Matrix &rarr;</a></div><div class="card"><div><h3>agentionai/Qwen3.8-Flash-Next-Gyro-GGUF</h3><div class="controls-row" style="margin-bottom:6px;"><span class="badge badge-violet">qwen4exp</span><span class="badge">125.7B</span><span class="badge badge-fit">UNKNOWN</span></div><p>7 quants &middot; 3,514,891 downloads &middot; Min 80GB</p></div><a class="btn btn-sm" href="models/agentionai-qwen3-8-flash-next-gyro-gguf.html">Quant Matrix &rarr;</a></div><div class="card"><div><h3>SC117/Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF</h3><div class="controls-row" style="margin-bottom:6px;"><span class="badge badge-violet">qwen4exp</span><span class="badge">176.9B</span><span class="badge badge-fit">UNKNOWN</span></div><p>4 quants &middot; 3,401,100 downloads &middot; Min 80GB</p></div><a class="btn btn-sm" href="models/sc117-qwen3-8-flash-next-gsq-rco-abliterated-gguf.html">Quant Matrix &rarr;</a></div></div>
+</section>
+
+<section class="section-block">
+  <div class="section-head"><h2>Frequently Asked Questions</h2></div>
+  <div class="faq-list"><details><summary>How does GGUFAtlas calculate VRAM requirements?</summary><p>We sum exact Hugging Face .gguf shard byte sizes with deterministic FP16 KV cache memory derived from block count, embedding dimension, and target context length, plus a 10% runtime multiplier and 0.6 GB CUDA base overhead.</p></details><details><summary>How do I run any Hugging Face GGUF model in Ollama?</summary><p>Use Ollama&#x27;s native Hugging Face bridge: `ollama run hf.co/&lt;owner&gt;/&lt;repo&gt;:&lt;quant_tag&gt;`, or click Copy on any row in the VRAM Fit Matrix.</p></details><details><summary>What is included in GGUFAtlas Pro ($19 one-time)?</summary><p>You unlock instant browser export of custom Modelfile + docker-compose.ollama.yml (Ollama + Open WebUI) ZIP kits plus the offline Python 3.12 stdlib CLI and indexed SQLite + JSON catalog.</p></details></div>
+</section>
+
+  </main>
+  <footer class="site-footer">
+  <div class="container footer-inner">
+    <div>
+      <strong style="color:var(--text);">GGUFAtlas</strong> &mdash; Local LLM GGUF Quantization, VRAM Compatibility &amp; Ollama Execution Hub.
+      <div>Indexed Repos: <strong>140</strong> &middot; GGUF Variants: <strong>1,941</strong> &middot; Architectures: <strong>36</strong> &middot; Build: <code>2026-12-20T12:11:04Z</code></div>
+    </div>
+    <div class="footer-links">
+      <a href="index.html">VRAM Matrix</a>
+      <a href="https://leonard1021-bot.github.io/">AutoMint Labs</a>
+      <a href="https://leonard1021-bot.github.io/mcpatlas/">MCPAtlas</a>
+      <a href="https://leonard1021-bot.github.io/mcpconfigbridge/">MCPConfigBridge</a>
+      <a href="https://leonard1021-bot.github.io/comfynodeatlas/">ComfyNodeAtlas</a>
+      <a href="v1/meta.json">v1/meta.json</a>
+      <a href="v1/models.json">v1/models.json</a>
+      <a href="v1/search_index.json">v1/search_index.json</a>
+      <a href="sitemap.xml">Sitemap</a>
+    </div>
+  </div>
+</footer>
+  <div id="pro-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="pro-modal-title">
+  <div class="modal-card">
+    <div class="panel-head">
+      <h3 id="pro-modal-title">GGUFAtlas Pro Local AI Fleet Pack ($19)</h3>
+      <button type="button" class="btn btn-sm" id="pro-modal-close" aria-label="Close modal">&times; Close</button>
+    </div>
+    <p class="muted" style="margin:0;font-size:0.88rem;">
+      Browser VRAM fit checks &amp; command generation are 100% free forever. Upgrade once to export custom
+      <code>Modelfile</code> + <code>docker-compose.ollama.yml</code> ZIPs and unlock the offline CLI + SQLite catalog:
+    </p>
+    <ul class="modal-list">
+      <li><strong>Instant Custom Fleet ZIP:</strong> Export tailored <code>Modelfile</code>, <code>docker-compose.ollama.yml</code> (Ollama + Open WebUI), and preflight JSON from the browser.</li>
+      <li><strong>Offline Pro CLI &amp; SQLite Catalog (<code>pro/ggufatlas_pro_pack.zip</code>):</strong> Zero-dependency Python 3.12 <code>gguf_preflight.py</code> + bundled <code>gguf_catalog.json</code> &amp; <code>gguf_catalog.sqlite</code>.</li>
+    </ul>
+    <div class="controls-row">
+      <a class="btn btn-pro" href="https://buy.polar.sh/polar_cl_7vooEcFNYqeBvaoRI29Quzj9IY7Zdxapn3Slm1LoveX" target="_blank" rel="noopener noreferrer">Purchase Pro License on Polar ($19 One-Time)</a>
+      <a class="btn" href="lite/ggufatlas_lite_pack.zip">Download Free Lite CLI</a>
+    </div>
+
+    <div class="license-box">
+      <label for="polar-license-input" style="display:block;font-size:0.84rem;font-weight:600;margin-bottom:8px;">
+        Enter your Polar Customer Portal License Key to unlock instant export:
+      </label>
+      <div class="controls-row" style="margin-bottom:8px;">
+        <input id="polar-license-input" class="input-text" style="flex:1;min-width:220px;" type="text" placeholder="e.g. AM-XXXX-XXXX-XXXX-XXXX" autocomplete="off">
+        <button type="button" class="btn btn-primary" id="polar-verify-btn">Verify &amp; Unlock Fleet Export</button>
+      </div>
+      <div id="polar-verify-status" class="alert-box hidden"></div>
+      <div id="pro-pack-download-link" class="hidden" style="margin-top:10px;">
+        <a class="btn btn-primary" href="pro/ggufatlas_pro_pack.zip">Download Full Pro CLI &amp; SQLite Pack (ZIP)</a>
+      </div>
+    </div>
+  </div>
+</div>
+  <script src="assets/app.js" defer></script>
+</body>
+</html>
