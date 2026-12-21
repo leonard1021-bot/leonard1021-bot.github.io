@@ -1,7 +1,7 @@
 {
   "pipeline_id": "dutybridgestudio",
   "base_url": "https://leonard1021-bot.github.io/dutybridgestudio",
-  "generated_at": "2026-12-21T12:12:11Z",
+  "generated_at": "2026-12-21T23:36:01Z",
   "categories_count": 10,
   "platforms_count": 4,
   "destinations_count": 5,
@@ -11,7 +11,7 @@
   "fixes_pages": 20,
   "html_page_count": 73,
   "indexnow_key": "a887d79f979b433a864e17a15df3bb32",
-  "dist_file_count": 83,
+  "dist_file_count": 84,
   "artifacts": {
     "a887d79f979b433a864e17a15df3bb32.txt": {
       "size_bytes": 32,
@@ -30,316 +30,320 @@
       "sha256": "5f464b67994f6e965a7bd8bfc083cb9208e223f851435db2784468e8068fc800"
     },
     "fixes/a4-margin-and-customs-audit-report-for-bookkeeping.html": {
-      "size_bytes": 12154,
-      "sha256": "b852fbdfe36e0db45e0d1fc9722cb1bfd05b0bbb3d7821e025459ca6b4396de8"
+      "size_bytes": 12267,
+      "sha256": "b8bdfa9a3421e19283cb8374568a443da3d3b55a85b829da209686406bd253ed"
     },
     "fixes/ceramics-heavy-postage-plus-eu-duty-repricing.html": {
-      "size_bytes": 12126,
-      "sha256": "ec9f15250b3ce83bc0ac18ef35eaf8b692383b158abd3f77e8f18e8e7c72f5d0"
+      "size_bytes": 12239,
+      "sha256": "826089edbd6821d10beb47f0fbf5f66716d52ee6edeb28195bb37301fe01715c"
     },
     "fixes/ddp-vs-ddu-checkout-customs-pricing-fix.html": {
-      "size_bytes": 12116,
-      "sha256": "4634b8bc6967954115b47697600200dd27a5aaa2c52cae6724cfdd05fa5af53f"
+      "size_bytes": 12229,
+      "sha256": "c1d48fcc25e9efcbaba07f781f7b6f9714c521195a574289299dd9a5b1bb8aa7"
     },
     "fixes/enamel-pin-and-sticker-combo-order-deficit-fix.html": {
-      "size_bytes": 12152,
-      "sha256": "e543ec7371b3c4a481cb4262dc35bfca5a821ed5fa1ea10e1e6613c20369ac67"
+      "size_bytes": 12265,
+      "sha256": "42a27d544b0c3d24252d115a305fc3061286bb91e80a8659cb50b172cf6f9164"
     },
     "fixes/etsy-csv-bulk-price-update-without-breaking-listings.html": {
-      "size_bytes": 12251,
-      "sha256": "a5f472ee18e084cf99e7d862c3aa6b1d3ec8bc705f5f74e62ffd1f69581e5dbe"
+      "size_bytes": 12364,
+      "sha256": "9b9c331de3c9ee39c5b54e3327e6ea1c50ff505cf3ec7a97389a7432c0bf7aef"
     },
     "fixes/etsy-free-shipping-guarantee-under-35-margin-fix.html": {
-      "size_bytes": 12127,
-      "sha256": "a74efe488560bdb8ea35a499ba3657416a21bd20e81b6cddac490bb46752353c"
+      "size_bytes": 12240,
+      "sha256": "f7d7b0e8e8fd81d25e49379d4e6d3d3570e4aa35f38cba0661c80a9c8a0bd542"
     },
     "fixes/etsy-offsite-ads-15-percent-catalog-buffer-fix.html": {
-      "size_bytes": 12120,
-      "sha256": "0ad7a4a22f0437607c4f5cbb339a2aa6280f3bbb2bfadba939148c40a0cd9231"
+      "size_bytes": 12233,
+      "sha256": "614f1c0ebbbe775286988460c7a4a5fc9042df35f99aea8d20acdc5dd7405788"
     },
     "fixes/eu-150-euro-product-identifier-pid-sku-fix.html": {
-      "size_bytes": 12117,
-      "sha256": "90866b91a2ee9b8985243e1e0889d9148a181fd6788b7d50bcca9e7d68187883"
+      "size_bytes": 12230,
+      "sha256": "dd861203753cb1183754c3dc0eb6b06ac52d03460fc918d92e86a36a70ac52d3"
     },
     "fixes/excel-utf8-bom-garbled-currency-csv-fix.html": {
-      "size_bytes": 12151,
-      "sha256": "99953d5ad1b00eebaa15eef66dae6bc3090f8b1304f4635b30e74311f97c4e03"
+      "size_bytes": 12264,
+      "sha256": "c7cafe3672eb0f7542c41202409f6b07ce90280aedffbea16b0f186899db470d"
     },
     "fixes/fallback-cost-percentage-pricing-when-cogs-missing.html": {
-      "size_bytes": 12119,
-      "sha256": "f01f386e6809028906901fd010c98fe9c8c8bfe0bf79162cfc199ebc664084cd"
+      "size_bytes": 12232,
+      "sha256": "9b0897f3cbad5e353401224e06c58470a08fbfa70c1dd512b5d3135fe59653ef"
     },
     "fixes/minimum-order-threshold-for-eu-multi-item-orders.html": {
-      "size_bytes": 12119,
-      "sha256": "e910abce13dde20760c736c98b6e560669b4b9135df2e362eaf86247d8a2370f"
+      "size_bytes": 12232,
+      "sha256": "6c4d2af7a1f688b206a5e1ac77cd51158cd6c85186be5871455a8dce8b7dc2cb"
     },
     "fixes/missing-country-of-origin-etsy-shopify-fix.html": {
-      "size_bytes": 12126,
-      "sha256": "e741fdaccfe4eb2aa51b27d339d46a37abee05aa6c3d7f2c50fdddfb2e971032"
+      "size_bytes": 12239,
+      "sha256": "ac9f163a6570f5cf1058405ed20af767d16e2cbb8c3dcfc6107b7c0967340ec3"
     },
     "fixes/missing-hs-code-customs-hold-prevention-csv.html": {
-      "size_bytes": 12198,
-      "sha256": "4fb794c83a0919bfff7fe27f8383def4a671beb72dd0903b1a6826711cf12a0b"
+      "size_bytes": 12311,
+      "sha256": "e78e41315f9c267fa3504c8197510ce0a258bbf9be50cf14844d3146741d10ba"
     },
     "fixes/pod-tshirt-china-blank-us-tariff-price-patch.html": {
-      "size_bytes": 12084,
-      "sha256": "0dd3bf212cc2774086f75c0e6302c5774c48e57dce2a7dd2d2e10cdb53cdcb98"
+      "size_bytes": 12197,
+      "sha256": "3f58a63511671e6a4624b2cd062f9fb39c3726a0591695699bc0f6541c39ac74"
     },
     "fixes/pre-pack-multi-hs-bundles-into-single-hs-set.html": {
-      "size_bytes": 12181,
-      "sha256": "0253c19543f97532d87807d8030dfd7de178c50ba2bb32e3ffd3c29ec579333f"
+      "size_bytes": 12294,
+      "sha256": "169ab8476b0547d9afbda3a2333d8e3b8823a37ae06bcfddbf7f8954149616b4"
     },
     "fixes/preserve-shopify-variant-columns-during-bulk-reprice.html": {
-      "size_bytes": 12145,
-      "sha256": "44cd7493d1ebc2d013ed000c1d22612a3ff71377e312da6b1fdb382f83ab8c55"
+      "size_bytes": 12258,
+      "sha256": "db565acf8eaf2382bbd98064ae46d86fe0e3a9c970a30434def5678839c36d70"
     },
     "fixes/psychological-95-cent-price-rounding-for-handmade-shops.html": {
-      "size_bytes": 12165,
-      "sha256": "412262bc43af30e00708ce1b7f886730db068ccb92fba286171b8a9a2ec8d3a9"
+      "size_bytes": 12278,
+      "sha256": "34d71a851459ff89242874ecd23156128cfdb26cbc5825f6cc9527fd2260b59b"
     },
     "fixes/psychological-99-cent-price-rounding-csv-bulk-fix.html": {
-      "size_bytes": 12218,
-      "sha256": "42f784654d91287ee170f6f908dbb038538b228d7c431061c842614ace23cb6b"
+      "size_bytes": 12331,
+      "sha256": "8f179040745b053ea3baa020c23fc50e1617005c238d805097834eca354baead"
     },
     "fixes/shopify-international-market-price-adjustment-csv.html": {
-      "size_bytes": 12160,
-      "sha256": "453428aebcc2733c2e4a20a2081a762f3feb0e49417746e3e6395472f6c7a24b"
+      "size_bytes": 12273,
+      "sha256": "d52a6ab055cb89ffb69776baf637b15e920d797513d836056fe9b2973dab968d"
     },
     "fixes/shopify-product-csv-import-errors-and-hs-code-fix.html": {
-      "size_bytes": 12209,
-      "sha256": "0b98577b6d606ddd3f583591531f807b22e0a388eb181d8e2ba8059eacf358e3"
+      "size_bytes": 12322,
+      "sha256": "5fd022c431e91d961728cb4ca04af80b17f276547340df552c1481b643f352b4"
     },
     "index.html": {
-      "size_bytes": 58313,
-      "sha256": "e59677a00ef8628fdb6c489b11bd485b54ad8ca5ad043f07e29f2162398c9765"
+      "size_bytes": 58426,
+      "sha256": "6d72e741260e06e0b09e4305b8450f9a3f5c92f86596e28b66b89b3e30747c9a"
     },
     "llms.txt": {
       "size_bytes": 5320,
       "sha256": "b32224efcf5f88f66ee3155e8ae7cddb2a7afeb27a6782b78551f0a5b71f712b"
     },
     "platforms/amazon-au-margin-calculator.html": {
-      "size_bytes": 11511,
-      "sha256": "363a50fb62e3c7ccb04a2c73f88de86ac8a05af81d6ee4b75d421e3470444740"
+      "size_bytes": 11624,
+      "sha256": "da1c299ae41ea5f674657e9c1dcf7ece748e940cbc57329bc3141c1ba1cd070a"
     },
     "platforms/amazon-ca-margin-calculator.html": {
-      "size_bytes": 11479,
-      "sha256": "c31d415b6491c957aaa5a7b2056ade33fc6dee0022b9a7e80a0cb896e0ec9cda"
+      "size_bytes": 11592,
+      "sha256": "9a40503bbd781e62028de9e60a1b3ca651200bc03adc2f437021811975c3fc0b"
     },
     "platforms/amazon-eu-margin-calculator.html": {
-      "size_bytes": 11538,
-      "sha256": "577651532728041c61d611d64e1bdfecd8a803755e2780e76e621d300976e49e"
+      "size_bytes": 11651,
+      "sha256": "63635cecf7eb6443dad57e80b9298c1561accbf9083c9e283b64ab5a6033d486"
     },
     "platforms/amazon-uk-margin-calculator.html": {
-      "size_bytes": 11575,
-      "sha256": "569effd77a4336f600ca6592b85def9eea134830bf653a58a0b974d83ce9e7b6"
+      "size_bytes": 11688,
+      "sha256": "70b3a743c4e3e0bf2b86e9f29ccb51eca1853b5caa49e7cf005f9982719909d8"
     },
     "platforms/amazon-us-margin-calculator.html": {
-      "size_bytes": 11526,
-      "sha256": "4fbc482ea8077b22ab63d7f492a80d1be7096473f90f36aa1209e508a9510776"
+      "size_bytes": 11639,
+      "sha256": "7540d1933ee7ece6334a7eac7699c55053ed4c642e2809ed29a68b15b2152905"
     },
     "platforms/etsy-au-margin-calculator.html": {
-      "size_bytes": 11751,
-      "sha256": "064af9f3035a199d6a9336edac74ad4d363e71268b1f95377dc4f49506d0c855"
+      "size_bytes": 11864,
+      "sha256": "9677c360b3ec612d4c9fe4b0a5443a43922021b08d9c1aa5ca546537a9af0b2f"
     },
     "platforms/etsy-ca-margin-calculator.html": {
-      "size_bytes": 11722,
-      "sha256": "485ab2c3cae43e60097bec28a9004f7a1bd83521332eb01a5ef988369b443c8f"
+      "size_bytes": 11835,
+      "sha256": "7b6e5250b2f2451b21d7af58aa67b333874a5e8ea333635a2541be45b1141ae1"
     },
     "platforms/etsy-eu-margin-calculator.html": {
-      "size_bytes": 11774,
-      "sha256": "d071eb73d0f5af107a871aeaa55c563b22a58c00892946d5b47140ba8375e0a1"
+      "size_bytes": 11887,
+      "sha256": "da275cb3c3d8e4ea33b0fcd3b09e89bd97d48f37bc0dbd36d6a7f4f1cddfae26"
     },
     "platforms/etsy-offsite-ads-12-percent-margin-defense.html": {
-      "size_bytes": 11684,
-      "sha256": "4975b04ce874d4401129ccc6e214a74dfae35099d13fc0f77ac093968ac1570d"
+      "size_bytes": 11797,
+      "sha256": "53a3109596ac75397b136431b8799cf969815acaeaf2defa281012368f1650a4"
     },
     "platforms/etsy-offsite-ads-15-percent-break-even-price.html": {
-      "size_bytes": 11690,
-      "sha256": "0a34fd854e652af6f1f0a44122cc076b455cab0167f05e58ce5b57c773d07a23"
+      "size_bytes": 11803,
+      "sha256": "60570a0fdb404090f28d2a68c6cb9de84d57004525fac7dd46026674c6287835"
     },
     "platforms/etsy-uk-margin-calculator.html": {
-      "size_bytes": 11810,
-      "sha256": "7580c292041f587a6c4e0f62583c0ccf1bf6f67559fab3a5a82118c2703d559e"
+      "size_bytes": 11923,
+      "sha256": "5529be26ab6e0ca0c889d7b6484746a5ef8f340b797f14f8a20ff1a742e1b80c"
     },
     "platforms/etsy-us-margin-calculator.html": {
-      "size_bytes": 11762,
-      "sha256": "fe2754c2fb6639efb2177ca5bc09a3a41e5af2425f863b82c7643fa024325966"
+      "size_bytes": 11875,
+      "sha256": "5e551112935688c4866fcaa261f7867d0be7257a7d296a273cbf8d0695cee5e8"
     },
     "platforms/etsy-vs-shopify-pod-apparel-us-duty-margin.html": {
-      "size_bytes": 11642,
-      "sha256": "3f1233bcf545b0b8f8df6b124041f1b95b7d2bd7a0259816f1bf734bc8ed7a0a"
+      "size_bytes": 11755,
+      "sha256": "cf43f3c55da651d545b551a0d62910c9117c36bdbfd7ac954194cda970357098"
     },
     "platforms/etsy-vs-shopify-vs-tiktok-shop-eu-margin-calculator.html": {
-      "size_bytes": 11698,
-      "sha256": "10b0ecd4c5f09ee52bcccbd461a569bf8c75fba33f1c422c39105644a0311118"
+      "size_bytes": 11811,
+      "sha256": "27769ea7a48429d7a56a1a71fc64b8089960ba1c61c94bd08aeb730fdb50c43c"
     },
     "platforms/shopify-au-margin-calculator.html": {
-      "size_bytes": 11625,
-      "sha256": "7993a2319d6f9e8d8b002650bf53ec37c732429175f647ed112d5629fe195f33"
+      "size_bytes": 11738,
+      "sha256": "aeccc830798644af063c39d79da613b36e29e539419c991f8e7fa557a15a4e47"
     },
     "platforms/shopify-ca-margin-calculator.html": {
-      "size_bytes": 11594,
-      "sha256": "00b9c8a604e9ce4c6fb5863bc31ec525c4834c0797fe3e9e1b135b09b0246237"
+      "size_bytes": 11707,
+      "sha256": "a76a3123d6250285087ce0eab9934b67b449537c052913bcad09352201c0d131"
     },
     "platforms/shopify-eu-margin-calculator.html": {
-      "size_bytes": 11653,
-      "sha256": "fcc386cdc9cd236820b59620703b7c80b1f5ed765a824756fa2172b03f00a3b9"
+      "size_bytes": 11766,
+      "sha256": "fba95c903fb4e51d322cfe5d379d4dbefdbd49f35f094bb0d18e77d3aafa4c07"
     },
     "platforms/shopify-payments-international-fee-vs-etsy.html": {
-      "size_bytes": 11667,
-      "sha256": "6d0fdb89ddee83cd79928f11943aa3387b058aef563785bc4f03705a13b9b772"
+      "size_bytes": 11780,
+      "sha256": "43e71cecc94149c5aec7cbd84b0ec924f22e8fd2b238f6e263f463431f703e3c"
     },
     "platforms/shopify-uk-margin-calculator.html": {
-      "size_bytes": 11689,
-      "sha256": "86ca2f8849b8ef9d21c9c2da81c5f371091f80e303a86d6b3770046d1ea8deab"
+      "size_bytes": 11802,
+      "sha256": "6eee85ece1b3f6ac185054824f4632539b31bacfa1608dc613e00a1dc3bb30e1"
     },
     "platforms/shopify-us-margin-calculator.html": {
-      "size_bytes": 11646,
-      "sha256": "86c3c7d1a01158d4e7e647636e1167789b068a468914d87f0934f6695d9b5e83"
+      "size_bytes": 11759,
+      "sha256": "53eed214dd874027d51c3c4ae79873fef6f22618aa1ea90f9f47cfceda7b44a3"
     },
     "platforms/tiktok-shop-6-percent-referral-vs-amazon-15-percent.html": {
-      "size_bytes": 11680,
-      "sha256": "e993588149e150426f035c58e8b6c45c4452d555d3322cdc5a121e0c85e51f18"
+      "size_bytes": 11793,
+      "sha256": "537474d69da880ec596093b1ddaa972ad09a75da36d6ad978b59ebd97615c55f"
     },
     "platforms/tiktok-shop-au-margin-calculator.html": {
-      "size_bytes": 11613,
-      "sha256": "4ead773f6bd5a77d187d50a8778183adf801ee018c3e649dbf7e95bb7be9b5a6"
+      "size_bytes": 11726,
+      "sha256": "0b24f5075e374dcc8820a94effe57b7d438ee18d9f25f4aadf8e6496f19c707b"
     },
     "platforms/tiktok-shop-ca-margin-calculator.html": {
-      "size_bytes": 11582,
-      "sha256": "62ab1b2fdc8f91e3f8e8b3ac5bdb74edcadb9dee47867439da628f20966c4416"
+      "size_bytes": 11695,
+      "sha256": "6315106880162d667387759d8f362ce4b3ebaa36035a9fdb317587d7fc58fdd9"
     },
     "platforms/tiktok-shop-eu-margin-calculator.html": {
-      "size_bytes": 11641,
-      "sha256": "32f4f3993e17747d2336ea1c2217870f17096851516ef5770e06a954a2654d2a"
+      "size_bytes": 11754,
+      "sha256": "74fd529fcdbb05b8195a004876e2147dacf5a50d11ef73cd7fce5e98e2589b6c"
     },
     "platforms/tiktok-shop-uk-margin-calculator.html": {
-      "size_bytes": 11677,
-      "sha256": "e356af98e3ad83894a9fe0f7e55ab4ec645a9292f0043311751a194d036439ad"
+      "size_bytes": 11790,
+      "sha256": "5e3c520ac5ad974a2cd161ab995e01283c99e0f3551dad7bbcea6fcb137371d7"
     },
     "platforms/tiktok-shop-us-margin-calculator.html": {
-      "size_bytes": 11634,
-      "sha256": "3c4a28335acdff440f91e92fdccc22e6904496650bbe61b8a5f56f7c42bc5892"
+      "size_bytes": 11747,
+      "sha256": "07e658bc852d607decf313e2f31ab10c48a348b4a4b2c267911788f353ed88b5"
+    },
+    "promo_kit.json": {
+      "size_bytes": 1204,
+      "sha256": "95642d07823f53118916a27648463b7acce1ce344aec333f079ef0cb98bf72d1"
     },
     "robots.txt": {
       "size_bytes": 241,
       "sha256": "20f2e531034401e011055ca1e50717b16a28e859258cff1cb9e2d6a0a1cf4d43"
     },
     "rules/australia-1000-aud-gst-customs-sellers-guide.html": {
-      "size_bytes": 12683,
-      "sha256": "dcb9284d7341530be7fbd04106370f8fd004462cbd162518166c6473959d4837"
+      "size_bytes": 12796,
+      "sha256": "7e1337e8aab0651ecdc5a6e8576c64c2c385a56c7127147269cc294153e8f41c"
     },
     "rules/canada-20-cad-duty-free-threshold-courier-fees-sellers.html": {
-      "size_bytes": 12720,
-      "sha256": "1aba26daf88fd3057ca55f78336a270382b131bc08d7722002ad47b7f59596ea"
+      "size_bytes": 12833,
+      "sha256": "f7ae1cde40febed8d18d9b98d0b4a672f1a196bee213b5608df41b3cefb5cb2d"
     },
     "rules/china-origin-us-tariff-surcharge-etsy-shopify.html": {
-      "size_bytes": 11698,
-      "sha256": "010c4ab8c33c3b3fe4f9718af87bc403e449aab2aa520a96ac28f83ab04c7bae"
+      "size_bytes": 11811,
+      "sha256": "7dfd4f09741836a393634ea948d332a22c409b26b8bfcd25d58794446e59570c"
     },
     "rules/eu-1-hs-line-parcel-customs-math.html": {
-      "size_bytes": 12158,
-      "sha256": "cb9093aafeac41fa1e208b5830d182210c00d2e90bc84da4189884b954858e8b"
+      "size_bytes": 12271,
+      "sha256": "8e9e2a926069914e24ee451327a5a90c92bd4d54448d79342482998e9aedb350"
     },
     "rules/eu-2-hs-line-parcel-customs-math.html": {
-      "size_bytes": 12176,
-      "sha256": "012b95fc42a7b009eb27910e968c813db569229f18875632e3cb95a7c022bc9d"
+      "size_bytes": 12289,
+      "sha256": "5d6f6f14f5af084815c92d10ed9768d9cd0270fbf421e0d2b24e806789e73dce"
     },
     "rules/eu-3-euro-customs-duty-plus-2-euro-handling-fee-etsy.html": {
-      "size_bytes": 12839,
-      "sha256": "56eb880cfa3f68fe0660014d608c3fca030aa03acdc992b95a454bcdffb18157"
+      "size_bytes": 12952,
+      "sha256": "835ac2e925068d5e3d4433a769766c3338a10a53fa74facdf73e9dcdf417c558"
     },
     "rules/eu-3-hs-line-parcel-customs-math.html": {
-      "size_bytes": 12176,
-      "sha256": "ae34bcef8e58b6a812be2e50605fe68efa63473c89a97e1d6c761c55d05f01b9"
+      "size_bytes": 12289,
+      "sha256": "f9c3c99667d78e6eceefda68e28ab7d1100f700db270831363be2410256e1904"
     },
     "rules/eu-4-hs-line-parcel-customs-math.html": {
-      "size_bytes": 12177,
-      "sha256": "63b1eefe59292b40dfa6e3d1bff51b18a58c6872319730140551eb06f6d24ff8"
+      "size_bytes": 12290,
+      "sha256": "f27bdf42ac51b7674ea484b0ada8f80d221d97d3da5997f624759cc9ed8841c1"
     },
     "rules/eu-5-hs-line-parcel-customs-math.html": {
-      "size_bytes": 12178,
-      "sha256": "0340791aa0b008924b2eb82dff19eca81962455df159ada1ce20a00205bf7124"
+      "size_bytes": 12291,
+      "sha256": "a00cc741bfc53d88e0042e237b2a9f97dfd124ed5c204584fe6d7c8a2e9e7898"
     },
     "rules/eu-ioss-under-150-euro-pid-requirements.html": {
-      "size_bytes": 11791,
-      "sha256": "6e5f1410e90ae27196a2989688ece6512c12635883976d70471771b4e3891a64"
+      "size_bytes": 11904,
+      "sha256": "d40ff9544e2e7ab49cdbbe184677e890a7a7c712171e1e8224a959cdfcdf0fcf"
     },
     "rules/eu-origin-to-us-customs-margin-guide.html": {
-      "size_bytes": 11621,
-      "sha256": "df360d59aebfd1933ed5f078213507d7d88f9317109eca298d030dc98b450a15"
+      "size_bytes": 11734,
+      "sha256": "575ede37554df01a9129e6b53fbff4596b27c154b85567086cf9b454f2b2bc12"
     },
     "rules/eu-us-customs-apparel-pod.html": {
-      "size_bytes": 12987,
-      "sha256": "db0b6912329f110f7d7c4ee3f1f0c28d49279aa26f270b5ba7195c3c47a8eea6"
+      "size_bytes": 13100,
+      "sha256": "8e39f07254491069746fe0149a64e258c067c9a51d4e3e843f51e7867ff3f5b9"
     },
     "rules/eu-us-customs-art-prints-posters.html": {
-      "size_bytes": 12936,
-      "sha256": "a47fb23f4aab4afffdc20622ced23d78845b6074e1502c24d7402270315c7ffd"
+      "size_bytes": 13049,
+      "sha256": "48ce367fc8e7ccf40dce9ea733cf912525fe9419486f2aa62f0736c605cc5123"
     },
     "rules/eu-us-customs-candles-home-fragrance.html": {
-      "size_bytes": 12936,
-      "sha256": "638ba2dc396cc2254074313e4ad4f744f0a93e957a368980137cba4a0166d9ea"
+      "size_bytes": 13049,
+      "sha256": "33952904451d4ec6b0e32368ec1e599ab1db5348bfe0eb0e31de8dd2fe25f51f"
     },
     "rules/eu-us-customs-ceramics-pottery.html": {
-      "size_bytes": 12913,
-      "sha256": "725c6721bede64038398a1ff9aebe44c9b5889d0b0cf57c838770471adb519ff"
+      "size_bytes": 13026,
+      "sha256": "f5e35ffaa7365cd56208d3c6cb51350b7b3e6029bb36caafbef1721fa3cd84bc"
     },
     "rules/eu-us-customs-digital-physical-bundles.html": {
-      "size_bytes": 13114,
-      "sha256": "f66e9c49ac56db149df0acd86d066bfb25b6099db99cced5b300c644a500c370"
+      "size_bytes": 13227,
+      "sha256": "b95d6cbbc26452d15c643bf365ee53cac5ed4cc9830927c65e640eb1c9bc6c4b"
     },
     "rules/eu-us-customs-enamel-pins-jewelry.html": {
-      "size_bytes": 13000,
-      "sha256": "9807480c955ea697b1f837a1dda4cfa8b9f2c952c306bbee4693f71427569295"
+      "size_bytes": 13113,
+      "sha256": "83e64410e383edc8d90868a04b166fce6f1393f199d563fb4d4acd4c9d9d8d12"
     },
     "rules/eu-us-customs-leather-goods.html": {
-      "size_bytes": 13007,
-      "sha256": "ac36279c0b2f910c27b2d98ef9fa615c1d08c76d3e1f8012eee7626390611de5"
+      "size_bytes": 13120,
+      "sha256": "3b88ea495d2fe808508c5ffb725954643696f46b7ddd33acdef70bcba40c6c3e"
     },
     "rules/eu-us-customs-phone-accessories.html": {
-      "size_bytes": 13033,
-      "sha256": "46e365efd3bfd5c12771d5c30b3ea4793ce3fb6a59f68a5bc673685027eef57c"
+      "size_bytes": 13146,
+      "sha256": "d41b629cd072fb0edfe389819e0e68e9ea1df25d46bb174dc3cbea8932eeb9b7"
     },
     "rules/eu-us-customs-stickers-stationery.html": {
-      "size_bytes": 13044,
-      "sha256": "2c59741194688329aee208d0d6951246b3a4af9113d3cf8a55e187f16b0b82c7"
+      "size_bytes": 13157,
+      "sha256": "5b486fa35504c3f8514efc53ca99adf653a1d0ef4599d200c0cdd98e6d3c346b"
     },
     "rules/eu-us-customs-wooden-crafts.html": {
-      "size_bytes": 12948,
-      "sha256": "d8fee8af76cb4ecf4e1050c7c3d0c4693447ad8f055c2c883208d49555580928"
+      "size_bytes": 13061,
+      "sha256": "dd2b3dd06a7c3d370352917ee9f3bafe4be2680845e6a00f0d0fccf2230edc0e"
     },
     "rules/korea-japan-origin-us-eu-customs-guide.html": {
-      "size_bytes": 11729,
-      "sha256": "8926a87f33c9697428bfd7b626f9ca8ccae21535fdde3ac801d956eb3016e63d"
+      "size_bytes": 11842,
+      "sha256": "c799b42495f9b55580e48bb3beeff002fe8fe0467ea2ed2e81c0d2ddbeed61da"
     },
     "rules/uk-135-pound-vat-and-customs-threshold-sellers.html": {
-      "size_bytes": 12740,
-      "sha256": "9fc6ebf62ba2afa6f6b1677a33fb33251718875e66d8ab763ad8db5a1bb5c7fa"
+      "size_bytes": 12853,
+      "sha256": "f5b85f1fd90644bb8f8dd3e5486ca04f9a74fcb1e9d7bbe1230eb063515a6833"
     },
     "rules/uk-origin-to-eu-ioss-3-plus-2-guide.html": {
-      "size_bytes": 11644,
-      "sha256": "e3b55d1713ef820abcfd1b8143874b8ae7db73c6f4553d56a96a11208a0656d2"
+      "size_bytes": 11757,
+      "sha256": "c7c459fb8428e38cc7da16ee51f906286996cb9bda63da94686ea75748dc8d70"
     },
     "rules/us-duty-free-limit-ended-etsy-shopify-pricing-guide.html": {
-      "size_bytes": 12753,
-      "sha256": "5f0ad42e6b74ee4fd8417e776310b929ed73a73ff764f915067efe5eabac5b2d"
+      "size_bytes": 12866,
+      "sha256": "a48dccb7e0d46df0b254d5ac727bf2c891f5d4fbe7f50caeadad09b4c0892a94"
     },
     "rules/us-origin-to-eu-parcel-duty-guide.html": {
-      "size_bytes": 11638,
-      "sha256": "da3bed319dafcfa009a66af252a9bbfaa0653fb1f371251365ec99aadecfa64e"
+      "size_bytes": 11751,
+      "sha256": "3d6619fa675c72980cd2ff05e4e222e89d482749d91ac9268a6e581566bb53f1"
     },
     "sitemap.xml": {
       "size_bytes": 12624,
-      "sha256": "6fb0b7157eb6247ebf5e46c444fd6158103729de875582d3457fb08b153b87a0"
+      "sha256": "e9a91a8dc61e7538cbe1af81256fb645ce8ca6cef7cde7819673c8a46f2cbd2f"
     },
     "v1/meta.json": {
       "size_bytes": 266,
-      "sha256": "62428d23664a0c4abe88910df716e583aae4660bb7ad1dbe6c0b43dfa75f0829"
+      "sha256": "840ba887fdf4ce2fe7acf84fe66e3a5c420f2ab76de232c0e6f3f66cf0ea7223"
     },
     "v1/rules.json": {
       "size_bytes": 30838,
-      "sha256": "2818c37ff7d13192d9680ed750f963c6cea3e025bb902e358f2954daa38aeb42"
+      "sha256": "49c789f2ae0c9e8f2227ff7b3c0f612c6350c3e061ac3e7cf7a1646e25a5a65e"
     }
   }
 }
