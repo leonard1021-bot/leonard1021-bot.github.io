@@ -1,9 +1,9 @@
 {
   "status": "ok",
   "pipeline_id": "ggufatlas",
-  "generated_at": "2026-12-20T23:34:23Z",
+  "generated_at": "2026-12-21T23:34:55Z",
   "total_repos": 140,
-  "total_variants": 1953,
+  "total_variants": 1992,
   "architecture_count": 36,
   "html_page_count": 87,
   "pro_checkout_url": "https://buy.polar.sh/polar_cl_7vooEcFNYqeBvaoRI29Quzj9IY7Zdxapn3Slm1LoveX",
