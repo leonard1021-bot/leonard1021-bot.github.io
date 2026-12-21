@@ -11,3 +11,4 @@
 - [MCPConfigBridge — 8-Client MCP Config Transpiler & Long-Tail Stack Hub](https://leonard1021-bot.github.io/mcpconfigbridge/): Conversion Optimization / Cross-Client MCP Config Transpiler & pSEO Spinoff (Segment: UTILITY)
 - [ComfyNodeAtlas — ComfyUI Node, Model & Workflow Preflight Directory](https://leonard1021-bot.github.io/comfynodeatlas/): Programmatic Niche Directory / ComfyUI Ecosystem Index, Workflow Preflight & Cloud GPU Affiliate (Segment: UTILITY)
 - [GGUFAtlas — Hugging Face GGUF Quantization, VRAM Fit & Ollama Hub](https://leonard1021-bot.github.io/ggufatlas/): Programmatic Niche Directory / Local LLM GGUF Index & Cloud GPU Affiliate (Segment: UTILITY)
+- [DutyBridge Studio — Cross-Border Margin & CSV Price Preflight](https://leonard1021-bot.github.io/dutybridgestudio/): Open Consumer Seller Utility / Cross-Border Margin & CSV Price Patcher (Segment: OPEN_CONSUMER)
