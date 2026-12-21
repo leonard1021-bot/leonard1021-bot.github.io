@@ -1,0 +1,345 @@
+{
+  "pipeline_id": "dutybridgestudio",
+  "base_url": "https://leonard1021-bot.github.io/dutybridgestudio",
+  "generated_at": "2026-12-21T12:12:11Z",
+  "categories_count": 10,
+  "platforms_count": 4,
+  "destinations_count": 5,
+  "pseo_pages": 72,
+  "rules_pages": 26,
+  "platforms_pages": 26,
+  "fixes_pages": 20,
+  "html_page_count": 73,
+  "indexnow_key": "a887d79f979b433a864e17a15df3bb32",
+  "dist_file_count": 83,
+  "artifacts": {
+    "a887d79f979b433a864e17a15df3bb32.txt": {
+      "size_bytes": 32,
+      "sha256": "9256a2e9ed5bd5ebdba52818e67fa1e87df35cc239dc58107b27404e1921d29e"
+    },
+    "assets/app.js": {
+      "size_bytes": 39680,
+      "sha256": "371ed7e0f54818310ddd1175b19103ca724c1eb93b66db25de66e91e046c5a26"
+    },
+    "assets/csv_engine.js": {
+      "size_bytes": 22354,
+      "sha256": "fd52fae8ec4916096a40efef41811a32761a7d67d41c8a5d4aea6a566dd59e4d"
+    },
+    "assets/styles.css": {
+      "size_bytes": 19077,
+      "sha256": "5f464b67994f6e965a7bd8bfc083cb9208e223f851435db2784468e8068fc800"
+    },
+    "fixes/a4-margin-and-customs-audit-report-for-bookkeeping.html": {
+      "size_bytes": 12154,
+      "sha256": "b852fbdfe36e0db45e0d1fc9722cb1bfd05b0bbb3d7821e025459ca6b4396de8"
+    },
+    "fixes/ceramics-heavy-postage-plus-eu-duty-repricing.html": {
+      "size_bytes": 12126,
+      "sha256": "ec9f15250b3ce83bc0ac18ef35eaf8b692383b158abd3f77e8f18e8e7c72f5d0"
+    },
+    "fixes/ddp-vs-ddu-checkout-customs-pricing-fix.html": {
+      "size_bytes": 12116,
+      "sha256": "4634b8bc6967954115b47697600200dd27a5aaa2c52cae6724cfdd05fa5af53f"
+    },
+    "fixes/enamel-pin-and-sticker-combo-order-deficit-fix.html": {
+      "size_bytes": 12152,
+      "sha256": "e543ec7371b3c4a481cb4262dc35bfca5a821ed5fa1ea10e1e6613c20369ac67"
+    },
+    "fixes/etsy-csv-bulk-price-update-without-breaking-listings.html": {
+      "size_bytes": 12251,
+      "sha256": "a5f472ee18e084cf99e7d862c3aa6b1d3ec8bc705f5f74e62ffd1f69581e5dbe"
+    },
+    "fixes/etsy-free-shipping-guarantee-under-35-margin-fix.html": {
+      "size_bytes": 12127,
+      "sha256": "a74efe488560bdb8ea35a499ba3657416a21bd20e81b6cddac490bb46752353c"
+    },
+    "fixes/etsy-offsite-ads-15-percent-catalog-buffer-fix.html": {
+      "size_bytes": 12120,
+      "sha256": "0ad7a4a22f0437607c4f5cbb339a2aa6280f3bbb2bfadba939148c40a0cd9231"
+    },
+    "fixes/eu-150-euro-product-identifier-pid-sku-fix.html": {
+      "size_bytes": 12117,
+      "sha256": "90866b91a2ee9b8985243e1e0889d9148a181fd6788b7d50bcca9e7d68187883"
+    },
+    "fixes/excel-utf8-bom-garbled-currency-csv-fix.html": {
+      "size_bytes": 12151,
+      "sha256": "99953d5ad1b00eebaa15eef66dae6bc3090f8b1304f4635b30e74311f97c4e03"
+    },
+    "fixes/fallback-cost-percentage-pricing-when-cogs-missing.html": {
+      "size_bytes": 12119,
+      "sha256": "f01f386e6809028906901fd010c98fe9c8c8bfe0bf79162cfc199ebc664084cd"
+    },
+    "fixes/minimum-order-threshold-for-eu-multi-item-orders.html": {
+      "size_bytes": 12119,
+      "sha256": "e910abce13dde20760c736c98b6e560669b4b9135df2e362eaf86247d8a2370f"
+    },
+    "fixes/missing-country-of-origin-etsy-shopify-fix.html": {
+      "size_bytes": 12126,
+      "sha256": "e741fdaccfe4eb2aa51b27d339d46a37abee05aa6c3d7f2c50fdddfb2e971032"
+    },
+    "fixes/missing-hs-code-customs-hold-prevention-csv.html": {
+      "size_bytes": 12198,
+      "sha256": "4fb794c83a0919bfff7fe27f8383def4a671beb72dd0903b1a6826711cf12a0b"
+    },
+    "fixes/pod-tshirt-china-blank-us-tariff-price-patch.html": {
+      "size_bytes": 12084,
+      "sha256": "0dd3bf212cc2774086f75c0e6302c5774c48e57dce2a7dd2d2e10cdb53cdcb98"
+    },
+    "fixes/pre-pack-multi-hs-bundles-into-single-hs-set.html": {
+      "size_bytes": 12181,
+      "sha256": "0253c19543f97532d87807d8030dfd7de178c50ba2bb32e3ffd3c29ec579333f"
+    },
+    "fixes/preserve-shopify-variant-columns-during-bulk-reprice.html": {
+      "size_bytes": 12145,
+      "sha256": "44cd7493d1ebc2d013ed000c1d22612a3ff71377e312da6b1fdb382f83ab8c55"
+    },
+    "fixes/psychological-95-cent-price-rounding-for-handmade-shops.html": {
+      "size_bytes": 12165,
+      "sha256": "412262bc43af30e00708ce1b7f886730db068ccb92fba286171b8a9a2ec8d3a9"
+    },
+    "fixes/psychological-99-cent-price-rounding-csv-bulk-fix.html": {
+      "size_bytes": 12218,
+      "sha256": "42f784654d91287ee170f6f908dbb038538b228d7c431061c842614ace23cb6b"
+    },
+    "fixes/shopify-international-market-price-adjustment-csv.html": {
+      "size_bytes": 12160,
+      "sha256": "453428aebcc2733c2e4a20a2081a762f3feb0e49417746e3e6395472f6c7a24b"
+    },
+    "fixes/shopify-product-csv-import-errors-and-hs-code-fix.html": {
+      "size_bytes": 12209,
+      "sha256": "0b98577b6d606ddd3f583591531f807b22e0a388eb181d8e2ba8059eacf358e3"
+    },
+    "index.html": {
+      "size_bytes": 58313,
+      "sha256": "e59677a00ef8628fdb6c489b11bd485b54ad8ca5ad043f07e29f2162398c9765"
+    },
+    "llms.txt": {
+      "size_bytes": 5320,
+      "sha256": "b32224efcf5f88f66ee3155e8ae7cddb2a7afeb27a6782b78551f0a5b71f712b"
+    },
+    "platforms/amazon-au-margin-calculator.html": {
+      "size_bytes": 11511,
+      "sha256": "363a50fb62e3c7ccb04a2c73f88de86ac8a05af81d6ee4b75d421e3470444740"
+    },
+    "platforms/amazon-ca-margin-calculator.html": {
+      "size_bytes": 11479,
+      "sha256": "c31d415b6491c957aaa5a7b2056ade33fc6dee0022b9a7e80a0cb896e0ec9cda"
+    },
+    "platforms/amazon-eu-margin-calculator.html": {
+      "size_bytes": 11538,
+      "sha256": "577651532728041c61d611d64e1bdfecd8a803755e2780e76e621d300976e49e"
+    },
+    "platforms/amazon-uk-margin-calculator.html": {
+      "size_bytes": 11575,
+      "sha256": "569effd77a4336f600ca6592b85def9eea134830bf653a58a0b974d83ce9e7b6"
+    },
+    "platforms/amazon-us-margin-calculator.html": {
+      "size_bytes": 11526,
+      "sha256": "4fbc482ea8077b22ab63d7f492a80d1be7096473f90f36aa1209e508a9510776"
+    },
+    "platforms/etsy-au-margin-calculator.html": {
+      "size_bytes": 11751,
+      "sha256": "064af9f3035a199d6a9336edac74ad4d363e71268b1f95377dc4f49506d0c855"
+    },
+    "platforms/etsy-ca-margin-calculator.html": {
+      "size_bytes": 11722,
+      "sha256": "485ab2c3cae43e60097bec28a9004f7a1bd83521332eb01a5ef988369b443c8f"
+    },
+    "platforms/etsy-eu-margin-calculator.html": {
+      "size_bytes": 11774,
+      "sha256": "d071eb73d0f5af107a871aeaa55c563b22a58c00892946d5b47140ba8375e0a1"
+    },
+    "platforms/etsy-offsite-ads-12-percent-margin-defense.html": {
+      "size_bytes": 11684,
+      "sha256": "4975b04ce874d4401129ccc6e214a74dfae35099d13fc0f77ac093968ac1570d"
+    },
+    "platforms/etsy-offsite-ads-15-percent-break-even-price.html": {
+      "size_bytes": 11690,
+      "sha256": "0a34fd854e652af6f1f0a44122cc076b455cab0167f05e58ce5b57c773d07a23"
+    },
+    "platforms/etsy-uk-margin-calculator.html": {
+      "size_bytes": 11810,
+      "sha256": "7580c292041f587a6c4e0f62583c0ccf1bf6f67559fab3a5a82118c2703d559e"
+    },
+    "platforms/etsy-us-margin-calculator.html": {
+      "size_bytes": 11762,
+      "sha256": "fe2754c2fb6639efb2177ca5bc09a3a41e5af2425f863b82c7643fa024325966"
+    },
+    "platforms/etsy-vs-shopify-pod-apparel-us-duty-margin.html": {
+      "size_bytes": 11642,
+      "sha256": "3f1233bcf545b0b8f8df6b124041f1b95b7d2bd7a0259816f1bf734bc8ed7a0a"
+    },
+    "platforms/etsy-vs-shopify-vs-tiktok-shop-eu-margin-calculator.html": {
+      "size_bytes": 11698,
+      "sha256": "10b0ecd4c5f09ee52bcccbd461a569bf8c75fba33f1c422c39105644a0311118"
+    },
+    "platforms/shopify-au-margin-calculator.html": {
+      "size_bytes": 11625,
+      "sha256": "7993a2319d6f9e8d8b002650bf53ec37c732429175f647ed112d5629fe195f33"
+    },
+    "platforms/shopify-ca-margin-calculator.html": {
+      "size_bytes": 11594,
+      "sha256": "00b9c8a604e9ce4c6fb5863bc31ec525c4834c0797fe3e9e1b135b09b0246237"
+    },
+    "platforms/shopify-eu-margin-calculator.html": {
+      "size_bytes": 11653,
+      "sha256": "fcc386cdc9cd236820b59620703b7c80b1f5ed765a824756fa2172b03f00a3b9"
+    },
+    "platforms/shopify-payments-international-fee-vs-etsy.html": {
+      "size_bytes": 11667,
+      "sha256": "6d0fdb89ddee83cd79928f11943aa3387b058aef563785bc4f03705a13b9b772"
+    },
+    "platforms/shopify-uk-margin-calculator.html": {
+      "size_bytes": 11689,
+      "sha256": "86ca2f8849b8ef9d21c9c2da81c5f371091f80e303a86d6b3770046d1ea8deab"
+    },
+    "platforms/shopify-us-margin-calculator.html": {
+      "size_bytes": 11646,
+      "sha256": "86c3c7d1a01158d4e7e647636e1167789b068a468914d87f0934f6695d9b5e83"
+    },
+    "platforms/tiktok-shop-6-percent-referral-vs-amazon-15-percent.html": {
+      "size_bytes": 11680,
+      "sha256": "e993588149e150426f035c58e8b6c45c4452d555d3322cdc5a121e0c85e51f18"
+    },
+    "platforms/tiktok-shop-au-margin-calculator.html": {
+      "size_bytes": 11613,
+      "sha256": "4ead773f6bd5a77d187d50a8778183adf801ee018c3e649dbf7e95bb7be9b5a6"
+    },
+    "platforms/tiktok-shop-ca-margin-calculator.html": {
+      "size_bytes": 11582,
+      "sha256": "62ab1b2fdc8f91e3f8e8b3ac5bdb74edcadb9dee47867439da628f20966c4416"
+    },
+    "platforms/tiktok-shop-eu-margin-calculator.html": {
+      "size_bytes": 11641,
+      "sha256": "32f4f3993e17747d2336ea1c2217870f17096851516ef5770e06a954a2654d2a"
+    },
+    "platforms/tiktok-shop-uk-margin-calculator.html": {
+      "size_bytes": 11677,
+      "sha256": "e356af98e3ad83894a9fe0f7e55ab4ec645a9292f0043311751a194d036439ad"
+    },
+    "platforms/tiktok-shop-us-margin-calculator.html": {
+      "size_bytes": 11634,
+      "sha256": "3c4a28335acdff440f91e92fdccc22e6904496650bbe61b8a5f56f7c42bc5892"
+    },
+    "robots.txt": {
+      "size_bytes": 241,
+      "sha256": "20f2e531034401e011055ca1e50717b16a28e859258cff1cb9e2d6a0a1cf4d43"
+    },
+    "rules/australia-1000-aud-gst-customs-sellers-guide.html": {
+      "size_bytes": 12683,
+      "sha256": "dcb9284d7341530be7fbd04106370f8fd004462cbd162518166c6473959d4837"
+    },
+    "rules/canada-20-cad-duty-free-threshold-courier-fees-sellers.html": {
+      "size_bytes": 12720,
+      "sha256": "1aba26daf88fd3057ca55f78336a270382b131bc08d7722002ad47b7f59596ea"
+    },
+    "rules/china-origin-us-tariff-surcharge-etsy-shopify.html": {
+      "size_bytes": 11698,
+      "sha256": "010c4ab8c33c3b3fe4f9718af87bc403e449aab2aa520a96ac28f83ab04c7bae"
+    },
+    "rules/eu-1-hs-line-parcel-customs-math.html": {
+      "size_bytes": 12158,
+      "sha256": "cb9093aafeac41fa1e208b5830d182210c00d2e90bc84da4189884b954858e8b"
+    },
+    "rules/eu-2-hs-line-parcel-customs-math.html": {
+      "size_bytes": 12176,
+      "sha256": "012b95fc42a7b009eb27910e968c813db569229f18875632e3cb95a7c022bc9d"
+    },
+    "rules/eu-3-euro-customs-duty-plus-2-euro-handling-fee-etsy.html": {
+      "size_bytes": 12839,
+      "sha256": "56eb880cfa3f68fe0660014d608c3fca030aa03acdc992b95a454bcdffb18157"
+    },
+    "rules/eu-3-hs-line-parcel-customs-math.html": {
+      "size_bytes": 12176,
+      "sha256": "ae34bcef8e58b6a812be2e50605fe68efa63473c89a97e1d6c761c55d05f01b9"
+    },
+    "rules/eu-4-hs-line-parcel-customs-math.html": {
+      "size_bytes": 12177,
+      "sha256": "63b1eefe59292b40dfa6e3d1bff51b18a58c6872319730140551eb06f6d24ff8"
+    },
+    "rules/eu-5-hs-line-parcel-customs-math.html": {
+      "size_bytes": 12178,
+      "sha256": "0340791aa0b008924b2eb82dff19eca81962455df159ada1ce20a00205bf7124"
+    },
+    "rules/eu-ioss-under-150-euro-pid-requirements.html": {
+      "size_bytes": 11791,
+      "sha256": "6e5f1410e90ae27196a2989688ece6512c12635883976d70471771b4e3891a64"
+    },
+    "rules/eu-origin-to-us-customs-margin-guide.html": {
+      "size_bytes": 11621,
+      "sha256": "df360d59aebfd1933ed5f078213507d7d88f9317109eca298d030dc98b450a15"
+    },
+    "rules/eu-us-customs-apparel-pod.html": {
+      "size_bytes": 12987,
+      "sha256": "db0b6912329f110f7d7c4ee3f1f0c28d49279aa26f270b5ba7195c3c47a8eea6"
+    },
+    "rules/eu-us-customs-art-prints-posters.html": {
+      "size_bytes": 12936,
+      "sha256": "a47fb23f4aab4afffdc20622ced23d78845b6074e1502c24d7402270315c7ffd"
+    },
+    "rules/eu-us-customs-candles-home-fragrance.html": {
+      "size_bytes": 12936,
+      "sha256": "638ba2dc396cc2254074313e4ad4f744f0a93e957a368980137cba4a0166d9ea"
+    },
+    "rules/eu-us-customs-ceramics-pottery.html": {
+      "size_bytes": 12913,
+      "sha256": "725c6721bede64038398a1ff9aebe44c9b5889d0b0cf57c838770471adb519ff"
+    },
+    "rules/eu-us-customs-digital-physical-bundles.html": {
+      "size_bytes": 13114,
+      "sha256": "f66e9c49ac56db149df0acd86d066bfb25b6099db99cced5b300c644a500c370"
+    },
+    "rules/eu-us-customs-enamel-pins-jewelry.html": {
+      "size_bytes": 13000,
+      "sha256": "9807480c955ea697b1f837a1dda4cfa8b9f2c952c306bbee4693f71427569295"
+    },
+    "rules/eu-us-customs-leather-goods.html": {
+      "size_bytes": 13007,
+      "sha256": "ac36279c0b2f910c27b2d98ef9fa615c1d08c76d3e1f8012eee7626390611de5"
+    },
+    "rules/eu-us-customs-phone-accessories.html": {
+      "size_bytes": 13033,
+      "sha256": "46e365efd3bfd5c12771d5c30b3ea4793ce3fb6a59f68a5bc673685027eef57c"
+    },
+    "rules/eu-us-customs-stickers-stationery.html": {
+      "size_bytes": 13044,
+      "sha256": "2c59741194688329aee208d0d6951246b3a4af9113d3cf8a55e187f16b0b82c7"
+    },
+    "rules/eu-us-customs-wooden-crafts.html": {
+      "size_bytes": 12948,
+      "sha256": "d8fee8af76cb4ecf4e1050c7c3d0c4693447ad8f055c2c883208d49555580928"
+    },
+    "rules/korea-japan-origin-us-eu-customs-guide.html": {
+      "size_bytes": 11729,
+      "sha256": "8926a87f33c9697428bfd7b626f9ca8ccae21535fdde3ac801d956eb3016e63d"
+    },
+    "rules/uk-135-pound-vat-and-customs-threshold-sellers.html": {
+      "size_bytes": 12740,
+      "sha256": "9fc6ebf62ba2afa6f6b1677a33fb33251718875e66d8ab763ad8db5a1bb5c7fa"
+    },
+    "rules/uk-origin-to-eu-ioss-3-plus-2-guide.html": {
+      "size_bytes": 11644,
+      "sha256": "e3b55d1713ef820abcfd1b8143874b8ae7db73c6f4553d56a96a11208a0656d2"
+    },
+    "rules/us-duty-free-limit-ended-etsy-shopify-pricing-guide.html": {
+      "size_bytes": 12753,
+      "sha256": "5f0ad42e6b74ee4fd8417e776310b929ed73a73ff764f915067efe5eabac5b2d"
+    },
+    "rules/us-origin-to-eu-parcel-duty-guide.html": {
+      "size_bytes": 11638,
+      "sha256": "da3bed319dafcfa009a66af252a9bbfaa0653fb1f371251365ec99aadecfa64e"
+    },
+    "sitemap.xml": {
+      "size_bytes": 12624,
+      "sha256": "6fb0b7157eb6247ebf5e46c444fd6158103729de875582d3457fb08b153b87a0"
+    },
+    "v1/meta.json": {
+      "size_bytes": 266,
+      "sha256": "62428d23664a0c4abe88910df716e583aae4660bb7ad1dbe6c0b43dfa75f0829"
+    },
+    "v1/rules.json": {
+      "size_bytes": 30838,
+      "sha256": "2818c37ff7d13192d9680ed750f963c6cea3e025bb902e358f2954daa38aeb42"
+    }
+  }
+}

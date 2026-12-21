@@ -1,0 +1,662 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DutyBridge Studio — Free Seller Margin, EU €3+€2 Customs &amp; CSV Check</title>
+  <meta name="description" content="See your real take-home profit after the EU €3 + €2 per-category parcel fee, US duty-free limit changes, and Etsy/Shopify fees—or safely update your entire product CSV in seconds.">
+  <link rel="canonical" href="https://leonard1021-bot.github.io/dutybridgestudio/">
+  <link rel="stylesheet" href="assets/styles.css">
+  <script type="application/ld+json">
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "DutyBridge Studio",
+    "applicationCategory": "BusinessApplication",
+    "operatingSystem": "Web Browser",
+    "url": "https://leonard1021-bot.github.io/dutybridgestudio/",
+    "description": "Free browser-based seller margin calculator for EU €3 + €2 per-category customs rules, US duty-free limit changes, and Etsy/Shopify bulk product CSV price updates.",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "HowTo",
+    "name": "DutyBridge Studio",
+    "description": "Free browser-based seller margin calculator for EU €3 + €2 per-category customs rules, US duty-free limit changes, and Etsy/Shopify bulk product CSV price updates.",
+    "step": [
+      {
+        "@type": "HowToStep",
+        "position": 1,
+        "name": "Pick a 1-click sample shop or enter your selling channel, destination, item price, cost, and postage.",
+        "text": "Pick a 1-click sample shop or enter your selling channel, destination, item price, cost, and postage."
+      },
+      {
+        "@type": "HowToStep",
+        "position": 2,
+        "name": "Check how 1 to 5 distinct product categories in one parcel affect your EU customs and break-even price.",
+        "text": "Check how 1 to 5 distinct product categories in one parcel affect your EU customs and break-even price."
+      },
+      {
+        "@type": "HowToStep",
+        "position": 3,
+        "name": "Switch to Bulk CSV Check & Price Fix to scan your Etsy or Shopify spreadsheet locally in your browser.",
+        "text": "Switch to Bulk CSV Check & Price Fix to scan your Etsy or Shopify spreadsheet locally in your browser."
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "How does the EU €3 + €2 parcel rule work?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Parcels up to €150 entering the EU from outside Europe pay €3 duty plus €2 handling (€5 total) for each distinct product category in the box."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Are my product costs or CSV files uploaded to a server?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. Everything runs 100% locally inside your browser tab, so your SKUs, costs, and supplier data never leave your device."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I fix my Etsy or Shopify CSV prices in bulk?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. You can preview the worst 5 losing SKUs for free and unlock Pro ($19 one-time) to download all updated prices and missing customs fields."
+        }
+      }
+    ]
+  }
+]
+</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="container header-inner">
+    <div class="brand-group">
+      <a id="brand-home" class="brand-link" href="index.html">
+        <span class="brand-mark" aria-hidden="true">D</span>
+        <span>DutyBridge Studio</span>
+      </a>
+      <span class="tagline-pill">Free Seller Margin &amp; Customs Check</span>
+    </div>
+    <nav class="header-nav" aria-label="Primary Navigation">
+      <a id="nav-rules" href="index.html#hub-rules">Customs Rules</a>
+      <a id="nav-platforms" href="index.html#hub-platforms">Channel Fees</a>
+      <a id="nav-fixes" href="index.html#hub-fixes">CSV Guides</a>
+    </nav>
+    
+      <div class="pro-header-controls">
+        <span id="pro-status-pill" class="pro-pill">Free Mode</span>
+        <button id="btn-open-pro-modal" type="button" class="btn btn-primary btn-sm">Unlock Pro ($19)</button>
+      </div>
+  </div>
+</header>
+
+<main class="container">
+  <section class="hero-section">
+    <h1 id="hero-title">Stop Losing Money on EU &amp; US Orders Before You Ship</h1>
+    <p id="hero-subtitle" class="hero-subtitle">See your real take-home profit after the EU €3 + €2 per-category parcel fee, US duty-free limit changes, and Etsy/Shopify fees—or safely update your entire product CSV in seconds.</p>
+    <div id="privacy-badge" class="privacy-badge">🔒 100% private in your browser — your product costs, SKUs, and CSV files never leave your device.</div>
+  </section>
+
+  <section id="sample-launcher" class="sample-launcher" aria-label="Sample Shops">
+    <div id="sample-bar-label" class="sample-label">No spreadsheet handy? Try a real shop example in 1 click:</div>
+    <div class="chip-scroll-row">
+      <button id="btn-sample-1" type="button" class="sample-btn">Sticker &amp; Pin Studio (EU 3-Category Loss)</button>
+      <button id="btn-sample-2" type="button" class="sample-btn">T-Shirt POD Seller (Etsy vs Shopify)</button>
+      <button id="btn-sample-3" type="button" class="sample-btn">Handmade Jewelry (US + EU + 15% Ads)</button>
+    </div>
+    <div id="sample-toast" class="sample-toast" role="status" aria-live="polite"></div>
+  </section>
+
+  <nav id="workbench-tabs" class="workbench-tabs" role="tablist" aria-label="Workbench Modes">
+    <button id="tab-btn-single" type="button" class="tab-btn" role="tab" aria-selected="true" aria-controls="panel-single">1. Single Order &amp; Bundle Check</button>
+    <button id="tab-btn-csv" type="button" class="tab-btn" role="tab" aria-selected="false" aria-controls="panel-csv">2. Bulk CSV Check &amp; Price Fix</button>
+  </nav>
+
+  <!-- Mode 1: Single Order & Multi-HS Bundle Check -->
+  <section id="panel-single" class="tab-panel" role="tabpanel" aria-labelledby="tab-btn-single">
+    <div class="workbench-grid">
+      <div id="single-inputs-card" class="card">
+        <h2 class="card-title">Order &amp; Cost Details</h2>
+        <div class="form-grid">
+          <div class="field">
+            <span class="field-label">Selling Channel</span>
+            <div id="input-channel" class="seg-group" role="group" aria-label="Selling Channel">
+              <button type="button" class="seg-btn active" data-channel="etsy" aria-pressed="true">Etsy</button>
+              <button type="button" class="seg-btn" data-channel="shopify" aria-pressed="false">Shopify</button>
+              <button type="button" class="seg-btn" data-channel="tiktok_shop" aria-pressed="false">TikTok Shop</button>
+              <button type="button" class="seg-btn" data-channel="amazon" aria-pressed="false">Amazon</button>
+            </div>
+          </div>
+
+          <div class="form-grid form-grid-2">
+            <div class="field">
+              <label for="input-destination">Buyer Destination</label>
+              <select id="input-destination">
+                <option value="EU">European Union (EU)</option>
+                <option value="US">United States (US)</option>
+                <option value="UK">United Kingdom (UK)</option>
+                <option value="CA">Canada (CA)</option>
+                <option value="AU">Australia (AU)</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="input-origin">Product Origin</label>
+              <select id="input-origin">
+                <option value="OTHER">Korea / Japan / Rest of World</option>
+                <option value="CN">China (CN)</option>
+                <option value="EU">European Union (EU)</option>
+                <option value="US">United States (US)</option>
+                <option value="UK">United Kingdom (UK)</option>
+                <option value="CA">Canada (CA)</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="input-category">Product Category</label>
+            <select id="input-category"></select>
+          </div>
+
+          <div class="form-grid form-grid-2">
+            <div class="field">
+              <label for="input-currency">Display &amp; Order Currency</label>
+              <select id="input-currency">
+                <option value="EUR">EUR (€)</option>
+                <option value="USD">USD ($)</option>
+                <option value="GBP">GBP (£)</option>
+                <option value="CAD">CAD (CA$)</option>
+                <option value="AUD">AUD (A$)</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="input-fx-rate">Exchange Rate (1 USD =)</label>
+              <input id="input-fx-rate" type="number" step="0.01" min="0.1" value="0.92">
+            </div>
+          </div>
+
+          <div class="form-grid form-grid-2">
+            <div class="field">
+              <label for="input-item-price">Item Selling Price</label>
+              <input id="input-item-price" type="number" step="0.01" min="0" value="17.50">
+            </div>
+            <div class="field">
+              <label for="input-shipping-charged">Shipping Charged to Buyer</label>
+              <input id="input-shipping-charged" type="number" step="0.01" min="0" value="4.00">
+            </div>
+          </div>
+
+          <div class="form-grid form-grid-2">
+            <div class="field">
+              <label for="input-product-cost">Your Product Cost</label>
+              <input id="input-product-cost" type="number" step="0.01" min="0" value="3.60">
+            </div>
+            <div class="field">
+              <label for="input-actual-postage">Actual Postage &amp; Packaging</label>
+              <input id="input-actual-postage" type="number" step="0.01" min="0" value="4.50">
+            </div>
+          </div>
+
+          <div class="field">
+            <span class="field-label">Different Product Types in Same Parcel (HS Categories)</span>
+            <div id="input-hs-lines" class="seg-group" role="group" aria-label="Distinct Categories in Parcel">
+              <button type="button" class="seg-btn" data-hs="1" aria-pressed="false">1</button>
+              <button type="button" class="seg-btn" data-hs="2" aria-pressed="false">2</button>
+              <button type="button" class="seg-btn active" data-hs="3" aria-pressed="true">3</button>
+              <button type="button" class="seg-btn" data-hs="4" aria-pressed="false">4</button>
+              <button type="button" class="seg-btn" data-hs="5" aria-pressed="false">5</button>
+            </div>
+            <span class="field-hint">EU charges €3 duty + €2 handling for each different category inside one parcel.</span>
+          </div>
+
+          <div class="form-grid form-grid-2">
+            <div id="offsite-ads-field" class="field">
+              <label for="input-offsite-ads">Etsy Offsite Ads Fee</label>
+              <select id="input-offsite-ads">
+                <option value="0">0% (None)</option>
+                <option value="12">12% ($10k+ Store)</option>
+                <option value="15">15% (Under $10k Store)</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="input-target-margin">Target Net Profit Margin (%)</label>
+              <input id="input-target-margin" type="number" step="1" min="1" max="80" value="25">
+            </div>
+          </div>
+
+          <div class="checkbox-row">
+            <input id="input-seller-covers-duty" type="checkbox" checked>
+            <label for="input-seller-covers-duty">Seller covers customs &amp; handling (free-duty / DDP pricing)</label>
+          </div>
+        </div>
+      </div>
+
+      <div id="single-results-card" class="card">
+        <h2 class="card-title">Live Margin Diagnosis</h2>
+        <div id="deficit-alert-banner" class="status-banner deficit" role="status">
+          <div id="banner-title" class="status-banner-title">Calculating...</div>
+          <div id="banner-desc" class="status-banner-desc"></div>
+        </div>
+
+        <div id="kpi-grid" class="kpi-grid">
+          <div id="kpi-net-profit" class="kpi-card">
+            <div class="kpi-label">Net Profit</div>
+            <div class="kpi-value">€0.00</div>
+            <div class="kpi-sub">0.0% net margin</div>
+          </div>
+          <div id="kpi-fee-customs" class="kpi-card">
+            <div class="kpi-label">Channel Fees + Customs</div>
+            <div class="kpi-value">€0.00</div>
+            <div class="kpi-sub">Combined burden</div>
+          </div>
+          <div id="kpi-breakeven-price" class="kpi-card">
+            <div class="kpi-label">Break-Even Item Price</div>
+            <div class="kpi-value">€0.00</div>
+            <div class="kpi-sub">Minimum item price to break even</div>
+          </div>
+          <div id="kpi-safe-price" class="kpi-card">
+            <div class="kpi-label">Recommended Safe Price</div>
+            <div class="kpi-value">€0.00</div>
+            <div class="kpi-sub">Target margin (.99 ending)</div>
+          </div>
+        </div>
+
+        <ul id="cost-breakdown-list" class="breakdown-list"></ul>
+
+        <div id="single-actions" class="actions-row">
+          <button id="btn-copy-summary" type="button" class="btn btn-secondary">Copy Margin Summary &amp; Share Link</button>
+          <button id="btn-print-single" type="button" class="btn btn-primary">Print / Save A4 PDF Report <span class="pro-tag">Pro</span></button>
+        </div>
+      </div>
+    </div>
+
+    <div id="bundle-matrix-card" class="card">
+      <h2 class="card-title">Multi-Category Parcel Matrix (1 to 5 Different Item Types in 1 Box)</h2>
+      <div class="bundle-matrix-wrap">
+        <table id="bundle-matrix-table">
+          <thead>
+            <tr>
+              <th>Categories in Box</th>
+              <th class="num">Customs &amp; Handling</th>
+              <th class="num">Profit at Current Price</th>
+              <th class="num">Break-Even Order Total</th>
+              <th class="num">Recommended Bundle Price</th>
+              <th>Margin Tip</th>
+            </tr>
+          </thead>
+          <tbody id="bundle-matrix-body"></tbody>
+        </table>
+      </div>
+      <div id="bundle-tip-box" class="tip-callout">
+        <span id="bundle-tip-text">Loading bundle tips...</span>
+        <button id="btn-export-bundle-sheet" type="button" class="btn btn-soft btn-sm">Export Multi-HS Bundle Price Sheet <span class="pro-tag">Pro</span></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Mode 2: Bulk CSV Check & Price Fix -->
+  <section id="panel-csv" class="tab-panel" role="tabpanel" aria-labelledby="tab-btn-csv" hidden>
+    <div id="csv-upload-card" class="card">
+      <h2 class="card-title">1. Load Your Etsy or Shopify Product Spreadsheet</h2>
+      <div id="csv-dropzone" class="dropzone" tabindex="0" role="button" aria-label="Drop or select a product CSV file">
+        <input id="csv-file-input" type="file" accept=".csv,text/csv" hidden>
+        <div class="dropzone-title">Drop your Etsy or Shopify product CSV here, or click to choose a file</div>
+        <div class="dropzone-sub">Works with Etsy 'Download Data' CSV, Shopify 'Products Export' CSV, or any spreadsheet with SKU &amp; Price columns.</div>
+        <div class="privacy-badge">🔒 Processed locally in your browser — nothing is uploaded.</div>
+      </div>
+
+      <div id="csv-mapping-bar" class="mapping-bar" hidden>
+        <div class="csv-toolbar">
+          <span id="csv-detected-format" class="tagline-pill">Detected: CSV</span>
+          <span class="field-hint">Auto-matched columns (adjust only if needed):</span>
+        </div>
+        <div class="form-grid form-grid-2">
+          <div class="field"><label for="map-col-title">Product Name Column</label><select id="map-col-title"></select></div>
+          <div class="field"><label for="map-col-sku">SKU Column</label><select id="map-col-sku"></select></div>
+          <div class="field"><label for="map-col-price">Selling Price Column</label><select id="map-col-price"></select></div>
+          <div class="field"><label for="map-col-cost">Product Cost Column</label><select id="map-col-cost"></select></div>
+          <div class="field"><label for="map-col-hs">HS Code Column</label><select id="map-col-hs"></select></div>
+          <div class="field"><label for="map-col-origin">Country of Origin Column</label><select id="map-col-origin"></select></div>
+          <div class="field"><label for="map-col-pid">Product ID / Listing ID Column</label><select id="map-col-pid"></select></div>
+          <div class="field">
+            <label for="csv-fallback-cost-pct">Fallback Cost % (if cost column is blank)</label>
+            <input id="csv-fallback-cost-pct" type="number" min="5" max="90" step="1" value="35">
+          </div>
+          <div class="field">
+            <label for="csv-default-postage">Default Postage &amp; Packaging</label>
+            <input id="csv-default-postage" type="number" min="0" step="0.1" value="4.50">
+          </div>
+          <div class="field">
+            <label for="csv-target-dest">Target Market</label>
+            <select id="csv-target-dest">
+              <option value="EU">European Union (EU)</option>
+              <option value="US">United States (US)</option>
+              <option value="UK">United Kingdom (UK)</option>
+              <option value="CA">Canada (CA)</option>
+              <option value="AU">Australia (AU)</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="csv-assumed-hs">Assumed Distinct Categories per Parcel</label>
+            <select id="csv-assumed-hs">
+              <option value="1" selected>1 category (single item)</option>
+              <option value="2">2 categories (mixed bundle)</option>
+              <option value="3">3 categories (multi-item box)</option>
+            </select>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="csv-summary-card">
+      <div id="csv-summary-pills" class="summary-pills">
+        <div class="summary-pill">
+          <div class="kpi-label">Total Products Scanned</div>
+          <div id="csv-stat-total" class="pill-num">0</div>
+        </div>
+        <div class="summary-pill danger">
+          <div class="kpi-label">Losing Money</div>
+          <div id="csv-stat-deficit" class="pill-num">0</div>
+        </div>
+        <div class="summary-pill warn">
+          <div class="kpi-label">Missing HS / Origin / ID</div>
+          <div id="csv-stat-missing-customs" class="pill-num">0</div>
+        </div>
+        <div class="summary-pill safe">
+          <div class="kpi-label">Healthy Margin</div>
+          <div id="csv-stat-safe" class="pill-num">0</div>
+        </div>
+      </div>
+    </div>
+
+    <div id="csv-patch-controls" class="card" style="margin-bottom: 18px;">
+      <h2 class="card-title">2. Safe-Price &amp; Customs Export Settings</h2>
+      <div class="form-grid form-grid-2" style="margin-bottom: 14px;">
+        <div class="field">
+          <label for="csv-channel">Selling Channel</label>
+          <select id="csv-channel">
+            <option value="etsy">Etsy</option>
+            <option value="shopify">Shopify</option>
+            <option value="tiktok_shop">TikTok Shop</option>
+            <option value="amazon">Amazon</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="csv-target-margin">Target Net Margin (%)</label>
+          <input id="csv-target-margin" type="number" min="1" max="80" step="1" value="25">
+        </div>
+        <div id="csv-ads-buffer-field" class="field">
+          <label for="csv-ads-buffer">Etsy Offsite Ads Buffer</label>
+          <select id="csv-ads-buffer">
+            <option value="0">0% (None)</option>
+            <option value="12">12% ($10k+ Store)</option>
+            <option value="15">15% (Under $10k Store)</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="csv-price-ending">Psychological Price Ending</label>
+          <select id="csv-price-ending">
+            <option value=".99" selected>.99 (e.g. 24.99)</option>
+            <option value=".95">.95 (e.g. 24.95)</option>
+            <option value="whole">Whole number (e.g. 25.00)</option>
+            <option value="exact">Exact cent</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="actions-row">
+        <button id="btn-download-price-csv" type="button" class="btn btn-primary">Download Updated Price CSV for Etsy / Shopify <span class="pro-tag">Pro</span></button>
+        <button id="btn-download-compliance-csv" type="button" class="btn btn-secondary">Download Missing HS / Origin / ID Fix Sheet (Excel CSV) <span class="pro-tag">Pro</span></button>
+        <button id="btn-print-csv-report" type="button" class="btn btn-soft">Print / Save A4 Customs &amp; Margin Report <span class="pro-tag">Pro</span></button>
+      </div>
+    </div>
+
+    <div id="csv-preview-table-wrap" class="card">
+      <div class="csv-toolbar">
+        <h2 class="card-title" style="margin: 0;">3. Product Diagnostic Table</h2>
+        <div class="field" style="min-width: min(240px, 100%); flex: 1 1 240px; max-width: 340px;">
+          <input id="csv-search-input" type="text" placeholder="Search SKU or product title...">
+        </div>
+      </div>
+      <div class="csv-table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>SKU / ID</th>
+              <th>Product Name</th>
+              <th class="num">Current Price</th>
+              <th class="num">Est. Net Profit</th>
+              <th>Missing Customs Info</th>
+              <th class="num">Safe Price (Target)</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody id="csv-table-body"></tbody>
+        </table>
+      </div>
+
+      <div id="csv-pro-lock-overlay" class="csv-pro-lock" hidden>
+        <div id="csv-lock-message">Showing Top 5 products for free. Unlock DutyBridge Pro ($19 one-time) to view all rows and download updated CSVs.</div>
+        <button id="btn-unlock-from-table" type="button" class="btn btn-primary">Unlock Pro — $19 One-Time</button>
+      </div>
+
+      <div id="csv-pagination" class="pagination-bar" hidden>
+        <button id="btn-csv-prev" type="button" class="btn btn-secondary btn-sm">Previous</button>
+        <span id="csv-page-info">Page 1 of 1</span>
+        <button id="btn-csv-next" type="button" class="btn btn-secondary btn-sm">Next</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="affiliate-section" class="affiliate-section">
+  <div class="card">
+    <h2 class="card-title">Protect Your Margin Further</h2>
+    <p class="field-hint">Compare local fulfillment, lower courier rates, or your own direct storefront when marketplace fees cut into profit.</p>
+    <div class="affiliate-grid">
+      <article class="affiliate-card">
+      <div>
+        <h3>Shopify</h3>
+        <p>Move repeat buyers to your own store &amp; skip marketplace transaction fees</p>
+      </div>
+      <a class="btn btn-soft btn-sm" href="https://www.shopify.com/free-trial" target="_blank" rel="sponsored noopener noreferrer">Try Shopify</a>
+    </article><article class="affiliate-card">
+      <div>
+        <h3>Easyship</h3>
+        <p>Compare lower-cost DDP &amp; international courier rates</p>
+      </div>
+      <a class="btn btn-soft btn-sm" href="https://www.easyship.com/" target="_blank" rel="sponsored noopener noreferrer">Check Easyship Rates</a>
+    </article><article class="affiliate-card">
+      <div>
+        <h3>Printful</h3>
+        <p>Produce closer to EU/US buyers with local fulfillment to avoid cross-border parcel fees</p>
+      </div>
+      <a class="btn btn-soft btn-sm" href="https://www.printful.com/" target="_blank" rel="sponsored noopener noreferrer">Explore Printful</a>
+    </article><article class="affiliate-card">
+      <div>
+        <h3>Printify</h3>
+        <p>Switch POD items to EU/US local print providers</p>
+      </div>
+      <a class="btn btn-soft btn-sm" href="https://printify.com/" target="_blank" rel="sponsored noopener noreferrer">Explore Printify</a>
+    </article>
+    </div>
+  </div>
+</section>
+  <section id="directory-hubs" class="pseo-section">
+  <h2 class="card-title">Seller Customs Rules, Channel Fees &amp; CSV Guides (72 Free Guides)</h2>
+  <div class="hub-grid">
+    <section id="hub-rules" class="hub-card">
+      <h3>Customs Rules &amp; Product Guides (26)</h3>
+      <p class="field-hint">EU €3 + €2 per-category rules, US duty-free removal, and category HS guides.</p>
+      <ul>
+        <li><a href="rules/eu-3-euro-customs-duty-plus-2-euro-handling-fee-etsy.html">EU €3 Duty + €2 Handling Fee Per Category: Seller Profit Guide</a></li>
+<li><a href="rules/us-duty-free-limit-ended-etsy-shopify-pricing-guide.html">US $800 Duty-Free Limit Ended: Seller Pricing Checklist</a></li>
+<li><a href="rules/uk-135-pound-vat-and-customs-threshold-sellers.html">UK £135 Customs &amp; VAT Threshold Guide for Online Sellers</a></li>
+<li><a href="rules/canada-20-cad-duty-free-threshold-courier-fees-sellers.html">Canada CA$20 Threshold &amp; Courier Brokerage Fee Guide</a></li>
+<li><a href="rules/australia-1000-aud-gst-customs-sellers-guide.html">Australia A$1,000 Customs Threshold &amp; Seller Margin Guide</a></li>
+<li><a href="rules/eu-us-customs-stickers-stationery.html">Stickers, Washi Tape &amp; Stationery — EU &amp; US Customs Profit Guide</a></li>
+<li><a href="rules/eu-us-customs-enamel-pins-jewelry.html">Enamel Pins &amp; Handmade Jewelry — EU &amp; US Customs Profit Guide</a></li>
+<li><a href="rules/eu-us-customs-apparel-pod.html">POD T-Shirts, Hoodies &amp; Apparel — EU &amp; US Customs Profit Guide</a></li>
+<li><a href="rules/eu-us-customs-ceramics-pottery.html">Handmade Ceramics &amp; Pottery — EU &amp; US Customs Profit Guide</a></li>
+<li><a href="rules/eu-us-customs-leather-goods.html">Leather Wallets, Straps &amp; Pouches — EU &amp; US Customs Profit Guide</a></li>
+<li><a href="rules/eu-us-customs-candles-home-fragrance.html">Soy Candles &amp; Home Fragrance — EU &amp; US Customs Profit Guide</a></li>
+<li><a href="rules/eu-us-customs-art-prints-posters.html">Art Prints, Zines &amp; Posters — EU &amp; US Customs Profit Guide</a></li>
+<li><a href="rules/eu-us-customs-wooden-crafts.html">Wooden Desk Organizers &amp; Crafts — EU &amp; US Customs Profit Guide</a></li>
+<li><a href="rules/eu-us-customs-phone-accessories.html">Phone Cases, Charms &amp; Tech Sleeves — EU &amp; US Customs Profit Guide</a></li>
+<li><a href="rules/eu-us-customs-digital-physical-bundles.html">Craft Kits &amp; Multi-Item Gift Bundles — EU &amp; US Customs Profit Guide</a></li>
+<li><a href="rules/eu-1-hs-line-parcel-customs-math.html">Shipping 1 Product Category in One EU Parcel (€5 Fee)</a></li>
+<li><a href="rules/eu-2-hs-line-parcel-customs-math.html">Shipping 2 Product Categories in One EU Parcel (€10 Fee)</a></li>
+<li><a href="rules/eu-3-hs-line-parcel-customs-math.html">Shipping 3 Product Categories in One EU Parcel (€15 Fee)</a></li>
+<li><a href="rules/eu-4-hs-line-parcel-customs-math.html">Shipping 4 Product Categories in One EU Parcel (€20 Fee)</a></li>
+<li><a href="rules/eu-5-hs-line-parcel-customs-math.html">Shipping 5 Product Categories in One EU Parcel (€25 Fee)</a></li>
+<li><a href="rules/china-origin-us-tariff-surcharge-etsy-shopify.html">China-Origin Goods Shipped to US: Tariff &amp; POD Margin Guide</a></li>
+<li><a href="rules/eu-origin-to-us-customs-margin-guide.html">EU-Made Products Shipped to US Buyers: Post-Exemption Margin Guide</a></li>
+<li><a href="rules/uk-origin-to-eu-ioss-3-plus-2-guide.html">UK Sellers Shipping to EU: €3+€2 Per-Category &amp; IOSS Margin Guide</a></li>
+<li><a href="rules/us-origin-to-eu-parcel-duty-guide.html">US Makers Shipping to EU: €3+€2 Fee &amp; Minimum Order Guide</a></li>
+<li><a href="rules/korea-japan-origin-us-eu-customs-guide.html">Korea &amp; Japan Studios: Dual EU €3+€2 and US Customs Pricing Guide</a></li>
+<li><a href="rules/eu-ioss-under-150-euro-pid-requirements.html">EU Orders Under €150: Required Product ID, HS Code &amp; Origin Checklist</a></li>
+      </ul>
+    </section>
+    <section id="hub-platforms" class="hub-card">
+      <h3>Channel Margin Calculators (26)</h3>
+      <p class="field-hint">Etsy, Shopify, TikTok Shop, and Amazon net profit guides by destination.</p>
+      <ul>
+        <li><a href="platforms/etsy-eu-margin-calculator.html">Etsy → European Union (EU) Margin &amp; Fee Calculator</a></li>
+<li><a href="platforms/etsy-us-margin-calculator.html">Etsy → United States (US) Margin &amp; Fee Calculator</a></li>
+<li><a href="platforms/etsy-uk-margin-calculator.html">Etsy → United Kingdom (UK) Margin &amp; Fee Calculator</a></li>
+<li><a href="platforms/etsy-ca-margin-calculator.html">Etsy → Canada (CA) Margin &amp; Fee Calculator</a></li>
+<li><a href="platforms/etsy-au-margin-calculator.html">Etsy → Australia (AU) Margin &amp; Fee Calculator</a></li>
+<li><a href="platforms/shopify-eu-margin-calculator.html">Shopify → European Union (EU) Margin &amp; Fee Calculator</a></li>
+<li><a href="platforms/shopify-us-margin-calculator.html">Shopify → United States (US) Margin &amp; Fee Calculator</a></li>
+<li><a href="platforms/shopify-uk-margin-calculator.html">Shopify → United Kingdom (UK) Margin &amp; Fee Calculator</a></li>
+<li><a href="platforms/shopify-ca-margin-calculator.html">Shopify → Canada (CA) Margin &amp; Fee Calculator</a></li>
+<li><a href="platforms/shopify-au-margin-calculator.html">Shopify → Australia (AU) Margin &amp; Fee Calculator</a></li>
+<li><a href="platforms/tiktok-shop-eu-margin-calculator.html">TikTok Shop → European Union (EU) Margin &amp; Fee Calculator</a></li>
+<li><a href="platforms/tiktok-shop-us-margin-calculator.html">TikTok Shop → United States (US) Margin &amp; Fee Calculator</a></li>
+<li><a href="platforms/tiktok-shop-uk-margin-calculator.html">TikTok Shop → United Kingdom (UK) Margin &amp; Fee Calculator</a></li>
+<li><a href="platforms/tiktok-shop-ca-margin-calculator.html">TikTok Shop → Canada (CA) Margin &amp; Fee Calculator</a></li>
+<li><a href="platforms/tiktok-shop-au-margin-calculator.html">TikTok Shop → Australia (AU) Margin &amp; Fee Calculator</a></li>
+<li><a href="platforms/amazon-eu-margin-calculator.html">Amazon → European Union (EU) Margin &amp; Fee Calculator</a></li>
+<li><a href="platforms/amazon-us-margin-calculator.html">Amazon → United States (US) Margin &amp; Fee Calculator</a></li>
+<li><a href="platforms/amazon-uk-margin-calculator.html">Amazon → United Kingdom (UK) Margin &amp; Fee Calculator</a></li>
+<li><a href="platforms/amazon-ca-margin-calculator.html">Amazon → Canada (CA) Margin &amp; Fee Calculator</a></li>
+<li><a href="platforms/amazon-au-margin-calculator.html">Amazon → Australia (AU) Margin &amp; Fee Calculator</a></li>
+<li><a href="platforms/etsy-vs-shopify-vs-tiktok-shop-eu-margin-calculator.html">Etsy vs Shopify vs TikTok Shop: EU Parcel Margin Comparison</a></li>
+<li><a href="platforms/etsy-offsite-ads-15-percent-break-even-price.html">Etsy Offsite Ads 15% Break-Even Price &amp; EU/US Margin Defense</a></li>
+<li><a href="platforms/etsy-offsite-ads-12-percent-margin-defense.html">Etsy Offsite Ads 12% ($10k+ Shops): Cross-Border Margin Check</a></li>
+<li><a href="platforms/shopify-payments-international-fee-vs-etsy.html">Shopify Payments (2.9% + $0.30) vs Etsy (9.5%+): When to Switch</a></li>
+<li><a href="platforms/tiktok-shop-6-percent-referral-vs-amazon-15-percent.html">TikTok Shop 6% vs Amazon 15% Referral Fee: US Duty Margin Test</a></li>
+<li><a href="platforms/etsy-vs-shopify-pod-apparel-us-duty-margin.html">POD T-Shirts on Etsy vs Shopify: US Tariff &amp; Fulfillment Margin Guide</a></li>
+      </ul>
+    </section>
+    <section id="hub-fixes" class="hub-card">
+      <h3>Bulk CSV &amp; Listing Fixes (20)</h3>
+      <p class="field-hint">Step-by-step spreadsheets and pricing fixes for Etsy &amp; Shopify sellers.</p>
+      <ul>
+        <li><a href="fixes/etsy-csv-bulk-price-update-without-breaking-listings.html">How to Bulk Update Etsy CSV Prices Safely Without Breaking Listings</a></li>
+<li><a href="fixes/shopify-product-csv-import-errors-and-hs-code-fix.html">Fix Shopify Product CSV Import Errors &amp; Missing HS Codes in Minutes</a></li>
+<li><a href="fixes/missing-hs-code-customs-hold-prevention-csv.html">Find &amp; Fix Missing HS Codes Across Your Product CSV Before EU Customs Holds</a></li>
+<li><a href="fixes/missing-country-of-origin-etsy-shopify-fix.html">Bulk Audit Missing Country of Origin Fields in Etsy &amp; Shopify Exports</a></li>
+<li><a href="fixes/eu-150-euro-product-identifier-pid-sku-fix.html">EU €150 Parcel Product Identifier (SKU / Listing ID) Missing Field Fix</a></li>
+<li><a href="fixes/psychological-99-cent-price-rounding-csv-bulk-fix.html">Bulk Reprice Products with .99 Psychological Endings After Customs Increases</a></li>
+<li><a href="fixes/psychological-95-cent-price-rounding-for-handmade-shops.html">Apply .95 Boutique Price Endings Safely When Updating Craft Margins</a></li>
+<li><a href="fixes/ddp-vs-ddu-checkout-customs-pricing-fix.html">DDP vs DDU Pricing Fix: When Seller-Paid Customs Saves Repeat Buyers</a></li>
+<li><a href="fixes/pre-pack-multi-hs-bundles-into-single-hs-set.html">Fix EU €15 Parcel Fees by Pre-Packing Multi-Item Bundles as 1 HS Set</a></li>
+<li><a href="fixes/minimum-order-threshold-for-eu-multi-item-orders.html">Set a Safe Minimum Order Spend for Multi-Category EU Orders</a></li>
+<li><a href="fixes/etsy-free-shipping-guarantee-under-35-margin-fix.html">Fix Margin Leaks on Etsy $35 Free Shipping Orders After US Tariff Changes</a></li>
+<li><a href="fixes/shopify-international-market-price-adjustment-csv.html">Shopify Markets International Price Buffer: Bulk CSV Update Guide</a></li>
+<li><a href="fixes/pod-tshirt-china-blank-us-tariff-price-patch.html">POD T-Shirt Price Patch When Using China-Origin Blanks for US Buyers</a></li>
+<li><a href="fixes/enamel-pin-and-sticker-combo-order-deficit-fix.html">Fix Deficit Orders When Buyers Combine Enamel Pins &amp; Vinyl Stickers</a></li>
+<li><a href="fixes/ceramics-heavy-postage-plus-eu-duty-repricing.html">Reprice Heavy Ceramics &amp; Mugs for EU €5-Per-HS + High Parcel Postage</a></li>
+<li><a href="fixes/etsy-offsite-ads-15-percent-catalog-buffer-fix.html">Add an Offsite Ads 15% Safety Buffer to High-Risk Etsy Listings</a></li>
+<li><a href="fixes/excel-utf8-bom-garbled-currency-csv-fix.html">Export Clean Excel CSVs Without Garbled Euro (€) or Pound (£) Symbols</a></li>
+<li><a href="fixes/preserve-shopify-variant-columns-during-bulk-reprice.html">Preserve All Shopify Variant, Tag &amp; Image Columns During Bulk Repricing</a></li>
+<li><a href="fixes/fallback-cost-percentage-pricing-when-cogs-missing.html">Audit Margins When Product Cost Is Missing in Your Store CSV</a></li>
+<li><a href="fixes/a4-margin-and-customs-audit-report-for-bookkeeping.html">Print Clean A4 Margin &amp; Customs Audit Reports for Bookkeeping &amp; Partners</a></li>
+      </ul>
+    </section>
+  </div>
+</section>
+</main>
+
+<!-- Printable A4 Report Container -->
+<section id="print-report-sheet" aria-label="Printable A4 Margin Report"></section>
+
+<!-- Pro License Modal -->
+<div id="pro-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="pro-modal-title" hidden>
+  <div class="modal-dialog">
+    <div class="modal-header">
+      <h2 id="pro-modal-title">Unlock DutyBridge Studio Pro ($19 One-Time)</h2>
+      <button id="btn-close-pro-modal" type="button" class="modal-close" aria-label="Close modal">&times;</button>
+    </div>
+    <p class="field-hint" style="margin-top: 0;">One-time purchase — no monthly subscription. Enter your license key right here in your browser.</p>
+
+    <div class="table-wrap" style="margin-bottom: 16px;">
+      <table>
+        <thead>
+          <tr>
+            <th>Capability</th>
+            <th>Free ($0)</th>
+            <th>Pro ($19 One-Time)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Single Order &amp; 1–5 Category Bundle Check</td><td>Unlimited</td><td>Unlimited</td></tr>
+          <tr><td>3 One-Click Sample Shops</td><td>Included</td><td>Included</td></tr>
+          <tr><td>CSV Bulk Check Preview</td><td>Top 5 Worst SKUs</td><td>Unlimited (5,000+ SKUs)</td></tr>
+          <tr><td>Re-Upload-Ready Etsy / Shopify Price Patch CSV</td><td>Preview Only</td><td>Full Download</td></tr>
+          <tr><td>Missing HS / Origin / ID Fix Sheet (Excel CSV)</td><td>Flagged Count</td><td>Full Download</td></tr>
+          <tr><td>Multi-HS Bundle Sheet &amp; Clean A4 PDF Report</td><td>—</td><td>Full Export</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="actions-row" style="margin-bottom: 16px;">
+      <a id="btn-buy-pro" class="btn btn-primary" href="https://buy.polar.sh/polar_cl_BvbZKN1BwfqjV3TbA1gQyc5f40rsOMslTI0WV2ZppIO" target="_blank" rel="noopener noreferrer">Get Pro License Key ($19)</a>
+    </div>
+
+    <div class="field" style="margin-bottom: 10px;">
+      <label for="input-license-key">Already have a license key? Paste it below:</label>
+      <input id="input-license-key" type="text" placeholder="DBPRO-XXXX-XXXX-XXXX">
+    </div>
+    <div class="actions-row">
+      <button id="btn-validate-license" type="button" class="btn btn-primary">Activate Pro Key</button>
+      <button id="btn-clear-license" type="button" class="btn btn-secondary" hidden>Deactivate Key</button>
+    </div>
+    <div id="license-feedback" class="license-feedback" hidden></div>
+  </div>
+</div>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div>
+      <strong>DutyBridge Studio</strong> — 100% browser-local margin &amp; customs workbench for independent sellers.
+    </div>
+    <div class="footer-links">
+      <a href="index.html">Workbench</a>
+      <a href="sitemap.xml">Sitemap</a>
+      <a href="https://leonard1021-bot.github.io/">AutoMint Labs Storefront</a>
+    </div>
+  </div>
+</footer>
+
+<script id="dutybridge-bootstrap">
+window.DUTYBRIDGE_BOOTSTRAP = {"matrix": {"meta": {"version": "2026.12", "fx_snapshot_date": "2026-12-21", "notes": "Static baseline customs rules, marketplace fee schedules, and FX snapshot for offline-safe seller margin calculations."}, "fx_rates": {"USD": 1.0, "EUR": 0.92, "GBP": 0.79, "CAD": 1.39, "AUD": 1.52}, "currency_symbols": {"USD": "$", "EUR": "€", "GBP": "£", "CAD": "CA$", "AUD": "A$"}, "channels": {"etsy": {"id": "etsy", "name": "Etsy", "short_label": "Etsy", "transaction_pct": 0.065, "payment_pct": 0.03, "fixed_fee_usd": 0.25, "listing_fee_usd": 0.2, "min_fee_usd": 0.0, "supports_offsite_ads": true, "offsite_ads_options": [0, 12, 15], "fee_summary": "6.5% transaction + 3% + $0.25 payment processing + $0.20 listing fee (plus optional 12% or 15% Offsite Ads)"}, "shopify": {"id": "shopify", "name": "Shopify", "short_label": "Shopify", "transaction_pct": 0.0, "payment_pct": 0.029, "fixed_fee_usd": 0.3, "listing_fee_usd": 0.0, "min_fee_usd": 0.0, "supports_offsite_ads": false, "offsite_ads_options": [0], "fee_summary": "2.9% + $0.30 Shopify Payments Basic card fee (0% marketplace transaction fee)"}, "tiktok_shop": {"id": "tiktok_shop", "name": "TikTok Shop", "short_label": "TikTok Shop", "transaction_pct": 0.06, "payment_pct": 0.0, "fixed_fee_usd": 0.0, "listing_fee_usd": 0.0, "min_fee_usd": 0.0, "supports_offsite_ads": false, "offsite_ads_options": [0], "fee_summary": "6.0% standard referral & processing commission on order total"}, "amazon": {"id": "amazon", "name": "Amazon", "short_label": "Amazon", "transaction_pct": 0.15, "payment_pct": 0.0, "fixed_fee_usd": 0.0, "listing_fee_usd": 0.0, "min_fee_usd": 0.3, "supports_offsite_ads": false, "offsite_ads_options": [0], "fee_summary": "15.0% standard category referral fee ($0.30 minimum per item)"}}, "destinations": {"EU": {"id": "EU", "name": "European Union (EU)", "currency": "EUR", "threshold_amount": 150.0, "threshold_currency": "EUR", "flat_duty_per_hs": 3.0, "flat_handling_per_hs": 2.0, "flat_fee_currency": "EUR", "brokerage_usd": 0.0, "plain_summary": "EU charges €3 duty + €2 handling (€5 total) for each distinct product category (HS line) in parcels up to €150.", "rule_note": "Orders shipped from outside the EU require a valid Product Identifier (SKU / Listing ID), HS code, and Country of Origin."}, "US": {"id": "US", "name": "United States (US)", "currency": "USD", "threshold_amount": 0.0, "threshold_currency": "USD", "flat_duty_per_hs": 0.0, "flat_handling_per_hs": 0.0, "flat_fee_currency": "USD", "brokerage_usd": 2.5, "plain_summary": "Duty-free limit ended ($800 US exemption removed): imported parcels pay origin + category duty plus ~$2.50 carrier entry handling.", "rule_note": "Items made in China carry higher baseline tariff rates than EU, UK, CA, or Korea/Japan origins."}, "UK": {"id": "UK", "name": "United Kingdom (UK)", "currency": "GBP", "threshold_amount": 135.0, "threshold_currency": "GBP", "flat_duty_per_hs": 0.0, "flat_handling_per_hs": 0.0, "flat_fee_currency": "GBP", "brokerage_gbp": 8.0, "plain_summary": "Orders up to £135 have 0% customs duty (VAT collected at checkout); orders above £135 add UK category duty + £8.00 carrier handling.", "rule_note": "Etsy and Shopify VAT collection handles £135 and under automatically when configured."}, "CA": {"id": "CA", "name": "Canada (CA)", "currency": "CAD", "threshold_amount": 20.0, "threshold_currency": "CAD", "flat_duty_per_hs": 0.0, "flat_handling_per_hs": 0.0, "flat_fee_currency": "CAD", "brokerage_cad": 9.95, "plain_summary": "Orders above CA$20 face category customs duty plus ~CA$9.95 courier customs brokerage unless shipped via postal DDP.", "rule_note": "Low CA$20 postal exemption threshold makes pre-calculated landed pricing critical for courier parcels."}, "AU": {"id": "AU", "name": "Australia (AU)", "currency": "AUD", "threshold_amount": 1000.0, "threshold_currency": "AUD", "flat_duty_per_hs": 0.0, "flat_handling_per_hs": 0.0, "flat_fee_currency": "AUD", "brokerage_aud": 12.0, "plain_summary": "Orders up to A$1,000 owe 0% customs duty (10% GST applies at checkout); parcels over A$1,000 add 5% duty + A$12 clearance fee.", "rule_note": "Most craft & gift parcels under A$1,000 stay duty-free."}}, "origins": {"OTHER": {"id": "OTHER", "name": "Korea / Japan / Rest of World", "us_surcharge_pct": 10.0, "note": "Baseline reciprocal tariff buffer for non-US/non-CN origins."}, "CN": {"id": "CN", "name": "China (CN)", "us_surcharge_pct": 25.0, "note": "Elevated US tariff schedule for China-manufactured goods."}, "EU": {"id": "EU", "name": "European Union (EU)", "us_surcharge_pct": 10.0, "note": "0% intra-EU customs duty; baseline US import rate applies to US buyers."}, "US": {"id": "US", "name": "United States (US)", "us_surcharge_pct": 0.0, "note": "0% domestic US customs; EU €3+€2/HS applies on EU deliveries."}, "UK": {"id": "UK", "name": "United Kingdom (UK)", "us_surcharge_pct": 10.0, "note": "0% domestic UK customs; EU €3+€2/HS applies on EU deliveries."}, "CA": {"id": "CA", "name": "Canada (CA)", "us_surcharge_pct": 5.0, "note": "0% domestic CA customs; US/EU cross-border fees apply outside Canada."}}, "categories": [{"id": "stickers-stationery", "name": "Stickers, Washi Tape & Stationery", "hs_prefix": "4911.91", "us_base_duty_pct": 10.0, "us_cn_duty_pct": 30.0, "eu_duty_pct_over_150": 4.7, "uk_duty_pct_over_135": 4.0, "ca_duty_pct_over_20": 5.0, "au_duty_pct_over_1000": 5.0, "avg_weight_g": 65, "bundle_warning": "Mixing vinyl stickers (4911), enamel pins (7117), and keychains (7326) in one envelope triggers 3 separate €5 EU fees (€15 total)."}, {"id": "enamel-pins-jewelry", "name": "Enamel Pins & Handmade Jewelry", "hs_prefix": "7117.19", "us_base_duty_pct": 11.0, "us_cn_duty_pct": 36.0, "eu_duty_pct_over_150": 4.0, "uk_duty_pct_over_135": 4.0, "ca_duty_pct_over_20": 8.5, "au_duty_pct_over_1000": 5.0, "avg_weight_g": 85, "bundle_warning": "Jewelry sets combining metal pendants (7117), gift boxes (4819), and chains trigger multiple HS charges unless packed as a classified set."}, {"id": "apparel-pod", "name": "POD T-Shirts, Hoodies & Apparel", "hs_prefix": "6109.10", "us_base_duty_pct": 16.5, "us_cn_duty_pct": 41.5, "eu_duty_pct_over_150": 12.0, "uk_duty_pct_over_135": 12.0, "ca_duty_pct_over_20": 18.0, "au_duty_pct_over_1000": 5.0, "avg_weight_g": 260, "bundle_warning": "Apparel carries high ad-valorem tariff rates when blanks originate in China; local EU/US print fulfillment removes cross-border duty."}, {"id": "ceramics-pottery", "name": "Handmade Ceramics & Pottery", "hs_prefix": "6912.00", "us_base_duty_pct": 9.8, "us_cn_duty_pct": 34.8, "eu_duty_pct_over_150": 9.0, "uk_duty_pct_over_135": 7.0, "ca_duty_pct_over_20": 8.0, "au_duty_pct_over_1000": 5.0, "avg_weight_g": 540, "bundle_warning": "Heavy packaging postage plus EU €5 per HS line quickly erodes margins on mugs paired with coasters or spoons."}, {"id": "leather-goods", "name": "Leather Wallets, Straps & Pouches", "hs_prefix": "4202.31", "us_base_duty_pct": 9.0, "us_cn_duty_pct": 34.0, "eu_duty_pct_over_150": 3.7, "uk_duty_pct_over_135": 4.0, "ca_duty_pct_over_20": 8.0, "au_duty_pct_over_1000": 5.0, "avg_weight_g": 190, "bundle_warning": "Leather accessories shipped with metal hardware kits or care balm add extra HS lines unless sold as one composite SKU."}, {"id": "candles-home-fragrance", "name": "Soy Candles & Home Fragrance", "hs_prefix": "3406.00", "us_base_duty_pct": 10.0, "us_cn_duty_pct": 35.0, "eu_duty_pct_over_150": 6.5, "uk_duty_pct_over_135": 6.0, "ca_duty_pct_over_20": 5.5, "au_duty_pct_over_1000": 5.0, "avg_weight_g": 410, "bundle_warning": "Candles bundled with ceramic holders or match bottles incur 2–3 separate HS fees in EU customs."}, {"id": "art-prints-posters", "name": "Art Prints, Zines & Posters", "hs_prefix": "4911.99", "us_base_duty_pct": 10.0, "us_cn_duty_pct": 30.0, "eu_duty_pct_over_150": 4.7, "uk_duty_pct_over_135": 0.0, "ca_duty_pct_over_20": 0.0, "au_duty_pct_over_1000": 5.0, "avg_weight_g": 140, "bundle_warning": "Keep prints, postcards, and bookmarks under one paper print HS code (4911) when possible instead of mixing frames or magnets."}, {"id": "wooden-crafts", "name": "Wooden Desk Organizers & Crafts", "hs_prefix": "4420.90", "us_base_duty_pct": 8.2, "us_cn_duty_pct": 33.2, "eu_duty_pct_over_150": 3.0, "uk_duty_pct_over_135": 2.0, "ca_duty_pct_over_20": 6.0, "au_duty_pct_over_1000": 5.0, "avg_weight_g": 380, "bundle_warning": "Adding felt pads or metal hooks as separate line items increases EU flat per-category fees."}, {"id": "phone-accessories", "name": "Phone Cases, Charms & Tech Sleeves", "hs_prefix": "3926.90", "us_base_duty_pct": 10.3, "us_cn_duty_pct": 35.3, "eu_duty_pct_over_150": 6.5, "uk_duty_pct_over_135": 6.5, "ca_duty_pct_over_20": 6.5, "au_duty_pct_over_1000": 5.0, "avg_weight_g": 110, "bundle_warning": "Plastic phone cases (3926) shipped with beaded straps (3926/7117) and screen cloths (6307) easily hit 3 HS lines."}, {"id": "digital-physical-bundles", "name": "Craft Kits & Multi-Item Gift Bundles", "hs_prefix": "9503.00", "us_base_duty_pct": 10.0, "us_cn_duty_pct": 35.0, "eu_duty_pct_over_150": 4.7, "uk_duty_pct_over_135": 4.0, "ca_duty_pct_over_20": 6.0, "au_duty_pct_over_1000": 5.0, "avg_weight_g": 320, "bundle_warning": "Unbundled gift boxes are the #1 trigger for EU €15–€25 surprise fees; classify as a pre-packed retail set or raise minimum order value."}], "samples": {"sample_1": {"id": "sample_1", "button_label": "Sticker & Pin Studio (EU 3-Category Loss)", "toast_message": "Loaded Sticker & Pin Studio example — try switching to Bulk CSV Check too", "order": {"channel": "etsy", "destination": "EU", "origin": "OTHER", "category": "stickers-stationery", "currency": "EUR", "fx_rate": 0.92, "item_price": 17.5, "shipping_charged": 4.0, "product_cost": 3.6, "actual_postage": 4.5, "hs_lines": 3, "offsite_ads": 0, "seller_covers_duty": true, "target_margin": 25}, "csv_format": "etsy", "csv_rows": [{"Title": "Kawaii Frog Vinyl Sticker Pack (3-Category Gift Bundle)", "SKU": "STK-FROG-3PK", "Listing ID": "1784029101", "Price": "17.50", "Cost": "3.60", "HS Code": "4911.91", "Country of Origin": "KR"}, {"Title": "Starry Cat Enamel Pin (Hard Enamel Gold)", "SKU": "PIN-CAT-01", "Listing ID": "1784029102", "Price": "11.50", "Cost": "2.40", "HS Code": "", "Country of Origin": "CN"}, {"Title": "Cozy Coffee Acrylic Keychain Charm", "SKU": "KEY-COF-02", "Listing ID": "1784029103", "Price": "9.95", "Cost": "2.10", "HS Code": "3926.90", "Country of Origin": ""}, {"Title": "Pastel Washi Tape Set of 3 Rolls", "SKU": "WSH-PAS-03", "Listing ID": "", "Price": "12.00", "Cost": "2.80", "HS Code": "4811.41", "Country of Origin": "JP"}, {"Title": "Botanical Die-Cut Sticker Sheet", "SKU": "STK-BOT-04", "Listing ID": "1784029105", "Price": "5.50", "Cost": "0.95", "HS Code": "4911.91", "Country of Origin": "KR"}, {"Title": "Moon Moth Brass Bookmark", "SKU": "BMK-MTH-05", "Listing ID": "1784029106", "Price": "14.00", "Cost": "3.90", "HS Code": "", "Country of Origin": ""}, {"Title": "Holographic Galaxy Sticker Mini Pack", "SKU": "STK-GAL-06", "Listing ID": "1784029107", "Price": "7.50", "Cost": "1.30", "HS Code": "4911.91", "Country of Origin": "KR"}, {"Title": "Sakura Fox Enamel Pin + Backing Card", "SKU": "PIN-FOX-07", "Listing ID": "1784029108", "Price": "13.90", "Cost": "3.20", "HS Code": "7117.19", "Country of Origin": "CN"}, {"Title": "Reading Nook Notepad 50 Sheets", "SKU": "PAD-RDG-08", "Listing ID": "1784029109", "Price": "8.50", "Cost": "1.90", "HS Code": "", "Country of Origin": "KR"}, {"Title": "Collector Starter Set (Sticker + Pin + Keychain)", "SKU": "SET-COL-09", "Listing ID": "1784029110", "Price": "24.00", "Cost": "5.80", "HS Code": "9503.00", "Country of Origin": "KR"}, {"Title": "Custom Pet Portrait Vinyl Decal", "SKU": "", "Listing ID": "1784029111", "Price": "9.00", "Cost": "1.75", "HS Code": "4911.91", "Country of Origin": "US"}, {"Title": "A5 Grid Planner Sticker Book", "SKU": "STK-PLN-12", "Listing ID": "1784029112", "Price": "19.50", "Cost": "4.60", "HS Code": "4911.91", "Country of Origin": "KR"}]}, "sample_2": {"id": "sample_2", "button_label": "T-Shirt POD Seller (Etsy vs Shopify)", "toast_message": "Loaded T-Shirt POD Seller example — compare Etsy vs Shopify fees & US duties", "order": {"channel": "etsy", "destination": "US", "origin": "CN", "category": "apparel-pod", "currency": "USD", "fx_rate": 1.0, "item_price": 24.99, "shipping_charged": 4.99, "product_cost": 11.5, "actual_postage": 4.8, "hs_lines": 1, "offsite_ads": 0, "seller_covers_duty": true, "target_margin": 25}, "csv_format": "shopify", "csv_rows": [{"Handle": "retro-sun-heavyweight-tee", "Title": "Retro Sun Heavyweight Graphic Tee", "Variant SKU": "POD-TEE-SUN-M", "Variant Price": "24.99", "Cost per item": "11.50", "HS Code": "6109.10", "Country of Origin": "CN"}, {"Handle": "mountain-trail-hoodie", "Title": "Mountain Trail Unisex Hoodie", "Variant SKU": "POD-HD-MTN-L", "Variant Price": "38.99", "Cost per item": "21.00", "HS Code": "6110.20", "Country of Origin": "CN"}, {"Handle": "vintage-book-club-tote", "Title": "Vintage Book Club Canvas Tote", "Variant SKU": "POD-TOT-BK-1", "Variant Price": "18.50", "Cost per item": "7.20", "HS Code": "", "Country of Origin": "CN"}, {"Handle": "cat-dad-embroidered-cap", "Title": "Cat Dad Embroidered Dad Hat", "Variant SKU": "POD-CAP-CAT-1", "Variant Price": "22.00", "Cost per item": "9.40", "HS Code": "6505.00", "Country of Origin": ""}, {"Handle": "minimalist-coffee-sweatshirt", "Title": "Minimalist Coffee Crewneck Sweatshirt", "Variant SKU": "POD-CRW-COF-M", "Variant Price": "34.50", "Cost per item": "", "HS Code": "6110.20", "Country of Origin": "US"}, {"Handle": "botanical-linen-apron", "Title": "Botanical Studio Linen Apron", "Variant SKU": "POD-APR-BOT-1", "Variant Price": "27.00", "Cost per item": "11.90", "HS Code": "6211.42", "Country of Origin": "CN"}, {"Handle": "sunday-club-crop-tee", "Title": "Sunday Club Boxy Crop Tee", "Variant SKU": "POD-CRP-SUN-S", "Variant Price": "21.99", "Cost per item": "9.80", "HS Code": "", "Country of Origin": "MX"}, {"Handle": "national-parks-longsleeve", "Title": "National Parks Comfort Long Sleeve", "Variant SKU": "POD-LS-PRK-L", "Variant Price": "29.99", "Cost per item": "13.20", "HS Code": "6109.10", "Country of Origin": "US"}, {"Handle": "artisan-ceramic-mug-11oz", "Title": "Artisan Quote 11oz Sublimation Mug", "Variant SKU": "POD-MUG-ART-1", "Variant Price": "16.95", "Cost per item": "5.90", "HS Code": "6912.00", "Country of Origin": "CN"}, {"Handle": "dog-mom-fleece-zip", "Title": "Dog Mom Quarter-Zip Fleece", "Variant SKU": "POD-ZIP-DOG-M", "Variant Price": "44.00", "Cost per item": "23.50", "HS Code": "6110.30", "Country of Origin": "CN"}, {"Handle": "city-map-poster-18x24", "Title": "Custom City Map Matte Poster 18x24", "Variant SKU": "", "Variant Price": "26.00", "Cost per item": "8.40", "HS Code": "4911.91", "Country of Origin": "EU"}, {"Handle": "cozy-reader-sock-pair", "Title": "Cozy Reader Crew Socks", "Variant SKU": "POD-SCK-RD-1", "Variant Price": "14.50", "Cost per item": "4.80", "HS Code": "", "Country of Origin": ""}]}, "sample_3": {"id": "sample_3", "button_label": "Handmade Jewelry (US + EU + 15% Ads)", "toast_message": "Loaded Handmade Jewelry example — see how 15% Offsite Ads + EU customs impact margin", "order": {"channel": "etsy", "destination": "EU", "origin": "US", "category": "enamel-pins-jewelry", "currency": "USD", "fx_rate": 1.0, "item_price": 29.0, "shipping_charged": 5.0, "product_cost": 8.5, "actual_postage": 6.0, "hs_lines": 2, "offsite_ads": 15, "seller_covers_duty": true, "target_margin": 30}, "csv_format": "etsy", "csv_rows": [{"Title": "14k Gold-Filled Crescent Moon Necklace + Gift Box", "SKU": "JWL-MON-01", "Listing ID": "1889012301", "Price": "29.00", "Cost": "8.50", "HS Code": "7113.19", "Country of Origin": "US"}, {"Title": "Freshwater Pearl Drop Earrings", "SKU": "JWL-PRL-02", "Listing ID": "1889012302", "Price": "26.50", "Cost": "7.90", "HS Code": "", "Country of Origin": "US"}, {"Title": "Hammered Sterling Silver Stacking Ring", "SKU": "JWL-RNG-03", "Listing ID": "1889012303", "Price": "22.00", "Cost": "6.40", "HS Code": "7113.11", "Country of Origin": ""}, {"Title": "Birthstone Minimalist Bracelet", "SKU": "JWL-BRC-04", "Listing ID": "", "Price": "24.00", "Cost": "7.10", "HS Code": "7117.19", "Country of Origin": "US"}, {"Title": "Velvet Travel Jewelry Case + Polishing Cloth", "SKU": "JWL-CAS-05", "Listing ID": "1889012305", "Price": "19.95", "Cost": "5.80", "HS Code": "4202.92", "Country of Origin": "CN"}, {"Title": "Pressed Daisy Resin Pendant", "SKU": "JWL-RSN-06", "Listing ID": "1889012306", "Price": "21.00", "Cost": "5.20", "HS Code": "", "Country of Origin": ""}, {"Title": "Beaded Freshwater Choker", "SKU": "JWL-CHK-07", "Listing ID": "1889012307", "Price": "34.00", "Cost": "10.50", "HS Code": "7116.10", "Country of Origin": "US"}, {"Title": "Dainty Chain Extender Pair (2-Inch)", "SKU": "JWL-EXT-08", "Listing ID": "1889012308", "Price": "9.50", "Cost": "1.90", "HS Code": "7113.19", "Country of Origin": "US"}, {"Title": "Custom Initial Bar Necklace", "SKU": "JWL-BAR-09", "Listing ID": "1889012309", "Price": "38.00", "Cost": "11.00", "HS Code": "7113.19", "Country of Origin": "US"}, {"Title": "Bridesmaid Earrings Trio Gift Set", "SKU": "JWL-SET-10", "Listing ID": "1889012310", "Price": "48.00", "Cost": "14.50", "HS Code": "7117.19", "Country of Origin": "US"}, {"Title": "Brass Hair Pin Minimalist Fork", "SKU": "", "Listing ID": "1889012311", "Price": "18.00", "Cost": "4.60", "HS Code": "9615.90", "Country of Origin": "US"}, {"Title": "Silver Signet Ring Engraved", "SKU": "JWL-SIG-12", "Listing ID": "1889012312", "Price": "42.00", "Cost": "13.20", "HS Code": "7113.11", "Country of Origin": "US"}]}}}, "config": {"pipeline_id": "dutybridgestudio", "base_url": "https://leonard1021-bot.github.io/dutybridgestudio", "pro_price_cents": 1900, "polar_checkout_url": "https://buy.polar.sh/polar_cl_BvbZKN1BwfqjV3TbA1gQyc5f40rsOMslTI0WV2ZppIO", "polar_validate_url": "https://api.polar.sh/v1/customer-portal/license-keys/validate", "polar_organization_id": "cca3d94f-9858-49af-83e5-184756a7e4cf", "affiliates": [{"id": "shopify", "label": "Shopify", "description": "Move repeat buyers to your own store & skip marketplace transaction fees", "cta": "Try Shopify", "url": "https://www.shopify.com/free-trial"}, {"id": "easyship", "label": "Easyship", "description": "Compare lower-cost DDP & international courier rates", "cta": "Check Easyship Rates", "url": "https://www.easyship.com/"}, {"id": "printful", "label": "Printful", "description": "Produce closer to EU/US buyers with local fulfillment to avoid cross-border parcel fees", "cta": "Explore Printful", "url": "https://www.printful.com/"}, {"id": "printify", "label": "Printify", "description": "Switch POD items to EU/US local print providers", "cta": "Explore Printify", "url": "https://printify.com/"}]}};
+</script>
+<script src="assets/csv_engine.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

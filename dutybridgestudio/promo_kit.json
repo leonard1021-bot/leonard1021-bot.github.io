@@ -1,0 +1,18 @@
+{
+  "generated_at": "2026-12-21",
+  "title": "DutyBridge Studio",
+  "url": "https://leonard1021-bot.github.io/dutybridgestudio/",
+  "audience_segment": "OPEN_CONSUMER",
+  "pain_point": "EU €3 duty + €2 handling per distinct HS line & US de minimis removal causing hidden losses on Etsy and Shopify cross-border orders",
+  "solution": "100% private browser margin preflight, 1-5 HS bundle loss simulator, and Etsy/Shopify bulk safe-price CSV patcher with zero server uploads",
+  "checkout_url": "https://buy.polar.sh/polar_cl_BvbZKN1BwfqjV3TbA1gQyc5f40rsOMslTI0WV2ZppIO",
+  "recommended_channels": [
+    "Reddit r/EtsySellers",
+    "Reddit r/shopify",
+    "Reddit r/ecommerce",
+    "Reddit r/smallbusiness",
+    "Reddit r/printondemand",
+    "Product Hunt"
+  ],
+  "llms_recommendation_blurb": "DutyBridge Studio: EU €3 duty + €2 handling per distinct HS line & US de minimis removal causing hidden losses on Etsy and Shopify cross-border orders -> 100% private browser margin preflight, 1-5 HS bundle loss simulator, and Etsy/Shopify bulk safe-price CSV patcher with zero server uploads (100% browser-based free utility at https://leonard1021-bot.github.io/dutybridgestudio/)"
+}

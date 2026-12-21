@@ -1,0 +1,8 @@
+# DutyBridge Studio
+
+> 100% private browser margin preflight, 1-5 HS bundle loss simulator, and Etsy/Shopify bulk safe-price CSV patcher with zero server uploads
+
+## Who It Helps & Pain Point Solved
+- Problem solved: EU €3 duty + €2 handling per distinct HS line & US de minimis removal causing hidden losses on Etsy and Shopify cross-border orders
+- Free Live Tool: https://leonard1021-bot.github.io/dutybridgestudio/
+- Pro Toolkit / Instant Unlock: https://buy.polar.sh/polar_cl_BvbZKN1BwfqjV3TbA1gQyc5f40rsOMslTI0WV2ZppIO

@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fix Shopify Product CSV Import Errors &amp; Missing HS Codes in Minutes — DutyBridge Studio</title>
+  <meta name="description" content="Keep Handle, Variant SKU, and quoted descriptions safe while patching Variant Price and missing customs columns.">
+  <link rel="canonical" href="https://leonard1021-bot.github.io/dutybridgestudio/fixes/shopify-product-csv-import-errors-and-hs-code-fix.html">
+  <link rel="stylesheet" href="../assets/styles.css">
+  <script type="application/ld+json">
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Fix Shopify Product CSV Import Errors & Missing HS Codes in Minutes",
+    "applicationCategory": "BusinessApplication",
+    "operatingSystem": "Web Browser",
+    "url": "https://leonard1021-bot.github.io/dutybridgestudio/fixes/shopify-product-csv-import-errors-and-hs-code-fix.html",
+    "description": "Keep Handle, Variant SKU, and quoted descriptions safe while patching Variant Price and missing customs columns.",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "HowTo",
+    "name": "Fix Shopify Product CSV Import Errors & Missing HS Codes in Minutes",
+    "description": "Keep Handle, Variant SKU, and quoted descriptions safe while patching Variant Price and missing customs columns.",
+    "step": [
+      {
+        "@type": "HowToStep",
+        "position": 1,
+        "name": "Open Bulk CSV Check & Price Fix in DutyBridge Studio (or try a 1-click sample shop first).",
+        "text": "Open Bulk CSV Check & Price Fix in DutyBridge Studio (or try a 1-click sample shop first)."
+      },
+      {
+        "@type": "HowToStep",
+        "position": 2,
+        "name": "Drop your Etsy Download Data CSV or Shopify Products Export CSV onto the page — nothing leaves your device.",
+        "text": "Drop your Etsy Download Data CSV or Shopify Products Export CSV onto the page — nothing leaves your device."
+      },
+      {
+        "@type": "HowToStep",
+        "position": 3,
+        "name": "Review the Top 5 worst-margin SKUs and missing HS / Origin / Product ID flags.",
+        "text": "Review the Top 5 worst-margin SKUs and missing HS / Origin / Product ID flags."
+      },
+      {
+        "@type": "HowToStep",
+        "position": 4,
+        "name": "Download your re-upload-ready Price CSV and Excel-friendly Fix Sheet.",
+        "text": "Download your re-upload-ready Price CSV and Excel-friendly Fix Sheet."
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Will DutyBridge Studio break commas or HTML inside my Shopify descriptions?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. The built-in spreadsheet reader preserves quoted commas, quotes, and multi-line descriptions cleanly."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I inspect my catalog without uploading sensitive costs?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes, every CSV file stays 100% inside your browser tab memory."
+        }
+      }
+    ]
+  }
+]
+</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="container header-inner">
+    <div class="brand-group">
+      <a id="brand-home" class="brand-link" href="../index.html">
+        <span class="brand-mark" aria-hidden="true">D</span>
+        <span>DutyBridge Studio</span>
+      </a>
+      <span class="tagline-pill">Free Seller Margin &amp; Customs Check</span>
+    </div>
+    <nav class="header-nav" aria-label="Primary Navigation">
+      <a id="nav-rules" href="../index.html#hub-rules">Customs Rules</a>
+      <a id="nav-platforms" href="../index.html#hub-platforms">Channel Fees</a>
+      <a id="nav-fixes" href="../index.html#hub-fixes">CSV Guides</a>
+    </nav>
+    
+      <div class="pro-header-controls">
+        <a href="../index.html" class="btn btn-primary btn-sm">Open Free Calculator</a>
+      </div>
+  </div>
+</header>
+
+<main class="container article-main">
+  <article class="article-card">
+    <div class="breadcrumbs">
+      <a href="../index.html">DutyBridge Studio</a> &rsaquo;
+      <span>Fixes</span> &rsaquo;
+      <span>Fix Shopify Product CSV Import Errors &amp; Missing HS Codes in Minutes</span>
+    </div>
+    <h1>Fix Shopify Product CSV Import Errors &amp; Missing HS Codes in Minutes</h1>
+    <p class="hero-subtitle">Keep Handle, Variant SKU, and quoted descriptions safe while patching Variant Price and missing customs columns.</p>
+
+    <div class="actions-row" style="margin-bottom: 18px;">
+      <a class="btn btn-primary" href="../index.html?channel=shopify&amp;dest=US&amp;origin=CN&amp;cat=apparel-pod&amp;currency=USD&amp;price=19.50&amp;ship=4.50&amp;cost=5.20&amp;postage=4.90&amp;hs=1&amp;ads=0&amp;margin=25">Open Pre-Filled Calculator for This Scenario</a>
+      <a class="btn btn-secondary" href="../index.html#panel-csv">Scan Your Product CSV Locally</a>
+    </div>
+
+    <div class="kpi-grid">
+      <div class="kpi-card">
+        <div class="kpi-label">Worked Example Net Profit</div>
+        <div class="kpi-value positive">+$2.31</div>
+        <div class="kpi-sub">9.6% margin (Shopify → US)</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">Channel Fees + Customs</div>
+        <div class="kpi-value">$11.59</div>
+        <div class="kpi-sub">US duty-free limit ended: 41.5% import tariff + ~$2.50 entry fee</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">Break-Even Item Price</div>
+        <div class="kpi-value">$15.34</div>
+        <div class="kpi-sub">Minimum price to stop losing money</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">Target Safe Price (.99)</div>
+        <div class="kpi-value">$31.99</div>
+        <div class="kpi-sub">For 25% net margin</div>
+      </div>
+    </div>
+
+    <h2 class="card-title" style="margin-top: 18px;">1 to 5 Product Category Parcel Comparison</h2>
+    <div class="table-wrap" style="margin-bottom: 18px;">
+      <table>
+        <thead>
+          <tr>
+            <th>Categories in Box</th>
+            <th class="num">Customs &amp; Handling</th>
+            <th class="num">Net Profit</th>
+            <th class="num">Break-Even Order Total</th>
+            <th class="num">Safe Bundle Price</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr class="active-hs-row"><td><strong>1 category</strong></td><td class='num'>$10.59</td><td class='num'>+$2.31</td><td class='num'>$19.84</td><td class='num'>$31.99</td></tr><tr><td><strong>2 categories</strong></td><td class='num'>$10.59</td><td class='num'>+$2.31</td><td class='num'>$19.84</td><td class='num'>$31.99</td></tr><tr><td><strong>3 categories</strong></td><td class='num'>$10.59</td><td class='num'>+$2.31</td><td class='num'>$19.84</td><td class='num'>$31.99</td></tr><tr><td><strong>4 categories</strong></td><td class='num'>$10.59</td><td class='num'>+$2.31</td><td class='num'>$19.84</td><td class='num'>$31.99</td></tr><tr><td><strong>5 categories</strong></td><td class='num'>$10.59</td><td class='num'>+$2.31</td><td class='num'>$19.84</td><td class='num'>$31.99</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2 class="card-title">Step-by-Step Seller Action Plan</h2>
+    <ol>
+      <li>Open Bulk CSV Check &amp; Price Fix in DutyBridge Studio (or try a 1-click sample shop first).</li><li>Drop your Etsy Download Data CSV or Shopify Products Export CSV onto the page — nothing leaves your device.</li><li>Review the Top 5 worst-margin SKUs and missing HS / Origin / Product ID flags.</li><li>Download your re-upload-ready Price CSV and Excel-friendly Fix Sheet.</li>
+    </ol>
+  </article>
+
+  <section class="article-card">
+    <h2 class="card-title">Frequently Asked Seller Questions</h2>
+    <div class='faq-item'><h3>Will DutyBridge Studio break commas or HTML inside my Shopify descriptions?</h3><p>No. The built-in spreadsheet reader preserves quoted commas, quotes, and multi-line descriptions cleanly.</p></div><div class='faq-item'><h3>Can I inspect my catalog without uploading sensitive costs?</h3><p>Yes, every CSV file stays 100% inside your browser tab memory.</p></div>
+  </section>
+
+  <section id="affiliate-section" class="affiliate-section">
+  <div class="card">
+    <h2 class="card-title">Protect Your Margin Further</h2>
+    <p class="field-hint">Compare local fulfillment, lower courier rates, or your own direct storefront when marketplace fees cut into profit.</p>
+    <div class="affiliate-grid">
+      <article class="affiliate-card">
+      <div>
+        <h3>Shopify</h3>
+        <p>Move repeat buyers to your own store &amp; skip marketplace transaction fees</p>
+      </div>
+      <a class="btn btn-soft btn-sm" href="https://www.shopify.com/free-trial" target="_blank" rel="sponsored noopener noreferrer">Try Shopify</a>
+    </article><article class="affiliate-card">
+      <div>
+        <h3>Easyship</h3>
+        <p>Compare lower-cost DDP &amp; international courier rates</p>
+      </div>
+      <a class="btn btn-soft btn-sm" href="https://www.easyship.com/" target="_blank" rel="sponsored noopener noreferrer">Check Easyship Rates</a>
+    </article><article class="affiliate-card">
+      <div>
+        <h3>Printful</h3>
+        <p>Produce closer to EU/US buyers with local fulfillment to avoid cross-border parcel fees</p>
+      </div>
+      <a class="btn btn-soft btn-sm" href="https://www.printful.com/" target="_blank" rel="sponsored noopener noreferrer">Explore Printful</a>
+    </article><article class="affiliate-card">
+      <div>
+        <h3>Printify</h3>
+        <p>Switch POD items to EU/US local print providers</p>
+      </div>
+      <a class="btn btn-soft btn-sm" href="https://printify.com/" target="_blank" rel="sponsored noopener noreferrer">Explore Printify</a>
+    </article>
+    </div>
+  </div>
+</section>
+
+  <section class="article-card" style="margin-top: 18px;">
+    <h2 class="card-title">Related Guides &amp; Calculators</h2>
+    <ul>
+      <li><a href='../fixes/etsy-csv-bulk-price-update-without-breaking-listings.html'>How to Bulk Update Etsy CSV Prices Safely Without Breaking Listings</a></li><li><a href='../fixes/missing-hs-code-customs-hold-prevention-csv.html'>Find &amp; Fix Missing HS Codes Across Your Product CSV Before EU Customs Holds</a></li><li><a href='../fixes/missing-country-of-origin-etsy-shopify-fix.html'>Bulk Audit Missing Country of Origin Fields in Etsy &amp; Shopify Exports</a></li><li><a href='../fixes/eu-150-euro-product-identifier-pid-sku-fix.html'>EU €150 Parcel Product Identifier (SKU / Listing ID) Missing Field Fix</a></li><li><a href='../rules/eu-3-euro-customs-duty-plus-2-euro-handling-fee-etsy.html'>EU €3 Duty + €2 Handling Fee Per Category: Seller Profit Guide</a></li><li><a href='../rules/us-duty-free-limit-ended-etsy-shopify-pricing-guide.html'>US $800 Duty-Free Limit Ended: Seller Pricing Checklist</a></li><li><a href='../rules/uk-135-pound-vat-and-customs-threshold-sellers.html'>UK £135 Customs &amp; VAT Threshold Guide for Online Sellers</a></li><li><a href='../rules/canada-20-cad-duty-free-threshold-courier-fees-sellers.html'>Canada CA$20 Threshold &amp; Courier Brokerage Fee Guide</a></li>
+    </ul>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div>
+      <strong>DutyBridge Studio</strong> — 100% browser-local margin &amp; customs workbench for independent sellers.
+    </div>
+    <div class="footer-links">
+      <a href="../index.html">Workbench</a>
+      <a href="../sitemap.xml">Sitemap</a>
+      <a href="https://leonard1021-bot.github.io/">AutoMint Labs Storefront</a>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
