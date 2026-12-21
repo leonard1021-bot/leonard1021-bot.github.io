@@ -1,0 +1,10 @@
+{
+  "name": "아이기질 명리연구소 (ChildMyungri Lab)",
+  "short_name": "아이기질연구소",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#FAF7F2",
+  "theme_color": "#C85A32",
+  "lang": "ko",
+  "description": "5대 명리 고전 기반 자녀 기질·부모 궁합·육아일기 객관적 명리 코칭 PWA"
+}

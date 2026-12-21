@@ -1,0 +1,18 @@
+{
+  "pipeline_id": "childmyungri",
+  "name": "아이기질 명리연구소 (ChildMyungri Lab)",
+  "updated_at": "2026-12-22T01:24:46+09:00",
+  "guides_count": 60,
+  "classics": [
+    "연해자평",
+    "자평진전",
+    "궁통보감",
+    "적천수",
+    "삼명통회"
+  ],
+  "pricing": {
+    "free_rewarded": true,
+    "bible_pass_usd": 5,
+    "family_pro_usd": 15
+  }
+}

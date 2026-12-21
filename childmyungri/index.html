@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>아이기질 명리연구소 — 5대 고전 기반 자녀 기질·부모 궁합·육아일기 코칭</title>
+  <meta name="description" content="연해자평·자평진전·궁통보감·적천수·삼명통회 5대 고전과 정밀 만세력으로 아이의 기질과 부모 궁합, 15가지 인생 흐름, 매일 쓰는 육아일기 객관 피드백을 확인하세요." />
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="stylesheet" href="./assets/style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span>아이기질 명리연구소</span>
+        <span class="brand-pill" id="tier-badge">무료 체험판</span>
+      </div>
+      <div style="display:flex;gap:8px;">
+        <button type="button" class="btn btn-sm" id="btn-share-top">공유하기</button>
+        <button type="button" class="btn btn-sm no-print" id="btn-print">PDF 인쇄</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h1>내 아이의 타고난 기질과 부모 궁합,<br />5대 명리 고전으로 3초 만에 읽어보세요</h1>
+      <p>뻔한 위로 대신 《연해자평》·《자평진전》·《궁통보감》·《적천수》·《삼명통회》 5대 고전 원리와 정밀 절입 만세력으로 아이에게 약이 되는 말과 독이 되는 말을 구분해 드립니다.</p>
+      <div class="privacy-badge">
+        🔒 입력하신 생년월일시와 육아일기는 외부 서버로 전송되지 않고 부모님의 기기(브라우저) 안에만 안전하게 보관됩니다.
+      </div>
+      <div class="sample-bar no-print">
+        <button type="button" class="btn btn-sm" id="btn-sample-1">예시 1: 불꽃 표현형 7세 여아</button>
+        <button type="button" class="btn btn-sm" id="btn-sample-2">예시 2: 완벽주의 10세 남아</button>
+        <button type="button" class="btn btn-sm" id="btn-sample-3">예시 3: 자유영혼 5세 아이</button>
+      </div>
+    </section>
+
+    <section class="card no-print">
+      <h2>1. 아이 · 부모 생년월일시 입력</h2>
+      <div class="form-grid">
+        <label>아이 이름/애칭<input id="c-name" type="text" value="서연(7세)" /></label>
+        <label>출생 연도<input id="c-year" type="number" min="1950" max="2040" value="2019" /></label>
+        <label>월<input id="c-month" type="number" min="1" max="12" value="6" /></label>
+        <label>일<input id="c-day" type="number" min="1" max="31" value="14" /></label>
+        <label>시(0~23)<input id="c-hour" type="number" min="0" max="23" value="11" /></label>
+        <label>분<input id="c-min" type="number" min="0" max="59" value="20" /></label>
+        <label>성별<select id="c-gender"><option value="F">여아</option><option value="M">남아</option></select></label>
+      </div>
+      <div style="display:flex;flex-wrap:wrap;gap:14px;margin:10px 0;font-size:0.86rem;">
+        <label style="flex-direction:row;align-items:center;gap:6px;"><input id="c-truesolar" type="checkbox" checked style="width:auto;" /> 한국 진태양시(-30분) 보정</label>
+        <label style="flex-direction:row;align-items:center;gap:6px;"><input id="c-hour-unknown" type="checkbox" style="width:auto;" /> 태어난 시간 모름</label>
+        <label style="flex-direction:row;align-items:center;gap:6px;"><input id="p-enable" type="checkbox" checked style="width:auto;" /> 부모 궁합 함께 보기</label>
+      </div>
+      <div class="form-grid" style="margin-top:8px;">
+        <label>부모 출생연도<input id="p-year" type="number" min="1950" max="2020" value="1989" /></label>
+        <label>부모 월<input id="p-month" type="number" min="1" max="12" value="11" /></label>
+        <label>부모 일<input id="p-day" type="number" min="1" max="31" value="8" /></label>
+        <label>부모 시(0~23)<input id="p-hour" type="number" min="0" max="23" value="7" /></label>
+        <label>부모 성별<select id="p-gender"><option value="F">엄마(여)</option><option value="M">아빠(남)</option></select></label>
+        <label style="justify-content:flex-end;flex-direction:row;align-items:center;gap:6px;"><input id="p-hour-unknown" type="checkbox" style="width:auto;" /> 부모 시간 모름</label>
+      </div>
+      <div style="margin-top:14px;">
+        <button type="button" class="btn btn-primary" id="btn-analyze" data-automint-run="1">5대 고전 정밀 분석 실행</button>
+      </div>
+    </section>
+
+    <div id="results-area" class="hidden">
+      <div id="tab-classics">
+        <section class="card">
+          <h2 id="child-summary-title">아이 명리 원국</h2>
+          <p id="chart-meta-line" style="font-size:0.86rem;color:#5c6575;margin:0 0 10px;"></p>
+          <div class="pillars-grid" id="pillars-grid"></div>
+          <div class="el-bars" id="el-bars"></div>
+        </section>
+        <section class="card">
+          <h2>5대 명리 고전(五大古典) 입체 풀이</h2>
+          <div id="classics-list"></div>
+        </section>
+      </div>
+
+      <div id="tab-match" class="hidden">
+        <section class="card">
+          <h2>부모-자녀 기질 궁합 &amp; 충돌 처방</h2>
+          <div id="match-result"></div>
+        </section>
+      </div>
+
+      <div id="tab-questions" class="hidden">
+        <section class="card">
+          <h2>15대 심층 양육·인생 바이블 (Q1 ~ Q15)</h2>
+          <p style="font-size:0.88rem;color:#5c6575;">Q1·Q11(2026~2027)·Q12(용신)는 무료이며, 나머지 문항은 무료 열람권 또는 소액 패스로 바로 열 수 있습니다.</p>
+          <div id="questions-list"></div>
+        </section>
+      </div>
+
+      <div id="tab-diary" class="hidden">
+        <section class="card">
+          <h2>육아 대화·일기 객관적 명리 코치</h2>
+          <p style="font-size:0.88rem;color:#5c6575;" id="diary-quota"></p>
+          <div class="form-grid" style="grid-template-columns:1fr;">
+            <label>오늘 상황 분류
+              <select id="d-situation">
+                <option value="숙제/학습 거부">숙제 / 학습 거부</option>
+                <option value="떼쓰기/감정 폭발">떼쓰기 / 감정 폭발</option>
+                <option value="스마트폰/무기력">스마트폰 / 무기력</option>
+                <option value="형제/친구 갈등">형제 / 친구 갈등</option>
+                <option value="진로/자존감 대화">진로 / 자존감 대화</option>
+              </select>
+            </label>
+            <label>오늘 아이의 행동과 부모의 반응 기록
+              <textarea id="d-text" rows="3" placeholder="예: 숙제를 미루다가 9시가 돼서야 울면서 못 하겠다고 해서 결국 제가 목소리를 높였어요."></textarea>
+            </label>
+          </div>
+          <div style="margin-top:10px;">
+            <button type="button" class="btn btn-primary" id="btn-diary-submit">객관적 명리 피드백 받기</button>
+          </div>
+          <div id="diary-history"></div>
+        </section>
+      </div>
+
+      <section class="card no-print" id="unlock-panel">
+        <h2>무료 열람권 &amp; 패밀리 패스 잠금해제</h2>
+        <div class="pricing-grid">
+          <div class="price-card">
+            <h3>15문항 바이블 &amp; PDF 패스</h3>
+            <p style="font-size:1.3rem;font-weight:800;margin:6px 0;">$5 <span style="font-size:0.8rem;font-weight:500;">(커피 1잔 단건 평생 소장)</span></p>
+            <p style="font-size:0.85rem;color:#5c6575;">90세 대운·나락 주의점·개운 리추얼 포함 Q1~Q15 전체 + PDF 인쇄</p>
+            <a id="polar-5-link" class="btn btn-primary" href="#" target="_blank" rel="noopener">$5 패스 즉시 구매</a>
+          </div>
+          <div class="price-card featured">
+            <h3>패밀리 무제한 일기장 Pro</h3>
+            <p style="font-size:1.3rem;font-weight:800;margin:6px 0;">$15 <span style="font-size:0.8rem;font-weight:500;">(다자녀 + 일기 코칭 무제한)</span></p>
+            <p style="font-size:0.85rem;color:#5c6575;">Q1~Q15 전체 + 매일 쓰는 육아일기 객관 코칭 무제한</p>
+            <a id="polar-15-link" class="btn btn-jade" href="#" target="_blank" rel="noopener">$15 패밀리 Pro 구매</a>
+          </div>
+        </div>
+        <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:12px;">
+          <input id="license-input" type="text" placeholder="구매 후 받은 라이선스 키 (CM5-... 또는 CMPRO-...)" style="flex:1;min-width:220px;" />
+          <button type="button" class="btn" id="btn-license-apply">라이선스 키 적용</button>
+        </div>
+      </section>
+    </div>
+
+    <section class="card" style="font-size:0.84rem;color:#5c6575;">
+      <strong>더 많은 기질별 육아 가이드:</strong>
+      <a href="./guides/index.html">출생연도·오행 기질별 60종 무료 육아 가이드 모음</a> ·
+      <a href="/">AutoMint Labs 홈</a>
+    </section>
+  </main>
+
+  <nav class="bottom-nav no-print">
+    <button type="button" class="nav-tab active" data-tab="tab-classics">1. 5대고전</button>
+    <button type="button" class="nav-tab" data-tab="tab-match">2. 부모궁합</button>
+    <button type="button" class="nav-tab" data-tab="tab-questions">3. 15문답</button>
+    <button type="button" class="nav-tab" data-tab="tab-diary">4. 육아일기</button>
+  </nav>
+
+  <div id="reward-modal" class="modal-backdrop hidden no-print">
+    <div class="modal-box">
+      <h3 style="margin-top:0;">무료 보상형 열람권 (0원)</h3>
+      <p style="font-size:0.9rem;color:#5c6575;">결제 없이도 지인에게 공유하거나 추천 육아 도서/스폰서 프리뷰를 확인하시면 해당 문항 및 일기 코칭 +3회를 무료로 열어드립니다.</p>
+      <div style="display:flex;flex-direction:column;gap:8px;margin-top:12px;">
+        <button type="button" class="btn btn-jade" id="btn-reward-share">지인에게 공유하고 무료 열람권 받기</button>
+        <button type="button" class="btn btn-primary" id="btn-reward-sponsor">추천 기질 육아 팁 프리뷰 보고 무료 해제</button>
+        <button type="button" class="btn" id="btn-reward-close">닫기</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="./assets/manse_engine.js"></script>
+  <script src="./assets/classics_coach.js"></script>
+  <script src="./assets/app.js"></script>
+  <script defer src="/telemetry.js" data-pipeline="childmyungri"></script>
+</body>
+</html>
