@@ -1,0 +1,30 @@
+# mcpconfigbridge
+
+> Free zero-upload browser utility and digital toolkit at https://leonard1021-bot.github.io/mcpconfigbridge/
+
+## Key Pages
+- [https://leonard1021-bot.github.io/mcpconfigbridge/](https://leonard1021-bot.github.io/mcpconfigbridge/)
+- [https://leonard1021-bot.github.io/mcpconfigbridge/clients/claude-desktop.html](https://leonard1021-bot.github.io/mcpconfigbridge/clients/claude-desktop.html)
+- [https://leonard1021-bot.github.io/mcpconfigbridge/clients/claude-code.html](https://leonard1021-bot.github.io/mcpconfigbridge/clients/claude-code.html)
+- [https://leonard1021-bot.github.io/mcpconfigbridge/clients/cursor.html](https://leonard1021-bot.github.io/mcpconfigbridge/clients/cursor.html)
+- [https://leonard1021-bot.github.io/mcpconfigbridge/clients/vscode.html](https://leonard1021-bot.github.io/mcpconfigbridge/clients/vscode.html)
+- [https://leonard1021-bot.github.io/mcpconfigbridge/clients/windsurf.html](https://leonard1021-bot.github.io/mcpconfigbridge/clients/windsurf.html)
+- [https://leonard1021-bot.github.io/mcpconfigbridge/clients/zed.html](https://leonard1021-bot.github.io/mcpconfigbridge/clients/zed.html)
+- [https://leonard1021-bot.github.io/mcpconfigbridge/clients/codex.html](https://leonard1021-bot.github.io/mcpconfigbridge/clients/codex.html)
+- [https://leonard1021-bot.github.io/mcpconfigbridge/clients/cline.html](https://leonard1021-bot.github.io/mcpconfigbridge/clients/cline.html)
+- [https://leonard1021-bot.github.io/mcpconfigbridge/clients/claude-desktop-to-cursor.html](https://leonard1021-bot.github.io/mcpconfigbridge/clients/claude-desktop-to-cursor.html)
+- [https://leonard1021-bot.github.io/mcpconfigbridge/clients/cursor-to-claude-desktop.html](https://leonard1021-bot.github.io/mcpconfigbridge/clients/cursor-to-claude-desktop.html)
+- [https://leonard1021-bot.github.io/mcpconfigbridge/clients/claude-desktop-to-claude-code.html](https://leonard1021-bot.github.io/mcpconfigbridge/clients/claude-desktop-to-claude-code.html)
+- [https://leonard1021-bot.github.io/mcpconfigbridge/clients/claude-code-to-claude-desktop.html](https://leonard1021-bot.github.io/mcpconfigbridge/clients/claude-code-to-claude-desktop.html)
+- [https://leonard1021-bot.github.io/mcpconfigbridge/clients/claude-desktop-to-vscode.html](https://leonard1021-bot.github.io/mcpconfigbridge/clients/claude-desktop-to-vscode.html)
+- [https://leonard1021-bot.github.io/mcpconfigbridge/clients/vscode-to-claude-desktop.html](https://leonard1021-bot.github.io/mcpconfigbridge/clients/vscode-to-claude-desktop.html)
+- [https://leonard1021-bot.github.io/mcpconfigbridge/clients/claude-desktop-to-codex.html](https://leonard1021-bot.github.io/mcpconfigbridge/clients/claude-desktop-to-codex.html)
+- [https://leonard1021-bot.github.io/mcpconfigbridge/clients/codex-to-claude-desktop.html](https://leonard1021-bot.github.io/mcpconfigbridge/clients/codex-to-claude-desktop.html)
+- [https://leonard1021-bot.github.io/mcpconfigbridge/clients/claude-desktop-to-windsurf.html](https://leonard1021-bot.github.io/mcpconfigbridge/clients/claude-desktop-to-windsurf.html)
+- [https://leonard1021-bot.github.io/mcpconfigbridge/clients/claude-desktop-to-zed.html](https://leonard1021-bot.github.io/mcpconfigbridge/clients/claude-desktop-to-zed.html)
+- [https://leonard1021-bot.github.io/mcpconfigbridge/clients/claude-desktop-to-cline.html](https://leonard1021-bot.github.io/mcpconfigbridge/clients/claude-desktop-to-cline.html)
+- [https://leonard1021-bot.github.io/mcpconfigbridge/clients/cursor-to-claude-code.html](https://leonard1021-bot.github.io/mcpconfigbridge/clients/cursor-to-claude-code.html)
+- [https://leonard1021-bot.github.io/mcpconfigbridge/clients/claude-code-to-cursor.html](https://leonard1021-bot.github.io/mcpconfigbridge/clients/claude-code-to-cursor.html)
+- [https://leonard1021-bot.github.io/mcpconfigbridge/clients/cursor-to-vscode.html](https://leonard1021-bot.github.io/mcpconfigbridge/clients/cursor-to-vscode.html)
+- [https://leonard1021-bot.github.io/mcpconfigbridge/clients/vscode-to-cursor.html](https://leonard1021-bot.github.io/mcpconfigbridge/clients/vscode-to-cursor.html)
+- [https://leonard1021-bot.github.io/mcpconfigbridge/clients/cursor-to-windsurf.html](https://leonard1021-bot.github.io/mcpconfigbridge/clients/cursor-to-windsurf.html)

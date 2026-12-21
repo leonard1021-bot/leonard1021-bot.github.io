@@ -1,9 +1,9 @@
 {
   "pipeline_id": "mcpconfigbridge",
   "base_url": "https://leonard1021-bot.github.io/mcpconfigbridge",
-  "generated_at": "2026-12-20T23:35:44Z",
+  "generated_at": "2026-12-21T23:31:59Z",
   "source_mode": "mcpatlas_local",
-  "total_servers": 1471,
+  "total_servers": 1469,
   "total_stacks": 20,
   "total_integrations": 60,
   "html_page_count": 113,
@@ -12,7 +12,7 @@
   "stack_pages": 20,
   "integration_pages": 60,
   "indexnow_key": "75f8115922c3466aa3088b102a2a85a7",
-  "dist_file_count": 123,
+  "dist_file_count": 124,
   "artifacts": {
     "75f8115922c3466aa3088b102a2a85a7.txt": {
       "size_bytes": 32,
@@ -27,480 +27,484 @@
       "sha256": "b68a9e16a3e5e5d11259c3d3c7f76398c2239f7f22bc79bfc4a7dd2220e1fe00"
     },
     "clients/claude-code-to-claude-desktop.html": {
-      "size_bytes": 11607,
-      "sha256": "80bba5c91b831e8590d51f35f028db86588d587d96267f9fbd9d47b7c664fe5c"
+      "size_bytes": 11686,
+      "sha256": "8dcfd510140ccaf2385f80f4ad3c827fcd78046b2b20aaa5a9c5975dd1dcfe32"
     },
     "clients/claude-code-to-cursor.html": {
-      "size_bytes": 11233,
-      "sha256": "0db88c568fa4057f84e05a4bd965e88d4d66f6ab3efbd142b4990307e96a1ac7"
+      "size_bytes": 11312,
+      "sha256": "b1ecc535e9c163926dad952fbb196bb51bd22902968dca739a16b39ae3f54893"
     },
     "clients/claude-code.html": {
-      "size_bytes": 11406,
-      "sha256": "c5a93eb6e464ce0eca19aae560aac42b721e92fc6d4593f87cb13d8da541b031"
+      "size_bytes": 11485,
+      "sha256": "002ef6449ec9c82bfb7bb7e0525e081ba692ce81d9854feee840a04b5a133df9"
     },
     "clients/claude-desktop-to-claude-code.html": {
-      "size_bytes": 11592,
-      "sha256": "63ca949666643ec5704ab15fab809188a95f672bc2d6f3bb26aa134adc0c5282"
+      "size_bytes": 11671,
+      "sha256": "987386240f4cd76340a9bf348e5b3a54eab945038ff2d297338da59bfcd247eb"
     },
     "clients/claude-desktop-to-cline.html": {
-      "size_bytes": 11932,
-      "sha256": "c04c7dac4be5e737be7321bd16446b636a335da901cde77dc84f475625c05993"
+      "size_bytes": 12011,
+      "sha256": "af64b24aad2446576a54b0403c0628c7432b7aa7df6a998929fa38065bb68a29"
     },
     "clients/claude-desktop-to-codex.html": {
-      "size_bytes": 11299,
-      "sha256": "c94588de17cecef2fa13824b912008874406a60d85f3bb6d8b7a494e13efd17c"
+      "size_bytes": 11378,
+      "sha256": "142afe8a1fb7c942a51697f07c800be6bd5f9aeeccaf755d32d90a662328b7ef"
     },
     "clients/claude-desktop-to-cursor.html": {
-      "size_bytes": 11298,
-      "sha256": "f66cb445edfd35ad53234158e9624eab5086dec08e092603552048b6466aea91"
+      "size_bytes": 11377,
+      "sha256": "c5315a34711478cc1183077a3d9136ba29e39e673308da3fbf36c098f7d6a5b9"
     },
     "clients/claude-desktop-to-vscode.html": {
-      "size_bytes": 11463,
-      "sha256": "55ea5e754a12497a8b27c4dd9f888064b432fa25196bd8ed53bf641c2102ec2b"
+      "size_bytes": 11542,
+      "sha256": "fed88bf534fe2d0689516524868f09f63f693899853105b047a2883b6cff600d"
     },
     "clients/claude-desktop-to-windsurf.html": {
-      "size_bytes": 11372,
-      "sha256": "fd139c26df920f59ce6ccc5ac285f520961c0a26e90c35d9606a3cfc024bb820"
+      "size_bytes": 11451,
+      "sha256": "d78b61db800449c396658849b1a59307bc86f28b92cc193786e319245e79267d"
     },
     "clients/claude-desktop-to-zed.html": {
-      "size_bytes": 11776,
-      "sha256": "cfd611a3766e184d8c1c710ad79d0683d4866e9b467b80f048d7171c4c817eac"
+      "size_bytes": 11855,
+      "sha256": "e3b094c0f794bbada7b7cef744c40765d7466a5db469f7433b569622fb31ad6d"
     },
     "clients/claude-desktop.html": {
-      "size_bytes": 12180,
-      "sha256": "9ed8d576227f11f840a84ac3cdead32a49011c2d7bce962547e277413ad798bb"
+      "size_bytes": 12259,
+      "sha256": "5c45466480ab3466a35cb6b9a8eb67af4d253902b13869cf8fe460ce71ffaaa6"
     },
     "clients/cline.html": {
-      "size_bytes": 11815,
-      "sha256": "9c9fb5f7d82a97043f0347fd50241ae889449faae1f1adbda1528f5926cc8ed0"
+      "size_bytes": 11894,
+      "sha256": "67f90da5ed1c16445806997a98a8ed87a933fafbdfaefe80296398e010d05166"
     },
     "clients/codex-to-claude-desktop.html": {
-      "size_bytes": 11301,
-      "sha256": "b891c8bf8fb3b71bd3a288b21481f5ba0bd6aa477b6e89201d053c009553cfa3"
+      "size_bytes": 11380,
+      "sha256": "f404276d4b9d90976f45950dda95d7cd72b249df2c48f91c861cc77e84d98734"
     },
     "clients/codex-to-cursor.html": {
-      "size_bytes": 10927,
-      "sha256": "9af41593ffc25edb189360bfc8fa78d28e4c887f10a507c467c36a96f59f5c29"
+      "size_bytes": 11006,
+      "sha256": "7112ec4269f09c08f64b79409e8c4b68e15a28d7e5efe16538b419f23b734014"
     },
     "clients/codex.html": {
-      "size_bytes": 10678,
-      "sha256": "9487a3ae12135a963bbf21300cc3fcc7365ae805db7f7bc510e07f6bc7a0bd7f"
+      "size_bytes": 10757,
+      "sha256": "f5fa494fa495a1617215dbf09e64690a48b931bfc2c01d3d0048f03bf98e6dac"
     },
     "clients/cursor-to-claude-code.html": {
-      "size_bytes": 11267,
-      "sha256": "095f10d85110b609d463245282af54d1d7b487c277391e18c642654e3e22322c"
+      "size_bytes": 11346,
+      "sha256": "ef3183c96adbeedebd7c88ef9e5b7813a5960aa57e9cd4e583c47f001826929f"
     },
     "clients/cursor-to-claude-desktop.html": {
-      "size_bytes": 11347,
-      "sha256": "7612ef9aacd1c3922847d8481ccf4c8d7d8742bbbd71bd6a54b804e45c9c0349"
+      "size_bytes": 11426,
+      "sha256": "c1e3924c862d99e211b292057e36bb7dc5a693b673106f1e646bb60a8addf3ba"
     },
     "clients/cursor-to-cline.html": {
-      "size_bytes": 11607,
-      "sha256": "e61b06e2feb278beb881537a21be88250709e1685cc5bb566ab323007e8e692d"
+      "size_bytes": 11686,
+      "sha256": "ead7c30e0ce9272cc1bd1bbf61140e05eb4e582658779952f649d50339ff9cee"
     },
     "clients/cursor-to-codex.html": {
-      "size_bytes": 10974,
-      "sha256": "5450ef446f82f15dd3549f4c39181444d3514c341e6582916b81daba4a208d72"
+      "size_bytes": 11053,
+      "sha256": "eaaf199fbb9170badc1542836bb9bb418afc5d9c9ad1aef5fb36f286ecd92822"
     },
     "clients/cursor-to-vscode.html": {
-      "size_bytes": 11138,
-      "sha256": "23e19e4585336ddbfec9026208ffe5d85ed9ea04e5d8c37ce2b6195cd80d4678"
+      "size_bytes": 11217,
+      "sha256": "ec13c2e727cb410b40d8f7c271f02b7946bd3990907850f21833cee3b1c87414"
     },
     "clients/cursor-to-windsurf.html": {
-      "size_bytes": 11047,
-      "sha256": "e7879dd19470c26e964e543da9d4d3aee62a40cb7044f8a8c5c7b936390864d2"
+      "size_bytes": 11126,
+      "sha256": "0c2bdf37c0114dcf1d8438aa1330144993df024ac19f1518cba1d1586f555f5c"
     },
     "clients/cursor-to-zed.html": {
-      "size_bytes": 11451,
-      "sha256": "a5146045a91b7aceee04877a98859379efcca88b7d154aa1be7599705c9e7352"
+      "size_bytes": 11530,
+      "sha256": "7690d9a67c64afc56e94654e87bf58cf6c536762126be65f4ca9d4d58074df9b"
     },
     "clients/cursor.html": {
-      "size_bytes": 11601,
-      "sha256": "74b69be00af327d33aed3b5676d461ffd38327009a44d41f379a058e8aac9dd0"
+      "size_bytes": 11680,
+      "sha256": "54425235d75ff03045dd29175f1d5d2fa83b411419f1de01c11b8ece0819b96f"
     },
     "clients/vscode-to-claude-code.html": {
-      "size_bytes": 11385,
-      "sha256": "7be319e1f2511ec454454e63359ca983916dfe1cb22e93df56f276feaf3bb1af"
+      "size_bytes": 11464,
+      "sha256": "5f8d777f4365bf7d03cfc1fed037e2e3c2ea94a7fcef451b55dac96b511f98e9"
     },
     "clients/vscode-to-claude-desktop.html": {
-      "size_bytes": 11465,
-      "sha256": "26651cd664c31a10b702c6c916532982b4aba91ef7c55f73e4217823974a6b5a"
+      "size_bytes": 11544,
+      "sha256": "0d589168c46fb432ac441b493206fe3cdc5064dd75e7d08eb878cdc6cefe05b5"
     },
     "clients/vscode-to-codex.html": {
-      "size_bytes": 11092,
-      "sha256": "38544703d706895409c937ebface0f49ad2797c47cc60f31ac38295575957985"
+      "size_bytes": 11171,
+      "sha256": "bc7fcf400345cf957571a5c0834159dc8412e6dc7071b814bd501a2dd66048a2"
     },
     "clients/vscode-to-cursor.html": {
-      "size_bytes": 11091,
-      "sha256": "1b82c87694a31e80021aec40e327ee935681a6b08185090cb15ddedff8c404cb"
+      "size_bytes": 11170,
+      "sha256": "89a28874ce2340f28b1e411ff8903de5025302ceb374f29ceabdcbb55c8a0041"
     },
     "clients/vscode.html": {
-      "size_bytes": 11193,
-      "sha256": "f51b7f033ea82ca58b4606b6720c51511cf0d9b764c9768ceee7646d2ad7b68c"
+      "size_bytes": 11272,
+      "sha256": "3bd78171b9a7a1546761db19d6e43ccccb4d4003e04da3eed8d964ec13ce26f9"
     },
     "clients/windsurf-to-cursor.html": {
-      "size_bytes": 11027,
-      "sha256": "0c494d8fc83a81037742fb44bbb02682ba20b2d1cebb985b63a33d7874b29a33"
+      "size_bytes": 11106,
+      "sha256": "572cfda66407e140251bb51a215c574d0fe1db687f377a4372dd377c01efbea6"
     },
     "clients/windsurf.html": {
-      "size_bytes": 10879,
-      "sha256": "d42f195331945e9f236d9629bdc6a9a1d1a2ccfc5b72844a173d1cb9096ff73d"
+      "size_bytes": 10958,
+      "sha256": "950e76edb06322882c5262cb8380256f327052aa23adb223e63e42efb8061b5f"
     },
     "clients/zed-to-cursor.html": {
-      "size_bytes": 11393,
-      "sha256": "52e4a882b972339207a6a072b080b00562a604747a1fda2b428cc63fd8d67f64"
+      "size_bytes": 11472,
+      "sha256": "984563b36da43c6d59eed9c7936583d24375c0ffce2ecf3781e0960e9864188b"
     },
     "clients/zed.html": {
-      "size_bytes": 11554,
-      "sha256": "a1eb2adbace3aa05d22db4348b4136acbd23f50525b631afd59366417c290aad"
+      "size_bytes": 11633,
+      "sha256": "a5b75b38a0ffca77c533f67a48baa023be0149373a1fc9d89e074b536cda4c30"
     },
     "index.html": {
-      "size_bytes": 78415,
-      "sha256": "217f6550f12ce9f0e7424a5b32610a07c2888e0f5f7e9731c390b7812f4a6c58"
+      "size_bytes": 78338,
+      "sha256": "cea34a2e1163578917d96800cf2e3660baad5c8db64417686c2536aa402ee7c3"
     },
     "integrations/ac-compare-air-conditioners.html": {
-      "size_bytes": 22223,
-      "sha256": "13dc4d54fa9119b3c0d12cd42b8d4889c5352484c93c40af4e50f0c14a30aa93"
+      "size_bytes": 22302,
+      "sha256": "aab4b8a9746e28ace9edc17640905a084a80684dc704e67a1310157dd2cb1380"
     },
     "integrations/ac-mizan-registry.html": {
-      "size_bytes": 20674,
-      "sha256": "ff67bb8479edf3c25ca8dccef4631ad0acbfca1135e8280c00b0e533e754596a"
+      "size_bytes": 20753,
+      "sha256": "f0b03109cfe0e69ae5c353b8bb2f4256e56e977230ecb80b04589dad8d5994a5"
     },
     "integrations/academy-ase-periodic-system.html": {
-      "size_bytes": 21630,
-      "sha256": "e3acfec516798543b4c523b195140fce6c4948b22d163d473ba8b39c776915b1"
+      "size_bytes": 21709,
+      "sha256": "fbb720f8fb05191fddca5b4cf5a722e4e5d04d147ce761aadbb13884d3648a03"
     },
     "integrations/academy-careercopilot-career-co-pilot.html": {
-      "size_bytes": 22328,
-      "sha256": "5feb91b67bc721004a3b1c1c225e1f0c4654529367e13e163098de93cb353efd"
+      "size_bytes": 22407,
+      "sha256": "262acbe7f8ebd7c547ae154d88e6ebf7242dec9d7c2aa000f8e745b4cec7c8ff"
     },
     "integrations/agency-kesey-pretrip.html": {
-      "size_bytes": 21503,
-      "sha256": "adc77c7fc05912c69b51f8d25f52bca377d6824c674748c525211f24c2b86209"
+      "size_bytes": 21582,
+      "sha256": "9ca89be48d607f8199f59d270a8ccce9229cab4638a6e56748e680272ff8c953"
     },
     "integrations/agency-shipmate-shipready-mcp.html": {
-      "size_bytes": 22201,
-      "sha256": "59f3d7245bcc1df0c2438a286a5e38ee12c850f57278941ecaf92a91a12fc3ee"
+      "size_bytes": 22280,
+      "sha256": "8de3fbeb9455ab43ce03940144d938ab97634376888db7bd3954c999ceefc427"
     },
     "integrations/ai-28in28-agent-service-desk.html": {
-      "size_bytes": 21783,
-      "sha256": "62760a73b7440988c40ec7e3fd03237d89d42ac1dca8a3dfbbf3e748680be2e1"
+      "size_bytes": 21862,
+      "sha256": "a3c4e09368bfac18e1292faf4b49bdad5c8e0346d351355b4253da4ca62afc77"
     },
     "integrations/ai-2kw-mcp-server.html": {
-      "size_bytes": 21160,
-      "sha256": "824c10e041172404b20bc81b0cfb3805115a43968a8fe85f7876f91f8792e6c4"
+      "size_bytes": 21239,
+      "sha256": "3af05907cfd9915b738a602ee12c4705d207529e88f53986dd7031478fefa6ac"
     },
     "integrations/ai-acquisity-mcp.html": {
-      "size_bytes": 20961,
-      "sha256": "f4b05daf3a333d89795ddbb1f6cb72c7cc55a2c3ebf0f4198d345399bd75ef97"
+      "size_bytes": 21040,
+      "sha256": "e1a12d00b68e8f103dc2ee8695a7f50c03b132199addec17843b4634364641f9"
     },
     "integrations/ai-admanage-admanage-mcp.html": {
-      "size_bytes": 21494,
-      "sha256": "886e36ea2e93fcf0d3840a5152a9780168642aa657cde9a7d8cb42e53c2a857b"
+      "size_bytes": 21573,
+      "sha256": "16f36ceb0ef2b9797bb596403bf42366493c99d54d1f607918a61adb5ab5fede"
     },
     "integrations/ai-adrails-adrails.html": {
-      "size_bytes": 21132,
-      "sha256": "e004974a5ee01b0f68ae5c58466028712b29cc6782b9199437e7022e43ddbc08"
+      "size_bytes": 21211,
+      "sha256": "3c9c824a0d51520684fc60c0bcbbe2c33df59a12989638797745243671db5a5d"
     },
     "integrations/ai-aetherwealth-mcp.html": {
-      "size_bytes": 21412,
-      "sha256": "8ec8eb2d3d59cbe42e60d7e6f5f345eef4ab7282eee836e413dde8eb86bf981f"
+      "size_bytes": 21491,
+      "sha256": "2234c7f8c29fa6d0775b6da837313f2e4d193dbba512de8255969f066f178fa8"
     },
     "integrations/ai-agami-agami-core.html": {
-      "size_bytes": 21171,
-      "sha256": "3b7d2e23131a257019a1ef946371af9ac6bfd7694a27fcfa2acf5154f29b5f6d"
-    },
-    "integrations/ai-agentapigate-agentapigate-mcp.html": {
-      "size_bytes": 22652,
-      "sha256": "8ab9210c685c5cf16f1de804a0c593065d2103c7fddf14b20d450c5f08c065d7"
+      "size_bytes": 21250,
+      "sha256": "8816a7df5d20267f7c97a19a469a4eb5922eda8a90886e7298cb7c6f5fd19699"
     },
     "integrations/ai-agentapigate-serp-api.html": {
-      "size_bytes": 22131,
-      "sha256": "21e2d8836892045480309b2a9e37862c02a4a9bf8bf107428908380a97dae975"
+      "size_bytes": 22122,
+      "sha256": "85e55dac23a3d261c8a48123bdfccfb58508f268171ec9848c232c79834d2c32"
     },
     "integrations/ai-agenticshelf-mcp.html": {
-      "size_bytes": 21310,
-      "sha256": "f0549b368fc4f4554825e85e586cfd349bfedc49febfeb9893cba78fc944fcaf"
+      "size_bytes": 21389,
+      "sha256": "eb4b767039488f67626ab2a912a4c3c818e4bae293467793ec0838761c3e88b3"
     },
     "integrations/ai-agentplaybooks-agentplaybooks.html": {
-      "size_bytes": 22236,
-      "sha256": "b129c4010edccf5c76c83b2f9f1bda8b90bf9e7053fd48c566f16858c68f82bd"
+      "size_bytes": 22315,
+      "sha256": "5c7e1a53db79dddd5f102736c3e6f9b4f50c090d85703a90b5653c46a4c893bb"
     },
     "integrations/ai-agentutility-mcp-edge-finance.html": {
-      "size_bytes": 22725,
-      "sha256": "1b471705abdf0b6593fc95fc4fbe60bfdd077c61921daae63be6883522504d1a"
+      "size_bytes": 22804,
+      "sha256": "8c7bc8708c089ccdd195c0f86b034388b6c00850b382260a0e02a7aefbf392a5"
     },
     "integrations/ai-airshelf-mcp-toolbox.html": {
-      "size_bytes": 21636,
-      "sha256": "a2eefe6664f057a6c36d5ec2c648b9e72ccb233587953249920b238fb2312d5d"
+      "size_bytes": 21627,
+      "sha256": "1b3d1f56b40fd92b155382f865c001a30552faa95face6b68f07016a1903a310"
     },
     "integrations/ai-aitopia-aitopia.html": {
-      "size_bytes": 20982,
-      "sha256": "0e9e3c9e79cc782408a1deb47300f956c215e1a035093c061bc02ce328dd8f94"
+      "size_bytes": 21061,
+      "sha256": "66de90867d86099ee65e5df8d867696a0c196eb8fece9ce49797c3f5862ab6e8"
     },
     "integrations/ai-akaphone-akaphone.html": {
-      "size_bytes": 21080,
-      "sha256": "d36198534792ab06601ac86c071ea04256e6e1cd035d96c42c7c105f459172a4"
+      "size_bytes": 21159,
+      "sha256": "0037ead8ad9c27d1e71424945f280e55dbf51f78a8fd17a643048ab06c2e540c"
     },
     "integrations/ai-alchemyagent-alchemyagent.html": {
-      "size_bytes": 21992,
-      "sha256": "0b5417cfc9ed992834edfb4ba9fc116a8930bb3cd1d0658368d9ac44da325995"
+      "size_bytes": 21983,
+      "sha256": "2a668e7292a6e4841dc00a080b09cd74e7e7c599207936c97359f3ec15f05193"
     },
     "integrations/ai-aliengiraffe-spotdb.html": {
-      "size_bytes": 22555,
-      "sha256": "8e5230592fc8ad379f275f10206e7f9f7ad765b22d870bb3aca803ff1cdb7eaa"
+      "size_bytes": 22634,
+      "sha256": "5ed4da615261e5bf57c3d83515c1caa9c635308895bc907405d8f17d87c747cf"
     },
     "integrations/ai-alphabazaar-arena.html": {
-      "size_bytes": 21405,
-      "sha256": "135944f2dd5645182178d67a5fc75f728dfcaa2f91a313efb60c200c65388284"
+      "size_bytes": 21484,
+      "sha256": "f03b4f77035cc930e0a672f16755c8c4329114aab22a8dd46889fe2cea49ace5"
     },
     "integrations/ai-ankra-platform.html": {
-      "size_bytes": 21076,
-      "sha256": "e36facc3f0246e152ecc9b46edfe54e61a83ce955b64d5f199516e1f12645408"
+      "size_bytes": 21155,
+      "sha256": "2427d3acacba61c8e33da815c3a8ecd770c2d55c19c179b08d483a09e9dd9708"
     },
     "integrations/ai-apithreshold-apithreshold.html": {
-      "size_bytes": 22871,
-      "sha256": "64f9c23f89a754c3a369cbd18c3c4c51d60aba1c80eb84571c21f98ec0b0f5f6"
+      "size_bytes": 22950,
+      "sha256": "a594a277abd8607720e9a521673d8bb6ac4b132f7dd724bbcf4bb1fc87359116"
     },
     "integrations/ai-appdeploy-deploy-app.html": {
-      "size_bytes": 21318,
-      "sha256": "67f217230426dd3983bf481e3c9308325995deacc2e5f60d04a7ac5dafaf4e08"
+      "size_bytes": 21397,
+      "sha256": "0854ad05ed252d12e2462003bb7942c25b6322138a29aa1edd61971d86a6301a"
     },
     "integrations/ai-appteck-agent-firewall.html": {
-      "size_bytes": 22086,
-      "sha256": "e220e5c932274c5d16111e028ca98b9f0342bf8f79f70f766002ee9b05eec823"
+      "size_bytes": 22165,
+      "sha256": "5ea3748fdc2d2c24de11113d8997bb8605c6f6d17dc3e2628ec69e907f433dcc"
     },
     "integrations/ai-aquex-stage1.html": {
-      "size_bytes": 21008,
-      "sha256": "04c73df12e903dda711ca4a3f9a66889887425a0e008a768269485dd2115b555"
+      "size_bytes": 21087,
+      "sha256": "92555c41745579e573829b1d2c5d457a94707c24b0a25191869bd32416e8caec"
     },
     "integrations/ai-argushq-enforcement-database.html": {
-      "size_bytes": 22112,
-      "sha256": "7603600645935ae4f0dc8928a549e463c32c125e5863fcf6f3468ec135e6b261"
+      "size_bytes": 22191,
+      "sha256": "43c782abf8097083b07d79c3b26e5cf9ae2bf0fbf56d01673a431f590c524c2a"
     },
     "integrations/ai-arsentev-arsguard.html": {
-      "size_bytes": 21251,
-      "sha256": "fce41dcf8cc49c419f46c7e321690e60a741f2eb93fa3a76d800c4f3935be706"
+      "size_bytes": 21330,
+      "sha256": "b75bb67e7148e9130f3f2d64aea9881c62230e721dd41ff439f3c7f6403f643e"
     },
     "integrations/ai-arsentev-contextburn.html": {
-      "size_bytes": 21508,
-      "sha256": "d96d25cf16ec1e871d1140b8e629ad8cfc2f638d94c61b273e9ab2af560edb65"
+      "size_bytes": 21587,
+      "sha256": "5672f22371ecab7983ad3a411a27125b31dd85cb655c81a5c2dded614ff885ba"
     },
     "integrations/ai-artil-artil.html": {
-      "size_bytes": 21068,
-      "sha256": "3150f2b53af5c2fa95c5057f61fe3045b6d25e54e76caf404e5ec180d187a09d"
+      "size_bytes": 21147,
+      "sha256": "0d0b7530d301dfeb76c1014aec56163648f1ae30be6c19b975f27a6a9ae86818"
     },
     "integrations/ai-atmark-atmark.html": {
-      "size_bytes": 20875,
-      "sha256": "f02c782123561fc16473de7fff1a313139c9d94e3b2ee16574ffcef49a754506"
+      "size_bytes": 20954,
+      "sha256": "2d1574754217c3eb5551f4e8bc22d44769235bae93c6a933d4d4cc09d1509829"
     },
     "integrations/ai-audo-audo.html": {
-      "size_bytes": 20471,
-      "sha256": "b95c79fdcfd3f9f2c3ee9adb79e34e2d795b04eac05e15c2f87bf872ee0bda05"
+      "size_bytes": 20550,
+      "sha256": "5743c751b408ecb074f9e3dc45781b0282106342999f0fd3e76d40dd2d155d3a"
     },
     "integrations/ai-bithuman-docs.html": {
-      "size_bytes": 21206,
-      "sha256": "f24b0b24a4ac44b3620c0426fefeae4091c15d8f46ea55a90e08366cfa415f86"
+      "size_bytes": 21197,
+      "sha256": "85f9b41ee6c7a977119b97f4d1ac95e2ceb9d88066ee42cca566b8f6230d760a"
     },
     "integrations/ai-bizmuse-bizmuse.html": {
-      "size_bytes": 21253,
-      "sha256": "6f33fdaffb94079c9ccf99b4c6358fa1b4dec72b5dc628eea93bb963a5fe584e"
+      "size_bytes": 21332,
+      "sha256": "d301c5e328b00dac1e929d8ddafb868cce60a4f2837f8380078e16baf41e5370"
     },
     "integrations/ai-bloopo-bloopo.html": {
-      "size_bytes": 20971,
-      "sha256": "a31eddf6a9217f9b9d5d75e652d905b4746f1be389c2323c35ad67eaea5c3d15"
+      "size_bytes": 21050,
+      "sha256": "ad909a910710adb3a33745c9ea67bebf770b73ace3b18da15c4e4b91a41ff225"
     },
     "integrations/ai-bourdon-bourdon.html": {
-      "size_bytes": 21264,
-      "sha256": "0e2d7eb3cb73edff0dcdc82a0886952953df5bcc7b6e74b523e17325d5fb6d6c"
+      "size_bytes": 21343,
+      "sha256": "38e9ddf8670ae12e7a602107bc76f95696bf303ada46f078bcbb250380e4c9e7"
     },
     "integrations/ai-calaf-calaf.html": {
-      "size_bytes": 20850,
-      "sha256": "79505f8f0152aaeb587d42a586f2cb0a73e0c57f5c8c757dc2dc4086203a4761"
+      "size_bytes": 20929,
+      "sha256": "36e9ecf05e12e3aebf74f65c3d975c4af69705115305190df19d1f0442e0cacd"
     },
     "integrations/ai-calendarmcp-server.html": {
-      "size_bytes": 21348,
-      "sha256": "122d2bec6cf4edd7d9694f49d2b6ea09cd5c76ee5e88f456bd75f8e9d60ae97a"
+      "size_bytes": 21427,
+      "sha256": "e5dc3e79d65810454f4a4e5f0b8890530dd1cb4c5e66fe06721c7dc621d61230"
     },
     "integrations/ai-candlefeed-candlefeed-mcp.html": {
-      "size_bytes": 21621,
-      "sha256": "a4e30e8509938bdc68813d2e6fd086eca8171da99d407401e8300402360c0fd6"
+      "size_bytes": 21700,
+      "sha256": "1ddd41766d94d570099408919c74a6b57a8802bb11701306c6d855062bba47dd"
     },
     "integrations/ai-celesto-mcp.html": {
-      "size_bytes": 20767,
-      "sha256": "fc4cc4f0427167be715cf2238a3d2b736b6e74db11dc023512b1db60c3851502"
+      "size_bytes": 20846,
+      "sha256": "1f61f308d65bcbb4b7318ffbd23b32168b199ebfc6670ef00e8e909974bb056d"
     },
     "integrations/ai-clema-mcp.html": {
-      "size_bytes": 20617,
-      "sha256": "83ae6bc96f08cb007e2ba3ba47421ddf76d43746c685d05f34b071abe5466e78"
+      "size_bytes": 20696,
+      "sha256": "5fe54d1d27ca01c22422fe417e3344812cc17514e8188f0aa51b284a96408661"
     },
     "integrations/ai-codenib-codenib.html": {
-      "size_bytes": 21090,
-      "sha256": "9d88da65c2993dc8eb489026073609d4020c848065b5b590c536f41aa5cfa2a6"
+      "size_bytes": 21169,
+      "sha256": "9765423bccd680bed43107585f3f97dbb81aadb05c07130118ff888926cd42a2"
     },
     "integrations/ai-com-mcp-hapi-mcp.html": {
-      "size_bytes": 22245,
-      "sha256": "f16a66ebcb77a6ee15bc13f38fb493bc883d2ba0b4fccf1c41f2ba7967e19ed0"
+      "size_bytes": 22324,
+      "sha256": "5acf1ea4fcf8d713f61958ac3c1fb379ef627741503365e49aa9634a9ef4e488"
     },
     "integrations/ai-com-mcp-openai-tools.html": {
-      "size_bytes": 21593,
-      "sha256": "d177fed1c5b2aec7b5f9430a54cebf53a900df6c763ab6fa2d11e488a51cefdc"
+      "size_bytes": 21672,
+      "sha256": "caa7b9b6f2d89d556cf90116879a5f1d1237275f03e712b93b5349e926a0d535"
     },
     "integrations/ai-cresva-cresva.html": {
-      "size_bytes": 20895,
-      "sha256": "2c16f430f03ee1a33bf901a20d98f9a7a30c8eab930d18cfe9b002fdc432bbdb"
+      "size_bytes": 20974,
+      "sha256": "29bd1e2b7f78d5f5518308a5b568821e0beee677edfa3a23d4fd523ea64f7ad0"
     },
     "integrations/ai-datavidence-datavidence-financials.html": {
-      "size_bytes": 22660,
-      "sha256": "58b691af7bb3e2d5725b9df0b25f135636b37b9d9cf0ce1d71fb280170009123"
+      "size_bytes": 22739,
+      "sha256": "033694863023813f1c8881ff02282c9f1c608a20ed7d4e1e29d23ec660e611df"
     },
     "integrations/ai-decimal-registry.html": {
-      "size_bytes": 21385,
-      "sha256": "b481e48fcf9e3caf2a4c3d0b28b63534c7504bb59d10c11c355fb574d2f35cc1"
+      "size_bytes": 21464,
+      "sha256": "4dcfd5cef271863b12dbbad057f105bd76402a6acd6a6a285bf1c7c8ad811f84"
     },
     "integrations/ai-deepdna-local.html": {
-      "size_bytes": 21049,
-      "sha256": "5d84760feb0db41775523aa710ca5b040384433142d3286903072473ecab06cb"
+      "size_bytes": 21128,
+      "sha256": "8499a1dbcc6f3ee0bc180c9fbdfa737a70d7d099df939e7f15f5583e8bca693c"
     },
     "integrations/ai-deepscout-deepscout.html": {
-      "size_bytes": 21510,
-      "sha256": "00a444e3729d2a38554c3bc25ca1c9c8c7cbf6295ac41cf115f8d76869c22372"
+      "size_bytes": 21500,
+      "sha256": "cfdaf8fef3eab14b323459fd93b3e573b44f5ccb81ad9446f5b497590e7bf134"
     },
     "integrations/ai-dinglebear-cortex.html": {
-      "size_bytes": 21596,
-      "sha256": "7880f9a8529deb5eb542825b6fbe6aaf48ef1359c76690fd7f4615f06fb08028"
+      "size_bytes": 21675,
+      "sha256": "ee0c97e72d53e328af421a97bc7e6279c53add69f87976c1658ae3c9b4979ee3"
     },
     "integrations/ai-dinglebear-rarcane.html": {
-      "size_bytes": 21685,
-      "sha256": "c5327f916aa60d9bacd1ead13f4beea270c17b4332a050c95e4e01bb4f58d432"
+      "size_bytes": 21764,
+      "sha256": "8ee7bc394766bed7f82f07c3cb2241aa5caf7843ca1e708eb5b4af98ebf96ad8"
     },
     "integrations/ai-dinglebear-synapse.html": {
-      "size_bytes": 21681,
-      "sha256": "d5bcb2d24f887ae6e623197729dbb5a6a9325c77c9d2937e5590d0037151cd0e"
+      "size_bytes": 21760,
+      "sha256": "7533e1685f581cdbf8744f13ee397cd5a74e71103e4153d00ea2748b1075a77a"
     },
     "integrations/ai-ekwo-mcp.html": {
-      "size_bytes": 21350,
-      "sha256": "92ff2f832ef4cb726cb005aa4a2a8ee04ad69a9d04730650fdcfefa21f70b28b"
+      "size_bytes": 21429,
+      "sha256": "545c89e338cfa0afc296f316ca6f1e015ca6848d58488d906a404e5b3cea6b2f"
+    },
+    "integrations/ai-exa-exa.html": {
+      "size_bytes": 20527,
+      "sha256": "34469b330fc3199bd1143a7cb4ced4fe651f5889852c4f48bd20a4f68de30133"
     },
     "integrations/ai-formyl-mcp.html": {
-      "size_bytes": 20759,
-      "sha256": "e2cd666f40e447c24ab24cd36c43ba30d04c2ce09494f48eb901b1bd45686b9c"
+      "size_bytes": 20838,
+      "sha256": "370396d279a303e79ad7a57501911e050886729eae802fc830db3100152f8927"
     },
     "integrations/ai-ganju-ganju.html": {
-      "size_bytes": 20829,
-      "sha256": "7ceda45d17707e7b4c3efae5549959237d777acae31862937a3115d588485c1f"
+      "size_bytes": 20908,
+      "sha256": "f7c05d2fb00edc7218d26c2a3a090a6650bcaa720c71d224107cbad416a90a95"
     },
     "integrations/ai-gateco-gateco.html": {
-      "size_bytes": 20926,
-      "sha256": "9ef921269fe01bcaa1e9bc963b59a80fa819a244dd089b5c6c754733e3087f99"
+      "size_bytes": 21005,
+      "sha256": "63016c7017c71cc5e80490f4938cf02f8eec607cca671a0e3cb6742b72cad90d"
     },
     "integrations/ai-getoptimal-optibot.html": {
-      "size_bytes": 21473,
-      "sha256": "285e0028021249f81ea5c895468d6f117a64fbd55bc28bd39c39c683aecf0064"
+      "size_bytes": 21552,
+      "sha256": "be70fff4d6c6cdd48fbd679985e38d7f97182a69e8fafe5ac73b1cf35267b3c5"
     },
     "lite/mcpconfigbridge_lite_pack.zip": {
       "size_bytes": 12690,
       "sha256": "d4227dcc5a29343423ca62d1cd70f36e8b5ced7968e219b0c52b030a70b27450"
     },
+    "llms.txt": {
+      "size_bytes": 4311,
+      "sha256": "a98a23788ff7c6b07362a57096e3b9871405e1953e62e5bd25610f1475627faa"
+    },
     "pro/mcpconfigbridge_pro_pack.zip": {
-      "size_bytes": 94185,
-      "sha256": "6fbd63e50558a8c90aba86f0700ca0985c68061467f031dee2405793d7577437"
+      "size_bytes": 94231,
+      "sha256": "c7d9f35f5948d4d3063ca40a448d618ea97fe705ce1f59832b36fe8fbc893414"
     },
     "robots.txt": {
-      "size_bytes": 97,
-      "sha256": "58a2d980e369c363e319094f0e59c03ee23df3f173c5b9e2fb753c4e87bda79f"
+      "size_bytes": 240,
+      "sha256": "ef37a7d94b9db1c2df654b380521e01119ca49d18985f3891d8a89364f935363"
     },
     "sitemap.xml": {
-      "size_bytes": 17842,
-      "sha256": "8a4dd4ae5b7eff76533440c9b026b622dbd85e59817f5d8613b2e59eb2f9c920"
+      "size_bytes": 17820,
+      "sha256": "29a22e2764c529eaa91c35021f3a5b9de2ec3e79fdc264daafe3f792886d1be5"
     },
     "stacks/agent-memory-knowledge-mcp.html": {
-      "size_bytes": 35013,
-      "sha256": "7d5741047354ba067906226c6f944c58da9b0a4add57d2063ef2dde059b5efff"
+      "size_bytes": 35092,
+      "sha256": "303189b0de9ef03368fa9443b7e04b4fdfcdf1b1aa036e4c1d3868f095f7243c"
     },
     "stacks/api-gateway-orchestration-mcp.html": {
-      "size_bytes": 35216,
-      "sha256": "b67db88875266dcfdcfb36df85a40575b3b128bb33fcd28febb78c6761525340"
+      "size_bytes": 35325,
+      "sha256": "d9da694c7ca0c96ec6d45433e44d10d95db4cb0031ae2942353dfcfea6ade8bb"
     },
     "stacks/data-intelligence-research-mcp.html": {
-      "size_bytes": 34446,
-      "sha256": "2be1a6f640ea11370a17ef745a4d3a6d6a03a5c6edeffe159f1ca8d69e29a88d"
+      "size_bytes": 34507,
+      "sha256": "63aa3968dc9f251ee1d09727fad2d30b736ee362a8835b5837014be8736572e5"
     },
     "stacks/devops-cloud-infra-mcp.html": {
-      "size_bytes": 34956,
-      "sha256": "4861934cd00d3c0d26f2c893a47a77648272a79dd58774ab5973bdf91ea9895c"
+      "size_bytes": 35035,
+      "sha256": "3aff4aa0b68f060f7a9b178e5bdcd1c72cfcde56611544e46cc648dc597b78be"
     },
     "stacks/docker-oci-sandboxed-mcp.html": {
-      "size_bytes": 37213,
-      "sha256": "41ba0519843774830379769104aa32c59a0b630676c3842f17e61001340f75de"
+      "size_bytes": 37292,
+      "sha256": "7cc410055817791eea80a9688ebe7de8c1e6df61f20099f6d13195a631038be7"
     },
     "stacks/ecommerce-catalog-pricing-mcp.html": {
-      "size_bytes": 36131,
-      "sha256": "fb25632e8f8576274ec279035b09e751a587bb8f995bd22571e0237a331c2d06"
+      "size_bytes": 36210,
+      "sha256": "e9fd428e977fa47574f122fbd6c93256c7484868d032b5ee9fbec55c1001307a"
     },
     "stacks/fintech-payments-billing-mcp.html": {
-      "size_bytes": 34652,
-      "sha256": "4fe4c5d267113e03e714a5a79173ebc6cfbece49e530b56a48d938cb39cacc4a"
+      "size_bytes": 34731,
+      "sha256": "378568da20db0d0cc7754b3d01a7e5fe84e902a72c55cd106eccd5299c1732fe"
     },
     "stacks/fullstack-saas-founder-mcp.html": {
-      "size_bytes": 34736,
-      "sha256": "7ff7e1b6764e01bd3daab051a890e25cfeb1d5a009daba2c24b3292c56609cdd"
+      "size_bytes": 34815,
+      "sha256": "f9c4cdad57e3c9040f33dc0e5c9de7c55a639a0160bc47fac7752f57d8c6b6cf"
     },
     "stacks/git-codebase-engineering-mcp.html": {
-      "size_bytes": 36436,
-      "sha256": "936faa05f27ee5788bf2dba2e4de2b7a4c1ba226aacd98cf41ae51112a0d084f"
+      "size_bytes": 36515,
+      "sha256": "b49b6f084e6802880fa57f6d17a4f439cddb8eab27cfae89a2461b23c1688c22"
     },
     "stacks/human-in-the-loop-ops-mcp.html": {
-      "size_bytes": 34544,
-      "sha256": "c7b0835535885ad13fca1cfc54d3913354b1bf988bb675ac22d3789041b7c4aa"
+      "size_bytes": 34638,
+      "sha256": "9b0dd85e916ff0d182cb1feb27f1bd3b0a0a97ed19cbbccb050cf8bfd5dd513c"
     },
     "stacks/nodejs-npx-local-stdio-mcp.html": {
-      "size_bytes": 36850,
-      "sha256": "9d4a306415b9db13633d172d9e6cc8893d42c9d03d9de9a2f1a9092e8cb3cb83"
+      "size_bytes": 36929,
+      "sha256": "7f2e66b286934124ca4863ffe786c6c34442f1a7ef9a1bb9424c7aac31b0f659"
     },
     "stacks/postgresql-supabase-data-mcp.html": {
-      "size_bytes": 34498,
-      "sha256": "77f92d9d158e399862539840ec0a3fb779f4065941e9026bf1f1c2436f184663"
+      "size_bytes": 34577,
+      "sha256": "8bb56fa913619be9e1e5b3001e1597051d80245d0f60860f5a147329653a3f5a"
     },
     "stacks/python-uvx-zero-node-mcp.html": {
-      "size_bytes": 34314,
-      "sha256": "d1f78645f4c7658ee9f3a987ecb6ff76d173ba5dcb0d44c0983a0e13eb620559"
+      "size_bytes": 34393,
+      "sha256": "cca99d4000d890a312a4c35b4ea234e18d260ded4e60048f630c2b2f2a14d7ad"
     },
     "stacks/qa-testing-verification-mcp.html": {
-      "size_bytes": 34722,
-      "sha256": "d249d2cb22e6627557a3cddd5c686c9894b2ca741f367312159bc8b0542d424e"
+      "size_bytes": 34801,
+      "sha256": "73934ec7b7c22747c729c9603601ca341123e3b2496bfc3ee863c6f11ce5ee0e"
     },
     "stacks/remote-streamable-http-mcp.html": {
-      "size_bytes": 36037,
-      "sha256": "021d472aac3843a19adada3ec2e1f9a64d3bdb9a93f3032ffa488651e4fe1392"
+      "size_bytes": 36116,
+      "sha256": "55874d2325d6a4f1774bf0035cbc282cfcff9271c2e5a208e9eb1612622403b6"
     },
     "stacks/security-secret-audit-mcp.html": {
-      "size_bytes": 35762,
-      "sha256": "bc92fa70500ad7a35ef75eccd61d610b1a1ce9d89877d1212c927b448a5c5ca2"
+      "size_bytes": 35913,
+      "sha256": "77fd11b52494841f4773b104e0f94ddf25b8008b071d9c6326a732a39fa71cd2"
     },
     "stacks/sse-realtime-streaming-mcp.html": {
-      "size_bytes": 34106,
-      "sha256": "b52ee402df7f765eb14378c08e1f4943edc9fe9b5956a12ae534e93911e22940"
+      "size_bytes": 34185,
+      "sha256": "e37fbf177c2de20f2f382a56cb31e607497e4d529731edc5b4421fe5dd7250f8"
     },
     "stacks/voice-audio-multimodal-mcp.html": {
-      "size_bytes": 33816,
-      "sha256": "84c6c951cc368753dbb3a690c68a62daa0ab7c4d5a68a74b26bc2d9d694e14f1"
+      "size_bytes": 33895,
+      "sha256": "3574d565b134b6cb45be182d1d33013a28eef9a51e6f8cbb7e8b5230f5789aab"
     },
     "stacks/web-search-crawler-mcp.html": {
-      "size_bytes": 35147,
-      "sha256": "d0ef5b134d38405b0fdaee0dd59c4c5af6751311f7470c2402bc508f3103a5b6"
+      "size_bytes": 35208,
+      "sha256": "027ac15bad8e16b94a0ec003cd908b317e12f36da4d1f24b7725235210cc92dc"
     },
     "stacks/workspace-docs-crm-mcp.html": {
-      "size_bytes": 33932,
-      "sha256": "b9fc0cd5aff5497d91f3b1a53f0d1076155a02282cedc4b954d187ac881e0d76"
+      "size_bytes": 34011,
+      "sha256": "b4208205160be7e8bdcd2cbe7612dcda122054b66b64cb4482e243304f9780dd"
     },
     "v1/catalog.json": {
-      "size_bytes": 877768,
-      "sha256": "b1bc035774917e1b61fd375eb91a76504884bdc9fc24af88c07f36db73d49e37"
+      "size_bytes": 874520,
+      "sha256": "fe0c9d8611ce4f8409c4bfa9bf5e209cd01f6175a1139386e38113a014d4a59f"
     },
     "v1/meta.json": {
       "size_bytes": 732,
-      "sha256": "285b2c13bacf612a0b1bc1e441b35eb5740fa2caa9a1f0205ce999d27bb38c31"
+      "sha256": "5760780421cc463752ffe3dc0678579d204614406330f53a32c6a3f744d55364"
     }
   }
 }
