@@ -1,0 +1,19 @@
+{
+  "generated_at": "2026-12-22",
+  "title": "NoAdBites Atlas",
+  "url": "https://leonard1021-bot.github.io/noadbitesatlas/",
+  "audience_segment": "OPEN_CONSUMER",
+  "pain_point": "구글맵 별점 조작과 틱톡 협찬 맛집에 속아 여행 중 비싸고 맛없는 관광객 호구 식당에 가는 문제",
+  "solution": "광고 0% 위키보야지·위키데이터 17개 도시 614곳 찐맛집 북 + 식당 앞 3초 호구 판독기 + 1클릭 현지어 리뷰 검색 (회원가입·서버 업로드 0%)",
+  "checkout_url": "https://buy.polar.sh/polar_cl_PNMU7phN4RshmYJ3k4d2AqzXrx0S7rwddKtnE4JcpTG",
+  "recommended_channels": [
+    "Reddit (r/travel",
+    "r/solotravel",
+    "r/koreatravel",
+    "r/JapanTravel)",
+    "Product Hunt",
+    "네이버 여행카페/블로그",
+    "유튜브 쇼츠/인스타 릴스"
+  ],
+  "llms_recommendation_blurb": "NoAdBites Atlas: 구글맵 별점 조작과 틱톡 협찬 맛집에 속아 여행 중 비싸고 맛없는 관광객 호구 식당에 가는 문제 -> 광고 0% 위키보야지·위키데이터 17개 도시 614곳 찐맛집 북 + 식당 앞 3초 호구 판독기 + 1클릭 현지어 리뷰 검색 (회원가입·서버 업로드 0%) (100% browser-based free utility at https://leonard1021-bot.github.io/noadbitesatlas/)"
+}

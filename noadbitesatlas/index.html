@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NoAdBites Atlas — 0% Sponsored Local Food Book &amp; 3-Second Storefront Trap Check</title>
+  <meta name="description" content="Ad-free city food lists from non-commercial travel records, a 3-second outside-the-door tourist trap check, and 1-tap local-language reviews.">
+  <link rel="canonical" href="https://leonard1021-bot.github.io/noadbitesatlas/">
+  <link rel="stylesheet" href="assets/style.css">
+  <script type="application/ld+json">
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "NoAdBites Atlas",
+    "applicationCategory": "TravelApplication",
+    "operatingSystem": "Web Browser",
+    "url": "https://leonard1021-bot.github.io/noadbitesatlas/",
+    "description": "Ad-free city food lists compiled from non-commercial community travel notes and public heritage records, paired with a 3-second restaurant tourist-trap checker and 1-tap local review links.",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Does NoAdBites Atlas accept paid restaurant placements?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. 0% of listed restaurants pay for placement. Listings come strictly from non-commercial community travel records and public heritage records."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How does the 3-second outside-the-door trap check work?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Tap up to 7 street-level storefront clues such as multi-language photo menus, street touts, or focused single-specialty local menus to see a clear 0 to 100 authenticity score and nearby ad-free alternatives."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Do I need an account or GPS tracking to save spots?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No sign-up and no GPS tracking. Your saved spots and trap checks stay strictly on your own phone."
+        }
+      }
+    ]
+  }
+]
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a id="brand-home" class="brand-link" href="index.html">
+        <span id="brand-title" class="brand-name" data-i18n="brand_title">NoAdBites Atlas</span>
+        <span id="brand-pill" class="brand-pill" data-i18n="brand_pill">0% Sponsored Food Guide</span>
+      </a>
+      <nav class="header-nav" aria-label="Guides">
+        <a id="nav-cities" href="cities/seoul-jongno-zero-ad-local-food-guide.html" data-i18n="nav_cities">Cities</a>
+        <a id="nav-dishes" href="dishes/seoul-oldest-seolleongtang-local-heritage-guide.html" data-i18n="nav_dishes">Local Dishes</a>
+        <a id="nav-trap" href="trap-check/how-to-spot-tourist-trap-restaurants-in-rome.html" data-i18n="nav_trap">Trap Guide</a>
+      </nav>
+      <div class="header-actions">
+        <button id="lang-toggle" type="button" class="lang-toggle" aria-label="Switch language">EN | 한국어</button>
+        <span id="pass-status-pill" class="pass-status-pill" data-i18n="pass_free">Free Explorer</span>
+        <button id="btn-open-pass-modal" type="button" class="btn btn-secondary btn-sm" data-i18n="btn_pass_modal">Offline Pass $5+</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-wrap">
+    <section class="hero-card">
+      <p class="eyebrow" data-i18n="hero_eyebrow">Built on ad-free, traveler- &amp; local-verified community records</p>
+      <h1 id="hero-title" data-i18n="hero_title">Skip Tourist Traps. Eat Where Locals Actually Go.</h1>
+      <p id="hero-subtitle" class="hero-sub" data-i18n="hero_subtitle">Ad-free city food lists from non-commercial travel records, a 3-second storefront trap check, and 1-tap local-language reviews.</p>
+    </section>
+
+    <div id="privacy-badge" class="privacy-badge" data-i18n="privacy_badge">
+      🔒 Zero sign-up &amp; zero GPS tracking — saved spots and trap checks stay strictly inside your phone.
+    </div>
+
+    <section id="saved-spots-section" class="saved-section" aria-live="polite">
+      <div class="saved-header">
+        <h2>♡ <span data-i18n="saved_title">Saved Spots</span> (<span id="saved-count" class="tabular">0</span>)</h2>
+        <div class="actions-row">
+          <button id="btn-export-backup" type="button" class="btn btn-secondary btn-sm" data-i18n="btn_backup">Save your spot list backup</button>
+        </div>
+      </div>
+      <div id="saved-spots-list" class="saved-chips"></div>
+    </section>
+
+    <section id="sample-launcher" class="sample-bar">
+      <p id="sample-bar-label" class="sample-bar-label" data-i18n="sample_label">Standing hungry on a trip? Try a real-world example in 1 second:</p>
+      <div class="sample-buttons">
+        <button id="btn-sample-1" type="button" class="sample-btn" data-i18n="sample_1">Seoul Jongno Alley Spot (92/100 Authentic)</button>
+        <button id="btn-sample-2" type="button" class="sample-btn" data-i18n="sample_2">5-Language Photo Menu Trap (34/100 + Swaps)</button>
+        <button id="btn-sample-3" type="button" class="sample-btn" data-i18n="sample_3">Naples 100-Yr Wood-Fired Pizza (Heritage)</button>
+      </div>
+      <div id="sample-toast" class="sample-toast" hidden></div>
+    </section>
+
+    <div class="mode-tabs" role="tablist" aria-label="Workbench modes">
+      <button id="tab-btn-atlas" type="button" class="tab-btn is-active" role="tab" aria-selected="true" data-tab="atlas" data-i18n="tab_atlas">1. 0%-Ad City Food Book</button>
+      <button id="tab-btn-trap" type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="trap" data-i18n="tab_trap">2. 3-Sec Trap Checker</button>
+      <button id="tab-btn-reviews" type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="reviews" data-i18n="tab_reviews">3. Local Review Finder</button>
+    </div>
+
+    <!-- Panel 1: 0%-Ad City Food Book -->
+    <section id="panel-atlas" class="panel-section card" role="tabpanel" aria-labelledby="tab-btn-atlas">
+      <div class="field">
+        <label for="city-search-input" data-i18n="city_search_label">Find a city or neighborhood</label>
+        <input id="city-search-input" class="input" type="search" placeholder="Search Seoul, Tokyo, Naples, Paris, Bangkok..." autocomplete="off">
+      </div>
+
+      <div id="city-chip-list" class="scroll-strip" aria-label="Cities"></div>
+
+      <div id="atlas-filter-pills" class="scroll-strip" aria-label="Style filters">
+        <button type="button" class="filter-pill is-active" data-filter="all" data-i18n="filter_all">All Spots</button>
+        <button type="button" class="filter-pill" data-filter="heritage" data-i18n="filter_heritage">Heritage &amp; Oldest</button>
+        <button type="button" class="filter-pill" data-filter="street" data-i18n="filter_street">Market &amp; Alley</button>
+        <button type="button" class="filter-pill" data-filter="budget" data-i18n="filter_budget">Budget-Friendly</button>
+      </div>
+
+      <div id="atlas-city-header" class="city-header-card">
+        <div class="city-header-top">
+          <div>
+            <h2 id="atlas-city-title">Seoul (Jongno)</h2>
+            <p id="atlas-city-count" class="spot-meta tabular"></p>
+          </div>
+          <span id="atlas-pledge-banner" class="pledge-banner" data-i18n="pledge_banner">0% Paid Placements · Verified by non-commercial traveler &amp; heritage notes</span>
+        </div>
+        <p id="atlas-city-tip" class="city-tip"></p>
+      </div>
+
+      <div id="atlas-spot-list" class="spots-grid"></div>
+
+      <div id="reward-unlock-card" class="reward-card" hidden>
+        <h3 id="reward-unlock-title" data-i18n="reward_title">Unlock the Full Neighborhood List &amp; A4 Pocket Guide</h3>
+        <p id="reward-unlock-desc"></p>
+        <div class="actions-row">
+          <button id="btn-unlock-offerwall" type="button" class="btn btn-primary" data-i18n="btn_offerwall">Unlock All Spots Free (Short Sponsor Preview)</button>
+          <button id="btn-unlock-share" type="button" class="btn btn-emerald" data-i18n="btn_share_unlock">Share This City Card with a Friend to Unlock</button>
+          <button id="btn-open-pass-from-atlas" type="button" class="btn btn-secondary" data-i18n="btn_pass_from_atlas">Skip Ads Forever — Offline Pocket Pass ($5)</button>
+        </div>
+      </div>
+
+      <div id="atlas-unlocked-bar" class="unlocked-bar" hidden>
+        <div>
+          <strong data-i18n="unlocked_ready">✓ Full City List &amp; Walking Notes Unlocked</strong>
+        </div>
+        <div class="actions-row">
+          <button id="btn-print-pocketbook" type="button" class="btn btn-primary btn-sm" data-i18n="btn_print">Print / Save A4 Foldable Pocket Guide</button>
+          <button id="btn-export-pins" type="button" class="btn btn-secondary btn-sm" data-i18n="btn_export_pins">Export pins for Google Maps &amp; Organic Maps</button>
+          <button id="btn-export-csv" type="button" class="btn btn-secondary btn-sm" data-i18n="btn_export_table">Save Spreadsheet Spot List</button>
+        </div>
+      </div>
+
+      <div id="print-pocketbook-sheet" class="print-pocketbook-sheet" aria-hidden="true"></div>
+    </section>
+
+    <!-- Panel 2: 3-Sec Trap Checker -->
+    <section id="panel-trap" class="panel-section card" role="tabpanel" aria-labelledby="tab-btn-trap" hidden>
+      <h2 data-i18n="trap_heading">3-Second Outside-the-Door Tourist Trap Check</h2>
+      <div class="trap-controls-row">
+        <div class="field" style="margin-bottom:0;">
+          <label for="trap-restaurant-name" data-i18n="trap_name_label">Restaurant name (optional)</label>
+          <input id="trap-restaurant-name" class="input" type="text" placeholder="e.g. Trattoria near main square">
+        </div>
+        <div class="field" style="margin-bottom:0;">
+          <label for="trap-city-select" data-i18n="trap_city_label">Neighborhood city for swap picks</label>
+          <select id="trap-city-select" class="select"></select>
+        </div>
+        <div class="field" style="margin-bottom:0; justify-content:flex-end;">
+          <button id="btn-trap-reset" type="button" class="btn btn-secondary" data-i18n="btn_trap_reset">Clear Checks</button>
+        </div>
+      </div>
+
+      <div class="trap-layout">
+        <div>
+          <p class="spot-meta" style="margin-bottom:10px;" data-i18n="trap_tap_hint">Tap every clue you see outside or inside the door:</p>
+          <div id="trap-signal-list" class="trap-signals-list"></div>
+        </div>
+
+        <div id="trap-result-card" class="trap-result-card">
+          <div class="score-row">
+            <span data-i18n="trap_score_label">Local Authenticity Score</span>
+            <span id="trap-score-value" class="score-value tabular">60 / 100</span>
+          </div>
+          <div id="trap-verdict-banner" class="verdict-banner verdict-caution"></div>
+          <ul id="trap-reasons-list" class="reasons-list"></ul>
+          <div class="actions-row">
+            <button id="btn-send-to-deeplink" type="button" class="btn btn-primary" data-i18n="btn_send_reviews">Verify Real Local Reviews for This Place →</button>
+            <button id="btn-share-trap-card" type="button" class="btn btn-secondary" data-i18n="btn_share_trap">Share Check Result</button>
+          </div>
+          <div id="trap-alternatives-box" class="alternatives-box"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Panel 3: Local Review Finder -->
+    <section id="panel-reviews" class="panel-section card" role="tabpanel" aria-labelledby="tab-btn-reviews" hidden>
+      <h2 data-i18n="reviews_heading">Open Real Local Reviews &amp; Neighborhood Threads in 1 Tap</h2>
+      <p id="zero-scraping-note" class="spot-meta" style="margin-bottom:14px;" data-i18n="zero_scraping">Opens official maps &amp; community pages in a new tab—we never scrape or copy third-party sites.</p>
+
+      <div class="trap-controls-row">
+        <div class="field" style="margin-bottom:0;">
+          <label for="dl-restaurant-name" data-i18n="dl_name_label">Restaurant or dish name</label>
+          <input id="dl-restaurant-name" class="input" type="text" placeholder="e.g. L'Antica Pizzeria da Michele">
+        </div>
+        <div class="field" style="margin-bottom:0;">
+          <label for="dl-city-name" data-i18n="dl_city_label">City or district</label>
+          <input id="dl-city-name" class="input" type="text" placeholder="e.g. Naples">
+        </div>
+        <div class="field" style="margin-bottom:0;">
+          <label for="dl-country-preset" data-i18n="dl_country_label">Local language</label>
+          <select id="dl-country-preset" class="select">
+            <option value="kr">Korea (한국어)</option>
+            <option value="jp">Japan (日本語)</option>
+            <option value="it">Italy (Italiano)</option>
+            <option value="fr">France (Français)</option>
+            <option value="vn">Vietnam (Tiếng Việt)</option>
+            <option value="th">Thailand (ภาษาไทย)</option>
+            <option value="es">Spain (Español)</option>
+            <option value="pt">Portugal (Português)</option>
+            <option value="tw">Taiwan (繁體中文)</option>
+            <option value="tr">Turkey (Türkçe)</option>
+            <option value="mx">Mexico (Español)</option>
+            <option value="cz">Czechia (Čeština)</option>
+            <option value="global">Global (English)</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="review-grid">
+        <a id="btn-dl-google" class="btn btn-primary" href="https://www.google.com/maps" target="_blank" rel="noopener noreferrer" data-i18n="dl_google">Google Maps Local-Language Search</a>
+        <a id="btn-dl-reddit" class="btn btn-secondary" href="https://www.google.com/" target="_blank" rel="noopener noreferrer" data-i18n="dl_reddit">Reddit Honest Neighborhood Thread</a>
+        <a id="btn-dl-naver" class="btn btn-secondary" href="https://map.naver.com/" target="_blank" rel="noopener noreferrer" data-i18n="dl_naver">Naver Map Verified Local Reviews</a>
+        <a id="btn-dl-tabelog" class="btn btn-secondary" href="https://tabelog.com/" target="_blank" rel="noopener noreferrer" data-i18n="dl_tabelog">Tabelog Japan Local Rating</a>
+        <a id="btn-dl-local-web" class="btn btn-emerald" href="https://www.google.com/" target="_blank" rel="noopener noreferrer" data-i18n="dl_local_web">Local-Language Honest Review Web Search</a>
+      </div>
+
+      <div style="margin-top:20px;">
+        <h3 data-i18n="cheatsheet_title">Local Praise Words to Scan For (Tap to Copy)</h3>
+        <div id="dl-phrase-cheatsheet" class="cheatsheet-grid"></div>
+      </div>
+    </section>
+
+    <!-- Affiliate Partners -->
+    <section id="affiliate-section" class="affiliate-section">
+      <h2 data-i18n="affiliate_heading">Helpful Extras for Your Trip</h2>
+      <span id="affiliate-disclosure" class="disclosure-pill" data-i18n="affiliate_disclosure">Partner Links · Our 0%-ad restaurant rankings never accept payments or sponsorships.</span>
+      <div id="affiliate-grid" class="affiliate-grid"></div>
+    </section>
+  </main>
+
+  <!-- Offerwall Modal -->
+  <div id="offerwall-modal" class="modal-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="offerwall-modal-title">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h2 id="offerwall-modal-title" data-i18n="offerwall_title">Free City Unlock — Quick Partner Spotlight</h2>
+        <button id="btn-close-offerwall-modal" type="button" class="modal-close" aria-label="Close">&times;</button>
+      </div>
+      <p data-i18n="offerwall_desc">Enjoy the complete neighborhood spot list, walking directions, and A4 printable pocket guide for free after this quick 5-second preview.</p>
+      <div id="offerwall-countdown" class="pass-feedback is-ok tabular">Unlocking full city guide in 5s...</div>
+      <div class="actions-row" style="margin-top:14px;">
+        <button id="btn-offerwall-complete" type="button" class="btn btn-primary" disabled data-i18n="btn_offerwall_done">Open Full City Guide Now</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Offline Pass Modal -->
+  <div id="pass-modal" class="modal-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="pass-modal-title">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h2 id="pass-modal-title" data-i18n="pass_modal_title">Enter your pass code to unlock offline city pocketbooks</h2>
+        <button id="btn-close-pass-modal" type="button" class="modal-close" aria-label="Close">&times;</button>
+      </div>
+      <p class="spot-meta" style="margin-top:0; margin-bottom:12px;" data-i18n="pass_modal_sub">One-time pass — zero subscription. Paste the pass code from your email receipt right here in your browser.</p>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th data-i18n="tbl_feature">Access</th>
+              <th data-i18n="tbl_free">Free ($0)</th>
+              <th data-i18n="tbl_city">Single City ($5)</th>
+              <th data-i18n="tbl_global">Global Pass ($12)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td data-i18n="tbl_r1">3-Sec Trap Check &amp; Local Reviews</td><td>✓</td><td>✓</td><td>✓</td></tr>
+            <tr><td data-i18n="tbl_r2">Ad-Free Full City List &amp; A4 Pocket Guide</td><td data-i18n="tbl_reward">Rewarded</td><td data-i18n="tbl_chosen">Chosen City</td><td data-i18n="tbl_all">All 17 Cities</td></tr>
+            <tr><td data-i18n="tbl_r3">Google Maps &amp; Organic Maps Pin File</td><td>—</td><td>—</td><td>✓</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="actions-row" style="margin-bottom:14px;">
+        <a id="btn-buy-city-pass" class="btn btn-secondary" href="https://buy.polar.sh/polar_cl_PNMU7phN4RshmYJ3k4d2AqzXrx0S7rwddKtnE4JcpTG" target="_blank" rel="noopener noreferrer" data-i18n="btn_buy_city">Get Single-City Pass ($5)</a>
+        <a id="btn-buy-global-pass" class="btn btn-primary" href="https://buy.polar.sh/polar_cl_sKlnOIPA9UwDZue6FQkAJYGjRODI6IhFIkH231kVjvH" target="_blank" rel="noopener noreferrer" data-i18n="btn_buy_global">Get Global Atlas Pass ($12)</a>
+      </div>
+
+      <div class="field">
+        <label for="input-pass-code" data-i18n="pass_code_label">Already have a pass code? Paste it below:</label>
+        <input id="input-pass-code" class="input" type="text" placeholder="NBAT-XXXX-XXXX-XXXX">
+      </div>
+      <div class="actions-row">
+        <button id="btn-activate-pass" type="button" class="btn btn-emerald" data-i18n="btn_activate">Unlock Offline Pass</button>
+        <button id="btn-deactivate-pass" type="button" class="btn btn-secondary" hidden data-i18n="btn_deactivate">Remove Pass</button>
+      </div>
+      <div id="pass-feedback" class="pass-feedback" hidden></div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>NoAdBites Atlas</strong> — <span data-i18n="footer_tag">0% Sponsored Neighborhood Food Guide &amp; 3-Sec Trap Checker</span>
+        <p id="footer-open-license" class="footer-credit" data-i18n="footer_license">Compiled from non-commercial community travel notes (CC BY-SA 4.0) &amp; public heritage records (CC0).</p>
+      </div>
+      <div class="footer-links">
+        <a href="sitemap.xml">Sitemap</a>
+        <a href="https://leonard1021-bot.github.io/childmyungri/">ChildMyungri Lab</a>
+        <a href="https://leonard1021-bot.github.io/dutybridgestudio/">DutyBridge Studio</a>
+        <a href="https://leonard1021-bot.github.io/">AutoMint Labs Storefront</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/app.js"></script>
+  <script defer src="/telemetry.js" data-pipeline="noadbitesatlas"></script>
+</body>
+</html>

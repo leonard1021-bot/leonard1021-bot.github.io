@@ -1,0 +1,54 @@
+{
+  "pipeline_id": "noadbitesatlas",
+  "base_url": "https://leonard1021-bot.github.io/noadbitesatlas",
+  "polar_organization_id": "cca3d94f-9858-49af-83e5-184756a7e4cf",
+  "polar_validate_url": "https://api.polar.sh/v1/customer-portal/license-keys/validate",
+  "polar_city_product_id": "d5ded496-2f17-4c52-960b-85f13841cc5f",
+  "polar_global_product_id": "a85b8342-b417-406d-840c-fb55cc1641f5",
+  "polar_city_checkout_url": "https://buy.polar.sh/polar_cl_PNMU7phN4RshmYJ3k4d2AqzXrx0S7rwddKtnE4JcpTG",
+  "polar_global_checkout_url": "https://buy.polar.sh/polar_cl_sKlnOIPA9UwDZue6FQkAJYGjRODI6IhFIkH231kVjvH",
+  "polar_city_price_cents": 500,
+  "polar_global_price_cents": 1200,
+  "affiliates": [
+    {
+      "id": "viator",
+      "label": "Viator",
+      "label_ko": "Viator (바이아터)",
+      "description": "Small-group local food walking tours & neighborhood cooking classes led by residents.",
+      "description_ko": "현지인이 안내하는 소규모 골목 미식 워킹투어 & 쿠킹클래스",
+      "cta": "Browse Local Food Tours",
+      "cta_ko": "로컬 푸드 투어 보기",
+      "url": "https://www.viator.com/"
+    },
+    {
+      "id": "getyourguide",
+      "label": "GetYourGuide",
+      "label_ko": "GetYourGuide",
+      "description": "Traditional street market tastings and skip-the-line cultural food walks.",
+      "description_ko": "전통시장 먹거리 투어 및 현지 식도락 체험 예약",
+      "cta": "Explore Market Walks",
+      "cta_ko": "전통시장 투어 보기",
+      "url": "https://www.getyourguide.com/"
+    },
+    {
+      "id": "klook",
+      "label": "Klook",
+      "label_ko": "클룩 (Klook)",
+      "description": "Instant Asia travel eSIM data plans and local dining vouchers with upfront pricing.",
+      "description_ko": "아시아 현지 식도락 바우처 & 여행 즉시 개통 eSIM",
+      "cta": "Check Asia eSIM & Dining",
+      "cta_ko": "아시아 맛집·eSIM 보기",
+      "url": "https://www.klook.com/"
+    },
+    {
+      "id": "thefork",
+      "label": "TheFork",
+      "label_ko": "TheFork (더포크)",
+      "description": "Book neighborhood bistros, osterias, and tapas bars across Europe & Latin America.",
+      "description_ko": "유럽·남미 동네 비스트로 & 트라토리아 현지 테이블 예약",
+      "cta": "Reserve Local Tables",
+      "cta_ko": "유럽 로컬 식당 예약",
+      "url": "https://www.thefork.com/"
+    }
+  ]
+}
