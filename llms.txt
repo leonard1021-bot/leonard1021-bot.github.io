@@ -13,3 +13,4 @@
 - [GGUFAtlas — Hugging Face GGUF Quantization, VRAM Fit & Ollama Hub](https://leonard1021-bot.github.io/ggufatlas/): Programmatic Niche Directory / Local LLM GGUF Index & Cloud GPU Affiliate (Segment: UTILITY)
 - [DutyBridge Studio — Cross-Border Margin & CSV Price Preflight](https://leonard1021-bot.github.io/dutybridgestudio/): Open Consumer Seller Utility / Cross-Border Margin & CSV Price Patcher (Segment: OPEN_CONSUMER)
 - [ChildMyungri Lab — 아이기질 명리연구소 PWA](https://leonard1021-bot.github.io/childmyungri/): Human Desire Consumer Service / Parenting Temperament & Retention Diary (Segment: OPEN_CONSUMER)
+- [NoAdBites Atlas — 0%-Ad Local Food Book & 3-Sec Trap Checker](https://leonard1021-bot.github.io/noadbitesatlas/): Trust Curation / Ad-Free Local Food Atlas & Tourist Trap Detector (Segment: OPEN_CONSUMER)
