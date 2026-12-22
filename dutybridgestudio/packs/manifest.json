@@ -1,7 +1,7 @@
 {
   "pipeline_id": "dutybridgestudio",
   "base_url": "https://leonard1021-bot.github.io/dutybridgestudio",
-  "generated_at": "2026-12-21T23:36:01Z",
+  "generated_at": "2026-12-22T23:36:03Z",
   "categories_count": 10,
   "platforms_count": 4,
   "destinations_count": 5,
@@ -335,15 +335,15 @@
     },
     "sitemap.xml": {
       "size_bytes": 12624,
-      "sha256": "e9a91a8dc61e7538cbe1af81256fb645ce8ca6cef7cde7819673c8a46f2cbd2f"
+      "sha256": "7b595459936792436414c16db6584d7d5dca08d2afa2a7f09935db8240db4b0b"
     },
     "v1/meta.json": {
       "size_bytes": 266,
-      "sha256": "840ba887fdf4ce2fe7acf84fe66e3a5c420f2ab76de232c0e6f3f66cf0ea7223"
+      "sha256": "2af4084f38843ff8e30cc17044e2001ee31f5ccc2090da3b20d792998d52f39a"
     },
     "v1/rules.json": {
       "size_bytes": 30838,
-      "sha256": "49c789f2ae0c9e8f2227ff7b3c0f612c6350c3e061ac3e7cf7a1646e25a5a65e"
+      "sha256": "773e6b77c79cb24dff63608df5e1bc5df738c9cd20bd4278ea266630f30d30fc"
     }
   }
 }
