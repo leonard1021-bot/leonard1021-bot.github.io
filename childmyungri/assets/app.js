@@ -3,6 +3,9 @@
 
   var POLAR_5_URL = "https://buy.polar.sh/polar_cl_c4fDBEx31AtY1bqlcyMFTB9kZ1IpvyFJLo3Ey1vcl0Q";
   var POLAR_15_URL = "https://buy.polar.sh/polar_cl_1Xmkoq5nEodSJWkUm3Rt003pAUHZtCeECRZX71uq7yA";
+  var POLAR_ORG_ID = "cca3d94f-9858-49af-83e5-184756a7e4cf";
+  var POLAR_CM5_BENEFIT_ID = "a2c77a18-cd57-43dc-8536-4b0f6719271b";
+  var POLAR_CMPRO_BENEFIT_ID = "289a47af-6315-4ac6-87d8-4a40d6f03afb";
   var STORAGE_KEY = "childmyungri_state_v1";
 
   var SAMPLES = {
@@ -293,26 +296,94 @@
     renderDiary();
   }
 
+  function exportDiary() {
+    var payload = {
+      app: "childmyungri",
+      exported_at: new Date().toISOString(),
+      diary: state.diary,
+    };
+    var blob = new Blob([JSON.stringify(payload, null, 2)], { type: "application/json" });
+    var url = URL.createObjectURL(blob);
+    var a = document.createElement("a");
+    a.href = url;
+    a.download = "childmyungri_diary_backup_" + new Date().toISOString().slice(0, 10) + ".json";
+    document.body.appendChild(a);
+    a.click();
+    document.body.removeChild(a);
+    URL.revokeObjectURL(url);
+  }
+
+  function importDiary(e) {
+    var file = e.target && e.target.files && e.target.files[0];
+    if (!file) return;
+    var reader = new FileReader();
+    reader.onload = function () {
+      try {
+        var parsed = JSON.parse(String(reader.result || "{}"));
+        var items = Array.isArray(parsed.diary) ? parsed.diary : Array.isArray(parsed) ? parsed : null;
+        if (!items) throw new Error("INVALID_BACKUP");
+        state.diary = items;
+        saveState();
+        renderDiary();
+        alert("육아일기 백업(" + items.length + "건)을 성공적으로 불러왔습니다.");
+      } catch (_) {
+        alert("올바른 아이기질 명리연구소 백업(.json) 파일이 아닙니다.");
+      }
+      e.target.value = "";
+    };
+    reader.readAsText(file, "utf-8");
+  }
+
   function applyLicenseKey() {
-    var key = ($("license-input").value || "").trim().toUpperCase();
-    if (key.indexOf("CMPRO") === 0 && key.length >= 8) {
-      state.tier = "CMPRO";
-      state.licenseKey = key;
-      saveState();
-      renderQuestions();
-      renderDiary();
-      renderUnlockStatus();
-      alert("패밀리 무제한 Pro가 즉시 잠금해제되었습니다!");
-    } else if ((key.indexOf("CM5") === 0 || key.indexOf("CM") === 0) && key.length >= 6) {
-      state.tier = "CM5";
-      state.licenseKey = key;
-      saveState();
-      renderQuestions();
-      renderUnlockStatus();
-      alert("15문항 전수 바이블 & PDF 인쇄 패스가 해제되었습니다!");
-    } else {
-      alert("유효한 Polar 라이선스 키(CM5-... 또는 CMPRO-...)를 입력해 주세요.");
+    var key = ($("license-input").value || "").trim();
+    if (!key || key.length < 6) {
+      alert("결제 후 받은 Polar 라이선스 키(CM5-... 또는 CMPRO-...)를 입력해 주세요.");
+      return;
     }
+    var btn = $("btn-license-apply");
+    btn.disabled = true;
+    btn.textContent = "정품 확인 중...";
+
+    fetch("https://api.polar.sh/v1/customer-portal/license-keys/validate", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ key: key, organization_id: POLAR_ORG_ID }),
+    })
+      .then(function (resp) {
+        if (!resp.ok) throw new Error("INVALID_KEY_" + resp.status);
+        return resp.json();
+      })
+      .then(function (data) {
+        var lk = data && (data.license_key || data);
+        if (!lk || lk.status !== "granted") {
+          throw new Error("NOT_GRANTED");
+        }
+        var benefitId = lk.benefit_id || data.benefit_id || "";
+        var upperKey = key.toUpperCase();
+        if (benefitId === POLAR_CMPRO_BENEFIT_ID || upperKey.indexOf("CMPRO") === 0) {
+          state.tier = "CMPRO";
+          state.licenseKey = key;
+          saveState();
+          renderQuestions();
+          renderDiary();
+          renderUnlockStatus();
+          alert("정품 인증 완료! 패밀리 무제한 Pro가 즉시 잠금해제되었습니다.");
+        } else if (benefitId === POLAR_CM5_BENEFIT_ID || upperKey.indexOf("CM5") === 0 || lk.status === "granted") {
+          state.tier = "CM5";
+          state.licenseKey = key;
+          saveState();
+          renderQuestions();
+          renderUnlockStatus();
+          alert("정품 인증 완료! 15문항 전수 바이블 & PDF 인쇄 패스가 해제되었습니다.");
+        }
+      })
+      .catch(function () {
+        alert("유효하지 않거나 만료된 라이선스 키입니다. 결제 영수증에 적힌 키를 정확히 입력해 주세요.");
+      })
+      .finally(function () {
+        btn.disabled = false;
+        btn.textContent = "라이선스 키 적용";
+      });
   }
 
   function switchTab(tabId) {
@@ -342,6 +413,8 @@
     $("btn-sample-3").addEventListener("click", function () { applySample("water_kid"); });
     $("btn-analyze").addEventListener("click", function () { runAnalysis(false); });
     $("btn-diary-submit").addEventListener("click", submitDiary);
+    $("btn-diary-export").addEventListener("click", exportDiary);
+    $("diary-import-file").addEventListener("change", importDiary);
     $("btn-license-apply").addEventListener("click", applyLicenseKey);
     $("btn-share-top").addEventListener("click", shareTool);
     $("btn-reward-share").addEventListener("click", function () { shareTool(); grantReward("share"); });

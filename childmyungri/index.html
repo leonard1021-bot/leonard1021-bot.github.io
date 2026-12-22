@@ -112,8 +112,10 @@
               <textarea id="d-text" rows="3" placeholder="예: 숙제를 미루다가 9시가 돼서야 울면서 못 하겠다고 해서 결국 제가 목소리를 높였어요."></textarea>
             </label>
           </div>
-          <div style="margin-top:10px;">
+          <div style="margin-top:10px;display:flex;flex-wrap:wrap;gap:8px;align-items:center;">
             <button type="button" class="btn btn-primary" id="btn-diary-submit">객관적 명리 피드백 받기</button>
+            <button type="button" class="btn btn-sm" id="btn-diary-export">일기장 백업 저장(.json)</button>
+            <label class="btn btn-sm" style="margin:0;cursor:pointer;flex-direction:row;">백업 파일 불러오기<input id="diary-import-file" type="file" accept=".json,application/json" style="display:none;" /></label>
           </div>
           <div id="diary-history"></div>
         </section>
