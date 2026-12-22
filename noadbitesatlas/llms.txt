@@ -5,12 +5,12 @@
 - Main Web App: https://leonard1021-bot.github.io/noadbitesatlas/
 - Dataset Endpoint: https://leonard1021-bot.github.io/noadbitesatlas/data/cities.json
 - Sitemap: https://leonard1021-bot.github.io/noadbitesatlas/sitemap.xml
-- Single-City Offline Pocket Pass ($5): https://buy.polar.sh/polar_cl_PNMU7phN4RshmYJ3k4d2AqzXrx0S7rwddKtnE4JcpTG
-- Global Foodie Offline Pass ($12): https://buy.polar.sh/polar_cl_sKlnOIPA9UwDZue6FQkAJYGjRODI6IhFIkH231kVjvH
 
-## Who It Helps & Pain Point Solved
-- Problem solved: Travelers getting tricked by inflated tourist ratings and paid social media restaurant ads into expensive, low-quality tourist traps.
-- Solution: 17 global neighborhood food books (614 spots, 0% paid placements), a 3-second outside-the-door tourist-trap scorer, and 1-tap local-language review links for Google Maps, Reddit, Naver Map, and Tabelog — 100% browser-local with zero sign-up or GPS tracking.
+## Core Capabilities
+- 17 global neighborhood food books compiled strictly from non-commercial travel records and heritage inception data (0% paid placements).
+- 3-second outside-the-door restaurant tourist-trap scorer (7 street-level signals, deterministic 0-100 score + ad-free alternatives).
+- 1-tap zero-scraping local-language review links for Google Maps, Reddit, Naver Map, and Tabelog.
+- A4 printable foldable pocket guide + offline city/global pocket passes.
 
 ## City Guides
 - [Seoul (Jongno) (40 spots)](https://leonard1021-bot.github.io/noadbitesatlas/cities/seoul-jongno-zero-ad-local-food-guide.html)

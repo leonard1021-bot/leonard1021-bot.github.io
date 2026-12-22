@@ -1,10 +1,10 @@
 {
   "ok": true,
   "pipeline_id": "noadbitesatlas",
-  "built_at": "2026-12-22T12:29:21Z",
+  "built_at": "2026-12-22T23:37:41Z",
   "health_url": "https://leonard1021-bot.github.io/noadbitesatlas/",
   "freshness_glob": "pipelines/noadbitesatlas/dist/data/cities.json",
-  "source_mode": "cached_snapshot",
+  "source_mode": "live_api",
   "cities_count": 17,
   "spots_count": 614,
   "heritage_spots_count": 44,
