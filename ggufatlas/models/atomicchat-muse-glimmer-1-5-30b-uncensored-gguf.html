@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF GGUF Quantizations, VRAM Fit &amp; Ollama Commands | GGUFAtlas</title>
+  <meta name="description" content="Compare 20 GGUF quantizations for AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF (27.9B, muse-glimmer) with exact 8K/32K VRAM estimates and 1-click Ollama commands.">
+  <link rel="canonical" href="https://leonard1021-bot.github.io/ggufatlas/models/atomicchat-muse-glimmer-1-5-30b-uncensored-gguf.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF GGUF Quantizations, VRAM Fit &amp; Ollama Commands | GGUFAtlas">
+  <meta property="og:description" content="Compare 20 GGUF quantizations for AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF (27.9B, muse-glimmer) with exact 8K/32K VRAM estimates and 1-click Ollama commands.">
+  <meta property="og:url" content="https://leonard1021-bot.github.io/ggufatlas/models/atomicchat-muse-glimmer-1-5-30b-uncensored-gguf.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="../assets/styles.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF GGUF",
+  "applicationCategory": "DeveloperApplication",
+  "operatingSystem": "Linux, macOS, Windows",
+  "url": "https://leonard1021-bot.github.io/ggufatlas/models/atomicchat-muse-glimmer-1-5-30b-uncensored-gguf.html",
+  "downloadUrl": "https://huggingface.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
+  "softwareVersion": "Q4_K_M",
+  "description": "Quantized GGUF weights and VRAM compatibility guide for AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF (muse-glimmer, 27.9B)."
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is the best GGUF quantization for AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Q4_K_M offers the best speed-to-perplexity balance for most local GPUs, requiring roughly 24GB VRAM at 8K context."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I run AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF directly in Ollama?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Run `ollama run hf.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF:Q4_K_M` in your terminal with Ollama v0.3+ installed to stream the exact Hugging Face GGUF quantization."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What architecture and context window does AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF use?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It uses the muse-glimmer architecture (27.9B parameters) with a native max context length of 1,048,576 tokens."
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+  <header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="../index.html">
+      <span class="brand-mark">G</span>
+      <span>GGUFAtlas</span>
+      <span class="brand-badge">Zero-Upload VRAM Fit</span>
+    </a>
+    <nav class="main-nav" aria-label="Primary Navigation">
+      <a href="../index.html">VRAM Fit Matrix</a>
+      <a href="../index.html#vram-tiers-hub">VRAM Tiers</a>
+      <a href="../index.html#arch-hub">Architectures</a>
+      <a href="../index.html#models-hub">Top Models</a>
+      <a href="https://leonard1021-bot.github.io/mcpatlas/">MCPAtlas</a>
+      <a href="https://leonard1021-bot.github.io/mcpconfigbridge/">MCPConfigBridge</a>
+      <a href="https://leonard1021-bot.github.io/comfynodeatlas/">ComfyNodeAtlas</a>
+      <a href="https://leonard1021-bot.github.io/">AutoMint Labs</a>
+      <a href="../lite/ggufatlas_lite_pack.zip">Free Lite CLI</a>
+      <a class="nav-pro-btn" href="https://buy.polar.sh/polar_cl_7vooEcFNYqeBvaoRI29Quzj9IY7Zdxapn3Slm1LoveX" data-open-pro-modal="1">Pro Fleet Pack ($19)</a>
+    </nav>
+  </div>
+</header>
+  <main class="container">
+    <nav class="breadcrumbs" aria-label="Breadcrumb">
+  <a href="../index.html">GGUFAtlas</a> &rsaquo; <a href="../architectures/muse-glimmer.html">muse-glimmer</a> &rsaquo; <span>AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF</span>
+</nav>
+
+<section class="hero" style="padding-top:10px;">
+  <h1>AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF &mdash; GGUF Quantization &amp; VRAM Fit Guide</h1>
+  <p>
+    Complete quantization matrix for <strong>AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF</strong> (27.9B, architecture <code>muse-glimmer</code>,
+    license <code>apache-2.0</code>). All sharded GGUF weights and KV cache estimates are precomputed for 8K &amp; 32K contexts.
+  </p>
+  <div class="stats-bar">
+    <span class="stat-pill">Architecture: <strong>muse-glimmer</strong></span>
+    <span class="stat-pill">Parameters: <strong>27.9B</strong></span>
+    <span class="stat-pill">Max Context: <strong>1,048,576</strong></span>
+    <span class="stat-pill">Variants: <strong>20</strong></span>
+    <span class="stat-pill">Downloads: <strong>2,160,199</strong></span>
+  </div>
+</section>
+
+<section class="panel" style="margin-bottom:24px;">
+  <div class="panel-head">
+    <h2>Quick-Run Commands (Q4_K_M Recommended)</h2>
+    <div class="controls-row" style="margin-bottom:0;">
+      <a class="btn btn-sm" href="https://huggingface.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF" target="_blank" rel="noopener noreferrer">Open on Hugging Face</a>
+      <button type="button" class="btn btn-sm btn-primary" data-open-pro-modal="1">Export Modelfile + Docker Compose ($19)</button>
+    </div>
+  </div>
+  <div class="cmd-box"><code>ollama run hf.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF:Q4_K_M</code><button type="button" class="btn btn-sm" data-copy-text="ollama run hf.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF:Q4_K_M">Copy Ollama</button></div>
+  <div class="cmd-box"><code>llama-server -hf AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF:Q4_K_M -c 8192</code><button type="button" class="btn btn-sm" data-copy-text="llama-server -hf AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF:Q4_K_M -c 8192">Copy llama-server</button></div>
+</section>
+
+<section class="section-block">
+  <div class="section-head">
+    <h2>All GGUF Quantizations &amp; Estimated VRAM (20 Variants)</h2>
+    <span class="muted">Includes 10% runtime overhead + 0.6 GB CUDA context buffer</span>
+  </div>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>Quantization</th>
+          <th>Weights Size</th>
+          <th>Est. VRAM (8K)</th>
+          <th>Est. VRAM (32K)</th>
+          <th>Min GPU Tier</th>
+          <th>Ollama Command</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td><strong>IQ2_XXS</strong><div class="muted" style="font-size:0.75rem;">Muse-Glimmer-1.5-30B-Uncensored-GSQ-RCO-7950M-IQ2_XXS_S.gguf</div></td><td><code>7.40 GB</code></td><td><code>11.49 GB</code></td><td><code>19.74 GB</code></td><td><span class="badge badge-fit">12GB</span></td><td><div class="cmd-box" style="margin-top:0;"><code>ollama run hf.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF:IQ2_XXS</code><button type="button" class="btn btn-sm" data-copy-text="ollama run hf.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF:IQ2_XXS">Copy</button></div></td></tr><tr><td><strong>IQ2_XXS</strong><div class="muted" style="font-size:0.75rem;">Muse-Glimmer-1.5-30B-Uncensored-IQ2_XXS.gguf</div></td><td><code>7.41 GB</code></td><td><code>11.50 GB</code></td><td><code>19.75 GB</code></td><td><span class="badge badge-fit">12GB</span></td><td><div class="cmd-box" style="margin-top:0;"><code>ollama run hf.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF:IQ2_XXS</code><button type="button" class="btn btn-sm" data-copy-text="ollama run hf.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF:IQ2_XXS">Copy</button></div></td></tr><tr><td><strong>IQ2_XXS</strong><div class="muted" style="font-size:0.75rem;">Muse-Glimmer-1.5-30B-Uncensored-RCO-7460M-IQ2_XXS_RXS.gguf</div></td><td><code>6.95 GB</code></td><td><code>10.99 GB</code></td><td><code>19.24 GB</code></td><td><span class="badge badge-fit">12GB</span></td><td><div class="cmd-box" style="margin-top:0;"><code>ollama run hf.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF:IQ2_XXS</code><button type="button" class="btn btn-sm" data-copy-text="ollama run hf.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF:IQ2_XXS">Copy</button></div></td></tr><tr><td><strong>IQ2_XXS</strong><div class="muted" style="font-size:0.75rem;">Muse-Glimmer-1.5-30B-Uncensored-RCO-8700M-IQ2_XXS_RM.gguf</div></td><td><code>8.10 GB</code></td><td><code>12.26 GB</code></td><td><code>20.51 GB</code></td><td><span class="badge badge-fit">16GB</span></td><td><div class="cmd-box" style="margin-top:0;"><code>ollama run hf.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF:IQ2_XXS</code><button type="button" class="btn btn-sm" data-copy-text="ollama run hf.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF:IQ2_XXS">Copy</button></div></td></tr><tr><td><strong>IQ2_XXS</strong><div class="muted" style="font-size:0.75rem;">Muse-Glimmer-1.5-30B-Uncensored-RCO-9800M-IQ2_XXS_RL.gguf</div></td><td><code>9.13 GB</code></td><td><code>13.39 GB</code></td><td><code>21.64 GB</code></td><td><span class="badge badge-fit">16GB</span></td><td><div class="cmd-box" style="margin-top:0;"><code>ollama run hf.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF:IQ2_XXS</code><button type="button" class="btn btn-sm" data-copy-text="ollama run hf.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF:IQ2_XXS">Copy</button></div></td></tr><tr><td><strong>IQ2_XS</strong><div class="muted" style="font-size:0.75rem;">Muse-Glimmer-1.5-30B-Uncensored-IQ2_XS.gguf</div></td><td><code>8.12 GB</code></td><td><code>12.28 GB</code></td><td><code>20.53 GB</code></td><td><span class="badge badge-fit">16GB</span></td><td><div class="cmd-box" style="margin-top:0;"><code>ollama run hf.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF:IQ2_XS</code><button type="button" class="btn btn-sm" data-copy-text="ollama run hf.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF:IQ2_XS">Copy</button></div></td></tr><tr><td><strong>IQ2_S</strong><div class="muted" style="font-size:0.75rem;">Muse-Glimmer-1.5-30B-Uncensored-IQ2_S.gguf</div></td><td><code>8.50 GB</code></td><td><code>12.70 GB</code></td><td><code>20.95 GB</code></td><td><span class="badge badge-fit">16GB</span></td><td><div class="cmd-box" style="margin-top:0;"><code>ollama run hf.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF:IQ2_S</code><button type="button" class="btn btn-sm" data-copy-text="ollama run hf.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF:IQ2_S">Copy</button></div></td></tr><tr><td><strong>IQ2_M</strong><div class="muted" style="font-size:0.75rem;">Muse-Glimmer-1.5-30B-Uncensored-IQ2_M.gguf</div></td><td><code>9.17 GB</code></td><td><code>13.44 GB</code></td><td><code>21.69 GB</code></td><td><span class="badge badge-fit">16GB</span></td><td><div class="cmd-box" style="margin-top:0;"><code>ollama run hf.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF:IQ2_M</code><button type="button" class="btn btn-sm" data-copy-text="ollama run hf.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF:IQ2_M">Copy</button></div></td></tr><tr><td><strong>IQ3_XXS</strong><div class="muted" style="font-size:0.75rem;">Muse-Glimmer-1.5-30B-Uncensored-IQ3_XXS.gguf</div></td><td><code>10.38 GB</code></td><td><code>14.76 GB</code></td><td><code>23.01 GB</code></td><td><span class="badge badge-fit">16GB</span></td><td><div class="cmd-box" style="margin-top:0;"><code>ollama run hf.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF:IQ3_XXS</code><button type="button" class="btn btn-sm" data-copy-text="ollama run hf.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF:IQ3_XXS">Copy</button></div></td></tr><tr><td><strong>Q2_K</strong><div class="muted" style="font-size:0.75rem;">Muse-Glimmer-1.5-30B-Uncensored-Q2_K.gguf</div></td><td><code>9.95 GB</code></td><td><code>14.30 GB</code></td><td><code>22.55 GB</code></td><td><span class="badge badge-fit">16GB</span></td><td><div class="cmd-box" style="margin-top:0;"><code>ollama run hf.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF:Q2_K</code><button type="button" class="btn btn-sm" data-copy-text="ollama run hf.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF:Q2_K">Copy</button></div></td></tr><tr><td><strong>IQ3_S</strong><div class="muted" style="font-size:0.75rem;">Muse-Glimmer-1.5-30B-Uncensored-IQ3_S.gguf</div></td><td><code>11.66 GB</code></td><td><code>16.18 GB</code></td><td><code>24.43 GB</code></td><td><span class="badge badge-tight">24GB</span></td><td><div class="cmd-box" style="margin-top:0;"><code>ollama run hf.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF:IQ3_S</code><button type="button" class="btn btn-sm" data-copy-text="ollama run hf.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF:IQ3_S">Copy</button></div></td></tr><tr><td><strong>IQ3_S</strong><div class="muted" style="font-size:0.75rem;">Muse-Glimmer-1.5-30B-Uncensored-RCO-10650M-IQ3_S_RCO.gguf</div></td><td><code>9.92 GB</code></td><td><code>14.26 GB</code></td><td><code>22.51 GB</code></td><td><span class="badge badge-fit">16GB</span></td><td><div class="cmd-box" style="margin-top:0;"><code>ollama run hf.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF:IQ3_S</code><button type="button" class="btn btn-sm" data-copy-text="ollama run hf.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF:IQ3_S">Copy</button></div></td></tr><tr><td><strong>Q3_K_M</strong><div class="muted" style="font-size:0.75rem;">Muse-Glimmer-1.5-30B-Uncensored-Q3_K_M.gguf</div></td><td><code>12.74 GB</code></td><td><code>17.37 GB</code></td><td><code>25.62 GB</code></td><td><span class="badge badge-tight">24GB</span></td><td><div class="cmd-box" style="margin-top:0;"><code>ollama run hf.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF:Q3_K_M</code><button type="button" class="btn btn-sm" data-copy-text="ollama run hf.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF:Q3_K_M">Copy</button></div></td></tr><tr><td><strong>IQ4_XS</strong><div class="muted" style="font-size:0.75rem;">Muse-Glimmer-1.5-30B-Uncensored-IQ4_XS.gguf</div></td><td><code>14.17 GB</code></td><td><code>18.94 GB</code></td><td><code>27.19 GB</code></td><td><span class="badge badge-tight">24GB</span></td><td><div class="cmd-box" style="margin-top:0;"><code>ollama run hf.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF:IQ4_XS</code><button type="button" class="btn btn-sm" data-copy-text="ollama run hf.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF:IQ4_XS">Copy</button></div></td></tr><tr><td><strong>UNKNOWN</strong><div class="muted" style="font-size:0.75rem;">Muse-Glimmer-1.5-30B-Uncensored-AD-IQ2_V2.gguf</div></td><td><code>6.71 GB</code></td><td><code>10.73 GB</code></td><td><code>18.98 GB</code></td><td><span class="badge badge-fit">12GB</span></td><td><div class="cmd-box" style="margin-top:0;"><code>ollama run hf.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF:Muse-Glimmer-1.5-30B-Uncensored-AD-IQ2_V2.gguf</code><button type="button" class="btn btn-sm" data-copy-text="ollama run hf.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF:Muse-Glimmer-1.5-30B-Uncensored-AD-IQ2_V2.gguf">Copy</button></div></td></tr><tr><td><strong>UNKNOWN</strong><div class="muted" style="font-size:0.75rem;">Muse-Glimmer-1.5-30B-Uncensored-AD-IQ2_XXXXS.gguf</div></td><td><code>6.77 GB</code></td><td><code>10.80 GB</code></td><td><code>19.05 GB</code></td><td><span class="badge badge-fit">12GB</span></td><td><div class="cmd-box" style="margin-top:0;"><code>ollama run hf.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF:Muse-Glimmer-1.5-30B-Uncensored-AD-IQ2_XXXXS.gguf</code><button type="button" class="btn btn-sm" data-copy-text="ollama run hf.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF:Muse-Glimmer-1.5-30B-Uncensored-AD-IQ2_XXXXS.gguf">Copy</button></div></td></tr><tr><td><strong>Q4_K_M</strong><div class="muted" style="font-size:0.75rem;">Muse-Glimmer-1.5-30B-Uncensored-Q4_K_M.gguf</div></td><td><code>15.77 GB</code></td><td><code>20.70 GB</code></td><td><code>28.95 GB</code></td><td><span class="badge badge-tight">24GB</span></td><td><div class="cmd-box" style="margin-top:0;"><code>ollama run hf.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF:Q4_K_M</code><button type="button" class="btn btn-sm" data-copy-text="ollama run hf.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF:Q4_K_M">Copy</button></div></td></tr><tr><td><strong>Q5_K_M</strong><div class="muted" style="font-size:0.75rem;">Muse-Glimmer-1.5-30B-Uncensored-Q5_K_M.gguf</div></td><td><code>18.45 GB</code></td><td><code>23.65 GB</code></td><td><code>31.90 GB</code></td><td><span class="badge badge-tight">24GB</span></td><td><div class="cmd-box" style="margin-top:0;"><code>ollama run hf.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF:Q5_K_M</code><button type="button" class="btn btn-sm" data-copy-text="ollama run hf.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF:Q5_K_M">Copy</button></div></td></tr><tr><td><strong>Q6_K</strong><div class="muted" style="font-size:0.75rem;">Muse-Glimmer-1.5-30B-Uncensored-Q6_K.gguf</div></td><td><code>21.30 GB</code></td><td><code>26.78 GB</code></td><td><code>35.03 GB</code></td><td><span class="badge badge-cloud">48GB</span></td><td><div class="cmd-box" style="margin-top:0;"><code>ollama run hf.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF:Q6_K</code><button type="button" class="btn btn-sm" data-copy-text="ollama run hf.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF:Q6_K">Copy</button></div></td></tr><tr><td><strong>Q8_0</strong><div class="muted" style="font-size:0.75rem;">Muse-Glimmer-1.5-30B-Uncensored-Q8_0.gguf</div></td><td><code>27.58 GB</code></td><td><code>33.69 GB</code></td><td><code>41.94 GB</code></td><td><span class="badge badge-cloud">48GB</span></td><td><div class="cmd-box" style="margin-top:0;"><code>ollama run hf.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF:Q8_0</code><button type="button" class="btn btn-sm" data-copy-text="ollama run hf.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF:Q8_0">Copy</button></div></td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="section-block">
+  <div class="section-head">
+    <h2>Need Larger VRAM for High-Precision Quants (Q6_K / Q8_0 / BF16)?</h2>
+    <span class="muted">Spin up 24GB&ndash;80GB cloud GPUs in seconds</span>
+  </div>
+  <div class="affiliate-grid">
+  <div class="aff-card recommended">
+    <h4>Vast.ai Cloud GPU Marketplace (24GB)</h4>
+    <p>Rent RTX 4090, A6000, or H100 instances on-demand and pull GGUF weights directly with Ollama or <code>llama-server</code>.</p>
+    <a class="btn btn-sm btn-primary" href="https://cloud.vast.ai/?ref=ggufatlas" target="_blank" rel="noopener sponsored">Launch on Vast.ai &rarr;</a>
+  </div>
+  <div class="aff-card">
+    <h4>RunPod Cloud GPU Pods</h4>
+    <p>Spin up dedicated CUDA pods with persistent NVMe storage for multi-shard 70B+ GGUF inference.</p>
+    <a class="btn btn-sm" href="https://runpod.io/?ref=ggufatlas" target="_blank" rel="noopener sponsored">Launch on RunPod &rarr;</a>
+  </div>
+  <div class="aff-card">
+    <h4>DigitalOcean GPU Droplets</h4>
+    <p>Predictable enterprise H100 &amp; L40S GPU droplets ready for private team Ollama endpoints.</p>
+    <a class="btn btn-sm" href="https://www.digitalocean.com/products/gpu-droplets?ref=ggufatlas" target="_blank" rel="noopener sponsored">Deploy Droplet &rarr;</a>
+  </div>
+</div>
+</section>
+
+<section class="section-block">
+  <div class="section-head"><h2>Frequently Asked Questions</h2></div>
+  <div class="faq-list"><details><summary>What is the best GGUF quantization for AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF?</summary><p>Q4_K_M offers the best speed-to-perplexity balance for most local GPUs, requiring roughly 24GB VRAM at 8K context.</p></details><details><summary>How do I run AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF directly in Ollama?</summary><p>Run `ollama run hf.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF:Q4_K_M` in your terminal with Ollama v0.3+ installed to stream the exact Hugging Face GGUF quantization.</p></details><details><summary>What architecture and context window does AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF use?</summary><p>It uses the muse-glimmer architecture (27.9B parameters) with a native max context length of 1,048,576 tokens.</p></details></div>
+</section>
+
+  </main>
+  <footer class="site-footer">
+  <div class="container footer-inner">
+    <div>
+      <strong style="color:var(--text);">GGUFAtlas</strong> &mdash; Local LLM GGUF Quantization, VRAM Compatibility &amp; Ollama Execution Hub.
+      <div>Indexed Repos: <strong>140</strong> &middot; GGUF Variants: <strong>1,981</strong> &middot; Architectures: <strong>35</strong> &middot; Build: <code>2026-12-22T23:34:56Z</code></div>
+    </div>
+    <div class="footer-links">
+      <a href="../index.html">VRAM Matrix</a>
+      <a href="https://leonard1021-bot.github.io/">AutoMint Labs</a>
+      <a href="https://leonard1021-bot.github.io/mcpatlas/">MCPAtlas</a>
+      <a href="https://leonard1021-bot.github.io/mcpconfigbridge/">MCPConfigBridge</a>
+      <a href="https://leonard1021-bot.github.io/comfynodeatlas/">ComfyNodeAtlas</a>
+      <a href="../v1/meta.json">v1/meta.json</a>
+      <a href="../v1/models.json">v1/models.json</a>
+      <a href="../v1/search_index.json">v1/search_index.json</a>
+      <a href="../sitemap.xml">Sitemap</a>
+    </div>
+  </div>
+</footer>
+  <div id="pro-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="pro-modal-title">
+  <div class="modal-card">
+    <div class="panel-head">
+      <h3 id="pro-modal-title">GGUFAtlas Pro Local AI Fleet Pack ($19)</h3>
+      <button type="button" class="btn btn-sm" id="pro-modal-close" aria-label="Close modal">&times; Close</button>
+    </div>
+    <p class="muted" style="margin:0;font-size:0.88rem;">
+      Browser VRAM fit checks &amp; command generation are 100% free forever. Upgrade once to export custom
+      <code>Modelfile</code> + <code>docker-compose.ollama.yml</code> ZIPs and unlock the offline CLI + SQLite catalog:
+    </p>
+    <ul class="modal-list">
+      <li><strong>Instant Custom Fleet ZIP:</strong> Export tailored <code>Modelfile</code>, <code>docker-compose.ollama.yml</code> (Ollama + Open WebUI), and preflight JSON from the browser.</li>
+      <li><strong>Offline Pro CLI &amp; SQLite Catalog (<code>pro/ggufatlas_pro_pack.zip</code>):</strong> Zero-dependency Python 3.12 <code>gguf_preflight.py</code> + bundled <code>gguf_catalog.json</code> &amp; <code>gguf_catalog.sqlite</code>.</li>
+    </ul>
+    <div class="controls-row">
+      <a class="btn btn-pro" href="https://buy.polar.sh/polar_cl_7vooEcFNYqeBvaoRI29Quzj9IY7Zdxapn3Slm1LoveX" target="_blank" rel="noopener noreferrer">Purchase Pro License on Polar ($19 One-Time)</a>
+      <a class="btn" href="../lite/ggufatlas_lite_pack.zip">Download Free Lite CLI</a>
+    </div>
+
+    <div class="license-box">
+      <label for="polar-license-input" style="display:block;font-size:0.84rem;font-weight:600;margin-bottom:8px;">
+        Enter your Polar Customer Portal License Key to unlock instant export:
+      </label>
+      <div class="controls-row" style="margin-bottom:8px;">
+        <input id="polar-license-input" class="input-text" style="flex:1;min-width:220px;" type="text" placeholder="e.g. AM-XXXX-XXXX-XXXX-XXXX" autocomplete="off">
+        <button type="button" class="btn btn-primary" id="polar-verify-btn">Verify &amp; Unlock Fleet Export</button>
+      </div>
+      <div id="polar-verify-status" class="alert-box hidden"></div>
+      <div id="pro-pack-download-link" class="hidden" style="margin-top:10px;">
+        <a class="btn btn-primary" href="../pro/ggufatlas_pro_pack.zip">Download Full Pro CLI &amp; SQLite Pack (ZIP)</a>
+      </div>
+    </div>
+  </div>
+</div>
+  <script src="../assets/app.js" defer></script>
+  <script defer src="https://leonard1021-bot.github.io/telemetry.js" data-pipeline="ggufatlas"></script>
+</body>
+</html>
