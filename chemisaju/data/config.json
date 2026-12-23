@@ -1,0 +1,83 @@
+{
+  "pipeline_id": "chemisaju",
+  "base_url": "https://leonard1021-bot.github.io/chemisaju",
+  "polar_organization_id": "cca3d94f-9858-49af-83e5-184756a7e4cf",
+  "polar_validate_url": "https://api.polar.sh/v1/customer-portal/license-keys/validate",
+  "polar_starter_product_id": "4b9153aa-08db-47cb-8b65-3a33f9fd22cf",
+  "polar_team_product_id": "a4dc4a44-3568-4d5c-960e-9a0dfb3bda7e",
+  "polar_circle_product_id": "a4dc4a44-3568-4d5c-960e-9a0dfb3bda7e",
+  "polar_starter_benefit_ids": [
+    "9860fe91-54c4-4f87-accf-a3197e358aac"
+  ],
+  "polar_team_benefit_ids": [
+    "d462934d-8b51-43b8-92f5-0a8b852d63c8"
+  ],
+  "polar_starter_checkout_url": "https://buy.polar.sh/polar_cl_Imk4jcJJ2i1SM8GA2rXOnCJ4tFYctHAv5qsPc2Sw1El",
+  "polar_team_checkout_url": "https://buy.polar.sh/polar_cl_hQABnXWmQn3uc0ToVZ7Ofb4nxrRGzw4XaTjMj3RioV5",
+  "polar_circle_checkout_url": "https://buy.polar.sh/polar_cl_hQABnXWmQn3uc0ToVZ7Ofb4nxrRGzw4XaTjMj3RioV5",
+  "polar_starter_price_cents": 500,
+  "polar_team_price_cents": 1200,
+  "adsense_offerwall_enabled": false,
+  "affiliates": [
+    {
+      "id": "lovebook",
+      "label": "LoveBookOnline",
+      "label_ko": "LoveBook 커스텀 스토리북",
+      "description": "Turn your favorite inside jokes and shared memories into a custom illustrated hardcover book for couples or besties.",
+      "description_ko": "두 사람만의 티키타카 에피소드를 한 권의 일러스트 하드커버 북으로 제작하는 커스텀 선물",
+      "cta": "Create Custom Couple/Bestie Book",
+      "cta_ko": "커스텀 커플·찐친 북 만들기",
+      "url": "https://lovebookonline.com/",
+      "vibe_match": [
+        "couple",
+        "bestie",
+        "story_warmth"
+      ]
+    },
+    {
+      "id": "virgin_experience",
+      "label": "Virgin Experience Days",
+      "label_ko": "체험형 데이트 & 액티비티 바우처",
+      "description": "Hands-on workshops, tasting experiences, and outdoor adventures matched to high-spark pairs.",
+      "description_ko": "불꽃·나무 에너지가 높은 케미 듀오를 위한 쿠킹·공방·아웃도어 체험 바우처 큐레이션",
+      "cta": "Browse Shared Experiences",
+      "cta_ko": "함께 즐기는 체험 선물 보기",
+      "url": "https://www.virginexperiencedays.com/",
+      "vibe_match": [
+        "active_spark",
+        "couple",
+        "work"
+      ]
+    },
+    {
+      "id": "bookshop",
+      "label": "Bookshop.org",
+      "label_ko": "Bookshop.org 관계·대화 큐레이션 도서",
+      "description": "Independent bookstore picks on communication styles, creative partnerships, and emotional intelligence.",
+      "description_ko": "티키타카 대화법, 팀워크 심리, 서로 다른 기질을 이해하는 큐레이션 추천 도서",
+      "cta": "Explore Relationship Books",
+      "cta_ko": "관계·대화 큐레이션 도서 보기",
+      "url": "https://bookshop.org/",
+      "vibe_match": [
+        "deep_talk",
+        "work",
+        "bestie"
+      ]
+    },
+    {
+      "id": "astronidan",
+      "label": "AstroNidan",
+      "label_ko": "AstroNidan 심화 출생 차트·포스터",
+      "description": "Artistic keepsake birth-chart prints and deeper cultural compatibility reports for K-culture and astrology fans.",
+      "description_ko": "동서양 출생 차트 아트 포스터와 심화 케미 리포트를 소장용으로 제작하는 글로벌 선물",
+      "cta": "View Keepsake Chart Prints",
+      "cta_ko": "소장용 출생 차트 포스터 보기",
+      "url": "https://www.astronidan.com/",
+      "vibe_match": [
+        "k_culture",
+        "couple",
+        "story_warmth"
+      ]
+    }
+  ]
+}

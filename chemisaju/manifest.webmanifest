@@ -1,0 +1,10 @@
+{
+  "name": "케미사주 카드 (ChemiSaju Card)",
+  "short_name": "ChemiSaju",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#FAF8F5",
+  "theme_color": "#1E293B",
+  "lang": "ko",
+  "description": "회원가입 없이 3초 만에 만드는 2인 오행 케미 & 9:16 인스타 네컷 영수증 카드"
+}

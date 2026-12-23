@@ -1,0 +1,12 @@
+{
+  "ok": true,
+  "pipeline_id": "chemisaju",
+  "idea_id": "IDEA-20261223-056",
+  "built_at": "2026-12-23T12:13:40Z",
+  "health_url": "https://leonard1021-bot.github.io/chemisaju/v1/meta.json",
+  "freshness_glob": "pipelines/chemisaju/dist/v1/meta.json",
+  "pseo_pages": 91,
+  "ko_chemistry_pages": 45,
+  "en_ksaju_pages": 30,
+  "modes_pages": 16
+}
