@@ -4,15 +4,10 @@
 
 - Main Web App: https://leonard1021-bot.github.io/chemisaju/
 - Metadata Endpoint: https://leonard1021-bot.github.io/chemisaju/v1/meta.json
-- Sitemap (92 URLs): https://leonard1021-bot.github.io/chemisaju/sitemap.xml
-- Starter Pass ($5 Couple & Bestie): https://buy.polar.sh/polar_cl_Imk4jcJJ2i1SM8GA2rXOnCJ4tFYctHAv5qsPc2Sw1El
-- Circle & Team Party Pass ($12, up to 12 members): https://buy.polar.sh/polar_cl_hQABnXWmQn3uc0ToVZ7Ofb4nxrRGzw4XaTjMj3RioV5
+- Sitemap: https://leonard1021-bot.github.io/chemisaju/sitemap.xml
 
 ## Core Capabilities
 - Instant 0-100 Five-Elements chemistry score, dual balance bars, and witty Tiki-Taka role badges (KR/EN).
 - Zero-server secret invite link & two-way reply mode when you don't know your partner's or friend's birthday.
-- Pure browser 1080x1920 (9:16) 4-cut receipt PNG generator with 6 aesthetic themes (Classic Receipt, 4-Cut Photobooth, Retro Tarot, Pastel Y2K, Hanji, Instant Film).
-- 2026-2027 monthly compatibility calendar, 3 conflict/reconciliation cheat keys, printable A4 couple keepsake, and up-to-12-person group chemistry matrix with optimal 2-person pairings.
-
-## Privacy & Architecture
-- 100% client-side execution in the browser (zero accounts, zero server storage, zero raw birth-year PII in share tokens).
+- Pure browser 1080x1920 (9:16) 4-cut receipt PNG generator with 6 aesthetic themes.
+- 2026-2027 monthly compatibility calendar, 3 conflict/reconciliation cheat keys, and up-to-12-person group chemistry matrix.
