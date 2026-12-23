@@ -1,7 +1,7 @@
 (function () {
   "use strict";
 
-  const STATIC_SLUGS = new Set(["ai-aistlabs-aistlabs", "ai-allgas-mcp", "ai-augmentev-fabric-verify", "ai-benlo-ads", "ai-borealhost-mcp", "ai-botpolis-botpolis", "ai-bowmark-bowmark", "ai-brainmemory-brain", "ai-brila-website-for-business", "ai-bvlabs-eodata-fair-eo", "ai-callmcp-server", "ai-cartesia-mcp", "ai-cpabrain-cpa-brain", "ai-cryptoia-cryptoia", "ai-dos-law", "ai-duami-intent-exchange", "ai-duzz-devices", "ai-evinor-mcp", "ai-fixture-crm", "ai-foreverlearning-conversations", "ai-foreverlearning-learn", "ai-foreverlearning-memory", "ai-foreverlearning-safety", "ai-galatic-galatic", "ai-geoffreyemerson-singularity-weekly"]);
+  const STATIC_SLUGS = new Set(["ai-3droomdesign-3droomdesign-mcp", "ai-aistlabs-aistlabs", "ai-augmentev-fabric-verify", "ai-benlo-ads", "ai-borealhost-mcp", "ai-botpolis-botpolis", "ai-bowmark-bowmark", "ai-brainmemory-brain", "ai-brila-website-for-business", "ai-bvlabs-eodata-fair-eo", "ai-callmcp-server", "ai-cappz-cappz-market", "ai-cartesia-mcp", "ai-cpabrain-cpa-brain", "ai-cryptoia-cryptoia", "ai-dos-law", "ai-duami-intent-exchange", "ai-duzz-devices", "ai-evinor-mcp", "ai-evonx-mcp", "ai-fixture-crm", "ai-flinger-mcp", "ai-galatic-galatic", "ai-geoffreyemerson-singularity-weekly", "ai-getmarrow-marrow"]);
   const PAGE_SIZE = 30;
 
   const state = {
