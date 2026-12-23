@@ -1,31 +1,31 @@
 {
   "pipeline_id": "comfynodeatlas",
   "base_url": "https://leonard1021-bot.github.io/comfynodeatlas",
-  "generated_at": "2026-12-22T23:33:14Z",
+  "generated_at": "2026-12-23T23:33:11Z",
   "source_status": {
     "mode": "live",
     "feeds": {
       "custom_node_list": {
         "status": "ok",
         "url": "https://raw.githubusercontent.com/Comfy-Org/ComfyUI-Manager/main/custom-node-list.json",
-        "count": 6107,
-        "fetched_at": "2026-12-22T23:33:10Z"
+        "count": 6172,
+        "fetched_at": "2026-12-23T23:33:06Z"
       },
       "model_list": {
         "status": "ok",
         "url": "https://raw.githubusercontent.com/Comfy-Org/ComfyUI-Manager/main/model-list.json",
         "count": 567,
-        "fetched_at": "2026-12-22T23:33:10Z"
+        "fetched_at": "2026-12-23T23:33:07Z"
       },
       "extension_node_map": {
         "status": "ok",
         "url": "https://raw.githubusercontent.com/Comfy-Org/ComfyUI-Manager/main/extension-node-map.json",
         "count": 5773,
-        "fetched_at": "2026-12-22T23:33:11Z"
+        "fetched_at": "2026-12-23T23:33:07Z"
       }
     }
   },
-  "total_nodes": 6127,
+  "total_nodes": 6202,
   "total_models": 567,
   "total_class_mappings": 44445,
   "html_page_count": 151,
@@ -49,207 +49,207 @@
     },
     "errors/acestep-universal-adapter-loader-simple.html": {
       "size_bytes": 11196,
-      "sha256": "fa93cf4b8ea6983d8b4346c3240ee133fdb593403ed8c6721f53b9186b9f48bf"
+      "sha256": "eafdd1d36a66a212f72e2ef94631e639f60fa0723420dc14f81bb7b31fb74803"
     },
     "errors/acestep-universal-adapter-loader.html": {
       "size_bytes": 11067,
-      "sha256": "bc679358cc0f83a6a460ae09d4a91d9bf4cfc52e028a1c4d4e5b92c5feb1ea7d"
+      "sha256": "5e0f8d0ca546db269323d3dfd5505fdfba629aeb09b31955653c4914778af810"
     },
     "errors/addlabel.html": {
       "size_bytes": 10528,
-      "sha256": "94ce70af4cd5cd177f1faab4fe8e329c7472c11ad7648be1891f4ab1f1b222f3"
+      "sha256": "46e0dccb977245dfd22b1d67138a9c019a5175ef1b0426a68a3ae8e123ea35aa"
     },
     "errors/addmask.html": {
       "size_bytes": 10568,
-      "sha256": "c4ca430f48b57057df4fec48dacf5b39fec7aa8ef9c8e76c203657965e64cdfe"
+      "sha256": "a411485b4d092d53c0b7214a9a8bb96c5859fdedaf7a27ae731de5049e5f9aa9"
     },
     "errors/addnoisetotrackpath.html": {
       "size_bytes": 10693,
-      "sha256": "e7a09cc87b28c17fac30c8c042f6388eb8952ed947d3c8463eee2addd6de8fcd"
+      "sha256": "5f07a8825b09b1875db6a46d5cbf313bb8babce032fa48f53c8374f2eabf0236"
     },
     "errors/ade-adblockcombo.html": {
       "size_bytes": 10762,
-      "sha256": "cb9bb29b63df19c497d30f2fb3236780235804462abffc1278539eeab6cb93e8"
+      "sha256": "f29fa5d1b8043b3d6c7cc1ed1531215d129fc6348271edff15957193bd6c68b2"
     },
     "errors/ade-adblockindiv.html": {
       "size_bytes": 10762,
-      "sha256": "40dc7c4a6bf2e8df0cabb71bb0fb1480f9609f22198a4de9466df18e1e9cec90"
+      "sha256": "28d8d80321541a8ff89b0f10d87e2ee1b4634a40bb124f109f4e365bd2d6ecab"
     },
     "errors/aio-preprocessor.html": {
       "size_bytes": 10620,
-      "sha256": "5bdfd4bb3bad230a9773be36a507802f9cf25596a75c2de5b89d08a20d3e1ba4"
+      "sha256": "44d62b1192797d0d3d171ca11b79011a582262e906fe4e4a17ba1ae35ea50728"
     },
     "errors/animalposepreprocessor.html": {
       "size_bytes": 11070,
-      "sha256": "c6b96572d65c7b6f23e23937cbf8f0e8f4399b892214b258007d70479a4a0c0b"
+      "sha256": "ce9bb318caeb6accf1640a1384023c1ce41a12abc51bfe2b3f63a2fc22d0d590"
     },
     "errors/animatediff-script.html": {
       "size_bytes": 10889,
-      "sha256": "ad391fde0b62c16bb9458fa5da7f5b73b07d40399be5c0f9a4396ed3d792f305"
+      "sha256": "8efbb65a5d73679945dfaa0f708eec0e9e65cd31f31a2bae5eeb4ce0afd261e0"
     },
     "errors/animeface-semsegpreprocessor.html": {
       "size_bytes": 11160,
-      "sha256": "97dd34ea42c7ff2ed37cccfad52a93d1538554cdd7c9f1d260490a10ce840deb"
+      "sha256": "d1b452a94b40d4fe1f4e044cdc185d44a1d5f0b64dbfceebb3160a9c8398d2a0"
     },
     "errors/animelineart-preprocessor-provider-for-segs-inspire.html": {
       "size_bytes": 11413,
-      "sha256": "215854fa93b41361c1fc503509bcf2cd3d97e2f31a94bd7dfe7c4f26c738a46f"
+      "sha256": "488639c34eb66c5353da78912304bebb03466ee3899972eb0e49a81ce2de09b7"
     },
     "errors/anypipetobasic.html": {
       "size_bytes": 10673,
-      "sha256": "09d7b96a9468750f114e250c33f84e0f88b5616e12f2c8636dc235c4aad1dd6d"
+      "sha256": "992f46ccf70042a5c11e8696275ac7f593e39dc3df98e1f74cc365c0537dc705"
     },
     "errors/apply-controlnet-stack.html": {
       "size_bytes": 10949,
-      "sha256": "02061c54bc22dffa3c3f0a8f2e84b62fc1ddf94546d20274303e7b69a1b97c43"
+      "sha256": "7dfc88c7e0b073e21209c901ae4917f946b5b555773912504dfc8d2945a963db"
     },
     "errors/applyclipseg.html": {
       "size_bytes": 10559,
-      "sha256": "000198b806282cc437a0004b101f7b02cdfb9195a3831658fa0c15104fbfa184"
+      "sha256": "e8fa6842e41141cff99931eda970659c6699d2f1b3fad26bfc87b98a30bc9435"
     },
     "errors/applylbw-inspire.html": {
       "size_bytes": 10888,
-      "sha256": "d5ac323b9134ec736c6616a35e018a07055e66cd7219352a27e90740b56c8fcd"
+      "sha256": "8457d3f2701f9212508f6bff697bac6819c2367712fc0f6f74b6f0c96abe2551"
     },
     "errors/aq-batchaverageimage.html": {
       "size_bytes": 10697,
-      "sha256": "a16e915d6e8ea53d6f2ea3c48dada587be423ca4faf8800ea732eb888162d918"
+      "sha256": "9c1758ba5655b8904b0a7f628e1b5feddab69c59416de60b3e39a2abe3e64144"
     },
     "errors/aq-blendimages.html": {
       "size_bytes": 10607,
-      "sha256": "d0da09bc8d06b1900e969069514a350e20dc6e6398990e6c8d4b6e4e9e68994a"
+      "sha256": "795f47d7832fea93813dc386f856bba6ee03d9f9e99eb18d5c02f71b99a9bd2c"
     },
     "errors/audio-analysis.html": {
       "size_bytes": 10640,
-      "sha256": "61a55319472886a7387e7d876ea3b9264ab5fa7e4fc1f5ce92872fa45ad41628"
+      "sha256": "d136263ba0d9409cd58a02dda2567640b8e1c3756c6177c150c83662fd00cc96"
     },
     "errors/audio-ipadapter-transitions.html": {
       "size_bytes": 10835,
-      "sha256": "517075416d64dd77c54b8414f2f79494c9ab8811882737cfdc1d068a4aef510c"
+      "sha256": "c675075e4ef0fd0d24e773b448ccaf222d9b0b9f307a632059ab462a45a4b158"
     },
     "errors/audiomergeabc.html": {
       "size_bytes": 10648,
-      "sha256": "378312d63e3d2096512f7f58130bbfcbb8a4c319166de0d0e25a777d8e378d78"
+      "sha256": "becb8ed77000130e59fc1ab898dc3fc26a05c2d908833d2f9a0fac01cfd19253"
     },
     "errors/autotagger-lp-2.html": {
       "size_bytes": 10800,
-      "sha256": "a932b3a13cd5406f06928d4538ac1fd1eb53fe9e6dddc11ff7c667c1bec79f14"
+      "sha256": "398c5b24677c1dbde4a160ede8a7b9ad27247981c88b8a4016f22422d979cae8"
     },
     "errors/autotagger-lp.html": {
       "size_bytes": 10818,
-      "sha256": "701217bda4d6f1c1a1de8e28384d9adc4a922fe4b14da92ac5e3542e7a49aefd"
+      "sha256": "9bf55bc00efed1b53e20702dd269cb1528d9a89a06140559181e67d5fa5d1a4e"
     },
     "errors/batchcount.html": {
       "size_bytes": 10529,
-      "sha256": "13b7cb679d41c1ec483394bb43039285c784ac5105598ec2ba471e8e3daf0ffa"
+      "sha256": "e360776b90a814c85a11748d867892bac69f123009108c54e5364cb7fdd11e1c"
     },
     "errors/batchremotevlmtask.html": {
       "size_bytes": 10714,
-      "sha256": "75bd5d25d2fcec3a00a5bdecfdd397b3d0e4b9753427f5c14be36380c38407af"
+      "sha256": "e026b1dd0a31040920f1e6d15011fd4f9c56f3c5b4ac32df6da9c9d786f8f8a3"
     },
     "errors/blended-transition-dvb.html": {
       "size_bytes": 10885,
-      "sha256": "24127395881b22136d62078edbb927365484dce4f3a8bde6568453e5d573070f"
+      "sha256": "3bccbb252a0fa660e00ae0bfb1c215ffc23092e62de975d84d4b41e3baff87d6"
     },
     "errors/blip-analyze-image.html": {
       "size_bytes": 10743,
-      "sha256": "f2ae93b396bd6500fae13ee7db77258d3cff2f62861de745d19352956b4a10fe"
+      "sha256": "87b6d833446e58495ea1e5b6e878ae0a61a37b0fabe6f849f7e84d19074a0e42"
     },
     "errors/blip-model-loader.html": {
       "size_bytes": 10728,
-      "sha256": "f2b4a1468663aaad24ad13ba1120645c405a20aea8b9b266961da3e0031b74c6"
+      "sha256": "3d30ef89029b26b2fe6bbd3bf5897911657838a00bafa427a353b70f82c86cef"
     },
     "errors/calculation-dvb.html": {
       "size_bytes": 10780,
-      "sha256": "56eb104ddb04e6d06beefe6e4d351c8fc99622e074108899889e9ea7671148f5"
+      "sha256": "5988f4192950becff8e6150cf80f3f07fd288773d99abcce8fb479ddde179ceb"
     },
     "errors/captionpromptbuilder.html": {
       "size_bytes": 10744,
-      "sha256": "d34182751ba832eefd8e00737f9c042ba8e04100d481b0b64d9c16db12dbca93"
+      "sha256": "74c1a481ffa772910eb613d02921ffc61cafc0e42e7da29d50838cdb305fddee"
     },
     "errors/chaineditvideo.html": {
       "size_bytes": 10663,
-      "sha256": "514d7d69f37d226f14bf03672580279d67583138d51225c40cba1e7194aac04a"
+      "sha256": "abfbb9df9bf9c9623a5ebd3ecb7d8195fd29389378282aac0fc91ca2c13726bd"
     },
     "errors/cliploaderdistorch2multigpu.html": {
       "size_bytes": 10946,
-      "sha256": "496b7511f7f64d1b77c6622a1e1cc0dd0a51f0fa9c80fd5d93d40548a4342540"
+      "sha256": "6ab3d7a3cdcacba2aa9596a1fb404c3f16b807400421119c8d700371a69503c1"
     },
     "errors/cliploadermultigpu.html": {
       "size_bytes": 10811,
-      "sha256": "072b16f291e8267653e0d369b254afe0fb0ca8b9fb9170017e858d4697ca2f4f"
+      "sha256": "018277954f830dfc576d401bdf3e94b6c936ffc5d258280b83e39cc60d72166d"
     },
     "errors/clipprojdeviceloader.html": {
       "size_bytes": 10680,
-      "sha256": "ccaf5a1f565d800cd48828fcb472738fc5f057fd027c3cf3aaca235c4016c77d"
+      "sha256": "42a766becc46fba5aed40d64daa05de3e6c2b3a849b679bdd6b5356efe4a3073"
     },
     "errors/contextnode.html": {
       "size_bytes": 10580,
-      "sha256": "ccf9cb50158d1836cb24d8be686eeb2c8e91795ef8bc2c44c19521cea5b644f0"
+      "sha256": "9a296b7596fbf805ee58b3e28b57506905da8f0b042cbf8cdf4eaa03fabe7ccd"
     },
     "errors/createcfgschedulefloatlist.html": {
       "size_bytes": 10915,
-      "sha256": "55872021d1bb488a9c8927d7ae26219c47ddbd172d72578fbfa444478d0367fe"
+      "sha256": "0da24bdbcb4910f99f1ad88eaacb2fb9e765681f7bda7d4451c1bed41ab4a432"
     },
     "errors/createschedulefloatlist.html": {
       "size_bytes": 10870,
-      "sha256": "ce96d98f682e9f752a61210ddda7742a458436d69fdb679372aa87ba62ada1d3"
+      "sha256": "722eca6f39dc28f2b8481a39d5f099fc0fbdf7a303222393106059c32b67a276"
     },
     "errors/dp-jsontotext.html": {
       "size_bytes": 10888,
-      "sha256": "17fd6938250494a2faa842b61a20cb5c6311cec6e1d1d931175218af0e8df5c3"
+      "sha256": "891d373c017b9ae35c2f1eefdda02d656ce2541ab94cdd48823f05c7f21547c1"
     },
     "errors/dp-stringformatter.html": {
       "size_bytes": 10963,
-      "sha256": "df3b646718261e5b0027ee3dde3c0dc6c55a662e684a5de88e6d41afb79b4994"
+      "sha256": "df54a5eb13cb0518d0e5781a02b3076f03163b2a98268c5b9bca3d8bcb84517f"
     },
     "errors/ipaadapterfaceidbatch.html": {
       "size_bytes": 10787,
-      "sha256": "c5037fdfc932273f0fb872a71c2b2c60c2e5759c3808dcd36d10a8e1332b94ea"
+      "sha256": "76fc220924b06b312666030be211458539764f55b37ba6e6425f64cdd98c0e00"
     },
     "errors/ipadapter.html": {
       "size_bytes": 10607,
-      "sha256": "68cf307e9dd941fc05351fd719b6b5c8007d76c8f0dca41cad0062d016e1e5f7"
+      "sha256": "4afadfae5a59777c460bdfb753cb04edebb87b7f1b8ed948892cd0775d36aa95"
     },
     "errors/ipadapteranimate.html": {
       "size_bytes": 10426,
-      "sha256": "7fa8ac239332d1680ab628921995de8da52daa2deb5d519e4d14f6d039a27d33"
+      "sha256": "6af6fcce43359ae260d68395bbb65090ed0e4c141944d66125aa7ffef11f0e5e"
     },
     "errors/qwen38vlloader.html": {
       "size_bytes": 10576,
-      "sha256": "f72eef540a0cf79a0fdc2f40909858afca737ab9876a91052bdd5467ee7ef1f6"
+      "sha256": "849f59565345ec4bd7090dd6623447708c4b0dde0970770a772c0c80687c3018"
     },
     "errors/sdupscaletiledsize.html": {
       "size_bytes": 10540,
-      "sha256": "8b3112a069715f445130d078062e3926db0114ffd51d0c726b4f696d635b28bf"
+      "sha256": "306df3008e66abb6c322baf61c71a8b23db2000d98afee227821c71b2654dffa"
     },
     "errors/tt-addfilmgrain.html": {
       "size_bytes": 10640,
-      "sha256": "3d303f2e90b6daf9f4951a8cf7cf2276a293f23cb3cf27552932ec8a8fff832c"
+      "sha256": "da656adcf6a52a96458f75bdcf4f45e639eb5231f7b8f5d96c86d2b4b827eae6"
     },
     "errors/ultimatesdupscalegguf.html": {
       "size_bytes": 10643,
-      "sha256": "d45993857b3305e00f3b82fbbe2ea1537fb8e1af272e54091bd8145e56b0a7ed"
+      "sha256": "1a23c28169f650c975402dcc73fc56486ddf35f9a747a3f8c70f6badac5a2799"
     },
     "errors/utiladd.html": {
       "size_bytes": 10536,
-      "sha256": "837191f0387501f70026897dd7e3beca8dc0ffc10dfd82ed46a7f0e91d23c80a"
+      "sha256": "cbd00fd19e3548272376ed7b94161a1ab49515616d824a232636bfd13f625c9d"
     },
     "errors/utilaspectratio.html": {
       "size_bytes": 10656,
-      "sha256": "aa48320fc9694d714b7d01b072cd7ecf1c3692d8fb3861c217b5794b09a42b83"
+      "sha256": "3431f90dae934769bedb5ddebcff20b18370fe804bcc38a5d49c256b99228e40"
     },
     "errors/vhs-audiotovhsaudio.html": {
       "size_bytes": 10772,
-      "sha256": "41534be8923f0ff132ecac4c4524c14ac0a780f8d8ad4b4499edad80c95ccb45"
+      "sha256": "7d17ab657483dd48555e475e68cf0a68afe99c56a049e4f1b242a3f602927994"
     },
     "errors/vhs-batchmanager.html": {
       "size_bytes": 10727,
-      "sha256": "bf2ad1a1897221e9840c7114a613817416224231527ff2eb0870eab69daef7d2"
+      "sha256": "b4612cc3637cf8c9f5ee7fed46d3ba2c179dc3b5e1ae27e9e8fd1105736a13d8"
     },
     "index.html": {
       "size_bytes": 33822,
-      "sha256": "92a8a6663d014a70db78988fb0560a8bbcbad1b9480a67fa0f09d5334071f7fd"
+      "sha256": "3d4e9326469de76c7bd5f8005a3796fa1b3e49cb49b42bd6e0a404b1c393dc62"
     },
     "lite/comfynodeatlas_lite_pack.zip": {
       "size_bytes": 10498,
@@ -261,407 +261,407 @@
     },
     "models/flux-1-city96-flux1-dev-f16-gguf.html": {
       "size_bytes": 10488,
-      "sha256": "70bbaf5b722d27ebb4c9ee8799ca3d38a17a240cc9ccead3ab19aa22a9b88edd"
+      "sha256": "66021ed681b7c99d765e293087cf19d05f5e4c440c1492ddb50c0a96ef6b6fa5"
     },
     "models/flux-1-city96-flux1-dev-q2-k-gguf.html": {
       "size_bytes": 10502,
-      "sha256": "21905b11476bcf5fc35772c19c4dc22a9b6384f03ea649078da2befb848bec63"
+      "sha256": "4ed7db66bbbeff7321ffc1c3f6340d47adcfa1eb4f5edc14069a681f3106554d"
     },
     "models/flux-1-city96-flux1-dev-q3-k-s-gguf.html": {
       "size_bytes": 10542,
-      "sha256": "f1b4fbecbf9d7948b0c9b0dd37491f2e00d72e31865613970306ca311a6a8c09"
+      "sha256": "49337eec9f3eb8996eab8505fcba7e87abc30c9d542c65585f883822b440e8d3"
     },
     "models/flux-1-city96-flux1-dev-q4-0-gguf.html": {
       "size_bytes": 10502,
-      "sha256": "edd6bc1dbcf599af8d81a02d25f31181dee5dee3e1a6d24e858c8d38a061a4c6"
+      "sha256": "882f74c51f92f7645ea7e9bb0a38cc0958539213859ea95c3df50d1d9cebdad4"
     },
     "models/flux-1-city96-flux1-dev-q4-1-gguf.html": {
       "size_bytes": 10502,
-      "sha256": "c77d840a7c292984654033a389a5438280aa176141b42c9906e347c0b2354869"
+      "sha256": "aa378566c5b2c611f8db790bd36b14c86421e9decce19df3549af83985f30037"
     },
     "models/flux-1-city96-flux1-dev-q4-k-s-gguf.html": {
       "size_bytes": 10542,
-      "sha256": "2442844b5f0a0e79e03a401de76cd239dd9a366c3da1f8d273dc7c79c6f48d7c"
+      "sha256": "e168b7a9fad09141570cfaf1e548f522f7a999bb2e69854dce555eaa5c01005c"
     },
     "models/flux-1-city96-flux1-dev-q5-0-gguf.html": {
       "size_bytes": 10502,
-      "sha256": "5ff59cf755a8c0879e80a0cbd3f08001e6b8283f714d9bb79bfb8d8bc91a0ed9"
+      "sha256": "784bde323878c678cd1bfb0dfd129ae12c6596a690909b0eb7b34c6c424b73b0"
     },
     "models/flux-1-city96-flux1-dev-q5-1-gguf.html": {
       "size_bytes": 10502,
-      "sha256": "95d27cc32b6306a12da7cb878674a0a115cbbde38a8c18530cbab22f01247fe9"
+      "sha256": "54c393f4be0690fdef2dd9017a04f236e73e5ba8225a92d90b2a2e1f4fb0497c"
     },
     "models/flux-1-city96-flux1-dev-q5-k-s-gguf.html": {
       "size_bytes": 10542,
-      "sha256": "4670ec921e4007555b1300a28e58cec77d7ce5798491ed9dbe843701711387ac"
+      "sha256": "43e565e564659064050b03802f451a67ebf3cefb89800a38d6063355d52f5661"
     },
     "models/flux-1-city96-flux1-dev-q6-k-gguf.html": {
       "size_bytes": 10502,
-      "sha256": "cdc74284666e92a597e87909a1bfce825927ba7b82f65fdf4225409ad2228f4d"
+      "sha256": "e7338d8169618af582232820eaef939799d7153df7726f978413c2f0e667ae78"
     },
     "models/flux-1-city96-flux1-dev-q8-0-gguf.html": {
       "size_bytes": 10502,
-      "sha256": "3df8d0e889912114f931ca8919fb9913c7c45129b3be7bebb9279f6a45a0b8ef"
+      "sha256": "5649413aed968a435a2794e34883949acf76fbdb68c2ac4f1e6282825655892e"
     },
     "models/flux-1-city96-flux1-schnell-f16-gguf.html": {
       "size_bytes": 10568,
-      "sha256": "f5fc08be7a9e48639f37f03eaed71e50bbd6a16c66f96047ca54403b642d665c"
+      "sha256": "16ecd94e734bf9660e2e0819e212514d117ac88a6e504b41b8a30e89c9ce7116"
     },
     "models/flux-1-city96-flux1-schnell-q2-k-gguf.html": {
       "size_bytes": 10582,
-      "sha256": "96aa491da6ca309ea255001c53885c59e9069a236aef438a5bf92815c140ffd9"
+      "sha256": "1c160d84932d830a5f1b357842418fdba2429e92a6b958346d6d38b6865ad374"
     },
     "models/flux-1-city96-flux1-schnell-q3-k-s-gguf.html": {
       "size_bytes": 10622,
-      "sha256": "875719311ee33344c3c8fa348c58563cf9885b5ef2b4cae3d76b10cb3d24b9a1"
+      "sha256": "21125a2c45c8ed07922db24f245d021282b9cb6d58cb08f51110d607421b862e"
     },
     "models/flux-1-city96-flux1-schnell-q4-0-gguf.html": {
       "size_bytes": 10582,
-      "sha256": "a2b0fb6fcb9a9b29dc31036224dcb7c66ae4c3b8a8624cf27441ef2b709cdd3d"
+      "sha256": "92d3d30f2e991c4c7e83890c84036c6ab730d6c9f69990d1193525df44b43c00"
     },
     "models/flux-1-city96-flux1-schnell-q4-1-gguf.html": {
       "size_bytes": 10582,
-      "sha256": "574f4043fd9877beecd3e935504952e8b75c127da836c87af2772d46f5c2d4d4"
+      "sha256": "223f06ce191db60410036a880cfcc707ced92a88bf468108796b366ccd654c22"
     },
     "models/flux-1-city96-flux1-schnell-q4-k-s-gguf.html": {
       "size_bytes": 10622,
-      "sha256": "8e2d5e0745e12d6ada0e9867f2ffb8521a5cec96dd5ab554a274bf93f107a2db"
+      "sha256": "6b4c5c1f8588edcb63a6aa60ecc8239fcb28a273f57a4f4b25909be1082f41f6"
     },
     "models/flux-1-city96-flux1-schnell-q5-0-gguf.html": {
       "size_bytes": 10582,
-      "sha256": "e4dbe0dee86b5bde36fa0016a228ca90a10f5740d66d7821e398269fc9872a7d"
+      "sha256": "58eae95b13ffc8ce7d17acba3043a13b0fa81b147abb13c66b78a5c01ad47ffa"
     },
     "models/flux-1-city96-flux1-schnell-q5-1-gguf.html": {
       "size_bytes": 10582,
-      "sha256": "2131ae75801e083f43f041d48161ec5eb29cd275f24bbfa75ad15efd9b6eaa6e"
+      "sha256": "56a683b2af8cfc8a2ca0f8ac5114c3a2c8792db21b23b5d79a7e276fa3706653"
     },
     "models/flux-1-city96-flux1-schnell-q5-k-s-gguf.html": {
       "size_bytes": 10622,
-      "sha256": "8f377a69d0869074b70e0437fd52acc56d2180b44d225e13ba55c7b7d1d22439"
+      "sha256": "7c1bb6c4cac868811da7ece786a058cd12984f30dda5a0bc1baf292c6bca2cf6"
     },
     "models/flux-1-city96-flux1-schnell-q6-k-gguf.html": {
       "size_bytes": 10582,
-      "sha256": "29849e5bddceab1562bef28cd3326079df91a2dfdea586a7f923d094984ca330"
+      "sha256": "1a76bc7e93b8cd06e0e615306f17ed673d03a28c78de838a63a23e337da1f575"
     },
     "models/flux-1-city96-flux1-schnell-q8-0-gguf.html": {
       "size_bytes": 10582,
-      "sha256": "2be238bc9c9520e519a76f99d42b402c06f87d9f46af314d015dbd7591116d32"
+      "sha256": "2d6391ad672284537ee390e5a13c18c3a27757f57b74804b490c1c03e7c5cd0b"
     },
     "models/flux-1-comfy-org-flux-1-dev-checkpoint-model-fp8.html": {
       "size_bytes": 10686,
-      "sha256": "87d82635c77283a1a4a88c1886d633dc36330be1e2787f7328b9edba7c047b3f"
+      "sha256": "6bee71e67b0f4a6fde463fd6492bc262e454a5ed0b1379e8739d884d092a3baf"
     },
     "models/flux-1-comfy-org-flux-1-schnell-checkpoint-model-fp8.html": {
       "size_bytes": 10774,
-      "sha256": "53b3de2b2083f77fde45459d39dcb961feadf3baa42c6ff619d745855d7a44b9"
+      "sha256": "1d71ab3be329ec5f90afab2cd1a2468a0e8811cb40f19603f50e2c6fdc1cfd8f"
     },
     "models/flux-1-flux-1-dev-diffusion-model-scaled-fp8.html": {
       "size_bytes": 11104,
-      "sha256": "6f80d458a05c6344f7afd399c3681995430f923fb5a9dc23eff39204b329bd7e"
+      "sha256": "03c3bf73e1300bb5d578e9126b783056387733c39d47c1572984646bdbc4912f"
     },
     "models/flux-1-flux-1-schnell-diffusion-model.html": {
       "size_bytes": 10874,
-      "sha256": "c20f166093e62d9f29b43f01241f27910453ca417f68c13c33cfc7b0ed0ee441"
+      "sha256": "354c16fa5db7388ce077a810e5bb0b3283bcb22d78c37fd7373ed747777021c2"
     },
     "models/flux-1-hyper-sd-lora-16steps-flux-1-dev.html": {
       "size_bytes": 10739,
-      "sha256": "e0ca5f84b14ea357e539b33a6b22608a6f8990352ca257006eb444e41ff53863"
+      "sha256": "77016a5c6de809f3db8f6000c999f182179369a34d032a888384e31d841bf9ea"
     },
     "models/flux-1-hyper-sd-lora-8steps-flux-1-dev.html": {
       "size_bytes": 10719,
-      "sha256": "38eeab9088771c16a54e2604edf2281ecf48a45e571dcc28635e29d2201b2fb6"
+      "sha256": "6bd00fbdd82e517ec975d1bbb105ae815e7bba681a4791d2e73d443320bb5fb5"
     },
     "models/flux-1-instantx-flux-1-dev-controlnet-union.html": {
       "size_bytes": 10958,
-      "sha256": "af9ecb98eb9cdd26975c3c5bd7db2d28ee415c2c9fdddee9392d33e3fda85946"
+      "sha256": "718774091dda7eed88754a5ea458ecbc873341f2609f4d2aa10f54540829e8ac"
     },
     "models/flux-1-instantx-flux-1-dev-ip-adapter.html": {
       "size_bytes": 10427,
-      "sha256": "993d80831d8f23a349ffe40068c7e759d03faf2d4ba73f00706bf0f36eae49ee"
+      "sha256": "f57eb0f7f0a4d9e63a2139325231b868a2e53ebc183dc6cb84c02665269944b5"
     },
     "models/flux-1-jasperai-flux-1-dev-controlnet-depth.html": {
       "size_bytes": 10891,
-      "sha256": "a8754fe8cc291c6914ecf6000bae4c15ca4d8b5456489ea9f8f97350e338fd35"
+      "sha256": "e0d972a7561710d8d95142b89335a0937a16bbcea6c0056a4e797c40fbfd7a58"
     },
     "models/flux-1-jasperai-flux-1-dev-controlnet-surface-normals.html": {
       "size_bytes": 11081,
-      "sha256": "669271a21dc67afe4a8744f7ae8677c87dc4fda9e3e77a8d0842e3984fa7fbc3"
+      "sha256": "f950081cae58049e62fb3a9d812e00bd31c48ff4b1d73647d6851c1d8d32d7aa"
     },
     "models/flux-1-jasperai-flux-1-dev-controlnet-upscaler.html": {
       "size_bytes": 10966,
-      "sha256": "431f055e4193bb4103b78abc284424494f25c0c53464550fc218feac1792dbbc"
+      "sha256": "2b022ed663df0ec8ac6c06cbfd7070aba22cc691e29ce433d3ed4492636c9d5c"
     },
     "models/flux-1-kijai-flux-1-dev-diffusion-model-float8-e4m3fn.html": {
       "size_bytes": 10768,
-      "sha256": "8c4c5464a83483bccbbeac8e9c63a9bc1a6ecc3d65ae623b4f2dec4afc123dad"
+      "sha256": "a07257f6535b96c4361d0238489d9d6af516e8dc2fd0463be100bd049ba94b31"
     },
     "models/flux-1-kijai-flux-1-schnell-diffusion-model-float8-e4m3fn.html": {
       "size_bytes": 10848,
-      "sha256": "92ab30fefc86b169d23cfaf370834a8d389344f34f2b3ffe385838bfab5b8171"
+      "sha256": "e274a9b1de1ec4f21957e398d41c86a45ed351fea3525d296d5757fc416a6b90"
     },
     "models/flux-1-shakker-labs-flux-1-dev-controlnet-union-pro-fp8-e4m3fn-by-kijai.html": {
       "size_bytes": 11267,
-      "sha256": "b459bd5fd6ddc9ee9acecd66d98ba43d6bafc51acb367b46a8c38ac07b6595f7"
+      "sha256": "f9bbf3e9ab0948bc389954bea2b8dd99a7557f071b4312fa0c0febb3b03c4c98"
     },
     "models/flux-1-shakker-labs-flux-1-dev-controlnet-union-pro.html": {
       "size_bytes": 11085,
-      "sha256": "3a6353ab8c4c4943748ec4b518e377900e1bcb8e807427b293bd464499386e24"
+      "sha256": "477c4cbb313f4cdaa75022224b5b50766fc1b40668acfc57f3c93664213b5dcd"
     },
     "models/flux-1-xlabs-ai-flux-canny-controlnet-v3-safetensors.html": {
       "size_bytes": 10868,
-      "sha256": "ceaa9995286327bff40abbe2a96a02bfa1ea50d880073cc043440b749e3240da"
+      "sha256": "2b17f47f97b864ddeb393bf098996d7bbde014387bcf157f6ad6a3a1ea404147"
     },
     "models/flux-1-xlabs-ai-flux-depth-controlnet-v3-safetensors.html": {
       "size_bytes": 10868,
-      "sha256": "ec748d1601161e2599e2d6afc4c4b88a90f28cd1deca4b4997a4d958442116c4"
+      "sha256": "5b9ea52eb5bfc7298f3205d8c9a20739e7aeb4c4ed63fc1a0f082aae03d059c4"
     },
     "models/flux-1-xlabs-ai-flux-hed-controlnet-v3-safetensors.html": {
       "size_bytes": 10832,
-      "sha256": "1fac9412ef0da1795bf9cf2c25fb8c9e8f23ddef6cce50fe000e315e64da1463"
+      "sha256": "6c91ce8fa02ffcdbfc1e443fbf5f8e8ca780bcd2e8e2c7c93d31630cf00e2d9b"
     },
     "nodes/2frames-app-aqnodes-for-comfyui.html": {
       "size_bytes": 12534,
-      "sha256": "6a1ec8f055a664c254055efe64a4aca80a9909d06e3704fd06f0e6013351c035"
+      "sha256": "21e12902f0d3ad6bfd4c9c66cb97205e0868b3cf149e9d94f3618b3005525bf4"
     },
     "nodes/aesethtics-comfyui-utilitools-nodes.html": {
       "size_bytes": 12513,
-      "sha256": "148bb0606e529917fcfb6f2fead3813c4fa537d894fbc3fe1067777e0d669773"
+      "sha256": "018489b645083c163cd738fde3c11f90d8ee27a85e8782a48dd65d5a939e975d"
     },
     "nodes/arctenox-arctenoxs-essentials-comfyui.html": {
       "size_bytes": 12088,
-      "sha256": "642a09c7cc66404cb3f6bc90c267a9725baeeae0a044530edd059c7f8611370e"
+      "sha256": "9a84a1f60c498e96836eb308ae458f5c5a078d0491edea38092fb34f04bfdf31"
     },
     "nodes/badcafecode-masquerade-nodes.html": {
       "size_bytes": 12431,
-      "sha256": "69e9d61b4b40e51cdfe2f29f8de43df580e1cb82a38eaef9edf9dfa032de8608"
+      "sha256": "723113538807e0a21c5465341d48cd6efcb3f86b8111d882f42ba50eccf22018"
     },
     "nodes/calcuis-gguf.html": {
       "size_bytes": 11266,
-      "sha256": "b231b5ddfc3c91b52dddfd0d51e1f54e55c63881f49e8d4728572c4ec26df0b7"
+      "sha256": "d56d0b2dedbf5c1c79412be33c2f89d98f7fd5fc4920ae8a9419d76d63a32d31"
     },
     "nodes/chan-0312-comfyui-ipanimate.html": {
       "size_bytes": 11407,
-      "sha256": "2ad990a8347d736ee5572c6ebfe911a53d47404c68bb742669662201ca785b7b"
+      "sha256": "afc8e17eff367f39f62aeb501d270253b625ac042330d529ebd696a6f084ba26"
     },
     "nodes/chenr5934-tech-comfyui-m8nodes.html": {
       "size_bytes": 12349,
-      "sha256": "ca2030ef8ecf8b3aeb1659efa9e2448627ad41089c798c5dfbd5b6d20b6318d9"
+      "sha256": "3a5d3e07cc741cce6dccabff3ef3576df0c44fd8cde209a4e83b5110568a9f4b"
     },
     "nodes/cubiq-comfyui-essentials.html": {
       "size_bytes": 16173,
-      "sha256": "bc878cd0bd00585f3368572cc727b454e1dece2e24fcc2e7733ed062e9a191a9"
+      "sha256": "43290b69d27e9628587b8b5de7ae7c8dc2fad7a13325d79f9b60eef5fd3972dc"
     },
     "nodes/cubiq-comfyui-ipadapter-plus.html": {
       "size_bytes": 13756,
-      "sha256": "f4a2f09d2d76cce89ee0cf35927b88849cbd215b647db6130e9e714c26e0d6a4"
+      "sha256": "776ee2be78a4008d4e3bfbb491f3584215d70accc4a9d1ab37c560594a35f90f"
     },
     "nodes/debugpadawan-debugpadawan-s-comfyui-essentials.html": {
       "size_bytes": 14880,
-      "sha256": "ea096a3a2a74f83a92f359c6e315a06a1b133386e0529002bcf0b7834ff4743c"
+      "sha256": "55290e043ec68be3a501238e6005982ba0f7b041b5a4c394a24f33e8d7841db5"
     },
     "nodes/denfrost-den-comfyui-workflows.html": {
       "size_bytes": 12700,
-      "sha256": "ac43ca6e00f653369071a765ac6ebfc4135f20f9509b09c873997bfc59905e6a"
+      "sha256": "d3d68a6a2e84ad275780e836c362efbe4cb9d607dbf80196c33afbda7d5abe4f"
     },
     "nodes/dimtoneff-comfyui-vl-nodes.html": {
       "size_bytes": 12336,
-      "sha256": "8d2625a350acc819dfc39d2ac4ee7f3da68ea7a29b8a6d99a4f9f96636c8bc25"
+      "sha256": "81c28b6a44ed47824221c4f6e302d6710a7336a6b43f6dce32bb0fa0b7129b8d"
     },
     "nodes/dj-tribefull-comfyui-focus-nodes.html": {
       "size_bytes": 12393,
-      "sha256": "c47363c4a444fb7d43ea3c2867a8d8d2e95707b3ff6310865c9e2bcc3a6c793d"
+      "sha256": "f4570d47716358a2d83f92e4dc35014ce2b67969a8b88bd5170807e48c49c6f6"
     },
     "nodes/dr-lt-data-comfyui-impact-pack.html": {
       "size_bytes": 16783,
-      "sha256": "7bad8ccdfe1e4f5f9553a702e95cba80f2bc03f8ca2e0fb34ab44fa8344b85e1"
+      "sha256": "cb2d053fbb78162c5e1478f7e3310788825c75316b3fc2f12650b3027d9c5f21"
     },
     "nodes/dr-lt-data-comfyui-inspire-pack.html": {
       "size_bytes": 17417,
-      "sha256": "f8dec0cf77186aae38e8c5a940c76db45c3f9debeb09cd89cb6e0db5ac0a0d88"
+      "sha256": "e3aca2dff38f4822c5317b5305aac6088e811ba6fa96e864220470381f79e573"
     },
     "nodes/dr-lt-data-was-node-suite-revised.html": {
       "size_bytes": 16648,
-      "sha256": "9a326a55173919c3b988516af020382b31be2901e68d6e706375332297fc4c88"
+      "sha256": "71f72cc74f96b929d59f4de0f0435ef77320a87ee20730023d4ed7d63d1b0226"
     },
     "nodes/dream-project-dream-video-batches.html": {
       "size_bytes": 13306,
-      "sha256": "64126a2dbc455099b3128c0344f933b1b5b3f7d9b124269b1ae1dc6d7964b89d"
+      "sha256": "5f739f7c2f93a73250d906a6c06d83430effd0da2c32eca7cef04b4b7c386eff"
     },
     "nodes/fannovel16-comfyui-s-controlnet-auxiliary-preprocessors.html": {
       "size_bytes": 15820,
-      "sha256": "f3306b1312897e872d550ebe6b3423c92603860b1c6fec73dcd0beaeb91d9b67"
+      "sha256": "7155d9578b4126a0820705540eb55eba080470e321051e106ab5d99c6f25c887"
     },
     "nodes/fblissjr-comfyui-wanactivationeditor.html": {
       "size_bytes": 12339,
-      "sha256": "0324a9c824afddf383824e0f83845e90075b3ac69ab828ab03fe6954f3340923"
+      "sha256": "e54f9d19386415f3e11eaffca691e013d505ea0f68d178aa8cb4ae230121f302"
     },
     "nodes/frankluise5220-comfyui-lorahelper.html": {
       "size_bytes": 11851,
-      "sha256": "c5bf57d93818c14ff2d80ac4ad602644390b6b46eaf67f27922f6d741ae963bc"
+      "sha256": "799209747c928c61451ecbda1c900bae8c4a0550cf8c25f602046bb5c0cff605"
     },
     "nodes/genortg-comfyui-promptforge.html": {
       "size_bytes": 12205,
-      "sha256": "83e57600aca1a494cfc6d2448dc54d90032353b9bee853eb431d539d3ff9a419"
+      "sha256": "ad6762ee02c9b0391670f9dffef8884ffec21b2fcf42a24099e97f0769184ed4"
     },
     "nodes/giustex-comfyui-moreefficientsamplers.html": {
       "size_bytes": 11741,
-      "sha256": "1637a6164e04af2aaf202c76ab3fa1108829285804afa8fb0a360a41022a4467"
+      "sha256": "ee5039e6ef80c14b6d7174147afa7d3e089df69d53a7fbdc92f107aea15dae05"
     },
     "nodes/hiforce-comfyui-hiforce-plugin.html": {
       "size_bytes": 12508,
-      "sha256": "3972cc2ab0bdd2b34fce37fc463dda07ab93bf2f71921ce068778e6c27d9a384"
+      "sha256": "178d1dc7106ac086128640766596d6a97de5f6770bdce9c2a6912453002493b5"
     },
     "nodes/huchukato-qwenvl-mod-enhanced-vision-language.html": {
       "size_bytes": 12254,
-      "sha256": "5c5ddacf5980375e40b7061eeab96e42aa64b4f6a6ceb1a4c40f50ebefee8b54"
+      "sha256": "48e8eb3fa1ac1294a6c9270c317022e3b7bacacda2a5f00e471aea6a93d7962c"
     },
     "nodes/iamccs-iamccs-nodes.html": {
       "size_bytes": 16919,
-      "sha256": "fbda76f76c8ad83cb8e576f0a7704e2ba3511fc8b1dca01f028eb2ad59d89646"
+      "sha256": "99a3b8fbdd3f25017c5af415d9bccce518a1f723792b02a9f9f347e4590786aa"
     },
     "nodes/jags111-efficiency-nodes-for-comfyui-version-2-0.html": {
       "size_bytes": 14292,
-      "sha256": "9bbc0e1526e7f0a26e05a95c9d24607e2a3d639de68afacff8410c4f15727184"
+      "sha256": "e8a2a6d35b38c0945e83a4ffe22266d9eadbe081d6cc77e007622e4c8789df14"
     },
     "nodes/kael558-comfyui-gguf-fantasytalking.html": {
       "size_bytes": 12547,
-      "sha256": "44edab4a9a92c86134fdf21c944364a5f532a7188313bb3e55694381913e7bc8"
+      "sha256": "278e1571bf51bd626fbf2a82a79671100cae5ea5c53d1839c54e483179083669"
     },
     "nodes/kama0630-cmyk-z-image-pro-studio-fast-preview-polish-detail-daemon.html": {
       "size_bytes": 12456,
-      "sha256": "2ab3c251bc928f3f10d5dac60e60ec1003fcfaeea7eadf7a9b25fab35c90605b"
+      "sha256": "3e470d8607a45a5313e755c684a83408030064b38bb6e876b32900f990f80605"
     },
     "nodes/kijai-animatediff-motionlora-trainer.html": {
       "size_bytes": 11947,
-      "sha256": "ca482af6e9b737354a303a6b08960d06e8cf13bb64c0c9915f62a253e834d836"
+      "sha256": "f13c935c5f807de6e4f8d9e9da2dc3449b1468f7430ea91cb3be76df6b04b9fe"
     },
     "nodes/kijai-comfyui-liveportraitkj.html": {
       "size_bytes": 11489,
-      "sha256": "538c6134646ec5c99f53f4776a9f5268d39d0ce205de761e951abbb541cf5540"
+      "sha256": "c9248050db4bc014c316aec4a887745faeb674e41194ddd1f273c6956ea61ec1"
     },
     "nodes/kijai-comfyui-wanvideowrapper.html": {
       "size_bytes": 16433,
-      "sha256": "8a60c7db9017116fa8c6a7088c5a31b9c5aa408db0cd9b6424bc2e028999a92e"
+      "sha256": "a2878f46fb40e3671ba72f7a5bcdb5c0d51f8f7e853e454a06c67263a4646663"
     },
     "nodes/kijai-kjnodes-for-comfyui.html": {
       "size_bytes": 16133,
-      "sha256": "49270d428cdc0e35a79c6a7adce67f522c17d0b172585892fb84ddc099d0f47e"
+      "sha256": "c9ab57ee5e3b2bcd350c9039dc8404f25136265a54abfb9b95bc1bd567714a2e"
     },
     "nodes/kk8bit-kaytool.html": {
       "size_bytes": 12699,
-      "sha256": "92f7e539e4fec49b21147621b3ac3ebde7d83345b2c71f11ecc822ed9df277e4"
+      "sha256": "7e6cfd7fa104dd92215d3a95b074644300dced7845b739fe3be03ae2b1444ce5"
     },
     "nodes/kll535-comfyui-simple-qwen3-vl-gguf.html": {
       "size_bytes": 12317,
-      "sha256": "4c59f67750fd6996aebb4589d0074d14921b67631d00c4e7779a9fcfa3ff39e7"
+      "sha256": "2aa14e3b3c0e5cd55519527180e11050c9ec4c81ed8bbceb2b60c94686f7656c"
     },
     "nodes/kosinkadink-animatediff-evolved.html": {
       "size_bytes": 17712,
-      "sha256": "3c4ab9ab0d6707cc9d5bcfab9d3692fb9b1bc8ff79696388e329bf99d2b1c97e"
+      "sha256": "fc3e77f80d78b7bf8ee0ccd5fbd43ce585e7c1543a927dbd326c0e92eac930c9"
     },
     "nodes/kosinkadink-comfyui-videohelpersuite.html": {
       "size_bytes": 13448,
-      "sha256": "fa7e415a83b8318c482d019798987302ba7fb081f806771223c8d6556367311e"
+      "sha256": "62e35eb3ac7dcf74c1e81bafdfff32ab19828b3e3930d138d398f7f2090678e7"
     },
     "nodes/larsupb-lora-power-merger-comfyui.html": {
       "size_bytes": 12724,
-      "sha256": "60171e859276e467494ce17a20715a1f097d82e99460d6645d0a3b1efe0874a0"
+      "sha256": "5ee56beb5574291e91c3fbb3f87f18c49ef15bae77ac76fe34331a0265950f4e"
     },
     "nodes/levelpixel-comfyui-level-pixel-advanced.html": {
       "size_bytes": 13617,
-      "sha256": "963a15594a493b5173b04b9206fb0f6020de5d1e323419c9be8a6faa39aa4fbf"
+      "sha256": "7e689eb69471201f7e83f019dee25594b9626d7abcccb74d311e8aa2e662503e"
     },
     "nodes/longgui0318-comfyui-common-util.html": {
       "size_bytes": 12024,
-      "sha256": "2f19831d83d62ffce7aaa5595703a1914ee8f86bd3287e808cc136a93a6f6fe2"
+      "sha256": "6f04f68998e66f6d115a89cf0b48ecd97b01731a160252f454425bb1e3d938fa"
     },
     "nodes/longgui0318-comfyui-magic-clothing.html": {
       "size_bytes": 12183,
-      "sha256": "c6e8ea73ba9af6598581f31f6e04953bd7281e33bb987a628448591692a9f233"
+      "sha256": "44389496f81ba47cd7c26af94b128a019d0ca43d7e94a8d7b075d8ba5c02d5cf"
     },
     "nodes/mmoalem-comfyuaudionodes-bitsandbobs.html": {
       "size_bytes": 13409,
-      "sha256": "857dbfe09bd0f7f53807d213ff92f0bb77fd7a549255116f12a428c929b69d44"
+      "sha256": "b0bf8b441ea2fa8a203e8f6b651ba3204105e879281e647814625909cd63dfe4"
     },
     "nodes/moonwhaler-comfyui-moonpack.html": {
       "size_bytes": 12433,
-      "sha256": "5ce12980500e8e2e35a1e261d6da1e5edc4e7db0cf9c0b39d0326500f8a5909a"
+      "sha256": "f1e246b2c0d5c06c1f49d2276204841ba8e2a20ffb0ce86f304d0dfcf712f0b9"
     },
     "nodes/nyaamz-efficiency-nodes-extended.html": {
       "size_bytes": 13015,
-      "sha256": "282ee9ce303f8880e526280010bb3c172d8049e6c5ae22d80743410e7653b8fe"
+      "sha256": "98913122129763f0260a0440306a807cfe7feda833360ae0070575deaa541cdf"
     },
     "nodes/picturesonpictures-comfy-pop.html": {
       "size_bytes": 11760,
-      "sha256": "6870168bc49a061bafbd3d499fff59149478d46b4e2bd03989c15d8071d27847"
+      "sha256": "828e008450499df77b40ce8f34caf5efd9e215d653fa5cd8bcf0c0af31ee9cd4"
     },
     "nodes/pollockjj-comfyui-multigpu.html": {
       "size_bytes": 13192,
-      "sha256": "a7b3bb0b4971a7f0d9e876b88073abeaf5df989c0e8afef6a1abfb98d69bfef5"
+      "sha256": "4f81ec4798a196a3b6570c31ca78269949cfa96ef2a7b07a6287ec67bb456713"
     },
     "nodes/qq.html": {
       "size_bytes": 11471,
-      "sha256": "6e2b4272538ceecb8dc604d262b4e5941b7478ed2e9081bd596ad36e48a390bd"
+      "sha256": "4a687be688c0a32b39d9789cf880c1c582c97dc27a701008e6d391ca182cffe5"
     },
     "nodes/quadmoon-comfyui-ultimatesdupscale-gguf.html": {
       "size_bytes": 11069,
-      "sha256": "d8b14ca6b379056fe199da85acdfcfb815a9d9d78543e4c4345d3e51b4b81a6d"
+      "sha256": "3d4750945c0648e5e794ff9012e445de70d725d79723144f23dd313e6d37bdca"
     },
     "nodes/revengernick-comfyui-easy-loaders.html": {
       "size_bytes": 11929,
-      "sha256": "68e42fdfeff26dc8ae0c33f72d47b35d2d2de673375a9b2748a8b12ac63f847b"
+      "sha256": "35f3f28d6457180480cd87e1d29ce13bacf67127e6a2b2966f8155f34698c4ef"
     },
     "nodes/rgthree-rgthree-s-comfyui-nodes.html": {
       "size_bytes": 12642,
-      "sha256": "8d317854960e094fbe1f04813d71995ec339ad14d79d9a86fca5f04859bbb51c"
+      "sha256": "2f3512bd3b8b65c1fa04803227991318d7c19606eb569e17c9ac57346b41c94b"
     },
     "nodes/rookiestar28-comfyui-scail-pose2.html": {
       "size_bytes": 12008,
-      "sha256": "dcf4118823b5e9c606afa4d04cf40eeb0880d1108148545d05aa46dfdcd6174b"
+      "sha256": "131ad3ef74f1418711b94f5ead34947311cffa219cf99dfd4294b15f109293f8"
     },
     "nodes/siraxe-comfyui-wanvideowrapper-qq.html": {
       "size_bytes": 13884,
-      "sha256": "ecad7282997809e2225887d782320ac85c3a3c14c5eb6d561854a22db1d7b2fe"
+      "sha256": "26764a4c122f931d5f7cc6fd68dc040e083c2b12014b2d88f0d954f356f63c01"
     },
     "nodes/tank-tanknodes.html": {
       "size_bytes": 12685,
-      "sha256": "bd4a4f761f3d090d22426ce0e98acbfcb185fb9ce582ef6ea21200c44b47d276"
+      "sha256": "41459148d86f88bfcf0b9ed0b7bf28f0cdd3f1d9c14cf317eaa480ce0089a02d"
     },
     "nodes/tenser-tensor-tenser-tensor.html": {
       "size_bytes": 17322,
-      "sha256": "47b13f899c961a5861ad05a35b046fd02f6e327ff0ade15a76a513433f95fac0"
+      "sha256": "9fb38dcf96461d5fbf12d7679e32d3aac9583afb95a412507c868518322e828f"
     },
     "nodes/theonetwoone-multimodal-llm-local-first-gguf-transformers.html": {
       "size_bytes": 12153,
-      "sha256": "6a7e43486b3ff6ef5b542f4546accf24d4e5cf2a5d62d86fe47e768433e29265"
+      "sha256": "263aa43ea01c815c46c51a9817c31f4a27a11d23f28b4669a935d65d48beb8db"
     },
     "nodes/ttulttul-comfyui-iterative-mixing-nodes.html": {
       "size_bytes": 11696,
-      "sha256": "0e415ceeb92b778e9e8500dbfd6896a998d22224af0eab34c52b915410fd3b0d"
+      "sha256": "f4ba09c71eca4191d70ad09ee6414c5f6cea0507242c7314f6e5ab057ed9bd4a"
     },
     "nodes/walke2019-qwen2-5-vl-gguf-nodes.html": {
       "size_bytes": 13062,
-      "sha256": "d316c57122243f69fe182fc2e8e73fb4d75c89f8b9380627955ce349d37cd804"
+      "sha256": "cfd6657bde0046bb4d04515d1ce7a7eb0df85f5c56bf3b1b2843ffe5d1aaac46"
     },
     "nodes/weekii-comfyui-gguf-fx.html": {
       "size_bytes": 11814,
-      "sha256": "7c203838389b7f8c6fc860f094ef5dc852fd3e80cbe3897e5a7271c8a285f60f"
+      "sha256": "555d96157aa1a9c86f66963127a609342c695293d00b278dcc159eb28a98fa03"
     },
     "nodes/windecay-comfyui-sdupcaletiledsize.html": {
       "size_bytes": 11113,
-      "sha256": "b6df92063a919c14f8a560091b3013d0e4c3539bde352dbd638c41c481dad7bf"
+      "sha256": "b409a305d6c333f8f0d87fbc52568d2b0bed16d07a6873251bd5bb1ab1bf70f3"
     },
     "nodes/xfgexo-exo-custom-comfyui-nodes.html": {
       "size_bytes": 12217,
-      "sha256": "d954b9fad39441bf3d43c10311f338363a438788863f16ab961150fb6cc65e72"
+      "sha256": "62187d81ac58d4f4134dc82b931c23c5f290a4ab7fec6a8d29ff809d0f4a5bc8"
     },
     "nodes/yvann-ba-comfyui-yvann-nodes.html": {
       "size_bytes": 12156,
-      "sha256": "3ab66c36920ad03f89e0597568a8aad0ede025e8d9161f887ab556ff1d1006d8"
+      "sha256": "fc2c3df61a7adec00e6d1be19102b25c3d5940ca6bb45cdec9b03b31ec308e66"
     },
     "pro/comfynodeatlas_pro_pack.zip": {
-      "size_bytes": 6767239,
-      "sha256": "3d5c80721d7bd1c1d73509a61032d8267ec3a9a79147197df57015488ea9b1e3"
+      "size_bytes": 6803951,
+      "sha256": "6eab64d16166e26ca54cbf5b7372b94834ba499df55f0795777a76b57928fd71"
     },
     "robots.txt": {
       "size_bytes": 239,
@@ -669,15 +669,15 @@
     },
     "sitemap.xml": {
       "size_bytes": 24449,
-      "sha256": "ed7e76791ff85b381c99ee76f7e09982b874762b39f489090918f032068ca1dd"
+      "sha256": "e87aa93d0e71f49590b0efbfe4d9d5a539f32ab63e5495c89d956c0726721a06"
     },
     "v1/meta.json": {
       "size_bytes": 1371,
-      "sha256": "9cf2da54dcf5edb133e8619fff44e348984df019d52dff2db54194cccbb234f0"
+      "sha256": "3f3c9682ff890e1c6075a10070fbd51d49f53aa4b06850f2347ef83e3a18ee22"
     },
     "v1/search_index.json": {
-      "size_bytes": 3855541,
-      "sha256": "8ee13e4c61dbcfe57e91e69299e137b43bc5d04ba3685804c18db1673dfe07df"
+      "size_bytes": 3872783,
+      "sha256": "72353ffafadbf481a61e80d1e0b5ba21e31eff100aceccf2f7925e1652bebb9b"
     }
   }
 }
