@@ -3,41 +3,41 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Celesto Cloud Computers (ai.celesto/mcp) — 8-Client MCP Config &amp; TOML | MCPConfigBridge</title>
-  <meta name="description" content="Copy Celesto Cloud Computers MCP configs for Claude Desktop, Claude Code, Cursor, VS Code, Windsurf, Zed, OpenAI Codex TOML, and Cline.">
-  <link rel="canonical" href="https://leonard1021-bot.github.io/mcpconfigbridge/integrations/ai-celesto-mcp.html">
+  <title>CPA Brain (ai.cpabrain/cpa-brain) — 8-Client MCP Config &amp; TOML | MCPConfigBridge</title>
+  <meta name="description" content="Copy CPA Brain MCP configs for Claude Desktop, Claude Code, Cursor, VS Code, Windsurf, Zed, OpenAI Codex TOML, and Cline.">
+  <link rel="canonical" href="https://leonard1021-bot.github.io/mcpconfigbridge/integrations/ai-cpabrain-cpa-brain.html">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Celesto Cloud Computers (ai.celesto/mcp) — 8-Client MCP Config &amp; TOML | MCPConfigBridge">
-  <meta property="og:description" content="Copy Celesto Cloud Computers MCP configs for Claude Desktop, Claude Code, Cursor, VS Code, Windsurf, Zed, OpenAI Codex TOML, and Cline.">
-  <meta property="og:url" content="https://leonard1021-bot.github.io/mcpconfigbridge/integrations/ai-celesto-mcp.html">
+  <meta property="og:title" content="CPA Brain (ai.cpabrain/cpa-brain) — 8-Client MCP Config &amp; TOML | MCPConfigBridge">
+  <meta property="og:description" content="Copy CPA Brain MCP configs for Claude Desktop, Claude Code, Cursor, VS Code, Windsurf, Zed, OpenAI Codex TOML, and Cline.">
+  <meta property="og:url" content="https://leonard1021-bot.github.io/mcpconfigbridge/integrations/ai-cpabrain-cpa-brain.html">
   <link rel="stylesheet" href="../assets/styles.css">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "SoftwareApplication",
-  "name": "Celesto Cloud Computers",
-  "alternateName": "ai.celesto/mcp",
-  "softwareVersion": "1.0.1",
+  "name": "CPA Brain",
+  "alternateName": "ai.cpabrain/cpa-brain",
+  "softwareVersion": "0.1.0",
   "applicationCategory": "DeveloperApplication",
-  "description": "Hosted MCP for Celesto cloud computers: create, exec, ports, start/stop/delete.",
-  "url": "https://leonard1021-bot.github.io/mcpconfigbridge/integrations/ai-celesto-mcp.html"
+  "description": "CPA Brain: the living company brain for CPA firms. Firm SOPs, client rules and close in Claude.",
+  "url": "https://leonard1021-bot.github.io/mcpconfigbridge/integrations/ai-cpabrain-cpa-brain.html"
 }
 </script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "HowTo",
-  "name": "How to configure Celesto Cloud Computers across Cursor, Claude Code, VS Code, Windsurf, Zed, and Codex",
+  "name": "How to configure CPA Brain across Cursor, Claude Code, VS Code, Windsurf, Zed, and Codex",
   "step": [
     {
       "@type": "HowToStep",
       "name": "Select your target AI client format",
-      "text": "Pick your client tab to get the exact JSON or Codex TOML entry for https://mcp.celesto.ai/mcp."
+      "text": "Pick your client tab to get the exact JSON or Codex TOML entry for https://cpabrain.ai/api/mcp."
     },
     {
       "@type": "HowToStep",
       "name": "Configure environment secrets safely",
-      "text": "Store CELESTO_BEARER_TOKEN in your local environment rather than hardcoding plaintext keys."
+      "text": "Store ANTHROPIC_API_KEY in your local environment rather than hardcoding plaintext keys."
     }
   ]
 }
@@ -49,10 +49,10 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How do I add Celesto Cloud Computers to OpenAI Codex CLI or Claude Code?",
+      "name": "How do I add CPA Brain to OpenAI Codex CLI or Claude Code?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "For Claude Code run `claude mcp add --transport http ai-celesto-mcp https://mcp.celesto.ai/mcp`. For OpenAI Codex CLI copy the `[mcp_servers.ai-celesto-mcp]` TOML block into `~/.codex/config.toml`."
+        "text": "For Claude Code run `claude mcp add --transport http ai-cpabrain-cpa-brain https://cpabrain.ai/api/mcp`. For OpenAI Codex CLI copy the `[mcp_servers.ai-cpabrain-cpa-brain]` TOML block into `~/.codex/config.toml`."
       }
     }
   ]
@@ -80,135 +80,135 @@
   <main class="container">
     
 <nav class="muted" style="margin:18px 0 6px;font-size:0.85rem;">
-  <a href="../index.html">MCPConfigBridge Studio</a> / <a href="../index.html#integrations-hub">8-Client Integrations</a> / <span>Celesto Cloud Computers</span>
+  <a href="../index.html">MCPConfigBridge Studio</a> / <a href="../index.html#integrations-hub">8-Client Integrations</a> / <span>CPA Brain</span>
 </nav>
 <section class="hero" style="padding-top:14px;">
   <div class="controls-row" style="margin-bottom:8px;">
     <span class="badge">streamable-http</span>
-    <span class="badge badge-violet">devops-cloud</span>
-    <span class="badge badge-muted">v1.0.1</span>
+    <span class="badge badge-violet">finance-commerce</span>
+    <span class="badge badge-muted">v0.1.0</span>
   </div>
-  <h1>Celesto Cloud Computers (<code>ai.celesto/mcp</code>) &mdash; 8-Client MCP Config</h1>
-  <p>Hosted MCP for Celesto cloud computers: create, exec, ports, start/stop/delete.</p>
+  <h1>CPA Brain (<code>ai.cpabrain/cpa-brain</code>) &mdash; 8-Client MCP Config</h1>
+  <p>CPA Brain: the living company brain for CPA firms. Firm SOPs, client rules and close in Claude.</p>
   <div class="controls-row">
-    <a class="btn btn-primary" href="../index.html?server=ai-celesto-mcp">Customize in 8-Client Studio</a>
-    <a class="btn btn-sm" href="https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-celesto-mcp" target="_blank" rel="noopener noreferrer">View on MCPAtlas Directory &nearr;</a><a class="btn btn-sm" href="https://leonard1021-bot.github.io/mcpatlas/categories/devops-cloud.html" target="_blank" rel="noopener noreferrer">MCPAtlas devops-cloud Hub &nearr;</a>
+    <a class="btn btn-primary" href="../index.html?server=ai-cpabrain-cpa-brain">Customize in 8-Client Studio</a>
+    <a class="btn btn-sm" href="https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-cpabrain-cpa-brain" target="_blank" rel="noopener noreferrer">View on MCPAtlas Directory &nearr;</a><a class="btn btn-sm" href="https://leonard1021-bot.github.io/mcpatlas/categories/finance-commerce.html" target="_blank" rel="noopener noreferrer">MCPAtlas finance-commerce Hub &nearr;</a><a class="btn btn-sm" href="https://github.com/nagax-k/accounting-harness-plugin" target="_blank" rel="noopener noreferrer">Source Repo &nearr;</a>
   </div>
 </section>
 
 <section class="section-block panel">
   <div class="panel-head">
     <h2 class="panel-title">Ready-to-Copy Config Across All 8 AI Clients</h2>
-    <span class="muted" style="font-size:0.8rem;">Package / Endpoint: <code>https://mcp.celesto.ai/mcp</code></span>
+    <span class="muted" style="font-size:0.8rem;">Package / Endpoint: <code>https://cpabrain.ai/api/mcp</code></span>
   </div>
-  <div class="tabs" data-tab-group="int-ai-celesto-mcp"><button type="button" class="static-tab-btn active" data-target="int-ai-celesto-mcp-panel-claude-desktop">Claude Desktop</button><button type="button" class="static-tab-btn " data-target="int-ai-celesto-mcp-panel-claude-code">Claude Code</button><button type="button" class="static-tab-btn " data-target="int-ai-celesto-mcp-panel-cursor">Cursor</button><button type="button" class="static-tab-btn " data-target="int-ai-celesto-mcp-panel-vscode">VS Code</button><button type="button" class="static-tab-btn " data-target="int-ai-celesto-mcp-panel-windsurf">Windsurf</button><button type="button" class="static-tab-btn " data-target="int-ai-celesto-mcp-panel-zed">Zed</button><button type="button" class="static-tab-btn " data-target="int-ai-celesto-mcp-panel-codex">Codex (TOML)</button><button type="button" class="static-tab-btn " data-target="int-ai-celesto-mcp-panel-cline">Cline</button></div>
-<div id="int-ai-celesto-mcp-panel-claude-desktop" data-tab-panel="int-ai-celesto-mcp" class="">
+  <div class="tabs" data-tab-group="int-ai-cpabrain-cpa-brain"><button type="button" class="static-tab-btn active" data-target="int-ai-cpabrain-cpa-brain-panel-claude-desktop">Claude Desktop</button><button type="button" class="static-tab-btn " data-target="int-ai-cpabrain-cpa-brain-panel-claude-code">Claude Code</button><button type="button" class="static-tab-btn " data-target="int-ai-cpabrain-cpa-brain-panel-cursor">Cursor</button><button type="button" class="static-tab-btn " data-target="int-ai-cpabrain-cpa-brain-panel-vscode">VS Code</button><button type="button" class="static-tab-btn " data-target="int-ai-cpabrain-cpa-brain-panel-windsurf">Windsurf</button><button type="button" class="static-tab-btn " data-target="int-ai-cpabrain-cpa-brain-panel-zed">Zed</button><button type="button" class="static-tab-btn " data-target="int-ai-cpabrain-cpa-brain-panel-codex">Codex (TOML)</button><button type="button" class="static-tab-btn " data-target="int-ai-cpabrain-cpa-brain-panel-cline">Cline</button></div>
+<div id="int-ai-cpabrain-cpa-brain-panel-claude-desktop" data-tab-panel="int-ai-cpabrain-cpa-brain" class="">
   <div class="path-hint">
     <strong>Claude Desktop</strong> (JSON &middot; root <code>mcpServers</code>) &mdash;
     macOS/Linux: <code>~/Library/Application Support/Claude/claude_desktop_config.json</code> | Windows: <code>%APPDATA%\Claude\claude_desktop_config.json</code>
   </div>
-  <pre class="code-box" id="int-ai-celesto-mcp-code-claude-desktop">{
+  <pre class="code-box" id="int-ai-cpabrain-cpa-brain-code-claude-desktop">{
   &quot;mcpServers&quot;: {
-    &quot;ai-celesto-mcp&quot;: {
+    &quot;ai-cpabrain-cpa-brain&quot;: {
       &quot;command&quot;: &quot;npx&quot;,
       &quot;args&quot;: [
         &quot;-y&quot;,
         &quot;mcp-remote&quot;,
-        &quot;https://mcp.celesto.ai/mcp&quot;
+        &quot;https://cpabrain.ai/api/mcp&quot;
       ]
     }
   }
 }
 </pre>
   <div class="controls-row" style="margin-top:10px;margin-bottom:0;">
-    <button type="button" class="btn btn-primary" data-copy-target="#int-ai-celesto-mcp-code-claude-desktop">Copy Claude Desktop Config (Free)</button>
+    <button type="button" class="btn btn-primary" data-copy-target="#int-ai-cpabrain-cpa-brain-code-claude-desktop">Copy Claude Desktop Config (Free)</button>
     <button type="button" class="btn btn-pro" data-open-pro-modal="1">Export All 8 Clients + .env.example Bundle ($19 Pro)</button>
   </div>
-</div><div id="int-ai-celesto-mcp-panel-claude-code" data-tab-panel="int-ai-celesto-mcp" class="hidden">
+</div><div id="int-ai-cpabrain-cpa-brain-panel-claude-code" data-tab-panel="int-ai-cpabrain-cpa-brain" class="hidden">
   <div class="path-hint">
     <strong>Claude Code CLI</strong> (JSON &middot; root <code>mcpServers</code>) &mdash;
     macOS/Linux: <code>.mcp.json (project) or ~/.claude.json</code> | Windows: <code>.mcp.json (project) or %USERPROFILE%\.claude.json</code>
   </div>
-  <pre class="code-box" id="int-ai-celesto-mcp-code-claude-code">{
+  <pre class="code-box" id="int-ai-cpabrain-cpa-brain-code-claude-code">{
   &quot;mcpServers&quot;: {
-    &quot;ai-celesto-mcp&quot;: {
+    &quot;ai-cpabrain-cpa-brain&quot;: {
       &quot;type&quot;: &quot;http&quot;,
-      &quot;url&quot;: &quot;https://mcp.celesto.ai/mcp&quot;
+      &quot;url&quot;: &quot;https://cpabrain.ai/api/mcp&quot;
     }
   }
 }
 </pre>
   <div class="controls-row" style="margin-top:10px;margin-bottom:0;">
-    <button type="button" class="btn btn-primary" data-copy-target="#int-ai-celesto-mcp-code-claude-code">Copy Claude Code Config (Free)</button>
+    <button type="button" class="btn btn-primary" data-copy-target="#int-ai-cpabrain-cpa-brain-code-claude-code">Copy Claude Code Config (Free)</button>
     <button type="button" class="btn btn-pro" data-open-pro-modal="1">Export All 8 Clients + .env.example Bundle ($19 Pro)</button>
   </div>
-</div><div id="int-ai-celesto-mcp-panel-cursor" data-tab-panel="int-ai-celesto-mcp" class="hidden">
+</div><div id="int-ai-cpabrain-cpa-brain-panel-cursor" data-tab-panel="int-ai-cpabrain-cpa-brain" class="hidden">
   <div class="path-hint">
     <strong>Cursor</strong> (JSON &middot; root <code>mcpServers</code>) &mdash;
     macOS/Linux: <code>.cursor/mcp.json or ~/.cursor/mcp.json</code> | Windows: <code>.cursor\mcp.json or %USERPROFILE%\.cursor\mcp.json</code>
   </div>
-  <pre class="code-box" id="int-ai-celesto-mcp-code-cursor">{
+  <pre class="code-box" id="int-ai-cpabrain-cpa-brain-code-cursor">{
   &quot;mcpServers&quot;: {
-    &quot;ai-celesto-mcp&quot;: {
-      &quot;url&quot;: &quot;https://mcp.celesto.ai/mcp&quot;
+    &quot;ai-cpabrain-cpa-brain&quot;: {
+      &quot;url&quot;: &quot;https://cpabrain.ai/api/mcp&quot;
     }
   }
 }
 </pre>
   <div class="controls-row" style="margin-top:10px;margin-bottom:0;">
-    <button type="button" class="btn btn-primary" data-copy-target="#int-ai-celesto-mcp-code-cursor">Copy Cursor Config (Free)</button>
+    <button type="button" class="btn btn-primary" data-copy-target="#int-ai-cpabrain-cpa-brain-code-cursor">Copy Cursor Config (Free)</button>
     <button type="button" class="btn btn-pro" data-open-pro-modal="1">Export All 8 Clients + .env.example Bundle ($19 Pro)</button>
   </div>
-</div><div id="int-ai-celesto-mcp-panel-vscode" data-tab-panel="int-ai-celesto-mcp" class="hidden">
+</div><div id="int-ai-cpabrain-cpa-brain-panel-vscode" data-tab-panel="int-ai-cpabrain-cpa-brain" class="hidden">
   <div class="path-hint">
     <strong>VS Code / Copilot</strong> (JSON &middot; root <code>servers</code>) &mdash;
     macOS/Linux: <code>.vscode/mcp.json</code> | Windows: <code>.vscode\mcp.json</code>
   </div>
-  <pre class="code-box" id="int-ai-celesto-mcp-code-vscode">{
+  <pre class="code-box" id="int-ai-cpabrain-cpa-brain-code-vscode">{
   &quot;servers&quot;: {
-    &quot;ai-celesto-mcp&quot;: {
+    &quot;ai-cpabrain-cpa-brain&quot;: {
       &quot;type&quot;: &quot;http&quot;,
-      &quot;url&quot;: &quot;https://mcp.celesto.ai/mcp&quot;
+      &quot;url&quot;: &quot;https://cpabrain.ai/api/mcp&quot;
     }
   }
 }
 </pre>
   <div class="controls-row" style="margin-top:10px;margin-bottom:0;">
-    <button type="button" class="btn btn-primary" data-copy-target="#int-ai-celesto-mcp-code-vscode">Copy VS Code Config (Free)</button>
+    <button type="button" class="btn btn-primary" data-copy-target="#int-ai-cpabrain-cpa-brain-code-vscode">Copy VS Code Config (Free)</button>
     <button type="button" class="btn btn-pro" data-open-pro-modal="1">Export All 8 Clients + .env.example Bundle ($19 Pro)</button>
   </div>
-</div><div id="int-ai-celesto-mcp-panel-windsurf" data-tab-panel="int-ai-celesto-mcp" class="hidden">
+</div><div id="int-ai-cpabrain-cpa-brain-panel-windsurf" data-tab-panel="int-ai-cpabrain-cpa-brain" class="hidden">
   <div class="path-hint">
     <strong>Windsurf</strong> (JSON &middot; root <code>mcpServers</code>) &mdash;
     macOS/Linux: <code>~/.codeium/windsurf/mcp_config.json</code> | Windows: <code>%USERPROFILE%\.codeium\windsurf\mcp_config.json</code>
   </div>
-  <pre class="code-box" id="int-ai-celesto-mcp-code-windsurf">{
+  <pre class="code-box" id="int-ai-cpabrain-cpa-brain-code-windsurf">{
   &quot;mcpServers&quot;: {
-    &quot;ai-celesto-mcp&quot;: {
-      &quot;serverUrl&quot;: &quot;https://mcp.celesto.ai/mcp&quot;
+    &quot;ai-cpabrain-cpa-brain&quot;: {
+      &quot;serverUrl&quot;: &quot;https://cpabrain.ai/api/mcp&quot;
     }
   }
 }
 </pre>
   <div class="controls-row" style="margin-top:10px;margin-bottom:0;">
-    <button type="button" class="btn btn-primary" data-copy-target="#int-ai-celesto-mcp-code-windsurf">Copy Windsurf Config (Free)</button>
+    <button type="button" class="btn btn-primary" data-copy-target="#int-ai-cpabrain-cpa-brain-code-windsurf">Copy Windsurf Config (Free)</button>
     <button type="button" class="btn btn-pro" data-open-pro-modal="1">Export All 8 Clients + .env.example Bundle ($19 Pro)</button>
   </div>
-</div><div id="int-ai-celesto-mcp-panel-zed" data-tab-panel="int-ai-celesto-mcp" class="hidden">
+</div><div id="int-ai-cpabrain-cpa-brain-panel-zed" data-tab-panel="int-ai-cpabrain-cpa-brain" class="hidden">
   <div class="path-hint">
     <strong>Zed Editor</strong> (JSON &middot; root <code>context_servers</code>) &mdash;
     macOS/Linux: <code>~/.config/zed/settings.json</code> | Windows: <code>%APPDATA%\Zed\settings.json</code>
   </div>
-  <pre class="code-box" id="int-ai-celesto-mcp-code-zed">{
+  <pre class="code-box" id="int-ai-cpabrain-cpa-brain-code-zed">{
   &quot;context_servers&quot;: {
-    &quot;ai-celesto-mcp&quot;: {
+    &quot;ai-cpabrain-cpa-brain&quot;: {
       &quot;source&quot;: &quot;custom&quot;,
       &quot;command&quot;: {
         &quot;path&quot;: &quot;npx&quot;,
         &quot;args&quot;: [
           &quot;-y&quot;,
           &quot;mcp-remote&quot;,
-          &quot;https://mcp.celesto.ai/mcp&quot;
+          &quot;https://cpabrain.ai/api/mcp&quot;
         ],
         &quot;env&quot;: {}
       }
@@ -217,31 +217,31 @@
 }
 </pre>
   <div class="controls-row" style="margin-top:10px;margin-bottom:0;">
-    <button type="button" class="btn btn-primary" data-copy-target="#int-ai-celesto-mcp-code-zed">Copy Zed Config (Free)</button>
+    <button type="button" class="btn btn-primary" data-copy-target="#int-ai-cpabrain-cpa-brain-code-zed">Copy Zed Config (Free)</button>
     <button type="button" class="btn btn-pro" data-open-pro-modal="1">Export All 8 Clients + .env.example Bundle ($19 Pro)</button>
   </div>
-</div><div id="int-ai-celesto-mcp-panel-codex" data-tab-panel="int-ai-celesto-mcp" class="hidden">
+</div><div id="int-ai-cpabrain-cpa-brain-panel-codex" data-tab-panel="int-ai-cpabrain-cpa-brain" class="hidden">
   <div class="path-hint">
     <strong>OpenAI Codex CLI</strong> (TOML &middot; root <code>mcp_servers</code>) &mdash;
     macOS/Linux: <code>~/.codex/config.toml</code> | Windows: <code>%USERPROFILE%\.codex\config.toml</code>
   </div>
-  <pre class="code-box" id="int-ai-celesto-mcp-code-codex">[mcp_servers.ai-celesto-mcp]
-url = &quot;https://mcp.celesto.ai/mcp&quot;
+  <pre class="code-box" id="int-ai-cpabrain-cpa-brain-code-codex">[mcp_servers.ai-cpabrain-cpa-brain]
+url = &quot;https://cpabrain.ai/api/mcp&quot;
 </pre>
   <div class="controls-row" style="margin-top:10px;margin-bottom:0;">
-    <button type="button" class="btn btn-primary" data-copy-target="#int-ai-celesto-mcp-code-codex">Copy Codex (TOML) Config (Free)</button>
+    <button type="button" class="btn btn-primary" data-copy-target="#int-ai-cpabrain-cpa-brain-code-codex">Copy Codex (TOML) Config (Free)</button>
     <button type="button" class="btn btn-pro" data-open-pro-modal="1">Export All 8 Clients + .env.example Bundle ($19 Pro)</button>
   </div>
-</div><div id="int-ai-celesto-mcp-panel-cline" data-tab-panel="int-ai-celesto-mcp" class="hidden">
+</div><div id="int-ai-cpabrain-cpa-brain-panel-cline" data-tab-panel="int-ai-cpabrain-cpa-brain" class="hidden">
   <div class="path-hint">
     <strong>Cline / Roo Code</strong> (JSON &middot; root <code>mcpServers</code>) &mdash;
     macOS/Linux: <code>~/Library/Application Support/Code/User/globalStorage/saoudrizwan.claude-dev/settings/cline_mcp_settings.json</code> | Windows: <code>%APPDATA%\Code\User\globalStorage\saoudrizwan.claude-dev\settings\cline_mcp_settings.json</code>
   </div>
-  <pre class="code-box" id="int-ai-celesto-mcp-code-cline">{
+  <pre class="code-box" id="int-ai-cpabrain-cpa-brain-code-cline">{
   &quot;mcpServers&quot;: {
-    &quot;ai-celesto-mcp&quot;: {
+    &quot;ai-cpabrain-cpa-brain&quot;: {
       &quot;type&quot;: &quot;streamableHttp&quot;,
-      &quot;url&quot;: &quot;https://mcp.celesto.ai/mcp&quot;,
+      &quot;url&quot;: &quot;https://cpabrain.ai/api/mcp&quot;,
       &quot;disabled&quot;: false,
       &quot;alwaysAllow&quot;: []
     }
@@ -249,7 +249,7 @@ url = &quot;https://mcp.celesto.ai/mcp&quot;
 }
 </pre>
   <div class="controls-row" style="margin-top:10px;margin-bottom:0;">
-    <button type="button" class="btn btn-primary" data-copy-target="#int-ai-celesto-mcp-code-cline">Copy Cline Config (Free)</button>
+    <button type="button" class="btn btn-primary" data-copy-target="#int-ai-cpabrain-cpa-brain-code-cline">Copy Cline Config (Free)</button>
     <button type="button" class="btn btn-pro" data-open-pro-modal="1">Export All 8 Clients + .env.example Bundle ($19 Pro)</button>
   </div>
 </div>
@@ -259,14 +259,14 @@ url = &quot;https://mcp.celesto.ai/mcp&quot;
   <div class="panel">
     <div class="panel-head">
       <h2 class="panel-title">Claude Code CLI &amp; Windows <code>cmd /c</code></h2>
-      <button type="button" class="btn btn-sm" data-copy-target="#int-cli-ai-celesto-mcp">Copy CLI</button>
+      <button type="button" class="btn btn-sm" data-copy-target="#int-cli-ai-cpabrain-cpa-brain">Copy CLI</button>
     </div>
-    <pre class="code-box" id="int-cli-ai-celesto-mcp" style="min-height:90px;">claude mcp add --transport http ai-celesto-mcp https://mcp.celesto.ai/mcp</pre>
+    <pre class="code-box" id="int-cli-ai-cpabrain-cpa-brain" style="min-height:90px;">claude mcp add --transport http ai-cpabrain-cpa-brain https://cpabrain.ai/api/mcp</pre>
     <div class="muted" style="font-size:0.78rem;margin:10px 0 6px;">Windows <code>cmd /c</code> Cursor/Claude snippet:</div>
     <pre class="code-box" style="min-height:120px;">{
   &quot;mcpServers&quot;: {
-    &quot;ai-celesto-mcp&quot;: {
-      &quot;url&quot;: &quot;https://mcp.celesto.ai/mcp&quot;
+    &quot;ai-cpabrain-cpa-brain&quot;: {
+      &quot;url&quot;: &quot;https://cpabrain.ai/api/mcp&quot;
     }
   }
 }
@@ -275,43 +275,43 @@ url = &quot;https://mcp.celesto.ai/mcp&quot;
   <div class="panel">
     <div class="panel-head">
       <h2 class="panel-title">Secret Hygiene &amp; <code>.env.example</code> Checklist</h2>
-      <button type="button" class="btn btn-sm" data-copy-target="#int-env-ai-celesto-mcp">Copy .env.example</button>
+      <button type="button" class="btn btn-sm" data-copy-target="#int-env-ai-cpabrain-cpa-brain">Copy .env.example</button>
     </div>
     <p class="muted" style="font-size:0.83rem;margin-top:0;">
       Never hardcode plaintext tokens inside committed <code>.mcp.json</code> or <code>config.toml</code> files. Reference environment placeholders instead:
     </p>
-    <pre class="code-box" id="int-env-ai-celesto-mcp" style="min-height:120px;">CELESTO_BEARER_TOKEN=your_celesto_bearer_token_here</pre>
+    <pre class="code-box" id="int-env-ai-cpabrain-cpa-brain" style="min-height:120px;">ANTHROPIC_API_KEY=your_anthropic_api_key_here</pre>
   </div>
 </section>
 
-<section class="section-block"><div class="section-head"><h2>Related devops-cloud 8-Client Guides</h2></div><div class="card-grid"><article class="card">
-  <div>
-    <span class="badge">oci-container</span>
-    <h3 style="margin-top:8px;"><a href="ai-com-mcp-hapi-mcp.html">HAPI MCP Server</a></h3>
-    <p>HAPI MCP server: Dynamically exposes OpenAPI REST APIs as MCP tools for AI assistants</p>
-  </div>
-  <a href="ai-com-mcp-hapi-mcp.html">8-Client Snippets &rarr;</a>
-</article><article class="card">
+<section class="section-block"><div class="section-head"><h2>Related finance-commerce 8-Client Guides</h2></div><div class="card-grid"><article class="card">
   <div>
     <span class="badge">stdio-npm</span>
-    <h3 style="margin-top:8px;"><a href="ai-dinglebear-rarcane.html">Arcane RMCP</a></h3>
-    <p>Arcane Docker and Compose management over MCP and CLI with authenticated stdio and HTTP.</p>
+    <h3 style="margin-top:8px;"><a href="ai-agentutility-mcp-edge-finance.html">AgentUtility Edge Finance</a></h3>
+    <p>MCP server for the @agentutility edge-finance cluster — pay-per-call x402 tools, no API keys, USDC…</p>
   </div>
-  <a href="ai-dinglebear-rarcane.html">8-Client Snippets &rarr;</a>
+  <a href="ai-agentutility-mcp-edge-finance.html">8-Client Snippets &rarr;</a>
 </article><article class="card">
   <div>
-    <span class="badge">stdio-npm</span>
-    <h3 style="margin-top:8px;"><a href="ai-dinglebear-synapse.html">Synapse RMCP</a></h3>
-    <p>Host, Docker, Compose, SSH, logs, ZFS, and file operations over MCP and CLI.</p>
+    <span class="badge">stdio-pypi</span>
+    <h3 style="margin-top:8px;"><a href="agency-shipmate-shipready-mcp.html">agency.shipmate/shipready-mcp</a></h3>
+    <p>Local scan of Next.js, Supabase and Stripe repos for missing RLS, leaked secrets, unsigned webhooks</p>
   </div>
-  <a href="ai-dinglebear-synapse.html">8-Client Snippets &rarr;</a>
+  <a href="agency-shipmate-shipready-mcp.html">8-Client Snippets &rarr;</a>
 </article><article class="card">
   <div>
     <span class="badge">streamable-http</span>
-    <h3 style="margin-top:8px;"><a href="ai-28in28-agent-service-desk.html">28/28 Agent Service Desk: Fix &amp; Verify</a></h3>
-    <p>Check SPF/DKIM/DMARC of a domain, get a non-binding Fix &amp; Verify quote, re-verify after the DNS fix.</p>
+    <h3 style="margin-top:8px;"><a href="ai-adrails-adrails.html">Adrails</a></h3>
+    <p>AI agent that runs Meta Ads and Google Ads for Shopify stores, with store revenue next to ad spend.</p>
   </div>
-  <a href="ai-28in28-agent-service-desk.html">8-Client Snippets &rarr;</a>
+  <a href="ai-adrails-adrails.html">8-Client Snippets &rarr;</a>
+</article><article class="card">
+  <div>
+    <span class="badge">streamable-http</span>
+    <h3 style="margin-top:8px;"><a href="ai-agenticshelf-mcp.html">Agentic Shelf</a></h3>
+    <p>Hosted MCP for e-commerce: live product catalog, stock, and pricing for AI agents.</p>
+  </div>
+  <a href="ai-agenticshelf-mcp.html">8-Client Snippets &rarr;</a>
 </article></div></section>
 
   </main>
@@ -319,7 +319,7 @@ url = &quot;https://mcp.celesto.ai/mcp&quot;
   <div class="container footer-inner">
     <div>
       <strong style="color:var(--text);">MCPConfigBridge</strong> &mdash; Deterministic 8-Client MCP Config Transpiler &amp; Secret Hygiene Guard.
-      <div>Synced official servers: <strong>1465</strong> &middot; Curated stacks: <strong>20</strong> &middot; Last build: <code>2026-12-23T23:31:51Z</code></div>
+      <div>Synced official servers: <strong>1465</strong> &middot; Curated stacks: <strong>20</strong> &middot; Last build: <code>2026-12-24T23:32:14Z</code></div>
     </div>
     <div class="footer-links">
       <a href="../index.html">Transpiler Studio</a>

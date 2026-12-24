@@ -52,8 +52,8 @@
     {
       "@type": "ListItem",
       "position": 6,
-      "name": "Audo",
-      "url": "https://leonard1021-bot.github.io/mcpconfigbridge/integrations/ai-audo-audo.html"
+      "name": "APIPod",
+      "url": "https://leonard1021-bot.github.io/mcpatlas/servers/ai-apipod-mcp.html"
     }
   ]
 }
@@ -72,7 +72,7 @@
     {
       "@type": "HowToStep",
       "name": "Copy unified configuration and populate .env",
-      "text": "Copy the merged snippet and configure environment variables (MEDIA_API_KEY, B77_BEARER_TOKEN, AITOPIA_BEARER_TOKEN, EACHLABS_BEARER_TOKEN, CLEANVOICE_BEARER_TOKEN, AISTLABS_BEARER_TOKEN, AUDO_BEARER_TOKEN) locally."
+      "text": "Copy the merged snippet and configure environment variables (MEDIA_API_KEY, B77_BEARER_TOKEN, AITOPIA_BEARER_TOKEN, EACHLABS_BEARER_TOKEN, CLEANVOICE_BEARER_TOKEN, AISTLABS_BEARER_TOKEN, APIPOD_BEARER_TOKEN) locally."
     }
   ]
 }
@@ -87,7 +87,7 @@
       "name": "Which MCP servers are bundled in Voice AI, Speech, Audio & Multimodal Media MCP Stack?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "It bundles 6 verified servers: AI Media Studio, AITOPIA, each::labs, Cleanvoice, AISTLabs, Audo."
+        "text": "It bundles 6 verified servers: AI Media Studio, AITOPIA, each::labs, Cleanvoice, AISTLabs, APIPod."
       }
     }
   ]
@@ -183,12 +183,12 @@
         &quot;https://aistlabs.ai/mcp&quot;
       ]
     },
-    &quot;ai-audo-audo&quot;: {
+    &quot;ai-apipod-mcp&quot;: {
       &quot;command&quot;: &quot;npx&quot;,
       &quot;args&quot;: [
         &quot;-y&quot;,
         &quot;mcp-remote&quot;,
-        &quot;https://audo.ai/mcp&quot;
+        &quot;https://api.apipod.ai/mcp&quot;
       ]
     }
   }
@@ -225,9 +225,9 @@
       &quot;type&quot;: &quot;http&quot;,
       &quot;url&quot;: &quot;https://aistlabs.ai/mcp&quot;
     },
-    &quot;ai-audo-audo&quot;: {
+    &quot;ai-apipod-mcp&quot;: {
       &quot;type&quot;: &quot;http&quot;,
-      &quot;url&quot;: &quot;https://audo.ai/mcp&quot;
+      &quot;url&quot;: &quot;https://api.apipod.ai/mcp&quot;
     }
   }
 }
@@ -258,8 +258,8 @@
     &quot;ai-aistlabs-aistlabs&quot;: {
       &quot;url&quot;: &quot;https://aistlabs.ai/mcp&quot;
     },
-    &quot;ai-audo-audo&quot;: {
-      &quot;url&quot;: &quot;https://audo.ai/mcp&quot;
+    &quot;ai-apipod-mcp&quot;: {
+      &quot;url&quot;: &quot;https://api.apipod.ai/mcp&quot;
     }
   }
 }
@@ -295,9 +295,9 @@
       &quot;type&quot;: &quot;http&quot;,
       &quot;url&quot;: &quot;https://aistlabs.ai/mcp&quot;
     },
-    &quot;ai-audo-audo&quot;: {
+    &quot;ai-apipod-mcp&quot;: {
       &quot;type&quot;: &quot;http&quot;,
-      &quot;url&quot;: &quot;https://audo.ai/mcp&quot;
+      &quot;url&quot;: &quot;https://api.apipod.ai/mcp&quot;
     }
   }
 }
@@ -328,8 +328,8 @@
     &quot;ai-aistlabs-aistlabs&quot;: {
       &quot;serverUrl&quot;: &quot;https://aistlabs.ai/mcp&quot;
     },
-    &quot;ai-audo-audo&quot;: {
-      &quot;serverUrl&quot;: &quot;https://audo.ai/mcp&quot;
+    &quot;ai-apipod-mcp&quot;: {
+      &quot;serverUrl&quot;: &quot;https://api.apipod.ai/mcp&quot;
     }
   }
 }
@@ -405,14 +405,14 @@
         &quot;env&quot;: {}
       }
     },
-    &quot;ai-audo-audo&quot;: {
+    &quot;ai-apipod-mcp&quot;: {
       &quot;source&quot;: &quot;custom&quot;,
       &quot;command&quot;: {
         &quot;path&quot;: &quot;npx&quot;,
         &quot;args&quot;: [
           &quot;-y&quot;,
           &quot;mcp-remote&quot;,
-          &quot;https://audo.ai/mcp&quot;
+          &quot;https://api.apipod.ai/mcp&quot;
         ],
         &quot;env&quot;: {}
       }
@@ -444,8 +444,8 @@ url = &quot;https://api.cleanvoice.ai/mcp&quot;
 [mcp_servers.ai-aistlabs-aistlabs]
 url = &quot;https://aistlabs.ai/mcp&quot;
 
-[mcp_servers.ai-audo-audo]
-url = &quot;https://audo.ai/mcp&quot;
+[mcp_servers.ai-apipod-mcp]
+url = &quot;https://api.apipod.ai/mcp&quot;
 </pre>
   <div class="controls-row" style="margin-top:10px;margin-bottom:0;">
     <button type="button" class="btn btn-primary" data-copy-target="#stack-voice-audio-multimodal-mcp-code-codex">Copy Codex (TOML) Config (Free)</button>
@@ -488,9 +488,9 @@ url = &quot;https://audo.ai/mcp&quot;
       &quot;disabled&quot;: false,
       &quot;alwaysAllow&quot;: []
     },
-    &quot;ai-audo-audo&quot;: {
+    &quot;ai-apipod-mcp&quot;: {
       &quot;type&quot;: &quot;streamableHttp&quot;,
-      &quot;url&quot;: &quot;https://audo.ai/mcp&quot;,
+      &quot;url&quot;: &quot;https://api.apipod.ai/mcp&quot;,
       &quot;disabled&quot;: false,
       &quot;alwaysAllow&quot;: []
     }
@@ -515,7 +515,7 @@ claude mcp add --transport http ai-aitopia-aitopia https://mcp.aitopia.ai/mcp
 claude mcp add --transport http ai-eachlabs-mcp https://mcp.eachlabs.ai/mcp
 claude mcp add --transport http ai-cleanvoice-cleanvoice https://api.cleanvoice.ai/mcp
 claude mcp add --transport http ai-aistlabs-aistlabs https://aistlabs.ai/mcp
-claude mcp add --transport http ai-audo-audo https://audo.ai/mcp</pre>
+claude mcp add --transport http ai-apipod-mcp https://api.apipod.ai/mcp</pre>
   </div>
   <div class="panel">
     <div class="panel-head">
@@ -528,7 +528,7 @@ AITOPIA_BEARER_TOKEN=your_aitopia_bearer_token_here
 EACHLABS_BEARER_TOKEN=your_eachlabs_bearer_token_here
 CLEANVOICE_BEARER_TOKEN=your_cleanvoice_bearer_token_here
 AISTLABS_BEARER_TOKEN=your_aistlabs_bearer_token_here
-AUDO_BEARER_TOKEN=your_audo_bearer_token_here</pre>
+APIPOD_BEARER_TOKEN=your_apipod_bearer_token_here</pre>
   </div>
 </section>
 
@@ -597,7 +597,7 @@ AUDO_BEARER_TOKEN=your_audo_bearer_token_here</pre>
   <div>
     <div class="controls-row" style="margin-bottom:6px;">
       <span class="badge">streamable-http</span>
-      <span class="badge badge-muted">v1.115.0</span>
+      <span class="badge badge-muted">v1.116.0</span>
     </div>
     <h3><a href="https://leonard1021-bot.github.io/mcpatlas/servers/ai-aistlabs-aistlabs.html">AISTLabs</a></h3>
     <div class="muted" style="font-family:var(--mono);font-size:0.76rem;margin-bottom:6px;">ai.aistlabs/aistlabs</div>
@@ -611,15 +611,15 @@ AUDO_BEARER_TOKEN=your_audo_bearer_token_here</pre>
   <div>
     <div class="controls-row" style="margin-bottom:6px;">
       <span class="badge">streamable-http</span>
-      <span class="badge badge-muted">v1.0.1</span>
+      <span class="badge badge-muted">v0.3.0</span>
     </div>
-    <h3><a href="../integrations/ai-audo-audo.html">Audo</a></h3>
-    <div class="muted" style="font-family:var(--mono);font-size:0.76rem;margin-bottom:6px;">ai.audo/audo</div>
-    <p>Audio and video tools for your AI assistant: remove noise, enhance voices, transcribe, and more.</p>
+    <h3><a href="https://leonard1021-bot.github.io/mcpatlas/servers/ai-apipod-mcp.html">APIPod</a></h3>
+    <div class="muted" style="font-family:var(--mono);font-size:0.76rem;margin-bottom:6px;">ai.apipod/mcp</div>
+    <p>Generate images, videos and audio (dubbing, scoring, stems) with top models via APIPod.</p>
   </div>
   <div class="controls-row" style="margin-bottom:0;">
-    <a class="btn btn-sm" href="../index.html?server=ai-audo-audo">Customize in Studio</a>
-    <a class="btn btn-sm" href="https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-audo-audo" target="_blank" rel="noopener noreferrer">MCPAtlas Specs &nearr;</a>
+    <a class="btn btn-sm" href="../index.html?server=ai-apipod-mcp">Customize in Studio</a>
+    <a class="btn btn-sm" href="https://leonard1021-bot.github.io/mcpatlas/servers/ai-apipod-mcp.html" target="_blank" rel="noopener noreferrer">MCPAtlas Specs &nearr;</a>
   </div>
 </article></div>
 </section>
@@ -629,7 +629,7 @@ AUDO_BEARER_TOKEN=your_audo_bearer_token_here</pre>
   <div class="container footer-inner">
     <div>
       <strong style="color:var(--text);">MCPConfigBridge</strong> &mdash; Deterministic 8-Client MCP Config Transpiler &amp; Secret Hygiene Guard.
-      <div>Synced official servers: <strong>1465</strong> &middot; Curated stacks: <strong>20</strong> &middot; Last build: <code>2026-12-23T23:31:51Z</code></div>
+      <div>Synced official servers: <strong>1465</strong> &middot; Curated stacks: <strong>20</strong> &middot; Last build: <code>2026-12-24T23:32:14Z</code></div>
     </div>
     <div class="footer-links">
       <a href="../index.html">Transpiler Studio</a>
