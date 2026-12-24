@@ -15,3 +15,4 @@
 - [ChildMyungri Lab — 아이기질 명리연구소 PWA](https://leonard1021-bot.github.io/childmyungri/): Human Desire Consumer Service / Parenting Temperament & Retention Diary (Segment: OPEN_CONSUMER)
 - [NoAdBites Atlas — 0%-Ad Local Food Book & 3-Sec Trap Checker](https://leonard1021-bot.github.io/noadbitesatlas/): Trust Curation / Ad-Free Local Food Atlas & Tourist Trap Detector (Segment: OPEN_CONSUMER)
 - [ChemiSaju Card — 오행 케미 9:16 인스타 네컷 카드 & 무서버 링크 챌린지](https://leonard1021-bot.github.io/chemisaju/): Viral Relationship Chemistry & 9:16 Story Card Studio (Segment: OPEN_CONSUMER)
+- [SideB TapeLetter — A/B Side Mixtape Letter & J-Card Studio](https://leonard1021-bot.github.io/sidebtapeletter/): Mixtape Letter & Printable Cassette J-Card Studio (Segment: OPEN_CONSUMER)
