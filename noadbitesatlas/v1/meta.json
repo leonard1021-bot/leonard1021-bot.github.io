@@ -1,7 +1,7 @@
 {
   "ok": true,
   "pipeline_id": "noadbitesatlas",
-  "built_at": "2026-12-23T23:38:07Z",
+  "built_at": "2026-12-24T23:38:36Z",
   "health_url": "https://leonard1021-bot.github.io/noadbitesatlas/",
   "freshness_glob": "pipelines/noadbitesatlas/dist/data/cities.json",
   "source_mode": "live_api",
