@@ -1,0 +1,79 @@
+{
+  "pipeline_id": "sidebtapeletter",
+  "base_url": "https://leonard1021-bot.github.io/sidebtapeletter",
+  "polar_organization_id": "cca3d94f-9858-49af-83e5-184756a7e4cf",
+  "polar_validate_url": "https://api.polar.sh/v1/customer-portal/license-keys/validate",
+  "polar_activate_url": "https://api.polar.sh/v1/customer-portal/license-keys/activate",
+  "polar_starter_product_id": "14057d6f-09ce-41a4-96ef-b3c8dae4b012",
+  "polar_circle_product_id": "f006c2c8-a324-4fc5-b12d-3246af68590b",
+  "polar_starter_benefit_ids": [
+    "065873e4-cc23-40fe-bb37-a64d349740c7",
+    "37491b6d-3cef-438b-9133-4336466ea730"
+  ],
+  "polar_circle_benefit_ids": [
+    "86ba0454-d471-4269-b8de-626880125ddb",
+    "b8dafc44-de35-40e7-9fec-79700578e7bb"
+  ],
+  "polar_starter_checkout_url": "https://buy.polar.sh/polar_cl_EGtCHykBmfm1shYupURL4WCwV45Go0HsCCNeQ2ngWTE",
+  "polar_circle_checkout_url": "https://buy.polar.sh/polar_cl_jSh7F7igXbl5pguD2O4y3udmqNYC9KNdWnwl71z2Mo7",
+  "polar_starter_price_cents": 500,
+  "polar_circle_price_cents": 1500,
+  "adsense_offerwall_enabled": false,
+  "affiliates": [
+    {
+      "id": "apple_music",
+      "label": "Apple Music",
+      "label_ko": "Apple Music 풀트랙 듣기",
+      "description": "Stream the complete high-resolution versions of every song on this mixtape letter.",
+      "description_ko": "이 믹스테이프에 담긴 곡들의 전곡 고음질 스트리밍을 이어서 들어보세요.",
+      "cta": "Listen to Full Tracks on Apple Music",
+      "cta_ko": "이 믹스테이프 전곡을 풀트랙으로 듣기",
+      "url": "https://music.apple.com/",
+      "placement": "listening_room"
+    },
+    {
+      "id": "spotify",
+      "label": "Spotify",
+      "label_ko": "Spotify 풀트랙 이어듣기",
+      "description": "Continue listening to the entire mixtape mood as a seamless full-track playlist on Spotify.",
+      "description_ko": "30초 미리듣기로 마음을 두드린 선곡을 스포티파이에서 전곡으로 이어 들어보세요.",
+      "cta": "Continue Full Mixtape on Spotify",
+      "cta_ko": "스포티파이로 전곡 이어듣기",
+      "url": "https://open.spotify.com/",
+      "placement": "listening_room"
+    },
+    {
+      "id": "etsy",
+      "label": "Etsy (Awin)",
+      "label_ko": "Etsy 공카세트·미니 플레이어",
+      "description": "Shop authentic blank C-46/C-60/C-90 cassette tapes, portable players, and analog gifts on Etsy.",
+      "description_ko": "인쇄한 J-카드에 바로 끼울 수 있는 실물 공카세트 테이프와 감성 휴대용 플레이어 찾기.",
+      "cta": "Shop Blank Cassettes, Players & Analog Gifts on Etsy",
+      "cta_ko": "실물 공카세트 테이프·미니 카세트 플레이어·아날로그 선물 찾기",
+      "url": "https://www.etsy.com/search?q=blank+cassette+tape+player",
+      "placement": "jcard_studio"
+    },
+    {
+      "id": "papier",
+      "label": "Papier (Awin)",
+      "label_ko": "Papier 하드커버 편지지·저널",
+      "description": "Personalized hardcover journals, keepsake stationery, and handwritten gift cards to pair with your tape.",
+      "description_ko": "손글씨 라이너 노트를 실물 편지지나 하드커버 노트에 옮겨 함께 선물해 보세요.",
+      "cta": "Personalized Stationery & Hardcover Journals on Papier",
+      "cta_ko": "함께 선물하기 좋은 하드커버 편지지·저널",
+      "url": "https://www.papier.com/",
+      "placement": "liner_composer"
+    },
+    {
+      "id": "bookshop",
+      "label": "Bookshop.org",
+      "label_ko": "Bookshop.org 음악·에세이 책 선물",
+      "description": "Curated music essays, album stories, and independent bookstore gift picks to pair with your mixtape.",
+      "description_ko": "테이프 편지와 함께 건네기 좋은 음악 에세이와 독립서점 큐레이션 선물 도서.",
+      "cta": "Curated Music Essays & Gift Books on Bookshop.org",
+      "cta_ko": "음악·에세이 책 선물 추천",
+      "url": "https://bookshop.org/",
+      "placement": "after_listening"
+    }
+  ]
+}

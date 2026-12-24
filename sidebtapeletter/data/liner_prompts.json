@@ -1,0 +1,64 @@
+{
+  "prompts": [
+    {
+      "id": "memory_place",
+      "category": "long_distance",
+      "ko": "이 노래가 흐르던 날, 네 생각이 났던 이유",
+      "en": "Why this song made me think of you the moment it came on"
+    },
+    {
+      "id": "lyric_anchor",
+      "category": "comfort",
+      "ko": "가장 힘들었던 밤 나를 붙잡아준 가사 한 줄",
+      "en": "The one lyric line that kept me steady on a hard night"
+    },
+    {
+      "id": "first_listen",
+      "category": "confession",
+      "ko": "이 곡을 처음 들었을 때 머릿속에 스친 장면",
+      "en": "The exact scene that flashed through my mind the first time I heard this"
+    },
+    {
+      "id": "time_of_day",
+      "category": "late_night",
+      "ko": "이 노래를 꼭 틀었으면 하는 시간대와 장소",
+      "en": "The exact hour and place I hope you press play on this track"
+    },
+    {
+      "id": "unsaid_thanks",
+      "category": "comfort",
+      "ko": "말로 하긴 쑥스러웠지만 꼭 전하고 싶던 고마움",
+      "en": "A quiet thank-you I felt too shy to say out loud"
+    },
+    {
+      "id": "future_trip",
+      "category": "long_distance",
+      "ko": "우리가 다시 만나 함께 걸을 때 같이 듣고 싶은 구간",
+      "en": "The moment in this song I want us to listen to together next time we meet"
+    },
+    {
+      "id": "year_summary",
+      "category": "circle_match",
+      "ko": "올해 나를 가장 잘 설명해 주는 이 곡의 한 마디",
+      "en": "Why this track captures my whole year in one breath"
+    },
+    {
+      "id": "sideb_answer",
+      "category": "reply_sideb",
+      "ko": "네 A면을 다 듣고 나서 내 머릿속에 가장 먼저 떠오른 답장 곡",
+      "en": "The first song that came to mind right after finishing your Side A"
+    },
+    {
+      "id": "rain_window",
+      "category": "late_night",
+      "ko": "창밖을 보며 아무 말 없이 멍하니 듣기 좋은 이유",
+      "en": "Why this track belongs by a rainy window with zero rush"
+    },
+    {
+      "id": "cheer_up",
+      "category": "comfort",
+      "ko": "아무 해결책보다 네 편이 되어주고 싶어서 고른 노래",
+      "en": "Chosen not to fix anything—just to sit beside you quietly"
+    }
+  ]
+}

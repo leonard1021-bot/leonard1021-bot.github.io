@@ -1,0 +1,10 @@
+{
+  "name": "SideB 테이프레터 (SideB TapeLetter)",
+  "short_name": "SideB Tape",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#FAF7F2",
+  "theme_color": "#1E293B",
+  "lang": "ko",
+  "description": "회원가입 없이 좋아하는 노래 30초 미리듣기와 편지를 카세트 A/B면으로 주고받는 감성 테이프 레터 스튜디오"
+}

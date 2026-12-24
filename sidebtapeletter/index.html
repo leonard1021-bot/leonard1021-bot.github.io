@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SideB 테이프레터 — 좋아하는 노래와 편지를 A/B면 카세트로 주고받는 감성 아지트 | SideB TapeLetter</title>
+  <meta name="description" content="회원가입·앱 설치 없이 좋아하는 노래 30초 미리듣기와 속마음 편지를 카세트 A면에 담아 보내고, 상대가 B면에 답장 곡을 채워 돌려주는 비동기 음악 편지 & 1:1 실물 노렐코 J-카드 인쇄 스튜디오.">
+  <link rel="canonical" href="https://leonard1021-bot.github.io/sidebtapeletter/">
+  <link rel="alternate" hreflang="ko" href="https://leonard1021-bot.github.io/sidebtapeletter/?lang=ko">
+  <link rel="alternate" hreflang="en" href="https://leonard1021-bot.github.io/sidebtapeletter/?lang=en">
+  <link rel="alternate" hreflang="x-default" href="https://leonard1021-bot.github.io/sidebtapeletter/">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="assets/styles.css">
+  <script type="application/ld+json">
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "SideB TapeLetter (SideB 테이프레터)",
+    "applicationCategory": "MusicApplication",
+    "operatingSystem": "Web Browser",
+    "url": "https://leonard1021-bot.github.io/sidebtapeletter/",
+    "description": "Zero-login, zero-server asynchronous A/B side cassette mixtape letter studio with 30-second song previews, C-46/C-60/C-90 timing gauge, 9:16 story card maker, and 1:1 printable Norelco J-card.",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "회원가입이나 상대방 앱 설치가 필요한가요?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "아니요. 별도 로그인이나 앱 설치 없이 브라우저에서 바로 A면 편지 링크를 만들고, 상대방은 링크를 열어 30초 미리듣기와 편지를 감상한 뒤 B면 답장 곡을 채워 돌려보낼 수 있습니다."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "실물 카세트 케이스(노렐코 J-카드) 크기에 맞춰 인쇄할 수 있나요?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "네. 높이 101.6mm, 전체 가로 103.5mm(뒷면 플랩 25.8mm + 등 12.7mm + 앞면 65.0mm) 실물 규격과 재단선·접지선·QR 코드가 포함된 A4 인쇄 시트를 바로 출력할 수 있습니다."
+        }
+      }
+    ]
+  }
+]
+  </script>
+</head>
+<body>
+  <header class="site-header no-print">
+    <div class="container header-inner">
+      <a id="brand-home" class="brand-home" href="./index.html">
+        <span class="brand-mark">SB</span>
+        <span class="brand-text-wrap">
+          <span id="brand-title" class="brand-title">SideB 테이프레터</span>
+          <span id="brand-pill" class="brand-pill">A/B면 음악 편지 · 실물 J-카드 인쇄</span>
+        </span>
+      </a>
+      <nav class="header-nav" aria-label="Primary Navigation">
+        <a id="nav-compose" href="#studio-builder">테이프 만들기</a>
+        <a id="nav-circle" href="#secret-circle-section">마니또 릴레이</a>
+        <a id="nav-print" href="#export-studio-section">스토리·J-카드 인쇄</a>
+      </nav>
+      <div class="header-controls">
+        <button id="lang-toggle" class="pill-lang" type="button" aria-label="Switch Language">KR | EN</button>
+        <span id="pass-status-pill" class="pass-pill">무료 이용 중</span>
+        <button id="btn-open-pass-modal" class="btn btn-secondary" type="button">패스 잠금해제</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-wrap">
+    <!-- Hero -->
+    <section class="hero-section no-print">
+      <p id="hero-eyebrow" class="eyebrow">회원가입 0% · 서버 저장 0% · 아날로그 카세트 감성 아지트</p>
+      <h1 id="hero-title">좋아하는 노래와 속마음을 카세트 A면에 담아 보내면, 상대가 B면에 답장 곡을 채워 돌려주는 감성 테이프 편지</h1>
+      <p id="hero-subtitle" class="hero-subtitle">회원가입도, 상대방 앱 설치도 필요 없습니다. 링크 하나로 30초 미리듣기와 편지를 나누고, 원하면 실물 카세트 케이스 종이까지 1:1로 인쇄하세요.</p>
+    </section>
+
+    <!-- 1-Click Sample Launcher -->
+    <section id="sample-launcher" class="sample-bar no-print" aria-label="1-Click Sample Launcher">
+      <p id="sample-bar-label" class="sample-bar-label">직접 만들기 전에 1초 만에 바로 들어보기:</p>
+      <div class="sample-buttons">
+        <button id="btn-sample-1" class="btn sample-btn" type="button" data-automint-run="sample_1">🌧️ 비 오는 새벽, 장거리 연인에게 보내는 Side A (1초 체험)</button>
+        <button id="btn-sample-2" class="btn sample-btn" type="button" data-automint-run="sample_2">☕ 지친 친구에게 건네는 30분 위로 테이프 &amp; B면 답장 예시</button>
+        <button id="btn-sample-3" class="btn sample-btn" type="button" data-automint-run="sample_3">🎁 연말 소모임 '올해의 위로곡' 6인 마니또 릴레이 미리보기</button>
+      </div>
+    </section>
+
+    <!-- Secret / Time-Lock Unlock Gate (Shown only when opening a locked #tape= link) -->
+    <section id="tape-unlock-gate" class="card unlock-gate-box no-print" hidden>
+      <h2 id="unlock-gate-title">🔒 봉인된 카세트 편지가 도착했어요</h2>
+      <p id="unlock-gate-desc" class="helper-text"></p>
+      <div id="time-lock-countdown-wrap" style="margin-top:12px;" hidden>
+        <div class="side-badge" id="time-lock-badge">⏳ 타임캡슐 개봉까지 남은 시간</div>
+        <div id="time-lock-countdown" class="tabular-nums" style="font-size:1.75rem; font-weight:800; margin-top:8px;">00:00:00</div>
+      </div>
+      <div id="quiz-lock-wrap" style="margin-top:12px;" hidden>
+        <p id="quiz-lock-question" style="font-weight:700; margin:0 0 8px 0;"></p>
+        <div class="search-row">
+          <input id="input-unlock-answer" class="field-input" type="text" placeholder="비밀 질문의 답을 입력하세요">
+          <button id="btn-unlock-tape" class="btn btn-amber" type="button">🔓 편지 봉인 풀기</button>
+        </div>
+        <p id="quiz-lock-error" class="pass-feedback is-err" hidden></p>
+      </div>
+    </section>
+
+    <!-- Recipient Listening Room Banner & Queue (0% Ads inside playback zone) -->
+    <section id="listening-room" class="card no-print" hidden>
+      <div id="listening-banner" class="listening-banner"></div>
+      <div style="display:flex; flex-wrap:wrap; gap:10px; margin-top:12px;">
+        <button id="btn-start-sideb-reply" class="btn btn-rose btn-cta-lg" type="button">🔄 B면 채워서 답장 테이프 보내기</button>
+        <button id="btn-back-to-studio" class="btn btn-secondary" type="button">✏️ 나도 새 테이프 편지 쓰기</button>
+      </div>
+      <h3 id="listening-queue-heading" style="margin-top:16px;">수록곡 &amp; 라이너 노트 순서</h3>
+      <div id="listening-queue" class="listening-queue"></div>
+      <div id="listening-partner-strip" class="inline-partner-strip"></div>
+    </section>
+
+    <!-- Main 2-Column Studio Workbench -->
+    <div class="workbench-grid no-print">
+      <!-- Left Column: Studio Builder -->
+      <div style="display:flex; flex-direction:column; gap:16px; min-width:0;">
+        <section id="studio-builder" class="card">
+          <div style="display:flex; align-items:center; justify-content:space-between; gap:8px; flex-wrap:wrap; margin-bottom:10px;">
+            <h2 id="builder-heading" style="margin:0;">Side A 테이프 편지 꾸미기</h2>
+            <span id="composer-side-badge" class="side-badge">SIDE A 작성 중</span>
+          </div>
+
+          <div id="side-a-preserved-pill" class="privacy-badge" style="margin-bottom:12px;" hidden>
+            <span id="side-a-preserved-text">✓ A면 편지 보존됨 — 이제 빈 B면에 답장 곡과 메모를 채워 보세요!</span>
+          </div>
+
+          <div class="field-grid-2">
+            <div class="field-group">
+              <label id="lbl-tape-title" for="input-tape-title">카세트 제목</label>
+              <input id="input-tape-title" class="field-input" type="text" maxlength="80" placeholder="예: 비 오는 밤 너에게 건네는 4곡">
+            </div>
+            <div class="field-group">
+              <label id="lbl-cassette-spec" for="spec-chip-row">테이프 길이 규격</label>
+              <div id="spec-chip-row" class="chip-row" role="group" aria-label="Cassette Length">
+                <button type="button" class="pill-btn" data-spec="C-46">C-46 (23분/면)</button>
+                <button type="button" class="pill-btn is-active" data-spec="C-60">C-60 (30분/면)</button>
+                <button type="button" class="pill-btn" data-spec="C-90">C-90 (45분/면)</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="field-grid-2" style="margin-top:10px;">
+            <div class="field-group">
+              <label id="lbl-sender-name" for="input-sender-name">보내는 사람 닉네임</label>
+              <input id="input-sender-name" class="field-input" type="text" maxlength="40" placeholder="예: 서연">
+            </div>
+            <div class="field-group">
+              <label id="lbl-recipient-name" for="input-recipient-name">받는 사람 닉네임</label>
+              <input id="input-recipient-name" class="field-input" type="text" maxlength="40" placeholder="예: 민재">
+            </div>
+          </div>
+
+          <div class="field-group" style="margin-top:10px;">
+            <label id="lbl-tape-quote" for="input-tape-quote">테이프 한 줄 인사 (커버 &amp; 스토리 카드 문구)</label>
+            <input id="input-tape-quote" class="field-input" type="text" maxlength="160" placeholder="예: 말로 다 못한 마음을 노래 네 곡에 나눠 담았어.">
+          </div>
+
+          <div class="field-group" style="margin-top:12px;">
+            <label id="lbl-shell-theme">카세트 셸 &amp; J-카드 빈티지 테마 (12종)</label>
+            <div id="shell-theme-swatches" class="theme-swatches"></div>
+          </div>
+
+          <!-- Song Search -->
+          <div style="margin-top:16px; padding-top:14px; border-top:1px solid var(--border-paper);">
+            <h3 id="search-heading">1. 노래 &amp; 30초 미리듣기 검색</h3>
+            <p id="search-helper" class="helper-text">아티스트나 곡 제목을 검색해 30초 미리듣기가 담긴 곡을 카세트에 담으세요.</p>
+            <form id="track-search-form" class="search-row" style="margin-top:8px;">
+              <input id="input-track-search" class="field-input" type="search" placeholder="예: 아이유 밤편지, Billy Joel Vienna">
+              <button id="btn-track-search" class="btn btn-amber" type="submit">🔍 노래 찾기</button>
+            </form>
+            <div class="field-group" style="margin-top:8px;">
+              <label id="lbl-ref-url" for="input-ref-url">참고 링크 함께 기억하기 (선택 · 삭제되어도 선곡 정보는 링크 안에 안전하게 남아요)</label>
+              <input id="input-ref-url" class="field-input" type="url" placeholder="https://open.spotify.com/... 또는 감상 메모 링크 (선택)">
+            </div>
+            <div id="search-results-list" class="search-results-list"></div>
+          </div>
+
+          <!-- Composer Tracklist & Liner Notes -->
+          <div style="margin-top:16px; padding-top:14px; border-top:1px solid var(--border-paper);">
+            <h3 id="tracks-heading">2. 담은 곡 &amp; 라이너 노트 편지 쓰기</h3>
+            <p id="tracks-helper" class="helper-text">빈 페이지가 막막할 땐 각 곡의 질문 카드를 눌러 한두 줄만 적어 보세요.</p>
+            <div id="composer-tracklist" class="composer-tracklist"></div>
+            <div id="composer-partner-strip" class="inline-partner-strip"></div>
+          </div>
+
+          <!-- Optional Locking -->
+          <div id="tape-lock-options" style="margin-top:16px; padding-top:14px; border-top:1px solid var(--border-paper);">
+            <h3 id="lock-heading">3. 봉인 옵션 (선택)</h3>
+            <div class="chip-row" style="margin-bottom:10px;">
+              <button type="button" class="pill-btn is-active" data-lock="open" id="btn-lock-open">🔓 바로 열기</button>
+              <button type="button" class="pill-btn" data-lock="time" id="btn-lock-time">⏳ 특정 날짜·시간에 열기</button>
+              <button type="button" class="pill-btn" data-lock="quiz" id="btn-lock-quiz">🔑 비밀 질문으로 잠그기</button>
+            </div>
+            <div id="lock-time-fields" class="field-group" hidden>
+              <label id="lbl-unlock-datetime" for="input-unlock-datetime">열릴 날짜와 시간</label>
+              <input id="input-unlock-datetime" class="field-input" type="datetime-local">
+            </div>
+            <div id="lock-quiz-fields" class="field-grid-2" hidden>
+              <div class="field-group">
+                <label id="lbl-quiz-question" for="input-quiz-question">우리만 아는 비밀 질문</label>
+                <input id="input-quiz-question" class="field-input" type="text" maxlength="100" placeholder="예: 우리가 처음 같이 본 영화는?">
+              </div>
+              <div class="field-group">
+                <label id="lbl-quiz-answer" for="input-quiz-answer">비밀번호 정답</label>
+                <input id="input-quiz-answer" class="field-input" type="text" maxlength="60" placeholder="비밀번호로 잠긴 1회용 편지 링크 생성">
+              </div>
+            </div>
+          </div>
+
+          <!-- Seal CTAs -->
+          <div style="margin-top:16px; display:flex; flex-direction:column; gap:10px;">
+            <button id="btn-seal-side-a" class="btn btn-primary btn-cta-lg" type="button" data-automint-run="seal_side_a">📼 A면 편지 테이프 링크 만들기</button>
+            <button id="btn-seal-roundtrip-tape" class="btn btn-rose btn-cta-lg" type="button" data-automint-run="seal_side_b" hidden>💌 A+B면 완성 답장 테이프 링크 만들기</button>
+          </div>
+
+          <!-- Share Link Tray -->
+          <div id="share-link-tray" class="share-tray" hidden>
+            <p id="share-tray-title" style="margin:0 0 8px 0; font-weight:800;">🎉 나만의 카세트 편지 링크가 준비되었어요!</p>
+            <input id="output-tape-url" class="field-input" type="text" readonly aria-label="Generated Tape Link">
+            <div style="display:flex; flex-wrap:wrap; gap:8px; margin-top:8px;">
+              <button id="btn-copy-tape-link" class="btn btn-amber" type="button">🔗 편지 링크 복사하기</button>
+              <button id="btn-native-share-tape" class="btn btn-secondary" type="button">📲 카톡·메신저로 바로 보내기</button>
+              <button id="btn-save-to-vault" class="btn btn-sage" type="button">💾 내 기기 안심 서랍 저장</button>
+            </div>
+          </div>
+        </section>
+
+        <!-- Fixed Privacy Badge Directly Below Composer -->
+        <div id="privacy-badge" class="privacy-badge">
+          🔒 회원가입·서버 저장 0% — 내가 고른 노래와 속마음 편지는 외부 서버에 남지 않고 오직 이 링크 안에만 담깁니다
+        </div>
+      </div>
+
+      <!-- Right Column: Sticky Dual-Reel Cassette Deck + Time Gauge + Focused Liner Note -->
+      <aside class="workbench-right-sticky">
+        <section id="cassette-deck-widget" class="deck-tray" aria-label="Dual-Reel Cassette Deck">
+          <div class="cassette-flip-stage">
+            <div id="cassette-shell" class="cassette-shell">
+              <div class="shell-screws" aria-hidden="true">
+                <span class="screw"></span><span class="screw"></span>
+              </div>
+              <div class="cassette-label-card">
+                <div id="deck-label-stripe" class="label-stripe"></div>
+                <div class="label-header">
+                  <span id="deck-side-badge" class="side-badge">SIDE A</span>
+                  <span id="deck-spec-badge" class="spec-badge tabular-nums">C-60</span>
+                </div>
+                <div id="deck-tape-title" class="label-title">비 오는 새벽, 장거리 연인에게 보내는 Side A</div>
+                <div id="deck-tape-route" class="label-route">FROM 서연 → TO 민재</div>
+              </div>
+
+              <div class="reel-window">
+                <div class="reel-housing">
+                  <div id="reel-spool-left" class="tape-spool">
+                    <div id="reel-left" class="reel-sprocket"></div>
+                  </div>
+                </div>
+                <div class="tape-ribbon" id="deck-ribbon-label">HIGH BIAS · 7s LEADER</div>
+                <div class="reel-housing">
+                  <div id="reel-spool-right" class="tape-spool">
+                    <div id="reel-right" class="reel-sprocket"></div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="shell-screws" style="margin-top:6px; margin-bottom:0;" aria-hidden="true">
+                <span class="screw"></span><span class="screw"></span>
+              </div>
+            </div>
+          </div>
+
+          <div class="deck-now-playing">
+            <span id="deck-status-text">대기 중 · 30초 미리듣기 준비됨</span>
+            <span id="deck-time-elapsed" class="tabular-nums">00:00 / 00:30</span>
+          </div>
+          <div class="deck-progress-bar">
+            <div id="deck-progress-fill" class="deck-progress-fill"></div>
+          </div>
+
+          <div class="deck-controls">
+            <button id="btn-deck-prev" class="btn btn-secondary" type="button">⏮ 이전 곡</button>
+            <button id="btn-deck-play" class="btn btn-amber" type="button">▶ 30초 미리듣기 재생</button>
+            <button id="btn-deck-next" class="btn btn-secondary" type="button">⏭ 다음 곡</button>
+          </div>
+          <div class="deck-subcontrols">
+            <button id="btn-flip-side" class="btn btn-secondary" type="button">🔄 B면으로 뒤집기</button>
+            <button id="btn-ambient-toggle" class="btn btn-secondary" type="button">🌧️ 배경음: 끔</button>
+          </div>
+          <audio id="preview-audio" crossorigin="anonymous" preload="none"></audio>
+        </section>
+
+        <!-- Focused Single-Track Liner Note Card -->
+        <section id="active-liner-note-card" class="liner-focus-card" aria-live="polite">
+          <div class="liner-track-head">
+            <div id="active-track-art" class="track-artwork">🎵</div>
+            <div class="track-meta">
+              <div id="active-track-kicker" class="track-kicker tabular-nums">Track 01 of 04 · 04:13</div>
+              <div id="active-track-title" class="track-title">곡을 선택하거나 1초 샘플을 눌러보세요</div>
+              <div id="active-track-artist" class="track-artist">SideB TapeLetter</div>
+            </div>
+          </div>
+          <div id="active-track-note" class="liner-ruled-paper">
+            노래를 고르고 속마음 편지를 적으면, 받는 사람의 화면에 한 곡씩 이 종이 카드처럼 펼쳐집니다.
+          </div>
+          <div id="active-track-links" class="inline-partner-strip"></div>
+        </section>
+
+        <!-- C-46 / C-60 / C-90 Time Gauge -->
+        <section id="tape-time-gauge" class="gauge-box">
+          <div style="display:flex; align-items:center; justify-content:space-between; gap:8px; flex-wrap:wrap;">
+            <strong id="gauge-title">실물 테이프 녹음 시간 게이지</strong>
+            <span id="gauge-main-ratio" class="tabular-nums" style="font-weight:800;">00:07 / 30:00</span>
+          </div>
+          <div class="gauge-bar-track" aria-label="Cassette side time capacity">
+            <div class="gauge-leader-seg" title="실물 테이프 녹음 시 앞부분 무음 여유 시간 (7초)"></div>
+            <div id="gauge-music-seg" class="gauge-music-seg"></div>
+          </div>
+          <p id="gauge-status-text" class="helper-text tabular-nums">실물 테이프 녹음 시 앞부분 무음 여유 시간 (7초) 포함 · 여유롭게 녹음 가능</p>
+          <div id="gauge-overflow-actions" style="display:flex; flex-wrap:wrap; gap:8px; margin-top:8px;" hidden>
+            <button id="btn-upgrade-c90" class="btn btn-amber" type="button">C-90으로 바꾸기</button>
+            <button id="btn-move-overflow-sideb" class="btn btn-rose" type="button">넘치는 곡 B면으로 보내기</button>
+          </div>
+          <div style="margin-top:8px;">
+            <label style="display:inline-flex; align-items:center; gap:8px; min-height:44px; cursor:pointer; font-size:0.86rem; font-weight:700;">
+              <input id="toggle-track-gaps" type="checkbox">
+              <span id="lbl-track-gaps">곡 사이 2초 무음 간격 포함</span>
+            </label>
+          </div>
+          <div class="gauge-dual-badges">
+            <span id="badge-side-a-time" class="gauge-side-pill tabular-nums">Side A: 00:07 / 30:00</span>
+            <span id="badge-side-b-time" class="gauge-side-pill tabular-nums">Side B: 00:07 / 30:00</span>
+          </div>
+        </section>
+      </aside>
+    </div>
+
+    <!-- Secret Circle Match (Deterministic Derangement) -->
+    <section id="secret-circle-section" class="card no-print">
+      <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:8px;">
+        <h2 id="circle-heading" style="margin:0;">🎁 우리 모임 1:1 비밀 음악 마니또 매칭기</h2>
+        <span id="circle-limit-badge" class="pass-pill tabular-nums">무료 최대 6인 · 해금 24인 · Pro 30인</span>
+      </div>
+      <p id="circle-subtitle" class="helper-text" style="margin-top:6px;">
+        서버 저장 없이 내 브라우저 안에서 나를 제외한 1:1 비밀 음악 마니또 매칭 링크를 즉시 만들어 줍니다.
+      </p>
+
+      <div class="field-grid-2" style="margin-top:12px;">
+        <div class="field-group">
+          <label id="lbl-circle-theme" for="input-circle-theme">모임 테이프 주제</label>
+          <input id="input-circle-theme" class="field-input" type="text" maxlength="70" value="올해 나를 버티게 해준 위로곡">
+        </div>
+        <div class="field-group">
+          <label id="lbl-circle-members" for="input-circle-members">참여자 이름 (쉼표 또는 줄바꿈 구분)</label>
+          <textarea id="input-circle-members" class="field-textarea" placeholder="민지, 준호, 서연, 현우, 다은, 지훈"></textarea>
+        </div>
+      </div>
+
+      <div style="display:flex; flex-wrap:wrap; gap:8px; margin-top:10px;">
+        <button id="btn-run-circle-match" class="btn btn-primary" type="button" data-automint-run="circle_match">🎲 비밀 음악 마니또 링크 뽑기</button>
+        <button id="btn-prefill-circle-6" class="btn btn-secondary" type="button">👥 6인 모임 예시 채우기</button>
+      </div>
+      <div id="circle-links-list" class="circle-links-list"></div>
+    </section>
+
+    <!-- Export, 9:16 Story PNG, 1:1 Norelco J-Card Print & Vault Backup -->
+    <section id="export-studio-section" class="card no-print">
+      <h2 id="export-heading">📸 9:16 스토리 카드 저장 &amp; 🖨️ 실물 카세트 J-카드 1:1 인쇄</h2>
+      <div class="export-grid">
+        <div>
+          <canvas id="story-card-canvas" class="story-canvas-preview" width="1080" height="1920"></canvas>
+        </div>
+        <div style="display:flex; flex-direction:column; gap:12px; min-width:0;">
+          <p id="export-desc" class="helper-text">
+            내가 고른 곡과 속마음 문장을 9:16 인스타·카톡 스토리 카드 이미지로 저장하거나, 실제 카세트 케이스에 딱 맞는 101.6mm × 103.5mm J-카드를 인쇄할 수 있습니다.
+          </p>
+          <button id="btn-download-story-png" class="btn btn-amber btn-cta-lg" type="button">📸 9:16 인스타·카톡 스토리 카드 저장</button>
+          <button id="btn-print-jcard" class="btn btn-primary btn-cta-lg" type="button">🖨️ 실물 카세트 케이스(J-카드) 1:1 인쇄</button>
+
+          <!-- J-Card Studio Etsy Hook -->
+          <div id="jcard-partner-strip" class="inline-partner-strip"></div>
+
+          <!-- Rewarded Unlock Card (shown until reward or pass is active) -->
+          <div id="reward-unlock-card" class="reward-card">
+            <h3 id="reward-card-title" style="margin:0 0 6px 0;">🎁 무료로 실물 J-카드 인쇄 &amp; 24인 마니또 열기</h3>
+            <p id="reward-card-desc" class="helper-text">
+              9:16 스토리 카드를 친구에게 공유하거나 짧은 스폰서 안내를 확인하면 실물 J-카드 인쇄 PDF와 최대 24인 마니또 매칭이 즉시 무료로 열립니다.
+            </p>
+            <div style="display:flex; flex-direction:column; gap:8px; margin-top:10px;">
+              <button id="btn-unlock-share-story" class="btn btn-amber" type="button">📸 9:16 스토리 카드 공유하고 즉시 무료 열기</button>
+              <button id="btn-unlock-offerwall" class="btn btn-secondary" type="button">🎁 짧은 스폰서 안내 보고 인쇄 PDF·24인 마니또 무료 열기</button>
+              <button id="btn-open-pass-from-gate" class="btn btn-primary" type="button">광고 없이 12종 빈티지 테마 &amp; 무제한 J-카드 ($5~)</button>
+            </div>
+          </div>
+
+          <div id="reward-unlocked-pill" class="privacy-badge" hidden>
+            <span id="reward-unlocked-text">✓ 실물 1:1 J-카드 인쇄 PDF 및 최대 24인 마니또 기능이 무료로 열렸습니다!</span>
+          </div>
+
+          <!-- My Device Tape Vault Backup / Restore -->
+          <div style="border-top:1px solid var(--border-paper); padding-top:12px;">
+            <h3 id="vault-heading" style="margin:0 0 6px 0;">💾 내 기기 안심 서랍 &amp; 보관함 백업</h3>
+            <p id="vault-desc" class="helper-text">만든 테이프들을 이 기기 서랍에 모아두고, Pro 패스로 내 기기 보관함 백업 파일을 내려받거나 복원할 수 있습니다.</p>
+            <div id="vault-list" style="display:flex; flex-direction:column; gap:6px; margin:8px 0;"></div>
+            <div style="display:flex; flex-wrap:wrap; gap:8px;">
+              <button id="btn-export-vault" class="btn btn-secondary" type="button">📦 내 기기 보관함 백업 파일 저장 (Pro)</button>
+              <label class="btn btn-secondary" for="input-import-vault" style="margin:0;">
+                <span id="lbl-import-vault">📥 보관함 백업 불러오기 (Pro)</span>
+              </label>
+              <input id="input-import-vault" type="file" accept=".tapenote,.json" hidden>
+              <button id="btn-print-boxset" class="btn btn-secondary" type="button">🖨️ 보관함 멀티 박스셋 일괄 인쇄 (Pro)</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5 Context-Matched Affiliates -->
+    <section id="affiliate-section" class="card no-print">
+      <h2 id="affiliate-heading">아날로그 편지와 음악을 더 깊게 나누는 추천 큐레이션</h2>
+      <div id="affiliate-disclosure" class="affiliate-disclosure">파트너 제휴 안내 · 내 편지와 선곡, 무료 기능에는 어떤 광고·협찬도 반영되지 않습니다.</div>
+      <div id="affiliate-grid" class="affiliate-grid"></div>
+    </section>
+  </main>
+
+  <!-- 1:1 Physical Norelco J-Card Print Sheet (#print-jcard-sheet) -->
+  <section id="print-jcard-sheet" aria-label="1:1 Printable Norelco Cassette J-Card">
+    <div id="jcard-cut-box" class="jcard-blueprint-outer">
+      <span class="jcard-crop-tick jcard-crop-tl"></span>
+      <span class="jcard-crop-tick jcard-crop-tr"></span>
+      <span class="jcard-crop-tick jcard-crop-bl"></span>
+      <span class="jcard-crop-tick jcard-crop-br"></span>
+      <div id="jcard-panel-flap" class="jcard-panel-flap">
+        <div>
+          <strong id="print-spec-badge" class="tabular-nums">C-60</strong>
+          <div style="font-size:6pt; color:#475569;">7s Intro Buffer</div>
+        </div>
+        <div id="print-qr-box" class="jcard-qr-box"></div>
+        <div style="font-size:5.8pt; line-height:1.3;">Scan to hear Side A/B &amp; liner notes</div>
+      </div>
+      <div id="jcard-panel-spine" class="jcard-panel-spine">
+        <div id="print-spine-text" class="jcard-spine-inner tabular-nums">SideB TapeLetter · C-60</div>
+      </div>
+      <div id="jcard-panel-front" class="jcard-panel-front">
+        <div>
+          <div id="print-front-stripe" class="jcard-front-stripe"></div>
+          <h2 id="print-front-title" class="jcard-front-title">SideB TapeLetter</h2>
+          <p id="print-front-route" class="jcard-front-route">From → To</p>
+          <ul id="print-front-tracks" class="jcard-track-list tabular-nums"></ul>
+        </div>
+        <div style="font-size:6pt; color:#64748B; border-top:0.2mm solid #E2E8F0; padding-top:1.5mm; display:flex; justify-content:space-between;">
+          <span>SideB TapeLetter</span>
+          <span id="print-front-timing" class="tabular-nums"></span>
+        </div>
+      </div>
+    </div>
+
+    <div id="jcard-inner-liner-insert" class="jcard-inner-liner-insert">
+      <strong id="print-insert-heading">Inside Tracklist &amp; Liner Notes</strong>
+      <div id="print-insert-body" style="margin-top:2mm;"></div>
+    </div>
+
+    <div id="print-cue-sheet" class="print-cue-sheet" hidden>
+      <strong id="print-cue-heading">실물 카세트 녹음용 타임 큐시트 (7초 앞부분 무음 여유 포함)</strong>
+      <div id="print-cue-body" class="tabular-nums" style="margin-top:2mm;"></div>
+    </div>
+
+    <div id="print-boxset-extra"></div>
+  </section>
+
+  <!-- Offerwall Modal -->
+  <div id="offerwall-modal" class="modal-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="offerwall-title">
+    <div class="modal-card">
+      <div class="modal-head">
+        <h2 id="offerwall-title" style="margin:0;">🎁 무료 열람권 — 파트너 스포트라이트</h2>
+        <button id="btn-close-offerwall" class="btn btn-secondary" type="button">닫기</button>
+      </div>
+      <p id="offerwall-desc" class="helper-text">
+        잠시만 기다려 주시면 실물 1:1 노렐코 J-카드 인쇄 PDF와 최대 24인 비밀 음악 마니또 매칭 기능이 즉시 무료로 열립니다.
+      </p>
+      <div style="margin:14px 0; padding:14px; border-radius:12px; background:var(--bg-cassette-tray); text-align:center;">
+        <div id="offerwall-countdown" class="tabular-nums" style="font-size:1.35rem; font-weight:800; color:var(--accent-amber-deep);">5초 후 무료 열기 버튼이 활성화됩니다...</div>
+      </div>
+      <button id="btn-offerwall-complete" class="btn btn-amber btn-cta-lg" type="button" disabled>지금 무료로 열기</button>
+    </div>
+  </div>
+
+  <!-- Polar Pass Modal -->
+  <div id="pass-modal" class="modal-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="pass-modal-title">
+    <div class="modal-card">
+      <div class="modal-head">
+        <h2 id="pass-modal-title" style="margin:0;">내 기기에서 패스 번호로 바로 잠금 해제</h2>
+        <button id="btn-close-pass-modal" class="btn btn-secondary" type="button">닫기</button>
+      </div>
+      <p id="pass-modal-sub" class="helper-text">
+        회원가입·앱 설치 없이 1회 구매로 바로 소장하세요. 결제 후 이메일로 받은 패스 번호를 아래에 붙여넣으면 즉시 적용됩니다.
+      </p>
+
+      <div class="table-scroll-wrap">
+        <table class="tier-table">
+          <thead>
+            <tr>
+              <th id="tbl-feat">혜택</th>
+              <th id="tbl-free">무료 ($0)</th>
+              <th id="tbl-starter">Starter ($5)</th>
+              <th id="tbl-pro">Circle Pro ($15)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td id="tbl-r1">A/B면 릴레이 편지 + 30초 미리듣기 + 6인 마니또</td>
+              <td>✓</td>
+              <td>✓</td>
+              <td>✓</td>
+            </tr>
+            <tr>
+              <td id="tbl-r2">광고 제거 + 빈티지 12종 테마 + 무제한 1:1 J-카드 PDF</td>
+              <td id="tbl-preview">미리보기</td>
+              <td>✓</td>
+              <td>✓</td>
+            </tr>
+            <tr>
+              <td id="tbl-r3">최대 30인 마니또 + 보관함 백업/복원 + 박스셋 &amp; 녹음 큐시트</td>
+              <td>—</td>
+              <td>—</td>
+              <td>✓</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(220px, 1fr)); gap:10px; margin:12px 0;">
+        <a id="btn-buy-starter-pass" class="btn btn-amber" href="https://polar.sh/" target="_blank" rel="noopener noreferrer">Starter Keepsake 패스 ($5)</a>
+        <a id="btn-buy-circle-pass" class="btn btn-primary" href="https://polar.sh/" target="_blank" rel="noopener noreferrer">Circle Archive Pro ($15)</a>
+      </div>
+
+      <div class="field-group">
+        <label id="lbl-pass-code" for="input-pass-code">이미 패스 번호가 있다면 아래에 입력해 주세요:</label>
+        <input id="input-pass-code" class="field-input" type="text" placeholder="SBT5-XXXX-XXXX / SBTPRO-XXXX-XXXX">
+      </div>
+      <div style="display:flex; flex-wrap:wrap; gap:8px; margin-top:10px;">
+        <button id="btn-activate-pass" class="btn btn-sage" type="button">패스 번호로 잠금 해제</button>
+        <button id="btn-deactivate-pass" class="btn btn-secondary" type="button">패스 해제</button>
+      </div>
+      <p id="pass-feedback" class="pass-feedback" hidden></p>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div id="toast-banner" class="toast-banner" hidden role="status" aria-live="polite"></div>
+
+  <!-- Footer -->
+  <footer class="site-footer no-print">
+    <div class="container footer-inner">
+      <div>
+        <strong>SideB TapeLetter (SideB 테이프레터)</strong>
+        <p id="footer-legal-notice" class="footer-legal">
+          본 서비스는 지인·연인·모임 간 자발적 링크 공유로 작동하는 비동기 음악 편지 및 카세트 인쇄 도구입니다. 불특정 다수 실시간 랜덤 채팅 기능을 제공하지 않으며, 모든 음악 미리듣기는 공식 iTunes 30초 미리듣기 및 정식 스트리밍(Apple Music·Spotify) 링크로만 연결됩니다(음원 파일 불법 복제·다운로드 미지원).
+        </p>
+      </div>
+      <div id="footer-sister-links" class="footer-links">
+        <a href="https://leonard1021-bot.github.io/chemisaju/" target="_blank" rel="noopener noreferrer">ChemiSaju Card (오행 케미 네컷)</a>
+        <a href="https://leonard1021-bot.github.io/noadbitesatlas/" target="_blank" rel="noopener noreferrer">NoAdBites Atlas (광고 0% 찐맛집 북)</a>
+        <a href="https://leonard1021-bot.github.io/childmyungri/" target="_blank" rel="noopener noreferrer">아이기질 명리연구소 (ChildMyungri Lab)</a>
+        <a href="https://leonard1021-bot.github.io/" target="_blank" rel="noopener noreferrer">AutoMint Labs Storefront</a>
+        <a href="sitemap.xml">Sitemap</a>
+      </div>
+    </div>
+  </footer>
+
+  <script defer src="assets/tape_engine.js"></script>
+  <script defer src="assets/app.js"></script>
+  <script defer src="/telemetry.js" data-pipeline="sidebtapeletter"></script>
+</body>
+</html>

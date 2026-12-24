@@ -1,0 +1,13 @@
+{
+  "ok": true,
+  "pipeline_id": "sidebtapeletter",
+  "idea_id": "IDEA-20261224-065",
+  "built_at": "2026-12-24T12:15:31Z",
+  "refreshed_itunes_tracks": 0,
+  "health_url": "https://leonard1021-bot.github.io/sidebtapeletter/v1/meta.json",
+  "freshness_glob": "pipelines/sidebtapeletter/dist/data/sample_tapes.json",
+  "pseo_pages": 100,
+  "occasions_pages": 36,
+  "cassettes_pages": 32,
+  "playlists_pages": 32
+}

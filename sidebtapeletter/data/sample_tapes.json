@@ -1,0 +1,335 @@
+{
+  "version": "1.0",
+  "refreshed_at": "2026-12-24T12:10:34Z",
+  "samples": [
+    {
+      "id": "sample_1",
+      "key": "rainy_dawn_lover",
+      "cassetteSpec": "C-46",
+      "shellTheme": "sunset",
+      "ambience": "both",
+      "includeTrackGaps": false,
+      "title_ko": "비 오는 새벽, 장거리 연인에게 보내는 Side A",
+      "title_en": "Rainy Dawn Mixtape for a Long-Distance Lover",
+      "sender_ko": "서연 (서울 02:15)",
+      "sender_en": "Seoyeon (Seoul 02:15 AM)",
+      "recipient_ko": "민재 (밴쿠버)",
+      "recipient_en": "Minjae (Vancouver)",
+      "quote_ko": "시차 16시간 너머로, 오늘 밤 네 창문 앞에도 같은 비가 내렸으면.",
+      "quote_en": "Across a 16-hour gap, wishing the same gentle rain finds your window tonight.",
+      "sideA": [
+        {
+          "trackId": "s1-a1",
+          "title": "Through the Night (밤편지)",
+          "artist": "IU",
+          "album": "Palette",
+          "durationSec": 253,
+          "searchQuery": "IU Through the Night",
+          "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/94/ec/24/94ec2442-5add-d1ca-5eba-37f1298abfbc/cover_KM0005225_1.jpg/100x100bb.jpg",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/85/45/de/8545de32-479c-1424-9dce-5694ad9f5235/mzaf_12278878103860208085.plus.aac.p.m4a",
+          "externalUrl": "https://music.apple.com/us/album/through-the-night/1229073300?i=1229073406&uo=4",
+          "note_ko": "시차가 16시간이나 나지만, 자기 전 이 첫 소절을 들을 때만큼은 같은 방 불을 끄고 나란히 누운 기분이 들어.",
+          "note_en": "Even with 16 hours between us, the opening guitar always feels like turning off the same lamp together."
+        },
+        {
+          "trackId": "s1-a2",
+          "title": "instagram",
+          "artist": "DEAN",
+          "album": "instagram - Single",
+          "durationSec": 256,
+          "searchQuery": "DEAN instagram",
+          "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/4b/88/7b/4b887b5a-52d6-20ba-8335-1f2e5c6e3d80/00602567369639.rgb.jpg/100x100bb.jpg",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/94/37/4e/94374ea0-8317-2abf-c27f-6ef60b2beb78/mzaf_15246953119317969504.plus.aac.p.m4a",
+          "externalUrl": "https://music.apple.com/us/album/instagram/1445151907?i=1445152073&uo=4",
+          "note_ko": "다들 잠든 새벽에 네 사진첩만 한참 들여다보다가, 결국 안부 대신 이 노래를 첫 번째로 골랐어.",
+          "note_en": "Scrolling your old photos past midnight made me pick this track instead of another short text."
+        },
+        {
+          "trackId": "s1-a3",
+          "title": "Here With Me",
+          "artist": "d4vd",
+          "album": "Petals to Thorns",
+          "durationSec": 242,
+          "searchQuery": "d4vd Here With Me",
+          "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d6/83/1a/d6831a94-4e8f-5b23-df44-a313eb358257/23UMGIM33457.rgb.jpg/100x100bb.jpg",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bf/a3/6d/bfa36d9c-8e41-e05f-8a2b-970c9b21c695/mzaf_9987737564511061938.plus.aac.p.m4a",
+          "externalUrl": "https://music.apple.com/us/album/here-with-me/1842475574?i=1842475577&uo=4",
+          "note_ko": "거리가 멀수록 오히려 조용한 노래가 오래 남더라. 다음 달 공항에서 내릴 때 꼭 이어폰 한쪽씩 나눠 끼자.",
+          "note_en": "Distance makes quiet songs stay longer. Let's share one pair of earbuds the moment you land next month."
+        },
+        {
+          "trackId": "s1-a4",
+          "title": "Square (2017)",
+          "artist": "Yerin Baek",
+          "album": "Every letter I sent you.",
+          "durationSec": 262,
+          "searchQuery": "Yerin Baek Square",
+          "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/ca/58/77/ca5877d9-2e1e-0456-c3b2-7704e423dc70/Every_letter_I_sent_you_3000.jpg/100x100bb.jpg",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/58/38/01/58380131-0613-470a-df50-366756ad343f/mzaf_299567716638719768.plus.aac.p.m4a",
+          "externalUrl": "https://music.apple.com/us/album/square-2017/1490544506?i=1490544823&uo=4",
+          "note_ko": "마지막 곡은 따뜻하게. B면은 네가 그쪽에서 자주 듣는 새벽 노래로 채워서 돌려보내 줘!",
+          "note_en": "Ending Side A on a warm note—fill Side B with the late-night songs keeping you company over there!"
+        }
+      ],
+      "sideB": []
+    },
+    {
+      "id": "sample_2",
+      "key": "burnout_bestie_roundtrip",
+      "cassetteSpec": "C-60",
+      "shellTheme": "retro_cream",
+      "ambience": "tape",
+      "includeTrackGaps": true,
+      "title_ko": "지친 친구에게 건네는 30분 위로 & B면 답장 테이프",
+      "title_en": "30-Min Comfort Tape + Bestie Side B Reply",
+      "sender_ko": "지우",
+      "sender_en": "Jiwoo",
+      "recipient_ko": "하은",
+      "recipient_en": "Haeun",
+      "quote_ko": "해결책 대신 네 편이 되어주는 4곡, 그리고 하은이가 채워 돌려준 B면.",
+      "quote_en": "Four songs to sit beside you without fixing anything—plus Haeun's Side B reply.",
+      "sideA": [
+        {
+          "trackId": "s2-a1",
+          "title": "Breathe (한숨)",
+          "artist": "LEE HI",
+          "album": "SEOULITE",
+          "durationSec": 289,
+          "searchQuery": "LEE HI Breathe",
+          "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/6a/02/68/6a0268e0-ebb8-234d-7b16-20de470ced4d/LEEHI_HALF01_4000.jpg/100x100bb.jpg",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/32/df/a9/32dfa906-46bd-d850-643c-eca65c6f9b4a/mzaf_13487126979164441054.plus.aac.p.m4a",
+          "externalUrl": "https://music.apple.com/us/album/breathe/1315575138?i=1315576194&uo=4",
+          "note_ko": "이번 주 내내 야근하느라 한숨 쉴 틈도 없었지. 오늘 퇴근길엔 아무 생각 말고 이 곡부터 틀어.",
+          "note_en": "You barely caught a breath all week. Press play on your commute home and let your shoulders drop."
+        },
+        {
+          "trackId": "s2-a2",
+          "title": "Consolation (위로)",
+          "artist": "Kwon Jin Ah",
+          "album": "The Way For Us",
+          "durationSec": 197,
+          "searchQuery": "Kwon Jin Ah Consolation",
+          "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/9c/11/6b/9c116b44-7e03-e7e2-4204-b7b2552e1413/8809658315434_Cover.jpg/100x100bb.jpg",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0a/b5/46/0ab54672-ae7f-0238-4ebf-19e68c0903c3/mzaf_7955799526832886129.plus.aac.p.m4a",
+          "externalUrl": "https://music.apple.com/us/album/consolation-instrumental/1689554570?i=1689554572&uo=4",
+          "note_ko": "괜찮아질 거라는 뻔한 말보다 그냥 조용히 곁에 앉아 주는 목소리가 필요할 것 같아서.",
+          "note_en": "Skipping empty pep talks—this voice simply sits quietly next to you."
+        },
+        {
+          "trackId": "s2-a3",
+          "title": "Vienna",
+          "artist": "Billy Joel",
+          "album": "The Stranger",
+          "durationSec": 214,
+          "searchQuery": "Billy Joel Vienna",
+          "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/37/68/4c/37684c52-dbdf-9bfe-0d87-07492f43dc4c/dj.gmcbwich.jpg/100x100bb.jpg",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e8/d2/03/e8d203cc-ce97-278b-5abb-c6de33d36d37/mzaf_5153648922176185845.plus.aac.p.m4a",
+          "externalUrl": "https://music.apple.com/us/album/vienna/158617952?i=158618071&uo=4",
+          "note_ko": "조급해질 때마다 나도 꺼내 듣는 노래야. 우리 아직 천천히 가도 충분해.",
+          "note_en": "My go-to reminder whenever panic kicks in—we have plenty of time to figure things out."
+        },
+        {
+          "trackId": "s2-a4",
+          "title": "Welcome to the Show",
+          "artist": "DAY6",
+          "album": "Fourever",
+          "durationSec": 217,
+          "searchQuery": "DAY6 Welcome to the Show",
+          "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9e/e8/6e/9ee86ed8-4dcf-ac99-e49a-95fb2151b4ac/8809928951515_Cover.jpg/100x100bb.jpg",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e2/d9/4b/e2d94b91-40b9-d593-763b-865408a1a8a2/mzaf_5679442959121899331.plus.aac.p.m4a",
+          "externalUrl": "https://music.apple.com/us/album/welcome-to-the-show/1732319005?i=1732319011&uo=4",
+          "note_ko": "네 번째 곡은 조금 힘나는 비트로 마무리! 주말에 카페에서 만나면 B면 답장 곡도 들려줘.",
+          "note_en": "Closing Side A with brighter drums—send back your Side B picks before our Saturday coffee!"
+        }
+      ],
+      "sideB": [
+        {
+          "trackId": "s2-b1",
+          "title": "A Journey (사건의 지평선 / 한 페이지가 될 수 있게)",
+          "artist": "DAY6",
+          "album": "The Book of Us : Gravity",
+          "durationSec": 206,
+          "searchQuery": "DAY6 Time of Our Life",
+          "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/7c/51/b4/7c51b4a5-a049-ed9c-126f-2eac310060d1/738676857337_Cover.jpg/100x100bb.jpg",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d3/0a/16/d30a1693-6cfc-004d-7415-3a8a9ed0ef1d/mzaf_2368053571738456111.plus.aac.p.m4a",
+          "externalUrl": "https://music.apple.com/us/album/time-of-our-life/1689325535?i=1689325541&uo=4",
+          "note_ko": "[하은의 B면 답장] 진짜 고마워 지우야. A면 들으면서 지하철에서 울컥하다가 이 곡으로 기운 냈어!",
+          "note_en": "[Haeun's Side B Reply] Thank you so much—teared up on the subway during Side A, then bounced right back with this."
+        },
+        {
+          "trackId": "s2-b2",
+          "title": "Love Wins All",
+          "artist": "IU",
+          "album": "The Winning",
+          "durationSec": 271,
+          "searchQuery": "IU Love wins all",
+          "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/e3/56/1e/e3561eb5-de12-790d-569b-53fa22e6b491/cover_KM0019422_1.jpg/100x100bb.jpg",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/94/79/f5/9479f56a-ac54-6449-3603-0645090bb3c1/mzaf_7391528050042328078.plus.aac.p.m4a",
+          "externalUrl": "https://music.apple.com/us/album/love-wins-all/1726888401?i=1726888402&uo=4",
+          "note_ko": "네가 골라준 노래들 덕분에 이번 주말엔 숨이 트인다. 토요일에 내가 제일 맛있는 라떼 살게.",
+          "note_en": "Your tape gave me room to breathe again. Coffee is on me this Saturday!"
+        },
+        {
+          "trackId": "s2-b3",
+          "title": "Put Your Records On",
+          "artist": "Corinne Bailey Rae",
+          "album": "Corinne Bailey Rae",
+          "durationSec": 215,
+          "searchQuery": "Corinne Bailey Rae Put Your Records On",
+          "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/d9/cd/24/d9cd2461-82dc-9f9f-6ed3-86bb75d110b9/13UABIM50290.rgb.jpg/100x100bb.jpg",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/14/11/7c/14117c12-0c9c-d572-c9c9-a8e79db05c2e/mzaf_11291964297103309777.plus.aac.p.m4a",
+          "externalUrl": "https://music.apple.com/us/album/put-your-records-on/724883560?i=724884380&uo=4",
+          "note_ko": "우리 다음 달엔 꼭 한강 돗자리 펴고 이 노래 틀어놓자. 답장 B면 완성!",
+          "note_en": "Next month let's spread a picnic mat by the river with this playing. Side B sealed!"
+        }
+      ]
+    }
+  ],
+  "sample_circle": {
+    "id": "sample_3",
+    "theme_ko": "올해 나를 버티게 해준 위로곡",
+    "theme_en": "The Comfort Song That Carried Me This Year",
+    "members": [
+      "민지",
+      "준호",
+      "서연",
+      "현우",
+      "다은",
+      "지훈"
+    ]
+  },
+  "fallback_catalog": [
+    {
+      "trackId": "fb-1",
+      "title": "Through the Night (밤편지)",
+      "artist": "IU",
+      "album": "Palette",
+      "durationSec": 253,
+      "searchQuery": "IU Through the Night",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/94/ec/24/94ec2442-5add-d1ca-5eba-37f1298abfbc/cover_KM0005225_1.jpg/100x100bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/85/45/de/8545de32-479c-1424-9dce-5694ad9f5235/mzaf_12278878103860208085.plus.aac.p.m4a",
+      "externalUrl": "https://music.apple.com/us/album/through-the-night/1229073300?i=1229073406&uo=4"
+    },
+    {
+      "trackId": "fb-2",
+      "title": "Square (2017)",
+      "artist": "Yerin Baek",
+      "album": "Every letter I sent you.",
+      "durationSec": 262,
+      "searchQuery": "Yerin Baek Square",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/ca/58/77/ca5877d9-2e1e-0456-c3b2-7704e423dc70/Every_letter_I_sent_you_3000.jpg/100x100bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/58/38/01/58380131-0613-470a-df50-366756ad343f/mzaf_299567716638719768.plus.aac.p.m4a",
+      "externalUrl": "https://music.apple.com/us/album/square-2017/1490544506?i=1490544823&uo=4"
+    },
+    {
+      "trackId": "fb-3",
+      "title": "Breathe (한숨)",
+      "artist": "LEE HI",
+      "album": "SEOULITE",
+      "durationSec": 289,
+      "searchQuery": "LEE HI Breathe",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/6a/02/68/6a0268e0-ebb8-234d-7b16-20de470ced4d/LEEHI_HALF01_4000.jpg/100x100bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/32/df/a9/32dfa906-46bd-d850-643c-eca65c6f9b4a/mzaf_13487126979164441054.plus.aac.p.m4a",
+      "externalUrl": "https://music.apple.com/us/album/breathe/1315575138?i=1315576194&uo=4"
+    },
+    {
+      "trackId": "fb-4",
+      "title": "Every Day, Every Moment (모든 날, 모든 순간)",
+      "artist": "Paul Kim",
+      "album": "Should We Kiss First? OST",
+      "durationSec": 210,
+      "searchQuery": "Paul Kim Every Day Every Moment",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/fb/45/a5/fb45a5f3-e172-f3c7-05df-733d16c8fc31/OST3_A_Fin.jpg/100x100bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fd/02/65/fd026582-acff-107b-657e-725e82ade606/mzaf_13214848125267621317.plus.aac.p.m4a",
+      "externalUrl": "https://music.apple.com/us/album/every-day-every-moment/1360245436?i=1360245440&uo=4"
+    },
+    {
+      "trackId": "fb-5",
+      "title": "Time of Our Life (한 페이지가 될 수 있게)",
+      "artist": "DAY6",
+      "album": "The Book of Us : Gravity",
+      "durationSec": 206,
+      "searchQuery": "DAY6 Time of Our Life",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/7c/51/b4/7c51b4a5-a049-ed9c-126f-2eac310060d1/738676857337_Cover.jpg/100x100bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d3/0a/16/d30a1693-6cfc-004d-7415-3a8a9ed0ef1d/mzaf_2368053571738456111.plus.aac.p.m4a",
+      "externalUrl": "https://music.apple.com/us/album/time-of-our-life/1689325535?i=1689325541&uo=4"
+    },
+    {
+      "trackId": "fb-6",
+      "title": "Vienna",
+      "artist": "Billy Joel",
+      "album": "The Stranger",
+      "durationSec": 214,
+      "searchQuery": "Billy Joel Vienna",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/37/68/4c/37684c52-dbdf-9bfe-0d87-07492f43dc4c/dj.gmcbwich.jpg/100x100bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e8/d2/03/e8d203cc-ce97-278b-5abb-c6de33d36d37/mzaf_5153648922176185845.plus.aac.p.m4a",
+      "externalUrl": "https://music.apple.com/us/album/vienna/158617952?i=158618071&uo=4"
+    },
+    {
+      "trackId": "fb-7",
+      "title": "Here With Me",
+      "artist": "d4vd",
+      "album": "Petals to Thorns",
+      "durationSec": 242,
+      "searchQuery": "d4vd Here With Me",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d6/83/1a/d6831a94-4e8f-5b23-df44-a313eb358257/23UMGIM33457.rgb.jpg/100x100bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bf/a3/6d/bfa36d9c-8e41-e05f-8a2b-970c9b21c695/mzaf_9987737564511061938.plus.aac.p.m4a",
+      "externalUrl": "https://music.apple.com/us/album/here-with-me/1842475574?i=1842475577&uo=4"
+    },
+    {
+      "trackId": "fb-8",
+      "title": "Put Your Records On",
+      "artist": "Corinne Bailey Rae",
+      "album": "Corinne Bailey Rae",
+      "durationSec": 215,
+      "searchQuery": "Corinne Bailey Rae Put Your Records On",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/d9/cd/24/d9cd2461-82dc-9f9f-6ed3-86bb75d110b9/13UABIM50290.rgb.jpg/100x100bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/14/11/7c/14117c12-0c9c-d572-c9c9-a8e79db05c2e/mzaf_11291964297103309777.plus.aac.p.m4a",
+      "externalUrl": "https://music.apple.com/us/album/put-your-records-on/724883560?i=724884380&uo=4"
+    },
+    {
+      "trackId": "fb-9",
+      "title": "Lover",
+      "artist": "Taylor Swift",
+      "album": "Lover",
+      "durationSec": 221,
+      "searchQuery": "Taylor Swift Lover",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/49/3d/ab/493dab54-f920-9043-6181-80993b8116c9/19UMGIM53909.rgb.jpg/100x100bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e0/db/47/e0db47b0-7f70-0631-0414-cd4777d2fb3e/mzaf_6362891154838442638.plus.aac.p.m4a",
+      "externalUrl": "https://music.apple.com/us/album/lover/1468058165?i=1468058173&uo=4"
+    },
+    {
+      "trackId": "fb-10",
+      "title": "Event Horizon (사건의 지평선)",
+      "artist": "YOUNHA",
+      "album": "END THEORY : Final Edition",
+      "durationSec": 301,
+      "searchQuery": "YOUNHA Event Horizon",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/43/cd/c8/43cdc862-d91b-de64-9d21-e6f6a16fbf61/cover_KM0014976_1.jpg/100x100bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/32/dd/f3/32ddf3ff-8170-bae6-043c-5a50d02705c4/mzaf_11074393104542524889.plus.aac.p.m4a",
+      "externalUrl": "https://music.apple.com/us/album/event-horizon/1616649347?i=1616649362&uo=4"
+    },
+    {
+      "trackId": "fb-11",
+      "title": "Spring Snow (봄눈)",
+      "artist": "10CM",
+      "album": "Lovely Runner OST",
+      "durationSec": 202,
+      "searchQuery": "10CM Spring Snow",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/13/e6/e8/13e6e889-c2a5-95f0-2936-5c3994fb306e/888272134100_Cover.jpg/100x100bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e6/ee/24/e6ee24b1-7959-3147-99a9-13fed1e79c82/mzaf_5619028880338461192.plus.aac.p.m4a",
+      "externalUrl": "https://music.apple.com/us/album/spring-snow/1745664123?i=1745664127&uo=4"
+    },
+    {
+      "trackId": "fb-12",
+      "title": "Fly Me to the Moon",
+      "artist": "Frank Sinatra",
+      "album": "It Might as Well Be Swing",
+      "durationSec": 148,
+      "searchQuery": "Frank Sinatra Fly Me to the Moon",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3a/37/1a/3a371a7e-33fe-85db-0616-0c57ef26fb42/13UAEIM06265.rgb.jpg/100x100bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/88/30/08/8830086e-a020-d902-6c9f-90dfeec6e1d4/mzaf_14335189078733210073.plus.aac.p.m4a",
+      "externalUrl": "https://music.apple.com/us/album/fly-me-to-the-moon-feat-count-basie-and-his-orchestra/1440858119?i=1440858129&uo=4"
+    }
+  ]
+}

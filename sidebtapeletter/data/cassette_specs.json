@@ -1,0 +1,187 @@
+{
+  "leader_offset_sec": 7,
+  "track_gap_sec": 2,
+  "specs": {
+    "C-46": {
+      "id": "C-46",
+      "total_minutes": 46,
+      "side_minutes": 23,
+      "side_seconds": 1380,
+      "usable_seconds": 1373,
+      "label_ko": "C-46 (한 면 23분 · 4~6곡 컴팩트 편지)",
+      "label_en": "C-46 (23 min/side · 4–6 song intimate letter)"
+    },
+    "C-60": {
+      "id": "C-60",
+      "total_minutes": 60,
+      "side_minutes": 30,
+      "side_seconds": 1800,
+      "usable_seconds": 1793,
+      "label_ko": "C-60 (한 면 30분 · 가장 표준적인 믹스테이프)",
+      "label_en": "C-60 (30 min/side · classic mixtape standard)"
+    },
+    "C-90": {
+      "id": "C-90",
+      "total_minutes": 90,
+      "side_minutes": 45,
+      "side_seconds": 2700,
+      "usable_seconds": 2693,
+      "label_ko": "C-90 (한 면 45분 · 긴 밤의 플레이리스트 편지)",
+      "label_en": "C-90 (45 min/side · deep late-night anthology)"
+    }
+  },
+  "jcard_mm": {
+    "height_mm": 101.6,
+    "total_width_mm": 103.5,
+    "flap_width_mm": 25.8,
+    "spine_width_mm": 12.7,
+    "front_width_mm": 65.0,
+    "qr_size_mm": 18.0
+  },
+  "shell_themes": [
+    {
+      "id": "retro_cream",
+      "name_ko": "레트로 크림",
+      "name_en": "Retro Cream",
+      "free": true,
+      "shellBg": "#F5EFE4",
+      "labelBg": "#FFFFFF",
+      "stripeA": "#D97706",
+      "stripeB": "#BE123C",
+      "ink": "#1E293B",
+      "windowBg": "#292524"
+    },
+    {
+      "id": "sunset",
+      "name_ko": "선셋 앰버",
+      "name_en": "Sunset Amber",
+      "free": false,
+      "shellBg": "#FDE68A",
+      "labelBg": "#FFFBEB",
+      "stripeA": "#EA580C",
+      "stripeB": "#BE123C",
+      "ink": "#1E293B",
+      "windowBg": "#27272A"
+    },
+    {
+      "id": "translucent_smoke",
+      "name_ko": "트랜스 스모크",
+      "name_en": "Translucent Smoke",
+      "free": false,
+      "shellBg": "#475569",
+      "labelBg": "#F8FAFC",
+      "stripeA": "#D97706",
+      "stripeB": "#0F766E",
+      "ink": "#0F172A",
+      "windowBg": "#0F172A"
+    },
+    {
+      "id": "hanji_edition",
+      "name_ko": "한지 에디션",
+      "name_en": "Hanji Edition",
+      "free": false,
+      "shellBg": "#EFE9DC",
+      "labelBg": "#FAF7F2",
+      "stripeA": "#0F766E",
+      "stripeB": "#B45309",
+      "ink": "#1E293B",
+      "windowBg": "#292524"
+    },
+    {
+      "id": "neon_90s",
+      "name_ko": "90s 네온 로즈",
+      "name_en": "90s Neon Rose",
+      "free": false,
+      "shellBg": "#FCE7F3",
+      "labelBg": "#FFFFFF",
+      "stripeA": "#DB2777",
+      "stripeB": "#0284C7",
+      "ink": "#1E293B",
+      "windowBg": "#1E1B4B"
+    },
+    {
+      "id": "midnight_indigo",
+      "name_ko": "미드나잇 인디고",
+      "name_en": "Midnight Indigo",
+      "free": false,
+      "shellBg": "#312E81",
+      "labelBg": "#EEF2FF",
+      "stripeA": "#F59E0B",
+      "stripeB": "#E11D48",
+      "ink": "#1E1B4B",
+      "windowBg": "#111827"
+    },
+    {
+      "id": "mint_soda",
+      "name_ko": "민트 소다",
+      "name_en": "Mint Soda",
+      "free": false,
+      "shellBg": "#CCFBF1",
+      "labelBg": "#FFFFFF",
+      "stripeA": "#0F766E",
+      "stripeB": "#D97706",
+      "ink": "#134E4A",
+      "windowBg": "#1F2937"
+    },
+    {
+      "id": "kraft_paper",
+      "name_ko": "크라프트 빈티지",
+      "name_en": "Kraft Paper",
+      "free": false,
+      "shellBg": "#D6B892",
+      "labelBg": "#FAF7F2",
+      "stripeA": "#92400E",
+      "stripeB": "#9F1239",
+      "ink": "#292524",
+      "windowBg": "#1C1917"
+    },
+    {
+      "id": "cherry_blossom",
+      "name_ko": "체리 블라썸",
+      "name_en": "Cherry Blossom",
+      "free": false,
+      "shellBg": "#FFE4E6",
+      "labelBg": "#FFF1F2",
+      "stripeA": "#BE123C",
+      "stripeB": "#D97706",
+      "ink": "#4C0519",
+      "windowBg": "#292524"
+    },
+    {
+      "id": "vinyl_gold",
+      "name_ko": "바이닐 골드",
+      "name_en": "Vinyl Gold",
+      "free": false,
+      "shellBg": "#F5D08A",
+      "labelBg": "#FFFDF7",
+      "stripeA": "#B45309",
+      "stripeB": "#1E293B",
+      "ink": "#1E293B",
+      "windowBg": "#18181B"
+    },
+    {
+      "id": "forest_moss",
+      "name_ko": "포레스트 모스",
+      "name_en": "Forest Moss",
+      "free": false,
+      "shellBg": "#D1FAE5",
+      "labelBg": "#F8FAF7",
+      "stripeA": "#047857",
+      "stripeB": "#B45309",
+      "ink": "#064E3B",
+      "windowBg": "#1C1917"
+    },
+    {
+      "id": "ocean_tape",
+      "name_ko": "오션 테이프",
+      "name_en": "Ocean Tape",
+      "free": false,
+      "shellBg": "#BAE6FD",
+      "labelBg": "#F8FAFC",
+      "stripeA": "#0369A1",
+      "stripeB": "#D97706",
+      "ink": "#0C4A6E",
+      "windowBg": "#0F172A"
+    }
+  ]
+}
