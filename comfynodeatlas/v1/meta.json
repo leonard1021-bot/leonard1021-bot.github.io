@@ -3,10 +3,10 @@
   "pipeline_id": "comfynodeatlas",
   "site_name": "ComfyNodeAtlas",
   "base_url": "https://leonard1021-bot.github.io/comfynodeatlas",
-  "generated_at": "2026-12-24T23:33:46Z",
-  "total_nodes": 6202,
+  "generated_at": "2026-12-25T23:33:08Z",
+  "total_nodes": 6182,
   "total_models": 567,
-  "total_class_mappings": 44445,
+  "total_class_mappings": 44465,
   "html_page_count": 151,
   "node_pages": 60,
   "model_pages": 40,
@@ -17,20 +17,20 @@
       "custom_node_list": {
         "status": "ok",
         "url": "https://raw.githubusercontent.com/Comfy-Org/ComfyUI-Manager/main/custom-node-list.json",
-        "count": 6172,
-        "fetched_at": "2026-12-24T23:33:43Z"
+        "count": 6171,
+        "fetched_at": "2026-12-25T23:33:07Z"
       },
       "model_list": {
         "status": "ok",
         "url": "https://raw.githubusercontent.com/Comfy-Org/ComfyUI-Manager/main/model-list.json",
         "count": 567,
-        "fetched_at": "2026-12-24T23:33:43Z"
+        "fetched_at": "2026-12-25T23:33:07Z"
       },
       "extension_node_map": {
         "status": "ok",
         "url": "https://raw.githubusercontent.com/Comfy-Org/ComfyUI-Manager/main/extension-node-map.json",
-        "count": 5773,
-        "fetched_at": "2026-12-24T23:33:45Z"
+        "count": 5777,
+        "fetched_at": "2026-12-25T23:33:07Z"
       }
     }
   },

@@ -3,24 +3,24 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Fix &#x27;node types were not found: Qwen38VLLoader&#x27; in ComfyUI | ComfyNodeAtlas</title>
-  <meta name="description" content="Missing ComfyUI node `Qwen38VLLoader`? Install TankNodes (git-clone) and audit your entire workflow.json locally.">
-  <link rel="canonical" href="https://leonard1021-bot.github.io/comfynodeatlas/errors/qwen38vlloader.html">
+  <title>ComfyUI-GGUF-Next — ComfyUI Custom Node &amp; Class Types | ComfyNodeAtlas</title>
+  <meta name="description" content="ComfyUI-GGUF-Next by Zrn59: 9 ComfyUI node classes, git-clone installation command, and workflow compatibility.">
+  <link rel="canonical" href="https://leonard1021-bot.github.io/comfynodeatlas/nodes/zrn59-comfyui-gguf-next.html">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Fix &#x27;node types were not found: Qwen38VLLoader&#x27; in ComfyUI | ComfyNodeAtlas">
-  <meta property="og:description" content="Missing ComfyUI node `Qwen38VLLoader`? Install TankNodes (git-clone) and audit your entire workflow.json locally.">
-  <meta property="og:url" content="https://leonard1021-bot.github.io/comfynodeatlas/errors/qwen38vlloader.html">
+  <meta property="og:title" content="ComfyUI-GGUF-Next — ComfyUI Custom Node &amp; Class Types | ComfyNodeAtlas">
+  <meta property="og:description" content="ComfyUI-GGUF-Next by Zrn59: 9 ComfyUI node classes, git-clone installation command, and workflow compatibility.">
+  <meta property="og:url" content="https://leonard1021-bot.github.io/comfynodeatlas/nodes/zrn59-comfyui-gguf-next.html">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="stylesheet" href="../assets/styles.css">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "SoftwareApplication",
-  "name": "Fix Missing ComfyUI Node: Qwen38VLLoader",
+  "name": "ComfyUI-GGUF-Next ComfyUI Custom Node",
   "applicationCategory": "DeveloperApplication",
   "operatingSystem": "Linux, Windows, macOS, Web Browser",
-  "url": "https://leonard1021-bot.github.io/comfynodeatlas/errors/qwen38vlloader.html",
-  "description": "Resolve ComfyUI error 'node types were not found: Qwen38VLLoader' by installing TankNodes.",
+  "url": "https://leonard1021-bot.github.io/comfynodeatlas/nodes/zrn59-comfyui-gguf-next.html",
+  "description": "Fork of city96/ComfyUI-GGUF with the same node IDs: all 35 ggml quant types dequantized in torch on the GPU (IQ1/IQ2/IQ3, TQ, MXFP4, NVFP4), any diffusion architecture ComfyUI detects, more text encoders (Gemma 2, Qwen2, Mistral 3, Qwen3-VL incl. 32B, the Gemm",
   "offers": {
     "@type": "Offer",
     "price": "0",
@@ -33,7 +33,7 @@
   "@context": "https://schema.org",
   "@type": "Dataset",
   "name": "ComfyNodeAtlas ComfyUI Custom Node & Model Compatibility Index",
-  "description": "Normalized directory joining 6202 ComfyUI custom node packages, 567 models, and class_type mappings.",
+  "description": "Normalized directory joining 6182 ComfyUI custom node packages, 567 models, and class_type mappings.",
   "url": "https://leonard1021-bot.github.io/comfynodeatlas/v1/search_index.json",
   "license": "https://opensource.org/licenses/MIT"
 }
@@ -45,18 +45,18 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Which package provides the ComfyUI node Qwen38VLLoader?",
+      "name": "How do I install ComfyUI-GGUF-Next in ComfyUI?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The Qwen38VLLoader node class_type is provided by TankNodes (https://github.com/xzbdqian10nian/ComfyUI-TankNodes)."
+        "text": "Install via ComfyUI-Manager or run `git clone --depth 1 --recursive \"https://github.com/Zrn59/ComfyUI-GGUF-Next\"` inside your ComfyUI custom_nodes directory."
       }
     },
     {
       "@type": "Question",
-      "name": "How do I prevent missing node errors in future workflows?",
+      "name": "How do I fix missing node errors for ComfyUI-GGUF-Next?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Run your workflow.json or workflow_api.json through ComfyNodeAtlas Preflight Studio before launching ComfyUI or RunPod."
+        "text": "Paste your workflow.json into ComfyNodeAtlas Preflight Studio to verify exact class_type mappings and generate install_nodes.sh."
       }
     }
   ]
@@ -87,40 +87,53 @@
   <main class="container">
     
 <nav class="muted" style="margin:18px 0 6px;font-size:0.85rem;">
-  <a href="../index.html">ComfyNodeAtlas</a> / <a href="../index.html#errors-hub">Missing Node Errors</a> / <span>Qwen38VLLoader</span>
+  <a href="../index.html">ComfyNodeAtlas</a> / <a href="../index.html#nodes-hub">Custom Nodes</a> / <span>ComfyUI-GGUF-Next</span>
 </nav>
 <section class="hero" style="padding-top:12px;">
-  <h1>Fix: &ldquo;node types were not found: <code>Qwen38VLLoader</code>&rdquo;</h1>
-  <p>When loading a ComfyUI <code>workflow.json</code>, the missing node type <code>Qwen38VLLoader</code> is provided by <strong>TankNodes</strong> (by <code>Tank</code>).</p>
+  <h1>ComfyUI-GGUF-Next &mdash; ComfyUI Custom Node Compatibility &amp; Install Guide</h1>
+  <p>Fork of city96/ComfyUI-GGUF with the same node IDs: all 35 ggml quant types dequantized in torch on the GPU (IQ1/IQ2/IQ3, TQ, MXFP4, NVFP4), any diffusion architecture ComfyUI detects, more text encoders (Gemma 2, Qwen2, Mistral 3, Qwen3-VL incl. 32B, the Gemma 4 encoder of LTX-2.5), and models bigger than RAM kept memory-mapped. Disable the original ComfyUI-GGUF first: both register the same node names.</p>
   <div class="controls-row">
-    <a class="btn btn-primary" href="../nodes/tank-tanknodes.html">View Package Details</a>
-    <a class="btn" href="https://github.com/xzbdqian10nian/ComfyUI-TankNodes" target="_blank" rel="noopener noreferrer">GitHub Repo</a>
-    <button type="button" class="btn btn-pro" data-open-pro-modal="1">Export Auto-Fix install_nodes.sh ($19 Pro)</button>
+    <a class="btn btn-primary" href="https://github.com/Zrn59/ComfyUI-GGUF-Next" target="_blank" rel="noopener noreferrer">Open GitHub Repository</a>
+    <a class="btn" href="../index.html">Test Workflow in Preflight Studio</a>
+    <button type="button" class="btn btn-pro" data-open-pro-modal="1">Export 1-Click Install Kit ($19 Pro)</button>
   </div>
 </section>
 
 <section class="section-block" style="margin-top:12px;">
-  <div class="panel">
-    <div class="panel-head">
-      <h2 class="panel-title">1-Line Resolution Command</h2>
-      <button type="button" class="btn btn-sm" data-copy-target="#err-fix-cmd">Copy Fix</button>
-    </div>
-    <pre class="code-box" id="err-fix-cmd" style="min-height:auto;">cd ComfyUI/custom_nodes &amp;&amp; git clone --depth 1 --recursive &quot;https://github.com/xzbdqian10nian/ComfyUI-TankNodes&quot;</pre>
-  </div>
-</section>
-
-<section class="section-block">
   <table class="schema-table">
     <tbody>
-      <tr><th>Missing Class Type</th><td><code>Qwen38VLLoader</code></td></tr>
-      <tr><th>Required Package</th><td><a href="../nodes/tank-tanknodes.html">TankNodes</a></td></tr>
-      <tr><th>Install Method</th><td><span class="badge">git-clone</span> <span class="badge">standard</span></td></tr>
-      <tr><th>Other Nodes in Package</th><td>Qwen38VLLoader, TankH3ImageAspect, TankH3ImagePromptOptimizer, TankH3ImageSize, TankH3MaskedSourceLatent, TankH3PromptOptimizer, TankH3WindowPlan, TankH3WindowedReferenceToVideo, TankImageBatch, TankImageSize, TankMangaCharacterPrompt, TankMangaTranslatePrompt</td></tr>
+      <tr><th>Author</th><td><code>Zrn59</code></td></tr>
+      <tr><th>Install Type</th><td><span class="badge">git-clone</span> <span class="badge badge-emerald">standard</span></td></tr>
+      <tr><th>Repository URL</th><td><a href="https://github.com/Zrn59/ComfyUI-GGUF-Next" target="_blank" rel="noopener noreferrer">https://github.com/Zrn59/ComfyUI-GGUF-Next</a></td></tr>
+      <tr><th>Mapped Class Types</th><td><strong>9</strong> node class(es)</td></tr>
     </tbody>
   </table>
 </section>
 
 <section class="section-block">
+  <div class="panel">
+    <div class="panel-head">
+      <h2 class="panel-title">Quick Install Command (<code>custom_nodes/</code>)</h2>
+      <button type="button" class="btn btn-sm" data-copy-target="#node-clone-cmd">Copy Command</button>
+    </div>
+    <pre class="code-box" id="node-clone-cmd" style="min-height:auto;">git clone --depth 1 --recursive &quot;https://github.com/Zrn59/ComfyUI-GGUF-Next&quot;</pre>
+  </div>
+</section>
+
+<section class="section-block">
+  <div class="panel">
+    <div class="panel-head">
+      <h2 class="panel-title">Provided ComfyUI Node <code>class_type</code> Signatures (9)</h2>
+    </div>
+    <div><span class="badge" style="margin:2px;">CLIPLoaderGGUF</span><span class="badge" style="margin:2px;">DualCLIPLoaderGGUF</span><span class="badge" style="margin:2px;">GGUFBackendOptions</span><span class="badge" style="margin:2px;">GGUFInspect</span><span class="badge" style="margin:2px;">GGUFLegacyProcessing</span><span class="badge" style="margin:2px;">QuadrupleCLIPLoaderGGUF</span><span class="badge" style="margin:2px;">TripleCLIPLoaderGGUF</span><span class="badge" style="margin:2px;">UnetLoaderGGUF</span><span class="badge" style="margin:2px;">UnetLoaderGGUFAdvanced</span></div>
+  </div>
+</section>
+
+<section class="section-block">
+  <div class="section-head">
+    <h2>Run This Node Package on Cloud GPU</h2>
+    <p>Deploy ComfyUI with custom nodes pre-installed via RunPod or serverless inference on fal.ai.</p>
+  </div>
   <div class="affiliate-grid">
   <div class="aff-card recommended">
     <h4>RunPod Cloud GPU Pods &amp; Serverless (12GB–24GB+)</h4>
@@ -140,7 +153,7 @@
   <div class="container footer-inner">
     <div>
       <strong style="color:var(--text);">ComfyNodeAtlas</strong> &mdash; ComfyUI Custom Node, Model &amp; Workflow Preflight Directory.
-      <div>Indexed Nodes: <strong>6,202</strong> &middot; Models: <strong>567</strong> &middot; Class Mappings: <strong>44,445</strong> &middot; Build: <code>2026-12-24T23:33:46Z</code></div>
+      <div>Indexed Nodes: <strong>6,182</strong> &middot; Models: <strong>567</strong> &middot; Class Mappings: <strong>44,465</strong> &middot; Build: <code>2026-12-25T23:33:08Z</code></div>
     </div>
     <div class="footer-links">
       <a href="../index.html">Preflight Studio</a>
