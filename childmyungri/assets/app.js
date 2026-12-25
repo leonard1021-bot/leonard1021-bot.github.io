@@ -89,6 +89,34 @@
     };
   }
 
+  function pad2(n) {
+    return String(n).padStart(2, "0");
+  }
+
+  function syncGenderUi(g) {
+    $("c-gender").value = g;
+    document.querySelectorAll("#c-gender-seg .seg-btn").forEach(function (btn) {
+      btn.classList.toggle("active", btn.getAttribute("data-gender") === g);
+    });
+  }
+
+  function syncDateFromYmd(prefix) {
+    var el = $(prefix + "-birthdate");
+    if (!el) return;
+    el.value = $(prefix + "-year").value + "-" + pad2($(prefix + "-month").value) + "-" + pad2($(prefix + "-day").value);
+  }
+
+  function syncYmdFromDate(prefix) {
+    var el = $(prefix + "-birthdate");
+    if (!el || !el.value) return;
+    var parts = el.value.split("-");
+    if (parts.length === 3) {
+      $(prefix + "-year").value = Number(parts[0]);
+      $(prefix + "-month").value = Number(parts[1]);
+      $(prefix + "-day").value = Number(parts[2]);
+    }
+  }
+
   function applySample(key) {
     var s = SAMPLES[key];
     if (!s) return;
@@ -96,16 +124,19 @@
     $("c-year").value = s.child.year;
     $("c-month").value = s.child.month;
     $("c-day").value = s.child.day;
+    syncDateFromYmd("c");
     $("c-hour").value = s.child.hour;
     $("c-min").value = s.child.minute;
-    $("c-gender").value = s.child.gender;
+    syncGenderUi(s.child.gender);
     $("c-hour-unknown").checked = s.child.hourUnknown;
     $("c-truesolar").checked = s.child.useTrueSolar;
 
     $("p-enable").checked = true;
+    $("parent-section-body").classList.remove("hidden");
     $("p-year").value = s.parent.year;
     $("p-month").value = s.parent.month;
     $("p-day").value = s.parent.day;
+    syncDateFromYmd("p");
     $("p-hour").value = s.parent.hour;
     $("p-gender").value = s.parent.gender;
     $("p-hour-unknown").checked = s.parent.hourUnknown;
@@ -408,6 +439,17 @@
   }
 
   document.addEventListener("DOMContentLoaded", function () {
+    $("c-birthdate").addEventListener("change", function () { syncYmdFromDate("c"); });
+    $("p-birthdate").addEventListener("change", function () { syncYmdFromDate("p"); });
+    $("p-enable").addEventListener("change", function () {
+      $("parent-section-body").classList.toggle("hidden", !$("p-enable").checked);
+    });
+    document.querySelectorAll("#c-gender-seg .seg-btn").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        syncGenderUi(btn.getAttribute("data-gender") === "M" ? "M" : "F");
+      });
+    });
+
     $("btn-sample-1").addEventListener("click", function () { applySample("fire_girl"); });
     $("btn-sample-2").addEventListener("click", function () { applySample("metal_boy"); });
     $("btn-sample-3").addEventListener("click", function () { applySample("water_kid"); });
