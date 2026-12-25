@@ -1,6 +1,6 @@
 {
-  "built_at": "2026-12-24T23:38:36Z",
-  "source_mode": "live_api",
+  "built_at": "2026-12-25T16:33:20Z",
+  "source_mode": "cached_snapshot",
   "cities_count": 17,
   "spots_count": 614,
   "cities": [
