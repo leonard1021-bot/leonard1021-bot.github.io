@@ -1,0 +1,23 @@
+# CabinPaws Atlas
+
+> Zero-upload pet in-cabin carrier squish checker across 16 global airlines, multi-leg connecting flight compatibility auditor, and Japan/EU/Korea/US CDC quarantine timeline calculator: https://leonard1021-bot.github.io/cabinpawsatlas/
+
+## Core Capabilities
+- **Soft Carrier Under-Seat Squish & Stand-Turn Checker**: Compares carrier uncompressed vs squished height against 16 airlines (Korean Air 7kg/19cm squish, Asiana 7kg/21cm, Jeju Air 9kg/23cm, Jin Air 7kg/20cm, Delta, United 737 MAX 10in/25.4cm, American, Air Canada soft-only 19.7-26.7cm, Lufthansa 8kg/23cm, Air France 8kg soft-only 24cm, KLM 8kg/24cm, plus cabin-banned carriers ANA, JAL, British Airways, Singapore Airlines, Qatar Airways).
+- **Multi-Leg Weakest-Link Transit Audit**: Computes the strictest weight, height, soft-sided-only, and snub-nosed (Brachycephalic) rules across 1-3 connecting flight legs (e.g., Korean Air + Air France).
+- **Snub-Nosed Seasonal Bans**: Flags ANA's May 1 – Oct 31 snub-nosed cargo suspension and cargo-hold prohibitions across carriers.
+- **Quarantine Order-of-Operations Guard & Reverse Timeline**: Detects rabies vaccination before 15-digit microchip implantation (invalid risk) and calculates Japan MAFF 180-day wait + 40-day AQS notice, EU 30-day post-shot blood draw + 90-day wait + 10-day health cert, Korea APQA 0-day wait (with >=0.5 IU/ml titer within 24 months), and US CDC 6-month age + online Dog Import Form.
+- **Zero-Upload Pet Flight Passport & 4-Language Emergency Tag**: Browser-only local storage, RFC 5545 .ics calendar reminder export, 9:16 boarding card PNG generator, and A4 printable 4-language (EN/KO/JA/FR) LIVE ANIMAL cage emergency tag.
+
+## Key URLs
+- Main Studio: https://leonard1021-bot.github.io/cabinpawsatlas/
+- Rules API Snapshot: https://leonard1021-bot.github.io/cabinpawsatlas/v1/airline_quarantine_rules.json
+- Korean Air 19cm Squish Guide: https://leonard1021-bot.github.io/cabinpawsatlas/airlines/korean-air-19cm-pet-carrier.html
+- Korean Air + Air France Connecting Audit: https://leonard1021-bot.github.io/cabinpawsatlas/airlines/korean-air-air-france-connecting-pet-audit.html
+- ANA May-Oct Snub-Nosed Ban: https://leonard1021-bot.github.io/cabinpawsatlas/airlines/ana-brachycephalic-summer-ban.html
+- Japan 180-Day Quarantine Calculator: https://leonard1021-bot.github.io/cabinpawsatlas/quarantine/japan-180-day-pet-quarantine-calculator.html
+- Microchip-Before-Rabies Trap Checker: https://leonard1021-bot.github.io/cabinpawsatlas/quarantine/japan-maff-microchip-before-rabies.html
+- EU 90-Day Titer Wait Guide: https://leonard1021-bot.github.io/cabinpawsatlas/quarantine/eu-pet-travel-90-day-titer-wait.html
+- Korea APQA 0-Day Wait Guide: https://leonard1021-bot.github.io/cabinpawsatlas/quarantine/korea-apqa-pet-import-0-day-wait.html
+- US CDC 6-Month Dog Import Rule: https://leonard1021-bot.github.io/cabinpawsatlas/quarantine/us-cdc-dog-import-6-month-microchip.html
+- Sleepypod Air 19cm Fit: https://leonard1021-bot.github.io/cabinpawsatlas/carriers/sleepypod-air-19cm-squish-fit.html

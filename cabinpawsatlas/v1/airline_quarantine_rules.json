@@ -1,0 +1,688 @@
+{
+  "pipeline_id": "cabinpawsatlas",
+  "version": "2026.12.25",
+  "updated_at": "2026-12-25T12:17:03Z",
+  "airlines_count": 16,
+  "quarantine_regions_count": 4,
+  "airlines": [
+    {
+      "code": "KE",
+      "name_ko": "대한항공",
+      "name_en": "Korean Air",
+      "region": "KR",
+      "in_cabin_allowed": true,
+      "max_total_weight_kg": 7.0,
+      "max_total_weight_lbs": 15.4,
+      "max_sum_cm": 115,
+      "max_dims_cm": {
+        "length": 45,
+        "width": 32,
+        "height_hard": 20,
+        "height_soft_squish": 19
+      },
+      "soft_sided_only": false,
+      "soft_recommended_above_cm": 19,
+      "brachycephalic_cabin_allowed": true,
+      "brachycephalic_hold_allowed": false,
+      "brachycephalic_seasonal_ban": null,
+      "aircraft_exceptions_ko": [
+        "소프트백 이용 시 26cm 높이도 좌석 하단 19cm 이하로 압축 가능하면 반입 허용 (단, 좌석 구조에 따라 사전 확인 권장)"
+      ],
+      "aircraft_exceptions_en": [
+        "Soft carriers up to 26cm may board if compressible under 19cm under-seat height (verify seat layout ahead)"
+      ],
+      "notes_ko": "반려동물과 가방 합계 7kg 이하. 단두종 위탁수하물 전면 금지, 기내 규격 충족 시만 예외 탑승 허용.",
+      "notes_en": "7kg total limit (pet + carrier). Snub-nosed breeds prohibited in cargo hold; cabin allowed only if size and weight limits are met.",
+      "requires_airline_confirmation_flag": false,
+      "verified_source_note_ko": "대한항공 공식 반려동물 동반 여행 안내(기내 7kg·삼변 115cm·소프트 19cm 눌림 기준)",
+      "verified_source_note_en": "Korean Air official pet travel policy (7kg cabin cap, 115cm linear sum, 19cm soft under-seat squish)",
+      "last_checked": "2026-12-25"
+    },
+    {
+      "code": "OZ",
+      "name_ko": "아시아나항공",
+      "name_en": "Asiana Airlines",
+      "region": "KR",
+      "in_cabin_allowed": true,
+      "max_total_weight_kg": 7.0,
+      "max_total_weight_lbs": 15.4,
+      "max_sum_cm": 115,
+      "max_dims_cm": {
+        "length": 45,
+        "width": 32,
+        "height_hard": 21,
+        "height_soft_squish": 21
+      },
+      "soft_sided_only": false,
+      "soft_recommended_above_cm": 21,
+      "brachycephalic_cabin_allowed": true,
+      "brachycephalic_hold_allowed": false,
+      "brachycephalic_seasonal_ban": null,
+      "aircraft_exceptions_ko": [
+        "기내 반입 케이지 32×45×21cm(삼변 합 115cm 이하) 기준, 소프트 케이지는 최대 26cm까지 눌림 수납 확인 필요"
+      ],
+      "aircraft_exceptions_en": [
+        "Cabin carrier max 32x45x21cm (115cm sum); soft carriers up to 26cm require under-seat squish check"
+      ],
+      "notes_ko": "반려동물+가방 7kg 이하, 단두종 화물칸 운송 제한.",
+      "notes_en": "7kg combined limit; snub-nosed breeds restricted from cargo hold.",
+      "requires_airline_confirmation_flag": false,
+      "verified_source_note_ko": "아시아나항공 기내 반려동물 동반 규정(7kg · 32x45x21cm)",
+      "verified_source_note_en": "Asiana Airlines pet in-cabin guide (7kg combined, 32x45x21cm)",
+      "last_checked": "2026-12-25"
+    },
+    {
+      "code": "7C",
+      "name_ko": "제주항공",
+      "name_en": "Jeju Air",
+      "region": "KR",
+      "in_cabin_allowed": true,
+      "max_total_weight_kg": 9.0,
+      "max_total_weight_lbs": 19.8,
+      "max_sum_cm": 100,
+      "max_dims_cm": {
+        "length": 37,
+        "width": 60,
+        "height_hard": 23,
+        "height_soft_squish": 23
+      },
+      "soft_sided_only": false,
+      "soft_recommended_above_cm": 23,
+      "brachycephalic_cabin_allowed": true,
+      "brachycephalic_hold_allowed": false,
+      "brachycephalic_seasonal_ban": null,
+      "aircraft_exceptions_ko": [
+        "기내 총중량 9kg 이하(가방 포함), 높이 23cm 이하 및 삼변의 합 100cm 이하 조건 동시 충족 필요"
+      ],
+      "aircraft_exceptions_en": [
+        "9kg total cabin limit (pet + bag), max height 23cm and total linear sum <= 100cm"
+      ],
+      "notes_ko": "국적기 중 가장 넉넉한 9kg 중량·23cm 높이를 허용하나 삼변 합 100cm 제한을 함께 확인해야 합니다.",
+      "notes_en": "Generous 9kg weight and 23cm height allowance among Korean carriers, while linear sum must stay <= 100cm.",
+      "requires_airline_confirmation_flag": false,
+      "verified_source_note_ko": "제주항공 반려동물 기내 운송 규정(9kg · 최대 37x60x23cm · 삼변 100cm)",
+      "verified_source_note_en": "Jeju Air cabin pet rules (9kg limit, 23cm height, 100cm sum)",
+      "last_checked": "2026-12-25"
+    },
+    {
+      "code": "LJ",
+      "name_ko": "진에어",
+      "name_en": "Jin Air",
+      "region": "KR",
+      "in_cabin_allowed": true,
+      "max_total_weight_kg": 7.0,
+      "max_total_weight_lbs": 15.4,
+      "max_sum_cm": 115,
+      "max_dims_cm": {
+        "length": 45,
+        "width": 35,
+        "height_hard": 20,
+        "height_soft_squish": 20
+      },
+      "soft_sided_only": false,
+      "soft_recommended_above_cm": 20,
+      "brachycephalic_cabin_allowed": true,
+      "brachycephalic_hold_allowed": false,
+      "brachycephalic_seasonal_ban": null,
+      "aircraft_exceptions_ko": [
+        "소프트 케이지 높이 26cm 이하까지 허용하되 좌석 하단(20cm)에 안전 수납되어야 함"
+      ],
+      "aircraft_exceptions_en": [
+        "Soft bags up to 26cm permitted only when safely compressed to fit 20cm under-seat clearance"
+      ],
+      "notes_ko": "반려동물+케이지 7kg 이하, 단두종 위탁수하물 제한.",
+      "notes_en": "7kg total limit; snub-nosed breeds restricted from cargo hold.",
+      "requires_airline_confirmation_flag": false,
+      "verified_source_note_ko": "진에어 기내 반려동물 운송 안내(7kg · 삼변 115cm · 20cm 수납)",
+      "verified_source_note_en": "Jin Air cabin pet rules (7kg, 115cm sum, 20cm clearance)",
+      "last_checked": "2026-12-25"
+    },
+    {
+      "code": "DL",
+      "name_ko": "델타항공 (Delta)",
+      "name_en": "Delta Air Lines",
+      "region": "US",
+      "in_cabin_allowed": true,
+      "max_total_weight_kg": null,
+      "max_total_weight_lbs": null,
+      "max_sum_cm": null,
+      "max_dims_cm": {
+        "length": 45,
+        "width": 28,
+        "height_hard": 28,
+        "height_soft_squish": 23
+      },
+      "soft_sided_only": false,
+      "soft_recommended_above_cm": 23,
+      "brachycephalic_cabin_allowed": true,
+      "brachycephalic_hold_allowed": false,
+      "brachycephalic_seasonal_ban": null,
+      "aircraft_exceptions_ko": [
+        "하와이·일부 국제선 및 비즈니스 플랫베드(Delta One) 좌석은 기내 반입이 제한됩니다 — 항공사 사전 확인 필요",
+        "기종별 좌석 하단 높이가 다르므로 소프트백(권장 45×28×28cm 이하, 눌림 23cm)을 권장합니다"
+      ],
+      "aircraft_exceptions_en": [
+        "Cabin pets restricted on Hawaii routes, select international flights, and Delta One lie-flat cabins — confirm before booking",
+        "Under-seat clearance varies by aircraft; soft-sided carrier (~18x11x11 in, compressible to ~23cm) strongly recommended"
+      ],
+      "notes_ko": "무게 상한 규정은 없으나 좌석 밑에 무리 없이 들어가고 아이가 서서 돌 수 있어야 합니다.",
+      "notes_en": "No published weight cap, but pet must fit comfortably under seat and stand/turn.",
+      "requires_airline_confirmation_flag": true,
+      "verified_source_note_ko": "Delta Carry-On Pet 정책 (국제선·플랫베드 예외 및 기종별 좌석 확인 필요)",
+      "verified_source_note_en": "Delta Carry-On Pet Policy (aircraft-dependent under-seat fit & international restrictions)",
+      "last_checked": "2026-12-25"
+    },
+    {
+      "code": "UA",
+      "name_ko": "유나이티드항공 (United)",
+      "name_en": "United Airlines",
+      "region": "US",
+      "in_cabin_allowed": true,
+      "max_total_weight_kg": null,
+      "max_total_weight_lbs": null,
+      "max_sum_cm": null,
+      "max_dims_cm": {
+        "length": 45,
+        "width": 28,
+        "height_hard": 19,
+        "height_soft_squish": 25.4
+      },
+      "soft_sided_only": false,
+      "soft_recommended_above_cm": 19,
+      "brachycephalic_cabin_allowed": true,
+      "brachycephalic_hold_allowed": false,
+      "brachycephalic_seasonal_ban": null,
+      "aircraft_exceptions_ko": [
+        "Boeing 737 MAX 기종은 좌석 하단 높이가 10인치(25.4cm)로 제한되니 소프트백을 권장합니다",
+        "하드케이지 최대 44×30×19cm, 소프트백 최대 45×28×28cm (좌석 하단 눌림 필수)"
+      ],
+      "aircraft_exceptions_en": [
+        "Boeing 737 MAX under-seat height is limited to 10 in (25.4cm) — verify aircraft type",
+        "Hard carrier max 44x30x19cm; soft carrier max 45x28x28cm (must compress under seat)"
+      ],
+      "notes_ko": "무게 제한 대신 좌석 하단 수납 가능 여부와 반려동물 기립·회전 가능 여부가 핵심입니다.",
+      "notes_en": "No published weight limit; focuses on under-seat fit and animal comfort.",
+      "requires_airline_confirmation_flag": true,
+      "verified_source_note_ko": "United In-Cabin Pet 규정 (Boeing 737 MAX 10인치 / 25.4cm 주의)",
+      "verified_source_note_en": "United In-Cabin Pet Policy (Boeing 737 MAX 10-inch clearance note)",
+      "last_checked": "2026-12-25"
+    },
+    {
+      "code": "AA",
+      "name_ko": "아메리칸항공 (American)",
+      "name_en": "American Airlines",
+      "region": "US",
+      "in_cabin_allowed": true,
+      "max_total_weight_kg": null,
+      "max_total_weight_lbs": null,
+      "max_sum_cm": null,
+      "max_dims_cm": {
+        "length": 45,
+        "width": 28,
+        "height_hard": 22,
+        "height_soft_squish": 25
+      },
+      "soft_sided_only": false,
+      "soft_recommended_above_cm": 22,
+      "brachycephalic_cabin_allowed": true,
+      "brachycephalic_hold_allowed": false,
+      "brachycephalic_seasonal_ban": null,
+      "aircraft_exceptions_ko": [
+        "소프트백 최대 45×28×28cm(권장), 하드케이지 48×33×22cm (지역 소형기 및 플래그십 플랫베드 좌석은 사전 확인 필요)"
+      ],
+      "aircraft_exceptions_en": [
+        "Soft carrier max 45x28x28cm, hard max 48x33x22cm; verify regional jets and lie-flat cabins before travel"
+      ],
+      "notes_ko": "일부 대서양·태평양 노선 및 플랫베드 좌석에서 기내 반입이 제한될 수 있습니다.",
+      "notes_en": "Transoceanic/flagship lie-flat seats may restrict carry-on pets; confirm route eligibility.",
+      "requires_airline_confirmation_flag": true,
+      "verified_source_note_ko": "American Airlines Carry-On Pets 가이드라인",
+      "verified_source_note_en": "American Airlines Carry-On Pets Guidelines",
+      "last_checked": "2026-12-25"
+    },
+    {
+      "code": "AC",
+      "name_ko": "에어캐나다 (Air Canada)",
+      "name_en": "Air Canada",
+      "region": "CA",
+      "in_cabin_allowed": true,
+      "max_total_weight_kg": null,
+      "max_total_weight_lbs": null,
+      "max_sum_cm": null,
+      "max_dims_cm": {
+        "length": 40,
+        "width": 30,
+        "height_hard": 0,
+        "height_soft_squish": 19.7
+      },
+      "soft_sided_only": true,
+      "soft_recommended_above_cm": 19.7,
+      "brachycephalic_cabin_allowed": true,
+      "brachycephalic_hold_allowed": false,
+      "brachycephalic_seasonal_ban": null,
+      "aircraft_exceptions_ko": [
+        "하드케이지 기내 반입 전면 금지 (소프트 가방 전용)",
+        "기종별 좌석 하단 높이 편차가 7.75~10.5인치(19.7~26.7cm)로 매우 크므로 19.7cm 압축 가능한 가방 필수 — 항공사 사전 확인 필요"
+      ],
+      "aircraft_exceptions_en": [
+        "Hard-sided carriers strictly prohibited in cabin (soft-sided ONLY)",
+        "Extreme under-seat height variance across fleet: 7.75 to 10.5 in (19.7–26.7cm) — verify exact aircraft"
+      ],
+      "notes_ko": "소프트 전용 규정과 19.7cm 최저 좌석 높이를 동시 적용해 가장 까다로운 북미 항공사 중 하나입니다.",
+      "notes_en": "Soft-only policy paired with 19.7cm minimum fleet under-seat clearance makes aircraft verification critical.",
+      "requires_airline_confirmation_flag": true,
+      "verified_source_note_ko": "Air Canada Pets in Cabin 공식 규정 (소프트 전용 · 7.75~10.5인치 기종별 차이)",
+      "verified_source_note_en": "Air Canada Travelling with Pets (Soft-sided only, 7.75-10.5 in clearance)",
+      "last_checked": "2026-12-25"
+    },
+    {
+      "code": "LH",
+      "name_ko": "루프트한자 (Lufthansa)",
+      "name_en": "Lufthansa",
+      "region": "EU",
+      "in_cabin_allowed": true,
+      "max_total_weight_kg": 8.0,
+      "max_total_weight_lbs": 17.6,
+      "max_sum_cm": 118,
+      "max_dims_cm": {
+        "length": 55,
+        "width": 40,
+        "height_hard": 23,
+        "height_soft_squish": 23
+      },
+      "soft_sided_only": false,
+      "soft_recommended_above_cm": 23,
+      "brachycephalic_cabin_allowed": true,
+      "brachycephalic_hold_allowed": false,
+      "brachycephalic_seasonal_ban": null,
+      "aircraft_exceptions_ko": [
+        "최대 55×40×23cm, 반려동물+가방 8kg 이하, 소프트/방수 가방 권장"
+      ],
+      "aircraft_exceptions_en": [
+        "Max 55x40x23cm, 8kg combined weight; waterproof soft-sided bag recommended"
+      ],
+      "notes_ko": "유럽 대표 8kg 기내 허용 항공사. 단두종 화물칸 운송은 금지/제한됩니다.",
+      "notes_en": "8kg cabin allowance; snub-nosed breeds restricted from cargo hold.",
+      "requires_airline_confirmation_flag": false,
+      "verified_source_note_ko": "Lufthansa Carry-On Pet 규정 (8kg · 55x40x23cm)",
+      "verified_source_note_en": "Lufthansa Pets in Cabin Policy (8kg, 55x40x23cm)",
+      "last_checked": "2026-12-25"
+    },
+    {
+      "code": "AF",
+      "name_ko": "에어프랑스 (Air France)",
+      "name_en": "Air France",
+      "region": "EU",
+      "in_cabin_allowed": true,
+      "max_total_weight_kg": 8.0,
+      "max_total_weight_lbs": 17.6,
+      "max_sum_cm": 98,
+      "max_dims_cm": {
+        "length": 46,
+        "width": 28,
+        "height_hard": 0,
+        "height_soft_squish": 24
+      },
+      "soft_sided_only": true,
+      "soft_recommended_above_cm": 24,
+      "brachycephalic_cabin_allowed": true,
+      "brachycephalic_hold_allowed": false,
+      "brachycephalic_seasonal_ban": null,
+      "aircraft_exceptions_ko": [
+        "소프트 가방 전용 (하드케이지 기내 반입 금지)",
+        "46×28×24cm 규격 · 총중량 8kg 이하 · 대서양/장거리 비즈니스 좌석 등 일부 좌석 하단 수납 불가 확인 필요"
+      ],
+      "aircraft_exceptions_en": [
+        "Soft-sided bag ONLY (hard carriers banned in cabin)",
+        "46x28x24cm max, 8kg combined weight; check long-haul business cabin restrictions"
+      ],
+      "notes_ko": "하드케이지를 가져가면 탑승구에서 기내 반입이 거절되므로 반드시 유연한 소프트 가방만 사용해야 합니다.",
+      "notes_en": "Hard-sided carriers are refused at the gate; a flexible soft-sided carrier is mandatory.",
+      "requires_airline_confirmation_flag": false,
+      "verified_source_note_ko": "Air France Travelling with Pets (8kg · 46x28x24cm · 소프트 전용)",
+      "verified_source_note_en": "Air France Pet in Cabin Policy (8kg, 46x28x24cm, soft-sided only)",
+      "last_checked": "2026-12-25"
+    },
+    {
+      "code": "KL",
+      "name_ko": "KLM 네덜란드항공",
+      "name_en": "KLM Royal Dutch Airlines",
+      "region": "EU",
+      "in_cabin_allowed": true,
+      "max_total_weight_kg": 8.0,
+      "max_total_weight_lbs": 17.6,
+      "max_sum_cm": 98,
+      "max_dims_cm": {
+        "length": 46,
+        "width": 28,
+        "height_hard": 24,
+        "height_soft_squish": 24
+      },
+      "soft_sided_only": false,
+      "soft_recommended_above_cm": 24,
+      "brachycephalic_cabin_allowed": true,
+      "brachycephalic_hold_allowed": false,
+      "brachycephalic_seasonal_ban": null,
+      "aircraft_exceptions_ko": [
+        "46×28×24cm, 총중량 8kg 이하 (장거리 비즈니스 클래스는 좌석 밑 공간이 없어 기내 반입 불가)"
+      ],
+      "aircraft_exceptions_en": [
+        "46x28x24cm, 8kg combined limit (not permitted in intercontinental Business Class)"
+      ],
+      "notes_ko": "이코노미/프리미엄 컴포트 좌석 기준 8kg 24cm 허용, 장거리 비즈니스는 제한.",
+      "notes_en": "8kg/24cm in Economy & Premium Comfort; restricted in intercontinental Business Class.",
+      "requires_airline_confirmation_flag": true,
+      "verified_source_note_ko": "KLM Pets in Cabin 안내 (8kg · 46x28x24cm)",
+      "verified_source_note_en": "KLM Pets in Cabin Policy (8kg, 46x28x24cm)",
+      "last_checked": "2026-12-25"
+    },
+    {
+      "code": "BA",
+      "name_ko": "영국항공 (British Airways)",
+      "name_en": "British Airways",
+      "region": "UK",
+      "in_cabin_allowed": false,
+      "max_total_weight_kg": 0,
+      "max_total_weight_lbs": 0,
+      "max_sum_cm": 0,
+      "max_dims_cm": {
+        "length": 0,
+        "width": 0,
+        "height_hard": 0,
+        "height_soft_squish": 0
+      },
+      "soft_sided_only": false,
+      "soft_recommended_above_cm": 0,
+      "brachycephalic_cabin_allowed": false,
+      "brachycephalic_hold_allowed": false,
+      "brachycephalic_seasonal_ban": null,
+      "aircraft_exceptions_ko": [
+        "공인 보조견을 제외한 일반 반려동물은 기내 반입 전면 불가 (전용 화물 운송만 허용, 영국 입국 규정 주의)"
+      ],
+      "aircraft_exceptions_en": [
+        "General pets prohibited in passenger cabin (assistance dogs excepted; IAG Cargo required)"
+      ],
+      "notes_ko": "기내 반려동물 탑승 자체가 불가능하므로 유럽 내 타 항공사 환승 또는 유로스타/페리 경로를 확인하세요.",
+      "notes_en": "No in-cabin pets allowed; consider alternative European airlines or cargo arrangements.",
+      "requires_airline_confirmation_flag": true,
+      "verified_source_note_ko": "British Airways Travelling with Pets 공식 규정 (기내 불가)",
+      "verified_source_note_en": "British Airways Pet Policy (no general pets in cabin)",
+      "last_checked": "2026-12-25"
+    },
+    {
+      "code": "NH",
+      "name_ko": "ANA 전일본공수",
+      "name_en": "ANA (All Nippon Airways)",
+      "region": "JP",
+      "in_cabin_allowed": false,
+      "max_total_weight_kg": 0,
+      "max_total_weight_lbs": 0,
+      "max_sum_cm": 0,
+      "max_dims_cm": {
+        "length": 0,
+        "width": 0,
+        "height_hard": 0,
+        "height_soft_squish": 0
+      },
+      "soft_sided_only": false,
+      "soft_recommended_above_cm": 0,
+      "brachycephalic_cabin_allowed": false,
+      "brachycephalic_hold_allowed": true,
+      "brachycephalic_seasonal_ban": {
+        "start_month": 5,
+        "start_day": 1,
+        "end_month": 10,
+        "end_day": 31,
+        "label_ko": "매년 5월 1일 ~ 10월 31일 코 짧은 견·묘종(불독·프렌치불독·퍼그 등) 화물칸 운송 전면 중단",
+        "label_en": "Snub-nosed dog/cat cargo transport suspended annually May 1 – Oct 31"
+      },
+      "aircraft_exceptions_ko": [
+        "일반 반려동물 기내 동반 전면 불가 (보조견 제외, 전원 수하물칸 위탁)",
+        "단두종(프렌치불독·퍼그·불독·시추·페르시안 등)은 매년 5월 1일~10월 31일 하절기 운송 전면 중단"
+      ],
+      "aircraft_exceptions_en": [
+        "General pets cannot travel in passenger cabin (cargo hold only, except assistance dogs)",
+        "Snub-nosed breeds suspended from cargo May 1 to October 31 every year"
+      ],
+      "notes_ko": "기내 반입이 불가하며 단두종 하절기 차단 기간(5/1~10/31)에 걸리면 탑승이 전면 거절됩니다.",
+      "notes_en": "No in-cabin pets; snub-nosed breeds are completely blocked May 1 – Oct 31.",
+      "requires_airline_confirmation_flag": false,
+      "verified_source_note_ko": "ANA Pet Travel 규정 (기내 불가 · 단두종 5/1~10/31 운송 중단)",
+      "verified_source_note_en": "ANA Pet Policy (no cabin pets, May 1–Oct 31 snub-nosed suspension)",
+      "last_checked": "2026-12-25"
+    },
+    {
+      "code": "JL",
+      "name_ko": "일본항공 (JAL)",
+      "name_en": "JAL (Japan Airlines)",
+      "region": "JP",
+      "in_cabin_allowed": false,
+      "max_total_weight_kg": 0,
+      "max_total_weight_lbs": 0,
+      "max_sum_cm": 0,
+      "max_dims_cm": {
+        "length": 0,
+        "width": 0,
+        "height_hard": 0,
+        "height_soft_squish": 0
+      },
+      "soft_sided_only": false,
+      "soft_recommended_above_cm": 0,
+      "brachycephalic_cabin_allowed": false,
+      "brachycephalic_hold_allowed": false,
+      "brachycephalic_seasonal_ban": {
+        "start_month": 1,
+        "start_day": 1,
+        "end_month": 12,
+        "end_day": 31,
+        "label_ko": "프렌치불독·불독 등 주요 단두종 위탁 운송 상시 제한 — 기내 동반도 전면 불가",
+        "label_en": "Bulldog/French Bulldog cargo transport restricted year-round; no cabin pets allowed"
+      },
+      "aircraft_exceptions_ko": [
+        "기내 반입 전면 불가 (보조견 제외)",
+        "불독·프렌치불독 등 단두종 수하물 위탁 제한 적용"
+      ],
+      "aircraft_exceptions_en": [
+        "No pets in cabin (assistance dogs excepted); snub-nosed breed cargo restrictions apply"
+      ],
+      "notes_ko": "기내 탑승을 원하면 대한항공·아시아나·제주항공·진에어 등 기내 허용 항공사를 이용해야 합니다.",
+      "notes_en": "Cabin pets are not accepted; select a cabin-friendly carrier for in-cabin travel.",
+      "requires_airline_confirmation_flag": false,
+      "verified_source_note_ko": "JAL Pet Travel 규정 (기내 불가 · 단두종 제한)",
+      "verified_source_note_en": "JAL Pet Policy (no cabin pets, snub-nosed restrictions)",
+      "last_checked": "2026-12-25"
+    },
+    {
+      "code": "SQ",
+      "name_ko": "싱가포르항공 (Singapore Airlines)",
+      "name_en": "Singapore Airlines",
+      "region": "SG",
+      "in_cabin_allowed": false,
+      "max_total_weight_kg": 0,
+      "max_total_weight_lbs": 0,
+      "max_sum_cm": 0,
+      "max_dims_cm": {
+        "length": 0,
+        "width": 0,
+        "height_hard": 0,
+        "height_soft_squish": 0
+      },
+      "soft_sided_only": false,
+      "soft_recommended_above_cm": 0,
+      "brachycephalic_cabin_allowed": false,
+      "brachycephalic_hold_allowed": false,
+      "brachycephalic_seasonal_ban": null,
+      "aircraft_exceptions_ko": [
+        "일반 반려동물 기내 탑승 불가 (보조견 제외 · 별도 화물 및 싱가포르 NParks 검역 허가 필수)"
+      ],
+      "aircraft_exceptions_en": [
+        "No general pets in cabin (assistance dogs excepted; cargo & NParks permit required)"
+      ],
+      "notes_ko": "기내 동반이 불가하며 싱가포르 환승·입국 시 검역 허가 및 단두종 제한 규정이 엄격합니다.",
+      "notes_en": "No in-cabin pets; strict cargo and breed policies apply.",
+      "requires_airline_confirmation_flag": true,
+      "verified_source_note_ko": "Singapore Airlines Pet Policy (기내 불가)",
+      "verified_source_note_en": "Singapore Airlines Pet Policy (no cabin pets)",
+      "last_checked": "2026-12-25"
+    },
+    {
+      "code": "QR",
+      "name_ko": "카타르항공 (Qatar Airways)",
+      "name_en": "Qatar Airways",
+      "region": "QA",
+      "in_cabin_allowed": false,
+      "max_total_weight_kg": 0,
+      "max_total_weight_lbs": 0,
+      "max_sum_cm": 0,
+      "max_dims_cm": {
+        "length": 0,
+        "width": 0,
+        "height_hard": 0,
+        "height_soft_squish": 0
+      },
+      "soft_sided_only": false,
+      "soft_recommended_above_cm": 0,
+      "brachycephalic_cabin_allowed": false,
+      "brachycephalic_hold_allowed": false,
+      "brachycephalic_seasonal_ban": null,
+      "aircraft_exceptions_ko": [
+        "일반 개·고양이 기내 동반 불가 (일부 노선 보조견 및 매(Falcon) 제외, 위탁/화물 수속 필요)"
+      ],
+      "aircraft_exceptions_en": [
+        "Dogs and cats not allowed in passenger cabin (checked/cargo transport required)"
+      ],
+      "notes_ko": "일반 반려견·반려묘는 기내 탑승이 불가하며 중동 경유 시 고온·단두종 제한을 반드시 확인해야 합니다.",
+      "notes_en": "General dogs and cats cannot ride in cabin; verify heat/snub-nosed hold restrictions.",
+      "requires_airline_confirmation_flag": true,
+      "verified_source_note_ko": "Qatar Airways Pet Travel 규정 (일반 개·고양이 기내 불가)",
+      "verified_source_note_en": "Qatar Airways Pet Travel Policy (no dogs/cats in cabin)",
+      "last_checked": "2026-12-25"
+    }
+  ],
+  "quarantine_regions": [
+    {
+      "id": "JP_MAFF",
+      "name_ko": "일본 입국 (MAFF 비지정지역 · 한국 등)",
+      "name_en": "Japan Import (MAFF Non-Designated Regions)",
+      "short_ko": "일본 (180일 대기 + 40일 전 사전신고)",
+      "short_en": "Japan (180-Day Wait + 40-Day Advance Notice)",
+      "min_age_days_rabies": 91,
+      "requires_second_rabies": true,
+      "min_days_between_rabies": 30,
+      "min_days_after_shot_for_titer": 0,
+      "titer_min_iu_ml": 0.5,
+      "wait_days_after_titer": 180,
+      "advance_notice_days": 40,
+      "health_cert_window_days": 10,
+      "steps_ko": [
+        "15자리 동물등록 마이크로칩 먼저 이식",
+        "생후 91일령 이후 & 칩 등록 당일/이후 광견병 1차 접종",
+        "1차 접종 후 30일 이상 지나 광견병 2차 접종",
+        "2차 접종 당일 또는 이후 지정 검사소에서 광견병 항체 혈액검사 채혈 (0.5 IU/ml 이상)",
+        "채혈일 다음 날부터 입국일까지 180일 대기 완료 (부족 시 공항 계류)",
+        "입국 최소 40일 전까지 도착 공항 일본 동물검역소(AQS) 사전신고 완료",
+        "출국 7~10일 이내 출발국 정부 공식 검역증명서 발급"
+      ],
+      "steps_en": [
+        "Implant standard 15-digit pet microchip first",
+        "First rabies shot at 91+ days old AND on or after microchip date",
+        "Second rabies shot at least 30 days after the first shot",
+        "Rabies antibody blood test drawn on/after 2nd shot (>= 0.5 IU/ml at approved lab)",
+        "Complete 180-day waiting period from blood draw date to arrival date",
+        "Submit Advance Notification to Japan Animal Quarantine Service (AQS) at least 40 days before arrival",
+        "Obtain official government export health certificate 7-10 days before departure"
+      ],
+      "official_terms_note_ko": "공식 근거: 일본 농림수산성(MAFF) 동물검역소(AQS) 비지정지역 개·고양이 반입 지침 (ISO 11784/11785 칩, FAVN/RNATT 항체가 >=0.5 IU/ml).",
+      "official_terms_note_en": "Official basis: Japan MAFF / Animal Quarantine Service (AQS) rules for non-designated regions (ISO 11784/11785 microchip, FAVN/RNATT >= 0.5 IU/ml)."
+    },
+    {
+      "id": "EU_NON_LISTED",
+      "name_ko": "유럽연합 입국 (EU 비등재국 · 혈청검사 대상)",
+      "name_en": "European Union Entry (Non-Listed / Titer Required)",
+      "short_ko": "유럽 EU (접종 30일 후 채혈 + 90일 대기)",
+      "short_en": "EU Entry (30d Post-Shot Blood Test + 90-Day Wait)",
+      "min_age_days_rabies": 84,
+      "requires_second_rabies": false,
+      "min_days_between_rabies": 0,
+      "min_days_after_shot_for_titer": 30,
+      "titer_min_iu_ml": 0.5,
+      "wait_days_after_titer": 90,
+      "advance_notice_days": 0,
+      "health_cert_window_days": 10,
+      "steps_ko": [
+        "15자리 동물등록 마이크로칩 선행 등록",
+        "생후 12주(84일) 이상 & 칩 등록 이후 유효 광견병 예방접종",
+        "광견병 접종일로부터 30일 이상 지난 뒤 광견병 항체 혈액검사 채혈 (0.5 IU/ml 이상)",
+        "채혈일로부터 입국일까지 90일(3개월) 대기 완료",
+        "입국 10일 이내 출발국 수의당국 인증 EU 건강증명서 발급"
+      ],
+      "steps_en": [
+        "Implant standard 15-digit pet microchip before rabies shot",
+        "Valid rabies vaccination at 12+ weeks (84+ days) old after microchip",
+        "Rabies antibody blood draw at least 30 days after vaccination (>= 0.5 IU/ml)",
+        "Complete 90-day waiting period after blood draw date",
+        "Obtain official EU Animal Health Certificate within 10 days before EU arrival"
+      ],
+      "official_terms_note_ko": "공식 근거: EU Regulation (EU) No 576/2013 비등재 제3국 반려동물 이동 요건 (ISO 11784/11785 칩, RNATT/FAVN 30일+ 채혈 및 3개월 대기).",
+      "official_terms_note_en": "Official basis: EU Regulation (EU) No 576/2013 for non-listed third countries (ISO 11784/11785, RNATT/FAVN >= 30d post-vaccine + 90d wait)."
+    },
+    {
+      "id": "KR_APQA",
+      "name_ko": "대한민국 입국 (해외 → 한국 검역본부 APQA)",
+      "name_en": "South Korea Entry (APQA Overseas Import)",
+      "short_ko": "한국 입국 (24개월 내 항체가 >= 0.5 충족 시 대기 0일)",
+      "short_en": "South Korea (0-Day Wait with Valid Titer <= 24 Months)",
+      "min_age_days_rabies": 90,
+      "requires_second_rabies": false,
+      "min_days_between_rabies": 0,
+      "min_days_after_shot_for_titer": 0,
+      "titer_min_iu_ml": 0.5,
+      "wait_days_after_titer": 0,
+      "advance_notice_days": 0,
+      "health_cert_window_days": 10,
+      "steps_ko": [
+        "입국 시 생후 90일령 이상 및 15자리 마이크로칩 등록 완료",
+        "칩 등록 이후 광견병 예방접종 완료",
+        "입국일 기준 24개월 이내 공인기관 광견병 항체 혈액검사 수치 0.5 IU/ml 이상 확보 (별도 180일 대기 없음 — 즉시 입국 가능)",
+        "입국 10일 이내 출발국 정부 발행 동물검역증명서 준비"
+      ],
+      "steps_en": [
+        "90+ days old and standard 15-digit microchip implanted prior to arrival",
+        "Rabies vaccination administered on or after microchip date",
+        "Approved rabies antibody blood test >= 0.5 IU/ml taken within 24 months of arrival (0-day mandatory wait)",
+        "Official government export health certificate issued within 10 days of arrival"
+      ],
+      "official_terms_note_ko": "공식 근거: 대한민국 농림축산검역본부(APQA) 지정·비지정지역 개·고양이 수입위생조건 (ISO 11784/11785, 중화항체가 >=0.5 IU/ml, 24개월 유효).",
+      "official_terms_note_en": "Official basis: Korea Animal and Plant Quarantine Agency (APQA) import rules (ISO 11784/11785, FAVN/RNATT >= 0.5 IU/ml valid for 24 months)."
+    },
+    {
+      "id": "US_CDC",
+      "name_ko": "미국 입국 (CDC 6개월령 · 저위험/고위험 구분)",
+      "name_en": "United States Dog Entry (CDC 6-Month Rule)",
+      "short_ko": "미국 (6개월령+ · 칩 선행 · 온라인 입국신고서)",
+      "short_en": "US CDC (6+ Months Old · Chip First · Online Form)",
+      "min_age_days_rabies": 84,
+      "requires_second_rabies": false,
+      "min_days_between_rabies": 0,
+      "min_days_after_shot_for_titer": 0,
+      "titer_min_iu_ml": 0.5,
+      "wait_days_after_titer": 0,
+      "advance_notice_days": 2,
+      "health_cert_window_days": 10,
+      "steps_ko": [
+        "미국 입국 당일 기준 생후 만 6개월령 이상 필수",
+        "광견병 접종(또는 서류 등록)보다 먼저 15자리 국제 규격 마이크로칩 등록",
+        "출국 전 온라인 CDC 강아지 입국 신고서(CDC Dog Import Form) 제출 — 저위험국 출발 시 발급 후 6개월 유효",
+        "출발 전 6개월 내 체류 국가가 광견병 고위험국인 경우 추가 예방접종·항체검사 및 지정 공항/동물보호시설 사전 예약 필수"
+      ],
+      "steps_en": [
+        "Dog must be at least 6 months old at the time of US arrival",
+        "Standard 15-digit microchip implanted prior to rabies vaccination",
+        "Submit online CDC Dog Import Form before travel (valid 6 months for low-risk/rabies-free countries)",
+        "If visiting any CDC high-risk rabies country in the past 6 months, additional rabies verification, antibody blood test, and CDC port/care reservation apply"
+      ],
+      "official_terms_note_ko": "공식 근거: 미국 질병통제예방센터(CDC) 2024~2026 Dog Importation Regulations (6개월령 제한, ISO 11784 칩, 온라인 CDC Dog Import Form).",
+      "official_terms_note_en": "Official basis: US Centers for Disease Control and Prevention (CDC) Dog Importation Rule (6-month minimum age, ISO 11784 microchip, online CDC Dog Import Form)."
+    }
+  ]
+}

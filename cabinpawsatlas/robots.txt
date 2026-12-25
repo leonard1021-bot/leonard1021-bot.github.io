@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://leonard1021-bot.github.io/cabinpawsatlas/sitemap.xml

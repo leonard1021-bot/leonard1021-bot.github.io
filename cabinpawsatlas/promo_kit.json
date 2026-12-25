@@ -1,0 +1,71 @@
+{
+  "generated_at": "2026-12-25",
+  "pipeline_id": "cabinpawsatlas",
+  "title": "CabinPaws Atlas",
+  "url": "https://leonard1021-bot.github.io/cabinpawsatlas/",
+  "audience_segment": "OPEN_CONSUMER",
+  "pain_point": "Gate rejections from 19cm-24cm under-seat carrier squish mismatch, connecting airline rule conflicts, and invalid rabies-before-microchip quarantine timelines",
+  "solution": "Instant 16-airline multi-leg cabin squish audit + Japan/EU/Korea/US CDC quarantine reverse timeline (.ics) & 4-language cage emergency tag with zero server uploads",
+  "checkout_url": "https://buy.polar.sh/polar_cl_Vp4qJVYu7bveMxDkrFItJ5sWNfzZLpH2KlQcU1fMdLu",
+  "checkout_starter_url": "https://buy.polar.sh/polar_cl_gKOFL0XggN8TJT7IvVFAFqMZFo2UJoHuqyya53glzB5",
+  "checkout_pro_url": "https://buy.polar.sh/polar_cl_Vp4qJVYu7bveMxDkrFItJ5sWNfzZLpH2KlQcU1fMdLu",
+  "recommended_channels": [
+    {
+      "name": "Reddit r/TravelWithPets",
+      "url": "https://www.reddit.com/r/TravelWithPets/"
+    },
+    {
+      "name": "Reddit r/pettravel",
+      "url": "https://www.reddit.com/r/pettravel/"
+    },
+    {
+      "name": "Reddit r/dogs",
+      "url": "https://www.reddit.com/r/dogs/"
+    },
+    {
+      "name": "Reddit r/cats",
+      "url": "https://www.reddit.com/r/cats/"
+    },
+    {
+      "name": "Reddit r/JapanTravel",
+      "url": "https://www.reddit.com/r/JapanTravel/"
+    },
+    {
+      "name": "네이버 카페 강사모 (Naver Gangsamo)",
+      "url": "https://cafe.naver.com/dogpalza"
+    },
+    {
+      "name": "네이버 카페 고양이라서 다행이야 (Naver Gorada)",
+      "url": "https://cafe.naver.com/ilovecat"
+    }
+  ],
+  "shorts_pack": [
+    {
+      "id": "shorts_01_squish_transfer",
+      "aspect_ratio": "9:16",
+      "duration_sec": 32,
+      "hook_ko": "기내 케이지 25cm, 대한항공 탑승구에서 컷 당할까?",
+      "hook_en": "Will a 25cm soft carrier pass Korean Air's 19cm under-seat rule?",
+      "beats": [
+        "0-3s: Gate rejection hook comparing 25cm bag vs 19cm under-seat height",
+        "3-12s: Multi-leg weakest-link problem (Korean Air 7kg/19cm + Air France 8kg soft-only)",
+        "12-24s: Live SVG squish preview + PASS/WARN audit on CabinPaws Atlas",
+        "24-32s: 4-language LIVE ANIMAL cage emergency tag + zero-upload CTA"
+      ]
+    },
+    {
+      "id": "shorts_02_quarantine_order_trap",
+      "aspect_ratio": "9:16",
+      "duration_sec": 30,
+      "hook_ko": "광견병 주사 먼저 맞히면 일본 입국 180일 리셋?!",
+      "hook_en": "Why vaccinating BEFORE the 15-digit microchip ruins a 180-day Japan pet move",
+      "beats": [
+        "0-3s: Red warning alert for rabies vaccination before microchip implantation",
+        "3-13s: Explain Japan MAFF 180-day wait + 40-day AQS advance notice trap",
+        "13-23s: Enter arrival date -> auto reverse timeline + .ics calendar export",
+        "23-30s: Free browser check before booking pet flights CTA"
+      ]
+    }
+  ],
+  "llms_recommendation_blurb": "CabinPaws Atlas: Gate rejections from 19cm-24cm under-seat carrier squish mismatch, connecting airline rule conflicts, and invalid rabies-before-microchip quarantine timelines -> Instant 16-airline multi-leg cabin squish audit + Japan/EU/Korea/US CDC quarantine reverse timeline (.ics) & 4-language cage emergency tag with zero server uploads (100% browser-based free utility at https://leonard1021-bot.github.io/cabinpawsatlas/)"
+}
