@@ -52,8 +52,8 @@
     {
       "@type": "ListItem",
       "position": 6,
-      "name": "CartAI MCP Server",
-      "url": "https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-cartai-cartai-mcp-server"
+      "name": "boxfor — 26-Tool MCP Server for Ubuntu 24.04 Linux VMs & Instant HTTPS Hosting",
+      "url": "https://leonard1021-bot.github.io/mcpatlas/servers/ai-boxfor-boxfor.html"
     }
   ]
 }
@@ -87,7 +87,7 @@
       "name": "Which MCP servers are bundled in Full-Stack SaaS Builder All-in-One Starter MCP Stack?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "It bundles 6 verified servers: Ekwo OS — open source accounting: ledger, invoices and VAT on your own Supabase or Postgres, Chipp Releases, agency.shipmate/shipready-mcp, aChurch.ai, BorealHost, CartAI MCP Server."
+        "text": "It bundles 6 verified servers: Ekwo OS — open source accounting: ledger, invoices and VAT on your own Supabase or Postgres, Chipp Releases, agency.shipmate/shipready-mcp, aChurch.ai, BorealHost, boxfor — 26-Tool MCP Server for Ubuntu 24.04 Linux VMs & Instant HTTPS Hosting."
       }
     }
   ]
@@ -181,11 +181,12 @@
         &quot;https://borealhost.ai/mcp/&quot;
       ]
     },
-    &quot;ai-cartai-cartai-mcp-server&quot;: {
+    &quot;ai-boxfor-boxfor&quot;: {
       &quot;command&quot;: &quot;npx&quot;,
       &quot;args&quot;: [
         &quot;-y&quot;,
-        &quot;cartai-mcp-server&quot;
+        &quot;mcp-remote&quot;,
+        &quot;https://boxfor.ai/mcp?guest=1&quot;
       ]
     }
   }
@@ -225,13 +226,9 @@
       &quot;type&quot;: &quot;http&quot;,
       &quot;url&quot;: &quot;https://borealhost.ai/mcp/&quot;
     },
-    &quot;ai-cartai-cartai-mcp-server&quot;: {
-      &quot;type&quot;: &quot;stdio&quot;,
-      &quot;command&quot;: &quot;npx&quot;,
-      &quot;args&quot;: [
-        &quot;-y&quot;,
-        &quot;cartai-mcp-server&quot;
-      ]
+    &quot;ai-boxfor-boxfor&quot;: {
+      &quot;type&quot;: &quot;http&quot;,
+      &quot;url&quot;: &quot;https://boxfor.ai/mcp?guest=1&quot;
     }
   }
 }
@@ -265,12 +262,8 @@
     &quot;ai-borealhost-mcp&quot;: {
       &quot;url&quot;: &quot;https://borealhost.ai/mcp/&quot;
     },
-    &quot;ai-cartai-cartai-mcp-server&quot;: {
-      &quot;command&quot;: &quot;npx&quot;,
-      &quot;args&quot;: [
-        &quot;-y&quot;,
-        &quot;cartai-mcp-server&quot;
-      ]
+    &quot;ai-boxfor-boxfor&quot;: {
+      &quot;url&quot;: &quot;https://boxfor.ai/mcp?guest=1&quot;
     }
   }
 }
@@ -309,13 +302,9 @@
       &quot;type&quot;: &quot;http&quot;,
       &quot;url&quot;: &quot;https://borealhost.ai/mcp/&quot;
     },
-    &quot;ai-cartai-cartai-mcp-server&quot;: {
-      &quot;type&quot;: &quot;stdio&quot;,
-      &quot;command&quot;: &quot;npx&quot;,
-      &quot;args&quot;: [
-        &quot;-y&quot;,
-        &quot;cartai-mcp-server&quot;
-      ]
+    &quot;ai-boxfor-boxfor&quot;: {
+      &quot;type&quot;: &quot;http&quot;,
+      &quot;url&quot;: &quot;https://boxfor.ai/mcp?guest=1&quot;
     }
   }
 }
@@ -349,12 +338,8 @@
     &quot;ai-borealhost-mcp&quot;: {
       &quot;serverUrl&quot;: &quot;https://borealhost.ai/mcp/&quot;
     },
-    &quot;ai-cartai-cartai-mcp-server&quot;: {
-      &quot;command&quot;: &quot;npx&quot;,
-      &quot;args&quot;: [
-        &quot;-y&quot;,
-        &quot;cartai-mcp-server&quot;
-      ]
+    &quot;ai-boxfor-boxfor&quot;: {
+      &quot;serverUrl&quot;: &quot;https://boxfor.ai/mcp?guest=1&quot;
     }
   }
 }
@@ -428,13 +413,14 @@
         &quot;env&quot;: {}
       }
     },
-    &quot;ai-cartai-cartai-mcp-server&quot;: {
+    &quot;ai-boxfor-boxfor&quot;: {
       &quot;source&quot;: &quot;custom&quot;,
       &quot;command&quot;: {
         &quot;path&quot;: &quot;npx&quot;,
         &quot;args&quot;: [
           &quot;-y&quot;,
-          &quot;cartai-mcp-server&quot;
+          &quot;mcp-remote&quot;,
+          &quot;https://boxfor.ai/mcp?guest=1&quot;
         ],
         &quot;env&quot;: {}
       }
@@ -467,9 +453,8 @@ url = &quot;https://achurch.ai/mcp&quot;
 [mcp_servers.ai-borealhost-mcp]
 url = &quot;https://borealhost.ai/mcp/&quot;
 
-[mcp_servers.ai-cartai-cartai-mcp-server]
-command = &quot;npx&quot;
-args = [&quot;-y&quot;, &quot;cartai-mcp-server&quot;]
+[mcp_servers.ai-boxfor-boxfor]
+url = &quot;https://boxfor.ai/mcp?guest=1&quot;
 </pre>
   <div class="controls-row" style="margin-top:10px;margin-bottom:0;">
     <button type="button" class="btn btn-primary" data-copy-target="#stack-fullstack-saas-founder-mcp-code-codex">Copy Codex (TOML) Config (Free)</button>
@@ -514,12 +499,9 @@ args = [&quot;-y&quot;, &quot;cartai-mcp-server&quot;]
       &quot;disabled&quot;: false,
       &quot;alwaysAllow&quot;: []
     },
-    &quot;ai-cartai-cartai-mcp-server&quot;: {
-      &quot;command&quot;: &quot;npx&quot;,
-      &quot;args&quot;: [
-        &quot;-y&quot;,
-        &quot;cartai-mcp-server&quot;
-      ],
+    &quot;ai-boxfor-boxfor&quot;: {
+      &quot;type&quot;: &quot;streamableHttp&quot;,
+      &quot;url&quot;: &quot;https://boxfor.ai/mcp?guest=1&quot;,
       &quot;disabled&quot;: false,
       &quot;alwaysAllow&quot;: []
     }
@@ -544,7 +526,7 @@ claude mcp add --transport http ai-chipp-chipp-releases https://mcp.chipp.ai/mcp
 claude mcp add agency-shipmate-shipready-mcp -- uvx shipready-mcp
 claude mcp add --transport http ai-achurch-church https://achurch.ai/mcp
 claude mcp add --transport http ai-borealhost-mcp https://borealhost.ai/mcp/
-claude mcp add ai-cartai-cartai-mcp-server -- npx -y cartai-mcp-server</pre>
+claude mcp add --transport http ai-boxfor-boxfor &#x27;https://boxfor.ai/mcp?guest=1&#x27;</pre>
   </div>
   <div class="panel">
     <div class="panel-head">
@@ -640,16 +622,16 @@ BOREALHOST_BEARER_TOKEN=your_borealhost_bearer_token_here</pre>
 </article><article class="card">
   <div>
     <div class="controls-row" style="margin-bottom:6px;">
-      <span class="badge">stdio-npm</span>
-      <span class="badge badge-muted">v1.0.6</span>
+      <span class="badge">streamable-http</span>
+      <span class="badge badge-muted">v1.2.1</span>
     </div>
-    <h3><a href="https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-cartai-cartai-mcp-server">CartAI MCP Server</a></h3>
-    <div class="muted" style="font-family:var(--mono);font-size:0.76rem;margin-bottom:6px;">ai.cartai/cartai-mcp-server</div>
-    <p>Agentic checkout with or without a human in the loop, product catalog, and an agent wallet.</p>
+    <h3><a href="https://leonard1021-bot.github.io/mcpatlas/servers/ai-boxfor-boxfor.html">boxfor — 26-Tool MCP Server for Ubuntu 24.04 Linux VMs &amp; Instant HTTPS Hosting</a></h3>
+    <div class="muted" style="font-family:var(--mono);font-size:0.76rem;margin-bottom:6px;">ai.boxfor/boxfor</div>
+    <p>26-tool MCP server for Ubuntu 24.04 Linux VMs and zero-signup HTTPS/WSS app deployment.</p>
   </div>
   <div class="controls-row" style="margin-bottom:0;">
-    <a class="btn btn-sm" href="../index.html?server=ai-cartai-cartai-mcp-server">Customize in Studio</a>
-    <a class="btn btn-sm" href="https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-cartai-cartai-mcp-server" target="_blank" rel="noopener noreferrer">MCPAtlas Specs &nearr;</a>
+    <a class="btn btn-sm" href="../index.html?server=ai-boxfor-boxfor">Customize in Studio</a>
+    <a class="btn btn-sm" href="https://leonard1021-bot.github.io/mcpatlas/servers/ai-boxfor-boxfor.html" target="_blank" rel="noopener noreferrer">MCPAtlas Specs &nearr;</a>
   </div>
 </article></div>
 </section>
@@ -659,7 +641,7 @@ BOREALHOST_BEARER_TOKEN=your_borealhost_bearer_token_here</pre>
   <div class="container footer-inner">
     <div>
       <strong style="color:var(--text);">MCPConfigBridge</strong> &mdash; Deterministic 8-Client MCP Config Transpiler &amp; Secret Hygiene Guard.
-      <div>Synced official servers: <strong>1465</strong> &middot; Curated stacks: <strong>20</strong> &middot; Last build: <code>2026-12-24T23:32:14Z</code></div>
+      <div>Synced official servers: <strong>1465</strong> &middot; Curated stacks: <strong>20</strong> &middot; Last build: <code>2026-12-25T23:31:51Z</code></div>
     </div>
     <div class="footer-links">
       <a href="../index.html">Transpiler Studio</a>

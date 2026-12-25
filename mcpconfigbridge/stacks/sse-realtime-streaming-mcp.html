@@ -28,32 +28,32 @@
     {
       "@type": "ListItem",
       "position": 2,
+      "name": "boxfor — 26-Tool MCP Server for Ubuntu 24.04 Linux VMs & Instant HTTPS Hosting",
+      "url": "https://leonard1021-bot.github.io/mcpatlas/servers/ai-boxfor-boxfor.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
       "name": "ai.filegraph/document-processing",
       "url": "https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-filegraph-document-processing"
     },
     {
       "@type": "ListItem",
-      "position": 3,
+      "position": 4,
       "name": "Feedback1",
       "url": "https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-feedback1-mcp"
     },
     {
       "@type": "ListItem",
-      "position": 4,
+      "position": 5,
       "name": "ai.agentrapay/agentra",
       "url": "https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-agentrapay-agentra"
     },
     {
       "@type": "ListItem",
-      "position": 5,
+      "position": 6,
       "name": "AlpiX",
       "url": "https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-alpic-alpix-alpix"
-    },
-    {
-      "@type": "ListItem",
-      "position": 6,
-      "name": "Alpic",
-      "url": "https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-alpic-mcp-alpic-mcp"
     }
   ]
 }
@@ -72,7 +72,7 @@
     {
       "@type": "HowToStep",
       "name": "Copy unified configuration and populate .env",
-      "text": "Copy the merged snippet and configure environment variables (MCP_SSE_TOKEN, ANZENNA_BEARER_TOKEN, FILEGRAPH_BEARER_TOKEN, FEEDBACK1_BEARER_TOKEN, AGENTRAPAY_BEARER_TOKEN, ALPIX_BEARER_TOKEN, ALPIC_BEARER_TOKEN) locally."
+      "text": "Copy the merged snippet and configure environment variables (MCP_SSE_TOKEN, ANZENNA_BEARER_TOKEN, BOXFOR_BEARER_TOKEN, FILEGRAPH_BEARER_TOKEN, FEEDBACK1_BEARER_TOKEN, AGENTRAPAY_BEARER_TOKEN, ALPIX_BEARER_TOKEN) locally."
     }
   ]
 }
@@ -87,7 +87,7 @@
       "name": "Which MCP servers are bundled in Real-Time SSE Event Streaming MCP Stack?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "It bundles 6 verified servers: ai.anzenna/anzenna, ai.filegraph/document-processing, Feedback1, ai.agentrapay/agentra, AlpiX, Alpic."
+        "text": "It bundles 6 verified servers: ai.anzenna/anzenna, boxfor — 26-Tool MCP Server for Ubuntu 24.04 Linux VMs & Instant HTTPS Hosting, ai.filegraph/document-processing, Feedback1, ai.agentrapay/agentra, AlpiX."
       }
     }
   ]
@@ -151,6 +151,14 @@
         &quot;https://mcp.anzenna.ai/sse&quot;
       ]
     },
+    &quot;ai-boxfor-boxfor&quot;: {
+      &quot;command&quot;: &quot;npx&quot;,
+      &quot;args&quot;: [
+        &quot;-y&quot;,
+        &quot;mcp-remote&quot;,
+        &quot;https://boxfor.ai/mcp?guest=1&quot;
+      ]
+    },
     &quot;ai-filegraph-document-processing&quot;: {
       &quot;command&quot;: &quot;npx&quot;,
       &quot;args&quot;: [
@@ -182,14 +190,6 @@
         &quot;mcp-remote&quot;,
         &quot;https://alpix.alpic.ai&quot;
       ]
-    },
-    &quot;ai-alpic-mcp-alpic-mcp&quot;: {
-      &quot;command&quot;: &quot;npx&quot;,
-      &quot;args&quot;: [
-        &quot;-y&quot;,
-        &quot;mcp-remote&quot;,
-        &quot;https://mcp.alpic.ai&quot;
-      ]
     }
   }
 }
@@ -209,6 +209,10 @@
       &quot;type&quot;: &quot;sse&quot;,
       &quot;url&quot;: &quot;https://mcp.anzenna.ai/sse&quot;
     },
+    &quot;ai-boxfor-boxfor&quot;: {
+      &quot;type&quot;: &quot;http&quot;,
+      &quot;url&quot;: &quot;https://boxfor.ai/mcp?guest=1&quot;
+    },
     &quot;ai-filegraph-document-processing&quot;: {
       &quot;type&quot;: &quot;sse&quot;,
       &quot;url&quot;: &quot;https://api.filegraph.ai/mcp&quot;
@@ -224,10 +228,6 @@
     &quot;ai-alpic-alpix-alpix&quot;: {
       &quot;type&quot;: &quot;http&quot;,
       &quot;url&quot;: &quot;https://alpix.alpic.ai&quot;
-    },
-    &quot;ai-alpic-mcp-alpic-mcp&quot;: {
-      &quot;type&quot;: &quot;http&quot;,
-      &quot;url&quot;: &quot;https://mcp.alpic.ai&quot;
     }
   }
 }
@@ -246,6 +246,9 @@
     &quot;ai-anzenna-anzenna&quot;: {
       &quot;url&quot;: &quot;https://mcp.anzenna.ai/sse&quot;
     },
+    &quot;ai-boxfor-boxfor&quot;: {
+      &quot;url&quot;: &quot;https://boxfor.ai/mcp?guest=1&quot;
+    },
     &quot;ai-filegraph-document-processing&quot;: {
       &quot;url&quot;: &quot;https://api.filegraph.ai/mcp&quot;
     },
@@ -257,9 +260,6 @@
     },
     &quot;ai-alpic-alpix-alpix&quot;: {
       &quot;url&quot;: &quot;https://alpix.alpic.ai&quot;
-    },
-    &quot;ai-alpic-mcp-alpic-mcp&quot;: {
-      &quot;url&quot;: &quot;https://mcp.alpic.ai&quot;
     }
   }
 }
@@ -279,6 +279,10 @@
       &quot;type&quot;: &quot;sse&quot;,
       &quot;url&quot;: &quot;https://mcp.anzenna.ai/sse&quot;
     },
+    &quot;ai-boxfor-boxfor&quot;: {
+      &quot;type&quot;: &quot;http&quot;,
+      &quot;url&quot;: &quot;https://boxfor.ai/mcp?guest=1&quot;
+    },
     &quot;ai-filegraph-document-processing&quot;: {
       &quot;type&quot;: &quot;sse&quot;,
       &quot;url&quot;: &quot;https://api.filegraph.ai/mcp&quot;
@@ -294,10 +298,6 @@
     &quot;ai-alpic-alpix-alpix&quot;: {
       &quot;type&quot;: &quot;http&quot;,
       &quot;url&quot;: &quot;https://alpix.alpic.ai&quot;
-    },
-    &quot;ai-alpic-mcp-alpic-mcp&quot;: {
-      &quot;type&quot;: &quot;http&quot;,
-      &quot;url&quot;: &quot;https://mcp.alpic.ai&quot;
     }
   }
 }
@@ -316,6 +316,9 @@
     &quot;ai-anzenna-anzenna&quot;: {
       &quot;serverUrl&quot;: &quot;https://mcp.anzenna.ai/sse&quot;
     },
+    &quot;ai-boxfor-boxfor&quot;: {
+      &quot;serverUrl&quot;: &quot;https://boxfor.ai/mcp?guest=1&quot;
+    },
     &quot;ai-filegraph-document-processing&quot;: {
       &quot;serverUrl&quot;: &quot;https://api.filegraph.ai/mcp&quot;
     },
@@ -327,9 +330,6 @@
     },
     &quot;ai-alpic-alpix-alpix&quot;: {
       &quot;serverUrl&quot;: &quot;https://alpix.alpic.ai&quot;
-    },
-    &quot;ai-alpic-mcp-alpic-mcp&quot;: {
-      &quot;serverUrl&quot;: &quot;https://mcp.alpic.ai&quot;
     }
   }
 }
@@ -353,6 +353,18 @@
           &quot;-y&quot;,
           &quot;mcp-remote&quot;,
           &quot;https://mcp.anzenna.ai/sse&quot;
+        ],
+        &quot;env&quot;: {}
+      }
+    },
+    &quot;ai-boxfor-boxfor&quot;: {
+      &quot;source&quot;: &quot;custom&quot;,
+      &quot;command&quot;: {
+        &quot;path&quot;: &quot;npx&quot;,
+        &quot;args&quot;: [
+          &quot;-y&quot;,
+          &quot;mcp-remote&quot;,
+          &quot;https://boxfor.ai/mcp?guest=1&quot;
         ],
         &quot;env&quot;: {}
       }
@@ -404,18 +416,6 @@
         ],
         &quot;env&quot;: {}
       }
-    },
-    &quot;ai-alpic-mcp-alpic-mcp&quot;: {
-      &quot;source&quot;: &quot;custom&quot;,
-      &quot;command&quot;: {
-        &quot;path&quot;: &quot;npx&quot;,
-        &quot;args&quot;: [
-          &quot;-y&quot;,
-          &quot;mcp-remote&quot;,
-          &quot;https://mcp.alpic.ai&quot;
-        ],
-        &quot;env&quot;: {}
-      }
     }
   }
 }
@@ -433,6 +433,9 @@
 url = &quot;https://mcp.anzenna.ai/sse&quot;
 transport = &quot;sse&quot;
 
+[mcp_servers.ai-boxfor-boxfor]
+url = &quot;https://boxfor.ai/mcp?guest=1&quot;
+
 [mcp_servers.ai-filegraph-document-processing]
 url = &quot;https://api.filegraph.ai/mcp&quot;
 transport = &quot;sse&quot;
@@ -446,9 +449,6 @@ transport = &quot;sse&quot;
 
 [mcp_servers.ai-alpic-alpix-alpix]
 url = &quot;https://alpix.alpic.ai&quot;
-
-[mcp_servers.ai-alpic-mcp-alpic-mcp]
-url = &quot;https://mcp.alpic.ai&quot;
 </pre>
   <div class="controls-row" style="margin-top:10px;margin-bottom:0;">
     <button type="button" class="btn btn-primary" data-copy-target="#stack-sse-realtime-streaming-mcp-code-codex">Copy Codex (TOML) Config (Free)</button>
@@ -464,6 +464,12 @@ url = &quot;https://mcp.alpic.ai&quot;
     &quot;ai-anzenna-anzenna&quot;: {
       &quot;type&quot;: &quot;sse&quot;,
       &quot;url&quot;: &quot;https://mcp.anzenna.ai/sse&quot;,
+      &quot;disabled&quot;: false,
+      &quot;alwaysAllow&quot;: []
+    },
+    &quot;ai-boxfor-boxfor&quot;: {
+      &quot;type&quot;: &quot;streamableHttp&quot;,
+      &quot;url&quot;: &quot;https://boxfor.ai/mcp?guest=1&quot;,
       &quot;disabled&quot;: false,
       &quot;alwaysAllow&quot;: []
     },
@@ -490,12 +496,6 @@ url = &quot;https://mcp.alpic.ai&quot;
       &quot;url&quot;: &quot;https://alpix.alpic.ai&quot;,
       &quot;disabled&quot;: false,
       &quot;alwaysAllow&quot;: []
-    },
-    &quot;ai-alpic-mcp-alpic-mcp&quot;: {
-      &quot;type&quot;: &quot;streamableHttp&quot;,
-      &quot;url&quot;: &quot;https://mcp.alpic.ai&quot;,
-      &quot;disabled&quot;: false,
-      &quot;alwaysAllow&quot;: []
     }
   }
 }
@@ -514,11 +514,11 @@ url = &quot;https://mcp.alpic.ai&quot;
       <button type="button" class="btn btn-sm" data-copy-target="#stack-cli-sse-realtime-streaming-mcp">Copy CLI Script</button>
     </div>
     <pre class="code-box" id="stack-cli-sse-realtime-streaming-mcp" style="min-height:140px;">claude mcp add --transport sse ai-anzenna-anzenna https://mcp.anzenna.ai/sse
+claude mcp add --transport http ai-boxfor-boxfor &#x27;https://boxfor.ai/mcp?guest=1&#x27;
 claude mcp add --transport sse ai-filegraph-document-processing https://api.filegraph.ai/mcp
 claude mcp add --transport http ai-feedback1-mcp https://app.feedback1.ai/api/mcp
 claude mcp add --transport sse ai-agentrapay-agentra https://api.agentrapay.ai/mcp
-claude mcp add --transport http ai-alpic-alpix-alpix https://alpix.alpic.ai
-claude mcp add --transport http ai-alpic-mcp-alpic-mcp https://mcp.alpic.ai</pre>
+claude mcp add --transport http ai-alpic-alpix-alpix https://alpix.alpic.ai</pre>
   </div>
   <div class="panel">
     <div class="panel-head">
@@ -527,11 +527,11 @@ claude mcp add --transport http ai-alpic-mcp-alpic-mcp https://mcp.alpic.ai</pre
     </div>
     <pre class="code-box" id="stack-env-sse-realtime-streaming-mcp" style="min-height:140px;">MCP_SSE_TOKEN=your_mcp_sse_token_here
 ANZENNA_BEARER_TOKEN=your_anzenna_bearer_token_here
+BOXFOR_BEARER_TOKEN=your_boxfor_bearer_token_here
 FILEGRAPH_BEARER_TOKEN=your_filegraph_bearer_token_here
 FEEDBACK1_BEARER_TOKEN=your_feedback1_bearer_token_here
 AGENTRAPAY_BEARER_TOKEN=your_agentrapay_bearer_token_here
-ALPIX_BEARER_TOKEN=your_alpix_bearer_token_here
-ALPIC_BEARER_TOKEN=your_alpic_bearer_token_here</pre>
+ALPIX_BEARER_TOKEN=your_alpix_bearer_token_here</pre>
   </div>
 </section>
 
@@ -553,6 +553,20 @@ ALPIC_BEARER_TOKEN=your_alpic_bearer_token_here</pre>
   <div class="controls-row" style="margin-bottom:0;">
     <a class="btn btn-sm" href="../index.html?server=ai-anzenna-anzenna">Customize in Studio</a>
     <a class="btn btn-sm" href="https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-anzenna-anzenna" target="_blank" rel="noopener noreferrer">MCPAtlas Specs &nearr;</a>
+  </div>
+</article><article class="card">
+  <div>
+    <div class="controls-row" style="margin-bottom:6px;">
+      <span class="badge">streamable-http</span>
+      <span class="badge badge-muted">v1.2.1</span>
+    </div>
+    <h3><a href="https://leonard1021-bot.github.io/mcpatlas/servers/ai-boxfor-boxfor.html">boxfor — 26-Tool MCP Server for Ubuntu 24.04 Linux VMs &amp; Instant HTTPS Hosting</a></h3>
+    <div class="muted" style="font-family:var(--mono);font-size:0.76rem;margin-bottom:6px;">ai.boxfor/boxfor</div>
+    <p>26-tool MCP server for Ubuntu 24.04 Linux VMs and zero-signup HTTPS/WSS app deployment.</p>
+  </div>
+  <div class="controls-row" style="margin-bottom:0;">
+    <a class="btn btn-sm" href="../index.html?server=ai-boxfor-boxfor">Customize in Studio</a>
+    <a class="btn btn-sm" href="https://leonard1021-bot.github.io/mcpatlas/servers/ai-boxfor-boxfor.html" target="_blank" rel="noopener noreferrer">MCPAtlas Specs &nearr;</a>
   </div>
 </article><article class="card">
   <div>
@@ -610,20 +624,6 @@ ALPIC_BEARER_TOKEN=your_alpic_bearer_token_here</pre>
     <a class="btn btn-sm" href="../index.html?server=ai-alpic-alpix-alpix">Customize in Studio</a>
     <a class="btn btn-sm" href="https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-alpic-alpix-alpix" target="_blank" rel="noopener noreferrer">MCPAtlas Specs &nearr;</a>
   </div>
-</article><article class="card">
-  <div>
-    <div class="controls-row" style="margin-bottom:6px;">
-      <span class="badge">streamable-http</span>
-      <span class="badge badge-muted">v0.0.2</span>
-    </div>
-    <h3><a href="https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-alpic-mcp-alpic-mcp">Alpic</a></h3>
-    <div class="muted" style="font-family:var(--mono);font-size:0.76rem;margin-bottom:6px;">ai.alpic.mcp/alpic-mcp</div>
-    <p>Manage your projects, debug deployments, and check analytics for any MCP server you host with Alpic.</p>
-  </div>
-  <div class="controls-row" style="margin-bottom:0;">
-    <a class="btn btn-sm" href="../index.html?server=ai-alpic-mcp-alpic-mcp">Customize in Studio</a>
-    <a class="btn btn-sm" href="https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-alpic-mcp-alpic-mcp" target="_blank" rel="noopener noreferrer">MCPAtlas Specs &nearr;</a>
-  </div>
 </article></div>
 </section>
 
@@ -632,7 +632,7 @@ ALPIC_BEARER_TOKEN=your_alpic_bearer_token_here</pre>
   <div class="container footer-inner">
     <div>
       <strong style="color:var(--text);">MCPConfigBridge</strong> &mdash; Deterministic 8-Client MCP Config Transpiler &amp; Secret Hygiene Guard.
-      <div>Synced official servers: <strong>1465</strong> &middot; Curated stacks: <strong>20</strong> &middot; Last build: <code>2026-12-24T23:32:14Z</code></div>
+      <div>Synced official servers: <strong>1465</strong> &middot; Curated stacks: <strong>20</strong> &middot; Last build: <code>2026-12-25T23:31:51Z</code></div>
     </div>
     <div class="footer-links">
       <a href="../index.html">Transpiler Studio</a>

@@ -28,32 +28,32 @@
     {
       "@type": "ListItem",
       "position": 2,
-      "name": "boxfor.ai — Zero-Signup Linux Boxes & Public HTTPS Hosting for AI Agents",
-      "url": "https://leonard1021-bot.github.io/mcpatlas/servers/ai-boxfor-boxfor.html"
-    },
-    {
-      "@type": "ListItem",
-      "position": 3,
       "name": "Cloud World Model",
       "url": "https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-cloudworldmodel-cloud-world-model"
     },
     {
       "@type": "ListItem",
-      "position": 4,
+      "position": 3,
       "name": "FutureInfra",
       "url": "https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-futureinfra-futureinfra"
     },
     {
       "@type": "ListItem",
-      "position": 5,
+      "position": 4,
       "name": "Synapse RMCP",
       "url": "https://leonard1021-bot.github.io/mcpconfigbridge/integrations/ai-dinglebear-synapse.html"
     },
     {
       "@type": "ListItem",
-      "position": 6,
+      "position": 5,
       "name": "Celesto Cloud Computers",
       "url": "https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-celesto-mcp"
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "Alchemist Cloud Tickets",
+      "url": "https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-chipp-alchemist-cloud-tickets"
     }
   ]
 }
@@ -72,7 +72,7 @@
     {
       "@type": "HowToStep",
       "name": "Copy unified configuration and populate .env",
-      "text": "Copy the merged snippet and configure environment variables (CLOUD_API_TOKEN, AWS_ACCESS_KEY_ID, BOREALHOST_BEARER_TOKEN, DATABASE_URL, CLOUDWORLDMODEL_BEARER_TOKEN, FUTUREINFRA_BEARER_TOKEN, DINGLEBEAR_API_KEY, CELESTO_BEARER_TOKEN) locally."
+      "text": "Copy the merged snippet and configure environment variables (CLOUD_API_TOKEN, AWS_ACCESS_KEY_ID, BOREALHOST_BEARER_TOKEN, CLOUDWORLDMODEL_BEARER_TOKEN, FUTUREINFRA_BEARER_TOKEN, DINGLEBEAR_API_KEY, CELESTO_BEARER_TOKEN, CHIPP_BEARER_TOKEN) locally."
     }
   ]
 }
@@ -87,7 +87,7 @@
       "name": "Which MCP servers are bundled in Cloud Infrastructure, Containers & DevOps MCP Stack?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "It bundles 6 verified servers: BorealHost, boxfor.ai — Zero-Signup Linux Boxes & Public HTTPS Hosting for AI Agents, Cloud World Model, FutureInfra, Synapse RMCP, Celesto Cloud Computers."
+        "text": "It bundles 6 verified servers: BorealHost, Cloud World Model, FutureInfra, Synapse RMCP, Celesto Cloud Computers, Alchemist Cloud Tickets."
       }
     }
   ]
@@ -151,14 +151,6 @@
         &quot;https://borealhost.ai/mcp/&quot;
       ]
     },
-    &quot;ai-boxfor-boxfor&quot;: {
-      &quot;command&quot;: &quot;npx&quot;,
-      &quot;args&quot;: [
-        &quot;-y&quot;,
-        &quot;mcp-remote&quot;,
-        &quot;https://boxfor.ai/mcp?guest=1&quot;
-      ]
-    },
     &quot;ai-cloudworldmodel-cloud-world-model&quot;: {
       &quot;command&quot;: &quot;npx&quot;,
       &quot;args&quot;: [
@@ -189,6 +181,14 @@
         &quot;mcp-remote&quot;,
         &quot;https://mcp.celesto.ai/mcp&quot;
       ]
+    },
+    &quot;ai-chipp-alchemist-cloud-tickets&quot;: {
+      &quot;command&quot;: &quot;npx&quot;,
+      &quot;args&quot;: [
+        &quot;-y&quot;,
+        &quot;mcp-remote&quot;,
+        &quot;https://build.chipp.ai/alchemist-api/api/mcp&quot;
+      ]
     }
   }
 }
@@ -208,10 +208,6 @@
       &quot;type&quot;: &quot;http&quot;,
       &quot;url&quot;: &quot;https://borealhost.ai/mcp/&quot;
     },
-    &quot;ai-boxfor-boxfor&quot;: {
-      &quot;type&quot;: &quot;http&quot;,
-      &quot;url&quot;: &quot;https://boxfor.ai/mcp?guest=1&quot;
-    },
     &quot;ai-cloudworldmodel-cloud-world-model&quot;: {
       &quot;type&quot;: &quot;http&quot;,
       &quot;url&quot;: &quot;https://www.cloudworldmodel.ai/mcp&quot;
@@ -231,6 +227,10 @@
     &quot;ai-celesto-mcp&quot;: {
       &quot;type&quot;: &quot;http&quot;,
       &quot;url&quot;: &quot;https://mcp.celesto.ai/mcp&quot;
+    },
+    &quot;ai-chipp-alchemist-cloud-tickets&quot;: {
+      &quot;type&quot;: &quot;http&quot;,
+      &quot;url&quot;: &quot;https://build.chipp.ai/alchemist-api/api/mcp&quot;
     }
   }
 }
@@ -249,9 +249,6 @@
     &quot;ai-borealhost-mcp&quot;: {
       &quot;url&quot;: &quot;https://borealhost.ai/mcp/&quot;
     },
-    &quot;ai-boxfor-boxfor&quot;: {
-      &quot;url&quot;: &quot;https://boxfor.ai/mcp?guest=1&quot;
-    },
     &quot;ai-cloudworldmodel-cloud-world-model&quot;: {
       &quot;url&quot;: &quot;https://www.cloudworldmodel.ai/mcp&quot;
     },
@@ -267,6 +264,9 @@
     },
     &quot;ai-celesto-mcp&quot;: {
       &quot;url&quot;: &quot;https://mcp.celesto.ai/mcp&quot;
+    },
+    &quot;ai-chipp-alchemist-cloud-tickets&quot;: {
+      &quot;url&quot;: &quot;https://build.chipp.ai/alchemist-api/api/mcp&quot;
     }
   }
 }
@@ -286,10 +286,6 @@
       &quot;type&quot;: &quot;http&quot;,
       &quot;url&quot;: &quot;https://borealhost.ai/mcp/&quot;
     },
-    &quot;ai-boxfor-boxfor&quot;: {
-      &quot;type&quot;: &quot;http&quot;,
-      &quot;url&quot;: &quot;https://boxfor.ai/mcp?guest=1&quot;
-    },
     &quot;ai-cloudworldmodel-cloud-world-model&quot;: {
       &quot;type&quot;: &quot;http&quot;,
       &quot;url&quot;: &quot;https://www.cloudworldmodel.ai/mcp&quot;
@@ -309,6 +305,10 @@
     &quot;ai-celesto-mcp&quot;: {
       &quot;type&quot;: &quot;http&quot;,
       &quot;url&quot;: &quot;https://mcp.celesto.ai/mcp&quot;
+    },
+    &quot;ai-chipp-alchemist-cloud-tickets&quot;: {
+      &quot;type&quot;: &quot;http&quot;,
+      &quot;url&quot;: &quot;https://build.chipp.ai/alchemist-api/api/mcp&quot;
     }
   }
 }
@@ -327,9 +327,6 @@
     &quot;ai-borealhost-mcp&quot;: {
       &quot;serverUrl&quot;: &quot;https://borealhost.ai/mcp/&quot;
     },
-    &quot;ai-boxfor-boxfor&quot;: {
-      &quot;serverUrl&quot;: &quot;https://boxfor.ai/mcp?guest=1&quot;
-    },
     &quot;ai-cloudworldmodel-cloud-world-model&quot;: {
       &quot;serverUrl&quot;: &quot;https://www.cloudworldmodel.ai/mcp&quot;
     },
@@ -345,6 +342,9 @@
     },
     &quot;ai-celesto-mcp&quot;: {
       &quot;serverUrl&quot;: &quot;https://mcp.celesto.ai/mcp&quot;
+    },
+    &quot;ai-chipp-alchemist-cloud-tickets&quot;: {
+      &quot;serverUrl&quot;: &quot;https://build.chipp.ai/alchemist-api/api/mcp&quot;
     }
   }
 }
@@ -368,18 +368,6 @@
           &quot;-y&quot;,
           &quot;mcp-remote&quot;,
           &quot;https://borealhost.ai/mcp/&quot;
-        ],
-        &quot;env&quot;: {}
-      }
-    },
-    &quot;ai-boxfor-boxfor&quot;: {
-      &quot;source&quot;: &quot;custom&quot;,
-      &quot;command&quot;: {
-        &quot;path&quot;: &quot;npx&quot;,
-        &quot;args&quot;: [
-          &quot;-y&quot;,
-          &quot;mcp-remote&quot;,
-          &quot;https://boxfor.ai/mcp?guest=1&quot;
         ],
         &quot;env&quot;: {}
       }
@@ -430,6 +418,18 @@
         ],
         &quot;env&quot;: {}
       }
+    },
+    &quot;ai-chipp-alchemist-cloud-tickets&quot;: {
+      &quot;source&quot;: &quot;custom&quot;,
+      &quot;command&quot;: {
+        &quot;path&quot;: &quot;npx&quot;,
+        &quot;args&quot;: [
+          &quot;-y&quot;,
+          &quot;mcp-remote&quot;,
+          &quot;https://build.chipp.ai/alchemist-api/api/mcp&quot;
+        ],
+        &quot;env&quot;: {}
+      }
     }
   }
 }
@@ -446,9 +446,6 @@
   <pre class="code-box" id="stack-devops-cloud-infra-mcp-code-codex">[mcp_servers.ai-borealhost-mcp]
 url = &quot;https://borealhost.ai/mcp/&quot;
 
-[mcp_servers.ai-boxfor-boxfor]
-url = &quot;https://boxfor.ai/mcp?guest=1&quot;
-
 [mcp_servers.ai-cloudworldmodel-cloud-world-model]
 url = &quot;https://www.cloudworldmodel.ai/mcp&quot;
 
@@ -461,6 +458,9 @@ args = [&quot;-y&quot;, &quot;@dinglebear/synapse&quot;]
 
 [mcp_servers.ai-celesto-mcp]
 url = &quot;https://mcp.celesto.ai/mcp&quot;
+
+[mcp_servers.ai-chipp-alchemist-cloud-tickets]
+url = &quot;https://build.chipp.ai/alchemist-api/api/mcp&quot;
 </pre>
   <div class="controls-row" style="margin-top:10px;margin-bottom:0;">
     <button type="button" class="btn btn-primary" data-copy-target="#stack-devops-cloud-infra-mcp-code-codex">Copy Codex (TOML) Config (Free)</button>
@@ -476,12 +476,6 @@ url = &quot;https://mcp.celesto.ai/mcp&quot;
     &quot;ai-borealhost-mcp&quot;: {
       &quot;type&quot;: &quot;streamableHttp&quot;,
       &quot;url&quot;: &quot;https://borealhost.ai/mcp/&quot;,
-      &quot;disabled&quot;: false,
-      &quot;alwaysAllow&quot;: []
-    },
-    &quot;ai-boxfor-boxfor&quot;: {
-      &quot;type&quot;: &quot;streamableHttp&quot;,
-      &quot;url&quot;: &quot;https://boxfor.ai/mcp?guest=1&quot;,
       &quot;disabled&quot;: false,
       &quot;alwaysAllow&quot;: []
     },
@@ -511,6 +505,12 @@ url = &quot;https://mcp.celesto.ai/mcp&quot;
       &quot;url&quot;: &quot;https://mcp.celesto.ai/mcp&quot;,
       &quot;disabled&quot;: false,
       &quot;alwaysAllow&quot;: []
+    },
+    &quot;ai-chipp-alchemist-cloud-tickets&quot;: {
+      &quot;type&quot;: &quot;streamableHttp&quot;,
+      &quot;url&quot;: &quot;https://build.chipp.ai/alchemist-api/api/mcp&quot;,
+      &quot;disabled&quot;: false,
+      &quot;alwaysAllow&quot;: []
     }
   }
 }
@@ -529,11 +529,11 @@ url = &quot;https://mcp.celesto.ai/mcp&quot;
       <button type="button" class="btn btn-sm" data-copy-target="#stack-cli-devops-cloud-infra-mcp">Copy CLI Script</button>
     </div>
     <pre class="code-box" id="stack-cli-devops-cloud-infra-mcp" style="min-height:140px;">claude mcp add --transport http ai-borealhost-mcp https://borealhost.ai/mcp/
-claude mcp add --transport http ai-boxfor-boxfor &#x27;https://boxfor.ai/mcp?guest=1&#x27;
 claude mcp add --transport http ai-cloudworldmodel-cloud-world-model https://www.cloudworldmodel.ai/mcp
 claude mcp add --transport http ai-futureinfra-futureinfra https://futureinfra.ai/v1/mcp
 claude mcp add ai-dinglebear-synapse -- npx -y @dinglebear/synapse
-claude mcp add --transport http ai-celesto-mcp https://mcp.celesto.ai/mcp</pre>
+claude mcp add --transport http ai-celesto-mcp https://mcp.celesto.ai/mcp
+claude mcp add --transport http ai-chipp-alchemist-cloud-tickets https://build.chipp.ai/alchemist-api/api/mcp</pre>
   </div>
   <div class="panel">
     <div class="panel-head">
@@ -543,11 +543,11 @@ claude mcp add --transport http ai-celesto-mcp https://mcp.celesto.ai/mcp</pre>
     <pre class="code-box" id="stack-env-devops-cloud-infra-mcp" style="min-height:140px;">CLOUD_API_TOKEN=your_cloud_api_token_here
 AWS_ACCESS_KEY_ID=your_aws_access_key_id_here
 BOREALHOST_BEARER_TOKEN=your_borealhost_bearer_token_here
-DATABASE_URL=your_database_url_here
 CLOUDWORLDMODEL_BEARER_TOKEN=your_cloudworldmodel_bearer_token_here
 FUTUREINFRA_BEARER_TOKEN=your_futureinfra_bearer_token_here
 DINGLEBEAR_API_KEY=your_dinglebear_api_key_here
-CELESTO_BEARER_TOKEN=your_celesto_bearer_token_here</pre>
+CELESTO_BEARER_TOKEN=your_celesto_bearer_token_here
+CHIPP_BEARER_TOKEN=your_chipp_bearer_token_here</pre>
   </div>
 </section>
 
@@ -569,20 +569,6 @@ CELESTO_BEARER_TOKEN=your_celesto_bearer_token_here</pre>
   <div class="controls-row" style="margin-bottom:0;">
     <a class="btn btn-sm" href="../index.html?server=ai-borealhost-mcp">Customize in Studio</a>
     <a class="btn btn-sm" href="https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-borealhost-mcp" target="_blank" rel="noopener noreferrer">MCPAtlas Specs &nearr;</a>
-  </div>
-</article><article class="card">
-  <div>
-    <div class="controls-row" style="margin-bottom:6px;">
-      <span class="badge">streamable-http</span>
-      <span class="badge badge-muted">v1.0.1</span>
-    </div>
-    <h3><a href="https://leonard1021-bot.github.io/mcpatlas/servers/ai-boxfor-boxfor.html">boxfor.ai — Zero-Signup Linux Boxes &amp; Public HTTPS Hosting for AI Agents</a></h3>
-    <div class="muted" style="font-family:var(--mono);font-size:0.76rem;margin-bottom:6px;">ai.boxfor/boxfor</div>
-    <p>No-signup Linux &amp; HTTPS hosting for AI agents: deploy Python, Node, Docker &amp; SQLite free for 72h.</p>
-  </div>
-  <div class="controls-row" style="margin-bottom:0;">
-    <a class="btn btn-sm" href="../index.html?server=ai-boxfor-boxfor">Customize in Studio</a>
-    <a class="btn btn-sm" href="https://leonard1021-bot.github.io/mcpatlas/servers/ai-boxfor-boxfor.html" target="_blank" rel="noopener noreferrer">MCPAtlas Specs &nearr;</a>
   </div>
 </article><article class="card">
   <div>
@@ -640,6 +626,20 @@ CELESTO_BEARER_TOKEN=your_celesto_bearer_token_here</pre>
     <a class="btn btn-sm" href="../index.html?server=ai-celesto-mcp">Customize in Studio</a>
     <a class="btn btn-sm" href="https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-celesto-mcp" target="_blank" rel="noopener noreferrer">MCPAtlas Specs &nearr;</a>
   </div>
+</article><article class="card">
+  <div>
+    <div class="controls-row" style="margin-bottom:6px;">
+      <span class="badge">streamable-http</span>
+      <span class="badge badge-muted">v1.0.0</span>
+    </div>
+    <h3><a href="https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-chipp-alchemist-cloud-tickets">Alchemist Cloud Tickets</a></h3>
+    <div class="muted" style="font-family:var(--mono);font-size:0.76rem;margin-bottom:6px;">ai.chipp/alchemist-cloud-tickets</div>
+    <p>Dispatch and track Alchemist Cloud tickets, watch deploys, read logs, and query your project DB.</p>
+  </div>
+  <div class="controls-row" style="margin-bottom:0;">
+    <a class="btn btn-sm" href="../index.html?server=ai-chipp-alchemist-cloud-tickets">Customize in Studio</a>
+    <a class="btn btn-sm" href="https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-chipp-alchemist-cloud-tickets" target="_blank" rel="noopener noreferrer">MCPAtlas Specs &nearr;</a>
+  </div>
 </article></div>
 </section>
 
@@ -648,7 +648,7 @@ CELESTO_BEARER_TOKEN=your_celesto_bearer_token_here</pre>
   <div class="container footer-inner">
     <div>
       <strong style="color:var(--text);">MCPConfigBridge</strong> &mdash; Deterministic 8-Client MCP Config Transpiler &amp; Secret Hygiene Guard.
-      <div>Synced official servers: <strong>1465</strong> &middot; Curated stacks: <strong>20</strong> &middot; Last build: <code>2026-12-24T23:32:14Z</code></div>
+      <div>Synced official servers: <strong>1465</strong> &middot; Curated stacks: <strong>20</strong> &middot; Last build: <code>2026-12-25T23:31:51Z</code></div>
     </div>
     <div class="footer-links">
       <a href="../index.html">Transpiler Studio</a>

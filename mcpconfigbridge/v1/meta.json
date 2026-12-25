@@ -3,7 +3,7 @@
   "pipeline_id": "mcpconfigbridge",
   "site_name": "MCPConfigBridge",
   "base_url": "https://leonard1021-bot.github.io/mcpconfigbridge",
-  "generated_at": "2026-12-24T23:32:14Z",
+  "generated_at": "2026-12-25T23:31:51Z",
   "source_mode": "mcpatlas_local",
   "supported_clients": 8,
   "clients": [
