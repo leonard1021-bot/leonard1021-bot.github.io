@@ -24,7 +24,7 @@
       auraEn: "Growth & Drive",
       color: "#10B981",
       bg: "#ECFDF5",
-      emoji: "🌿"
+      emoji: "●"
     },
     화: {
       key: "fire",
@@ -34,7 +34,7 @@
       auraEn: "Spark & Expression",
       color: "#F43F5E",
       bg: "#FFF1F2",
-      emoji: "🔥"
+      emoji: "●"
     },
     토: {
       key: "earth",
@@ -44,7 +44,7 @@
       auraEn: "Anchor & Warmth",
       color: "#F59E0B",
       bg: "#FFFBEB",
-      emoji: "🏔️"
+      emoji: "●"
     },
     금: {
       key: "metal",
@@ -54,7 +54,7 @@
       auraEn: "Clarity & Focus",
       color: "#64748B",
       bg: "#F1F5F9",
-      emoji: "💎"
+      emoji: "●"
     },
     수: {
       key: "water",
@@ -64,7 +64,7 @@
       auraEn: "Flow & Intuition",
       color: "#0EA5E9",
       bg: "#F0F9FF",
-      emoji: "🌊"
+      emoji: "●"
     }
   };
 
@@ -829,8 +829,8 @@
     ctx.fillText("CHEMISAJU · 4-CUT RECEIPT", innerX + 26, y + 54);
 
     var modeLabel = result.relationMode === "bestie"
-      ? (isKo ? "🍻 찐친 케미" : "🍻 BESTIE")
-      : (result.relationMode === "work" ? (isKo ? "💼 파트너 케미" : "💼 PARTNER") : (isKo ? "💘 커플 케미" : "💘 COUPLE"));
+      ? (isKo ? "찐친 케미" : "BESTIE")
+      : (result.relationMode === "work" ? (isKo ? "파트너 케미" : "PARTNER") : (isKo ? "커플 케미" : "COUPLE"));
     ctx.fillStyle = theme.accent;
     ctx.font = "800 26px sans-serif";
     ctx.textAlign = "right";

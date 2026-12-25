@@ -91,9 +91,9 @@
     <section id="sample-launcher" class="sample-bar no-print" aria-label="1-Click Sample Launcher">
       <p id="sample-bar-label" class="sample-bar-label">입력 전에 1초 만에 바로 구경해보기:</p>
       <div class="sample-buttons">
-        <button id="btn-sample-1" class="btn sample-btn" type="button">💘 썸·연인 달달×밀당 케미 체험</button>
-        <button id="btn-sample-2" class="btn sample-btn" type="button">🍻 10년 지기 찐친 팩폭 케미 체험</button>
-        <button id="btn-sample-3" class="btn sample-btn" type="button">💼 동업·직장 찰떡 파트너 체험</button>
+        <button id="btn-sample-1" class="btn sample-btn" type="button">썸·연인 달달×밀당 케미 체험</button>
+        <button id="btn-sample-2" class="btn sample-btn" type="button">10년 지기 찐친 팩폭 케미 체험</button>
+        <button id="btn-sample-3" class="btn sample-btn" type="button">동업·직장 찰떡 파트너 체험</button>
       </div>
     </section>
 
@@ -103,9 +103,9 @@
         <div class="step-block">
           <p id="step-mode-label" class="step-label">1. 두 사람은 어떤 사이인가요?</p>
           <div id="relation-mode-pills" class="mode-pills" role="group" aria-label="Relationship Mode">
-            <button type="button" class="pill-btn is-active" data-mode="couple">💘 썸·연인</button>
-            <button type="button" class="pill-btn" data-mode="bestie">🍻 찐친·친구</button>
-            <button type="button" class="pill-btn" data-mode="work">💼 동업·직장</button>
+            <button type="button" class="pill-btn is-active" data-mode="couple">썸·연인</button>
+            <button type="button" class="pill-btn" data-mode="bestie">찐친·친구</button>
+            <button type="button" class="pill-btn" data-mode="work">동업·직장</button>
           </div>
         </div>
 
@@ -114,23 +114,28 @@
           <div id="person1-box" class="person-box">
             <h2 id="p1-heading">나 (Person A)</h2>
             <div class="field-group">
-              <label id="p1-name-label" for="p1-name">닉네임 (선택)</label>
-              <input id="p1-name" class="field-input" type="text" maxlength="18" placeholder="예: 민지">
-            </div>
-            <div class="field-group">
               <label id="p1-date-label" for="p1-date">생년월일 (양력)</label>
               <input id="p1-date" class="field-input" type="date" min="1940-01-01" max="2025-12-31" value="1997-05-18" required>
             </div>
-            <div class="field-group">
-              <label id="p1-time-label" for="p1-time">태어난 시간</label>
-              <div class="time-row">
-                <input id="p1-time" class="field-input" type="time" value="14:30">
-                <label class="toggle-pill" for="p1-time-unknown">
-                  <input id="p1-time-unknown" type="checkbox">
-                  <span id="p1-time-unknown-txt">태어난 시간 모름</span>
-                </label>
+            <details class="optional-details">
+              <summary class="optional-summary">선택 입력 · 닉네임 및 출생 시간</summary>
+              <div class="optional-body">
+                <div class="field-group">
+                  <label id="p1-name-label" for="p1-name">닉네임 (선택)</label>
+                  <input id="p1-name" class="field-input" type="text" maxlength="18" placeholder="예: 민지">
+                </div>
+                <div class="field-group">
+                  <label id="p1-time-label" for="p1-time">태어난 시간</label>
+                  <div class="time-row">
+                    <input id="p1-time" class="field-input" type="time" value="14:30">
+                    <label class="toggle-pill" for="p1-time-unknown">
+                      <input id="p1-time-unknown" type="checkbox">
+                      <span id="p1-time-unknown-txt">태어난 시간 모름</span>
+                    </label>
+                  </div>
+                </div>
               </div>
-            </div>
+            </details>
           </div>
 
           <!-- Person 2 -->
@@ -142,24 +147,29 @@
             </div>
 
             <div id="p2-known-fields">
-              <div class="field-group">
-                <label id="p2-name-label" for="p2-name">상대 닉네임 (선택)</label>
-                <input id="p2-name" class="field-input" type="text" maxlength="18" placeholder="예: 현우">
-              </div>
-              <div class="field-group" style="margin-top:10px;">
+              <div class="field-group" style="margin-top:4px;">
                 <label id="p2-date-label" for="p2-date">상대 생년월일 (양력)</label>
                 <input id="p2-date" class="field-input" type="date" min="1940-01-01" max="2025-12-31" value="1996-11-08">
               </div>
-              <div class="field-group" style="margin-top:10px;">
-                <label id="p2-time-label" for="p2-time">상대 태어난 시간</label>
-                <div class="time-row">
-                  <input id="p2-time" class="field-input" type="time" value="09:00" disabled>
-                  <label class="toggle-pill" for="p2-time-unknown">
-                    <input id="p2-time-unknown" type="checkbox" checked>
-                    <span id="p2-time-unknown-txt">태어난 시간 모름</span>
-                  </label>
+              <details class="optional-details">
+                <summary class="optional-summary">선택 입력 · 상대 닉네임 및 출생 시간</summary>
+                <div class="optional-body">
+                  <div class="field-group">
+                    <label id="p2-name-label" for="p2-name">상대 닉네임 (선택)</label>
+                    <input id="p2-name" class="field-input" type="text" maxlength="18" placeholder="예: 현우">
+                  </div>
+                  <div class="field-group">
+                    <label id="p2-time-label" for="p2-time">상대 태어난 시간</label>
+                    <div class="time-row">
+                      <input id="p2-time" class="field-input" type="time" value="09:00" disabled>
+                      <label class="toggle-pill" for="p2-time-unknown">
+                        <input id="p2-time-unknown" type="checkbox" checked>
+                        <span id="p2-time-unknown-txt">태어난 시간 모름</span>
+                      </label>
+                    </div>
+                  </div>
                 </div>
-              </div>
+              </details>
             </div>
 
             <div id="p2-invite-hint" hidden>
@@ -171,16 +181,16 @@
         </div>
 
         <div class="form-actions">
-          <button id="btn-calculate-chemi" class="btn btn-primary" type="submit">✨ 3초 만에 오행 케미 카드 만들기</button>
-          <button id="btn-create-challenge" class="btn btn-accent" type="button" hidden>💌 상대 생일 몰라요 — 비밀 챌린지 링크 만들기</button>
+          <button id="btn-calculate-chemi" class="btn btn-primary" type="submit">3초 만에 오행 케미 카드 만들기</button>
+          <button id="btn-create-challenge" class="btn btn-accent" type="button" hidden>상대 생일 몰라요 — 비밀 챌린지 링크 만들기</button>
         </div>
 
         <div id="challenge-share-box" class="challenge-share-box" hidden>
-          <strong id="challenge-share-title">💌 비밀 케미 챌린지 링크가 준비되었어요!</strong>
+          <strong id="challenge-share-title">비밀 케미 챌린지 링크가 준비되었어요!</strong>
           <input id="challenge-url-input" class="challenge-url-preview" type="text" readonly aria-label="Secret Invite Link">
           <div style="display:flex; flex-wrap:wrap; gap:8px;">
-            <button id="btn-copy-challenge-link" class="btn btn-primary" type="button">🔗 초대 링크 복사하기</button>
-            <button id="btn-native-challenge-share" class="btn btn-secondary" type="button">📲 카톡·문자로 바로 보내기</button>
+            <button id="btn-copy-challenge-link" class="btn btn-primary" type="button">초대 링크 복사하기</button>
+            <button id="btn-native-challenge-share" class="btn btn-secondary" type="button">카톡·문자로 바로 보내기</button>
           </div>
         </div>
       </form>
@@ -188,7 +198,7 @@
 
     <!-- Fixed Privacy Assurance Badge Directly Below Input Form -->
     <div id="privacy-badge" class="privacy-badge no-print">
-      🔒 생년월일과 결과는 내 브라우저 안에서만 100% 계산되며 서버로 절대 전송·저장되지 않습니다 (No Login · Zero Server)
+      생년월일과 결과는 내 브라우저 안에서만 100% 계산되며 서버로 절대 전송·저장되지 않습니다 (No Login · Zero Server)
     </div>
 
     <!-- 3-Second Free Output & 9:16 Story Card Workbench -->
@@ -217,8 +227,8 @@
           <ul id="story-lines-list" class="story-lines"></ul>
 
           <div class="action-stack">
-            <button id="btn-copy-summary-text" class="btn btn-secondary" type="button">💬 단톡방용 3줄 요약 텍스트 복사</button>
-            <button id="btn-reply-challenge" class="btn btn-accent" type="button" hidden>↩️ 완성된 케미 결과 답장 보내기</button>
+            <button id="btn-copy-summary-text" class="btn btn-secondary" type="button">단톡방용 3줄 요약 텍스트 복사</button>
+            <button id="btn-reply-challenge" class="btn btn-accent" type="button" hidden>완성된 케미 결과 답장 보내기</button>
           </div>
         </article>
 
@@ -241,16 +251,16 @@
           </div>
 
           <div id="reward-unlock-card" class="reward-gate">
-            <strong id="reward-gate-title">🎁 스폰서 안내 확인 또는 친구 공유로 3종 모두 무료 열기</strong>
-            <button id="btn-unlock-offerwall" class="btn btn-primary" type="button">🎁 짧은 스폰서 안내 보고 심화 3종 무료 열기</button>
-            <button id="btn-unlock-share" class="btn btn-accent" type="button">💌 친구에게 챌린지/결과 공유하고 즉시 무료 열기</button>
+            <strong id="reward-gate-title">스폰서 안내 확인 또는 친구 공유로 3종 모두 무료 열기</strong>
+            <button id="btn-unlock-offerwall" class="btn btn-primary" type="button">짧은 스폰서 안내 보고 심화 3종 무료 열기</button>
+            <button id="btn-unlock-share" class="btn btn-accent" type="button">친구에게 챌린지/결과 공유하고 즉시 무료 열기</button>
             <button id="btn-open-pass-from-gate" class="btn btn-ghost" type="button">광고 없이 소장 · 6종 테마 &amp; A4 리포트 ($5~)</button>
           </div>
 
           <div id="unlocked-insights-wrap" hidden>
             <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px; margin-bottom:12px;">
               <span id="unlocked-badge" class="pass-pill is-active">✓ 심화 3종 잠금 해제 완료</span>
-              <button id="btn-print-report" class="btn btn-secondary" type="button">🖨️ A4 커플·찐친 케미북 인쇄</button>
+              <button id="btn-print-report" class="btn btn-secondary" type="button">A4 커플·찐친 케미북 인쇄</button>
             </div>
             <h3 id="conflict-heading">① 갈등 트리거 3선 &amp; 화해 치트키</h3>
             <div id="conflict-triggers-list" class="insight-list" style="margin-bottom:18px;"></div>
@@ -277,8 +287,8 @@
         </div>
 
         <div class="action-stack">
-          <button id="btn-download-png" class="btn btn-primary" type="button">📸 9:16 네컷 케미 영수증 PNG 저장</button>
-          <button id="btn-share-png" class="btn btn-accent" type="button">📲 인스타·카톡으로 카드 바로 공유</button>
+          <button id="btn-download-png" class="btn btn-primary" type="button">9:16 네컷 케미 영수증 PNG 저장</button>
+          <button id="btn-share-png" class="btn btn-accent" type="button">인스타·카톡으로 카드 바로 공유</button>
         </div>
       </aside>
     </section>
@@ -292,7 +302,7 @@
       <p id="group-subtitle" style="margin-top:0; color:var(--text-secondary);">모임 멤버들의 생일을 추가하면 모든 짝꿍 조합 점수와 환상의 찰떡 페어, 최적 2인 조 편성을 한눈에 계산합니다.</p>
 
       <div id="group-locked-notice" class="reward-gate" style="margin-bottom:14px;">
-        <span id="group-locked-text">🔒 단톡방 매트릭스는 위 [심화 3종 무료 열기] 완료 시 최대 5명, 팀 패스($12) 시 최대 12명 + 최적 조 편성까지 열립니다.</span>
+        <span id="group-locked-text">단톡방 매트릭스는 위 [심화 3종 무료 열기] 완료 시 최대 5명, 팀 패스($12) 시 최대 12명 + 최적 조 편성까지 열립니다.</span>
       </div>
 
       <div id="group-workbench">
@@ -308,7 +318,7 @@
           </div>
           <div style="display:flex; flex-wrap:wrap; gap:8px;">
             <button id="btn-add-group-member" class="btn btn-primary" type="button">+ 멤버 추가</button>
-            <button id="btn-load-group-sample" class="btn btn-secondary" type="button">👥 4인 동아리·팀 케미 샘플 채우기</button>
+            <button id="btn-load-group-sample" class="btn btn-secondary" type="button">4인 동아리·팀 케미 샘플 채우기</button>
           </div>
         </div>
 
@@ -316,8 +326,8 @@
         <div id="group-matrix-output"></div>
 
         <div style="display:flex; flex-wrap:wrap; gap:8px; margin-top:12px;">
-          <button id="btn-export-group-csv" class="btn btn-secondary" type="button">📊 모임 궁합표 CSV 저장 (팀 패스)</button>
-          <button id="btn-print-group-pdf" class="btn btn-secondary" type="button">🖨️ A4 조 편성 리포트 인쇄 (팀 패스)</button>
+          <button id="btn-export-group-csv" class="btn btn-secondary" type="button">모임 궁합표 CSV 저장 (팀 패스)</button>
+          <button id="btn-print-group-pdf" class="btn btn-secondary" type="button">A4 조 편성 리포트 인쇄 (팀 패스)</button>
         </div>
       </div>
     </section>
@@ -334,14 +344,14 @@
       <h2 id="guide-heading">오행 에너지 궁합 &amp; 상황별 가이드</h2>
       <p id="guide-subtitle" style="color:var(--text-secondary); margin-top:0;">궁금한 오행 조합이나 연애·직장·K-사주 가이드를 바로 확인해 보세요.</p>
       <div class="chip-links-wrap">
-        <a class="chip-link" href="ko/chemistry/fire-water-couple-chemistry.html">🔥×🌊 불꽃·물결 연인 궁합</a>
-        <a class="chip-link" href="ko/chemistry/wood-metal-work-partner.html">🌿×💎 나무·메탈 직장·동업 케미</a>
-        <a class="chip-link" href="ko/chemistry/earth-fire-bestie-chemistry.html">🏔️×🔥 대지·불꽃 10년 지기 찐친</a>
-        <a class="chip-link" href="en/k-saju/k-saju-couple-compatibility-calculator.html">🌐 K-Saju Couple Compatibility</a>
-        <a class="chip-link" href="en/k-saju/korean-five-elements-friend-test.html">🌐 Korean Five-Elements Friend Test</a>
-        <a class="chip-link" href="modes/crush-without-birthday-challenge.html">💌 썸남·썸녀 생일 모를 때 챌린지</a>
-        <a class="chip-link" href="modes/instagram-story-9x16-chemistry-card.html">📸 인스타 스토리 9:16 네컷 만들기</a>
-        <a class="chip-link" href="modes/club-team-five-elements-matrix.html">👥 동아리·팀 MBTI 대신 오행 매트릭스</a>
+        <a class="chip-link" href="ko/chemistry/fire-water-couple-chemistry.html">불꽃·물결 연인 궁합</a>
+        <a class="chip-link" href="ko/chemistry/wood-metal-work-partner.html">나무·메탈 직장·동업 케미</a>
+        <a class="chip-link" href="ko/chemistry/earth-fire-bestie-chemistry.html">대지·불꽃 10년 지기 찐친</a>
+        <a class="chip-link" href="en/k-saju/k-saju-couple-compatibility-calculator.html">K-Saju Couple Compatibility</a>
+        <a class="chip-link" href="en/k-saju/korean-five-elements-friend-test.html">Korean Five-Elements Friend Test</a>
+        <a class="chip-link" href="modes/crush-without-birthday-challenge.html">썸남·썸녀 생일 모를 때 챌린지</a>
+        <a class="chip-link" href="modes/instagram-story-9x16-chemistry-card.html">인스타 스토리 9:16 네컷 만들기</a>
+        <a class="chip-link" href="modes/club-team-five-elements-matrix.html">동아리·팀 MBTI 대신 오행 매트릭스</a>
       </div>
     </section>
   </main>
@@ -350,7 +360,7 @@
   <div id="offerwall-modal" class="modal-backdrop no-print" hidden role="dialog" aria-modal="true" aria-labelledby="offerwall-title">
     <div class="modal-card">
       <div class="modal-head">
-        <h2 id="offerwall-title" style="margin:0;">🎁 무료 심화 열람권 — 파트너 스포트라이트</h2>
+        <h2 id="offerwall-title" style="margin:0;">무료 심화 열람권 — 파트너 스포트라이트</h2>
         <button id="btn-close-offerwall-modal" class="btn btn-ghost" type="button" aria-label="Close">✕</button>
       </div>
       <p id="offerwall-desc" style="color:var(--text-secondary);">잠시 후 ① 갈등 트리거 3선 &amp; 화해 치트키, ② 2026~2027 월별 케미 흐름, ③ 최대 5인 단톡방 매트릭스가 모두 무료로 열립니다.</p>
