@@ -1,0 +1,16 @@
+{
+  "ok": true,
+  "pipeline_id": "calmcuesync",
+  "idea_id": "IDEA-20261226-083",
+  "version": "2026.12.26",
+  "rule_count": 18,
+  "sample_count": 3,
+  "updated_at": "2026-12-26T12:16:39Z",
+  "built_at": "2026-12-26T12:16:39Z",
+  "health_url": "https://leonard1021-bot.github.io/calmcuesync/",
+  "freshness_glob": "pipelines/calmcuesync/dist/data/coaching_rules.json",
+  "pseo_pages_count": 90,
+  "ko_pages": 45,
+  "en_pages": 45,
+  "sitemap_urls": 93
+}

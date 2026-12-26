@@ -1,0 +1,23 @@
+# CalmCue Sync (캄큐 싱크)
+
+> CalmCue Sync - Free zero-login, zero-server 10-second ABC child meltdown trigger logger & non-blaming co-parenting consistency coach PWA (3-11 yrs, KO/EN) / 무로그인·무서버 10초 아이 감정폭발 패턴 분석 및 부부·조부모 공동양육 코치: https://leonard1021-bot.github.io/calmcuesync/
+
+## Core Capabilities
+- **10-Second 3-Tap Trigger Logger**: Captures pre-meltdown trigger (Hungry, Tired, Transition, Too Loud, Heard No), intensity (1-5), recovery minutes (3/7/12/20+), adult response, and caregiver with zero sign-up.
+- **Zero-Server #sync= QR & Link Merge**: Compresses up to 30 logs into an RFC 3986 URL fragment (#sync=v1.) and renders an offline pure-JS SVG QR code so co-parents and grandparents merge records without duplicates or a server database.
+- **Non-Blaming Analytics & Consistency Score**: Calculates 7-day rolling summaries, calm-time win rates (<= 7 min), 4-block time-of-day heatmaps, and a 0-100 Caregiver Consistency Score.
+- **Bilingual 18 Scripts & A4 Print Reports**: 18 KO/EN de-escalation scripts, 3 editable Family Ground Rules, and printable Pediatrician/Teacher & 1-page Grandparent cheat sheets.
+
+## Key URLs
+- Main App: https://leonard1021-bot.github.io/calmcuesync/
+- Coaching Rules JSON: https://leonard1021-bot.github.io/calmcuesync/data/coaching_rules.json
+- Metadata JSON: https://leonard1021-bot.github.io/calmcuesync/v1/meta.json
+- 45 Korean Trigger Scripts Directory: https://leonard1021-bot.github.io/calmcuesync/ko/index.html
+- 45 English Behavior Guides Directory: https://leonard1021-bot.github.io/calmcuesync/en/index.html
+- Sample Guide (5yo Store Refusal KO): https://leonard1021-bot.github.io/calmcuesync/ko/preschool-5-6-store-refusal-script/index.html
+- Sample Guide (7yo Screen Transition EN): https://leonard1021-bot.github.io/calmcuesync/en/early-elem-7-8-screen-transition-abc-guide/index.html
+- Sample Guide (Co-Parent Consistency EN): https://leonard1021-bot.github.io/calmcuesync/en/coparent-family-store-refusal-abc-guide/index.html
+
+## Optional Passes (One-Time Browser Unlock via Polar.sh)
+- Starter Pass ($5): https://buy.polar.sh/polar_cl_9nwZk5SoOyKg0ouQp8wPTahvAz2gQ8OuOw1BQ4U0FTj
+- Family Clinical & Co-Parent Pro ($15): https://buy.polar.sh/polar_cl_mxaraW0gvxbwyY2M0H2YLtd9AoWN0XVgFJ0Sg3edSve

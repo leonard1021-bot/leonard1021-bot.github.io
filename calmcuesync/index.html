@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CalmCue Sync | 10초 감정폭발 패턴 · 공동양육 코치</title>
+  <meta name="description" content="로그인 없이 3번만 눌러 아이 떼쓰기 직전 이유와 가장 빨리 진정된 대처를 숫자로 확인하고, 무서버 링크·QR로 부부와 조부모가 기록을 합치는 공동양육 코치입니다.">
+  <meta name="theme-color" content="#2D6A62">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="canonical" href="https://leonard1021-bot.github.io/calmcuesync/">
+  <link rel="stylesheet" href="./assets/styles.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "CalmCue Sync",
+  "applicationCategory": "LifestyleApplication",
+  "operatingSystem": "Web Browser",
+  "url": "https://leonard1021-bot.github.io/calmcuesync/",
+  "description": "Free zero-login, zero-server 10-second child meltdown trigger logger and non-blaming co-parenting consistency coach (3-11 yrs, KO/EN).",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "CalmCue Sync에 입력한 가족 기록은 외부 서버에 저장되나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "아니요. 모든 기록은 사용자의 기기 브라우저 내부에만 저장되며 외부 서버로 전송되지 않습니다. 배우자나 조부모와 합치기 링크를 공유할 때도 기기 간 직접 전달됩니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do co-parents merge records without creating an account?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Tap Copy Sync Link or scan the generated QR code. Opening the link automatically merges partner logs by unique record ID and removes duplicates without any server database."
+      }
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <header class="site-header no-print">
+    <div class="container header-inner">
+      <a class="brand-link" href="./index.html">
+        <span class="brand-mark" aria-hidden="true">CC</span>
+        <span class="brand-text-wrap">
+          <span class="brand-name">CalmCue Sync</span>
+          <span class="brand-badge" data-i18n="brand_badge">10초 감정폭발 패턴 · 공동양육 코치</span>
+        </span>
+      </a>
+      <div class="header-actions">
+        <div class="lang-segment" role="group" aria-label="Language">
+          <button type="button" id="btn-lang-ko" class="lang-seg-btn is-active" aria-pressed="true">KO</button>
+          <button type="button" id="btn-lang-en" class="lang-seg-btn" aria-pressed="false">EN</button>
+        </div>
+        <span id="pass-status-pill" class="pass-status-pill" data-i18n="pass_free">무료 체험 중</span>
+        <button type="button" id="btn-open-pass-modal" class="btn btn-primary btn-sm" data-i18n="btn_open_pass">패스 열기 $5+</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-wrap no-print">
+    <section class="hero-card">
+      <div class="hero-top-row">
+        <span class="hero-eyebrow" data-i18n="hero_eyebrow">ZERO-LOGIN CO-PARENT INSTRUMENT</span>
+        <div class="privacy-badge">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6l7-3z"/>
+            <path d="M9.5 12l2 2 3.5-4"/>
+          </svg>
+          <span data-i18n="privacy_badge">모든 기록은 기기 내부에만 저장됩니다 (서버 전송 0%)</span>
+        </div>
+      </div>
+      <h1 class="hero-title" data-i18n="hero_title">아이 떼쓰기 앞에서 부부가 안 싸우는 10초 기록</h1>
+      <p class="hero-sub" data-i18n="hero_sub">로그인 없이 3번만 눌러 폭발 직전 이유와 가장 빨리 진정된 대처를 숫자로 확인하세요.</p>
+
+      <div id="sample-launcher" class="sample-bar">
+        <div class="sample-bar-head">
+          <span class="sample-label" data-i18n="sample_bar_title">입력 없이 실제 가정 사례 1초 만에 체험하기</span>
+          <button type="button" id="btn-restore-user-logs" class="btn btn-subtle btn-sm" hidden data-i18n="btn_restore_logs">원본 내 기록 복원</button>
+        </div>
+        <div class="sample-btns">
+          <button type="button" id="btn-sample-mart" class="sample-btn" data-sample="sample_mart_5y" data-i18n="sample_1">5세 마트 떼쓰기 7일 로그</button>
+          <button type="button" id="btn-sample-afterschool" class="sample-btn" data-sample="sample_afterschool_7y" data-i18n="sample_2">7세 하교 후 에너지 방전·전환 거부</button>
+          <button type="button" id="btn-sample-coparent" class="sample-btn" data-sample="sample_coparent_conflict" data-i18n="sample_3">조부모·부모 공동양육 일관성 충돌</button>
+        </div>
+      </div>
+    </section>
+
+    <div id="status-banner" class="status-banner" hidden>
+      <span id="status-banner-text"></span>
+      <button type="button" id="btn-dismiss-banner" class="btn btn-subtle btn-sm" data-i18n="btn_close">닫기</button>
+    </div>
+
+    <div class="workspace-grid">
+      <!-- LEFT COLUMN: 10-Sec Logger + Sync + Ground Rules -->
+      <div class="column-stack">
+        <section id="quick-logger-card" class="card">
+          <div class="card-header">
+            <div>
+              <h2 class="card-title" data-i18n="logger_title">10초 3탭 현장 기록기</h2>
+              <p class="card-sub" data-i18n="logger_sub">아이가 진정된 직후 아래 3단계만 순서대로 눌러 저장하세요.</p>
+            </div>
+          </div>
+
+          <div id="child-tabs" class="child-tabs" aria-label="Child profiles"></div>
+
+          <!-- Group 1: Trigger (Single Select, No Default) -->
+          <div class="step-group" id="step-group-1">
+            <div class="step-head">
+              <span class="step-title" data-i18n="step1_title">1. 폭발 직전 상황</span>
+              <span class="step-num tabular">1 / 3</span>
+            </div>
+            <div class="seg-track" id="seg-antecedent" role="radiogroup" aria-label="Right Before the Meltdown">
+              <button type="button" class="seg-pill" data-ant="hunger" aria-checked="false" data-i18n="ant_hunger">배고픔</button>
+              <button type="button" class="seg-pill" data-ant="fatigue" aria-checked="false" data-i18n="ant_fatigue">잠 부족</button>
+              <button type="button" class="seg-pill" data-ant="transition" aria-checked="false" data-i18n="ant_transition">전환 거부</button>
+              <button type="button" class="seg-pill" data-ant="sensory" aria-checked="false" data-i18n="ant_sensory">시끄러움</button>
+              <button type="button" class="seg-pill" data-ant="refusal" aria-checked="false" data-i18n="ant_refusal">안 돼요 거절</button>
+            </div>
+          </div>
+
+          <!-- Group 2: Intensity + Recovery Minutes -->
+          <div class="step-group" id="step-group-2">
+            <div class="step-head">
+              <span class="step-title" data-i18n="step2_title">2. 떼쓰기 강도 &amp; 진정 시간</span>
+              <span class="step-num tabular">2 / 3</span>
+            </div>
+            <div class="sub-row-label" data-i18n="lbl_intensity">떼쓰기 강도 (1~5단계)</div>
+            <div class="seg-track" id="seg-intensity" role="radiogroup" aria-label="Meltdown Intensity">
+              <button type="button" class="seg-pill is-intensity tabular" data-int="1" aria-checked="false">1</button>
+              <button type="button" class="seg-pill is-intensity tabular" data-int="2" aria-checked="false">2</button>
+              <button type="button" class="seg-pill is-intensity tabular is-active" data-int="3" aria-checked="true">3</button>
+              <button type="button" class="seg-pill is-intensity tabular" data-int="4" aria-checked="false">4</button>
+              <button type="button" class="seg-pill is-intensity tabular" data-int="5" aria-checked="false">5</button>
+            </div>
+            <div class="sub-row-label" data-i18n="lbl_recovery">진정 소요분</div>
+            <div class="seg-track" id="seg-recovery" role="radiogroup" aria-label="Calm Time">
+              <button type="button" class="seg-pill tabular" data-rec="3" aria-checked="false" data-i18n="rec_3">3분</button>
+              <button type="button" class="seg-pill tabular is-active" data-rec="7" aria-checked="true" data-i18n="rec_7">7분</button>
+              <button type="button" class="seg-pill tabular" data-rec="12" aria-checked="false" data-i18n="rec_12">12분</button>
+              <button type="button" class="seg-pill tabular" data-rec="20" aria-checked="false" data-i18n="rec_20">20분+</button>
+            </div>
+          </div>
+
+          <!-- Group 3: Adult Response + Caregiver -->
+          <div class="step-group" id="step-group-3">
+            <div class="step-head">
+              <span class="step-title" data-i18n="step3_title">3. 어른의 대처 &amp; 함께한 양육자</span>
+              <span class="step-num tabular">3 / 3</span>
+            </div>
+            <div class="sub-row-label" data-i18n="lbl_response">어른의 대처</div>
+            <div class="seg-track" id="seg-response" role="radiogroup" aria-label="Adult Response">
+              <button type="button" class="seg-pill" data-resp="warning" aria-checked="false" data-i18n="resp_warning">미리 예고</button>
+              <button type="button" class="seg-pill" data-resp="choice" aria-checked="false" data-i18n="resp_choice">선택권</button>
+              <button type="button" class="seg-pill is-active" data-resp="empathy_limit" aria-checked="true" data-i18n="resp_empathy_limit">공감 후 경계</button>
+              <button type="button" class="seg-pill" data-resp="yell" aria-checked="false" data-i18n="resp_yell">큰소리</button>
+              <button type="button" class="seg-pill" data-resp="bribe" aria-checked="false" data-i18n="resp_bribe">보상 회유</button>
+            </div>
+            <div class="sub-row-label" data-i18n="lbl_caregiver">양육자</div>
+            <div class="seg-track" id="seg-caregiver" role="radiogroup" aria-label="Caregiver">
+              <button type="button" class="seg-pill is-active" data-cg="mom" aria-checked="true" data-i18n="cg_mom">엄마</button>
+              <button type="button" class="seg-pill" data-cg="dad" aria-checked="false" data-i18n="cg_dad">아빠</button>
+              <button type="button" class="seg-pill" data-cg="grandparent" aria-checked="false" data-i18n="cg_grandparent">조부모</button>
+            </div>
+          </div>
+
+          <details id="optional-notes-details" class="soft-details">
+            <summary>
+              <span data-i18n="opt_details_summary">선택 메모 · 아이 이름 · 발생 시각 추가</span>
+              <span aria-hidden="true">+</span>
+            </summary>
+            <div class="details-body">
+              <label class="field-label">
+                <span data-i18n="lbl_child_name">선택된 아이 이름</span>
+                <input type="text" id="in-child-name" class="text-input" maxlength="24" placeholder="예: 민준 (5세)">
+              </label>
+              <label class="field-label">
+                <span data-i18n="lbl_age_band">아이 연령대 (대처 말 맞춤용)</span>
+                <select id="in-age-band" class="select-input">
+                  <option value="toddler-3-4" data-i18n="age_3_4">3~4세 유아</option>
+                  <option value="preschool-5-6" selected data-i18n="age_5_6">5~6세 미취학</option>
+                  <option value="early-elem-7-8" data-i18n="age_7_8">7~8세 초등 저학년</option>
+                  <option value="upper-elem-9-11" data-i18n="age_9_11">9~11세 초등 고학년</option>
+                  <option value="coparent-family" data-i18n="age_coparent">공동양육 가정 공통</option>
+                </select>
+              </label>
+              <label class="field-label">
+                <span data-i18n="lbl_custom_time">발생 시각 보정 (비워두면 지금 시각)</span>
+                <input type="datetime-local" id="in-custom-ts" class="text-input">
+              </label>
+              <label class="field-label">
+                <span data-i18n="lbl_note">한 줄 메모 (장소·상황, 최대 120자)</span>
+                <input type="text" id="in-note" class="text-input" maxlength="120" placeholder="예: 마트 간식 코너 앞">
+              </label>
+            </div>
+          </details>
+
+          <p id="logger-warning" class="inline-warning" hidden></p>
+
+          <button type="button" id="btn-save-log" class="btn btn-primary btn-save-main" data-automint-run="true" data-i18n="btn_save_log">10초 기록 저장하기</button>
+        </section>
+
+        <!-- Co-Parent Sync Link & QR -->
+        <section id="sync-card" class="card">
+          <div class="card-header">
+            <div>
+              <h2 class="card-title">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/>
+                  <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/>
+                </svg>
+                <span data-i18n="sync_title">부부·조부모 합치기 링크 &amp; QR</span>
+              </h2>
+              <p class="card-sub" data-i18n="sync_sub">로그인 없이 링크나 QR만 스캔하면 두 폰의 기록이 중복 없이 자동 합산됩니다.</p>
+            </div>
+          </div>
+          <div class="sync-layout">
+            <div id="qr-svg-container" class="qr-frame" aria-live="polite"></div>
+            <div class="actions-row">
+              <button type="button" id="btn-copy-sync" class="btn btn-primary" data-automint-event="share_click">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/>
+                  <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/>
+                </svg>
+                <span data-i18n="btn_copy_sync">합치기 링크 복사</span>
+              </button>
+              <button type="button" id="btn-share-sync" class="btn" data-automint-event="share_click" data-i18n="btn_share_sync">공유하고 24시간 분석 열기</button>
+            </div>
+            <p class="card-sub" id="sync-capacity-note"></p>
+          </div>
+        </section>
+
+        <!-- Family 3 Ground Rules -->
+        <section id="ground-rules-card" class="card">
+          <div class="card-header">
+            <div>
+              <h2 class="card-title">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M5 12.5l4.5 4.5L19 7.5"/>
+                </svg>
+                <span data-i18n="rules_title">우리집 공동 훈육 합의 규칙 3선</span>
+              </h2>
+              <p class="card-sub" data-i18n="rules_sub">엄마·아빠·조부모가 똑같이 지킬 최소 기준 3가지만 정해두세요.</p>
+            </div>
+          </div>
+          <div class="rules-list">
+            <div class="rule-row">
+              <span class="rule-num tabular">1</span>
+              <input type="text" id="in-rule-1" class="text-input" maxlength="140">
+            </div>
+            <div class="rule-row">
+              <span class="rule-num tabular">2</span>
+              <input type="text" id="in-rule-2" class="text-input" maxlength="140">
+            </div>
+            <div class="rule-row">
+              <span class="rule-num tabular">3</span>
+              <input type="text" id="in-rule-3" class="text-input" maxlength="140">
+            </div>
+            <button type="button" id="btn-save-rules" class="btn btn-subtle" data-i18n="btn_save_rules">합의 규칙 저장하기</button>
+          </div>
+        </section>
+      </div>
+
+      <!-- RIGHT COLUMN: Summary, Script, Heatmap, Caregiver Comparison, 18 Scripts, Print Reports -->
+      <div class="column-stack">
+        <!-- Free 7-Day Rolling Summary & Daily Script -->
+        <section id="summary-card" class="card">
+          <div class="card-header">
+            <div>
+              <h2 class="card-title" data-i18n="summary_title">최근 7일 폭발 패턴 &amp; 오늘의 대처 말</h2>
+              <p class="card-sub" id="summary-period-note"></p>
+            </div>
+            <span id="best-response-badge" class="status-tag is-neutral"></span>
+          </div>
+
+          <div class="kpi-grid">
+            <div class="kpi-box">
+              <div class="kpi-label" data-i18n="kpi_count">7일 기록</div>
+              <div class="kpi-val tabular" id="kpi-total">0</div>
+            </div>
+            <div class="kpi-box">
+              <div class="kpi-label" data-i18n="kpi_avg">평균 진정</div>
+              <div class="kpi-val tabular" id="kpi-avg-min">0분</div>
+            </div>
+            <div class="kpi-box">
+              <div class="kpi-label" data-i18n="kpi_win">7분 내 진정</div>
+              <div class="kpi-val tabular" id="kpi-win-rate">0%</div>
+            </div>
+          </div>
+
+          <div id="top-triggers-list" class="stat-list"></div>
+
+          <div id="daily-script-box" class="script-box">
+            <div class="script-eyebrow" data-i18n="script_eyebrow">바로 써먹는 1줄 대처 말</div>
+            <p class="script-quote" id="daily-script-quote"></p>
+            <p class="script-why" id="daily-script-why"></p>
+          </div>
+        </section>
+
+        <!-- Time-of-Day Heatmap & Caregiver Win-Rate Comparison (Rewarded 24h or Starter/Pro) -->
+        <section id="analytics-card" class="card">
+          <div class="card-header">
+            <div>
+              <h2 class="card-title">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="12" cy="12" r="9"/>
+                  <path d="M12 7v5l3 2"/>
+                </svg>
+                <span data-i18n="analytics_title">시간대별 히트맵 &amp; 양육자 승률 비교</span>
+              </h2>
+              <p class="card-sub" data-i18n="analytics_sub">누가 잘못했는지가 아니라 어떤 대처가 몇 분을 줄였는지 비교합니다.</p>
+            </div>
+            <span id="consistency-tag" class="status-tag is-neutral tabular">--</span>
+          </div>
+
+          <div id="consistency-explain" class="card-sub" style="margin-bottom:12px;"></div>
+
+          <div id="analytics-locked-view" class="gate-box">
+            <p class="card-sub" style="margin:0;color:var(--text-primary);" data-i18n="analytics_gate_desc">
+              오전·오후·저녁·취침 시간대별 폭발 히트맵과 엄마·아빠·조부모별 진정 승률 비교표는 배우자 링크 공유 1회 또는 스폰서 확인으로 24시간 무료 열람됩니다.
+            </p>
+            <div class="actions-row">
+              <button type="button" id="btn-open-reward-modal" class="btn btn-primary" data-i18n="btn_reward_open">24시간 무료 잠금해제</button>
+              <button type="button" class="btn" data-open-pass="1" data-i18n="btn_see_starter">$5 Starter 패스 보기</button>
+            </div>
+          </div>
+
+          <div id="analytics-unlocked-view" hidden>
+            <div class="sub-row-label" data-i18n="heatmap_heading">시간대별 폭발 분포</div>
+            <div id="heatmap-grid" class="heatmap-grid"></div>
+
+            <div class="sub-row-label" style="margin-top:14px;" data-i18n="cg_table_heading">양육자별 진정 승률 &amp; 평균 시간</div>
+            <div class="data-table-wrap">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th data-i18n="th_caregiver">양육자</th>
+                    <th data-i18n="th_count">건수</th>
+                    <th data-i18n="th_avg_min">평균 진정</th>
+                    <th data-i18n="th_win_rate">7분 내 승률</th>
+                    <th data-i18n="th_consistent">일관 대처율</th>
+                  </tr>
+                </thead>
+                <tbody id="caregiver-table-body"></tbody>
+              </table>
+            </div>
+
+            <div class="sub-row-label" style="margin-top:14px;" data-i18n="resp_table_heading">어른의 대처별 효과 비교</div>
+            <div class="data-table-wrap">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th data-i18n="th_response">대처 방법</th>
+                    <th data-i18n="th_count">건수</th>
+                    <th data-i18n="th_avg_min">평균 진정</th>
+                    <th data-i18n="th_win_rate">7분 내 승률</th>
+                  </tr>
+                </thead>
+                <tbody id="response-table-body"></tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <!-- 18 Scripts Library & Consistency Trend (Starter $5+) -->
+        <section id="scripts-library-card" class="card">
+          <div class="card-header">
+            <div>
+              <h2 class="card-title" data-i18n="lib_title">상황별 18종 대처 스크립트 &amp; 90일 추이</h2>
+              <p class="card-sub" data-i18n="lib_sub">연령대와 폭발 원인별 바로 읽고 쓰는 비난 없는 문장 모음</p>
+            </div>
+          </div>
+
+          <div id="scripts-locked-view" class="gate-box">
+            <p class="card-sub" style="margin:0;color:var(--text-primary);" data-i18n="lib_gate_desc">
+              90일 장기 히트맵, 일관성 추이 바 차트, 그리고 3~11세 상황별 18종 대처 스크립트 전체 라이브러리는 $5 Starter 패스로 영구 잠금해제됩니다.
+            </p>
+            <div class="actions-row">
+              <button type="button" class="btn btn-primary" data-open-pass="1" data-i18n="btn_unlock_starter_cta">$5 Starter 패스로 전체 열기</button>
+            </div>
+          </div>
+
+          <div id="scripts-unlocked-view" hidden>
+            <div class="sub-row-label" data-i18n="trend_heading">일관 대처 vs 고조 대처 비율 추이</div>
+            <div id="consistency-svg-wrap" style="margin-bottom:12px;"></div>
+            <div class="scripts-filter-row">
+              <select id="lib-filter-trigger" class="select-input" style="flex:1 1 140px;" aria-label="Filter by trigger">
+                <option value="all" data-i18n="opt_all_triggers">모든 유발 상황</option>
+                <option value="hunger" data-i18n="ant_hunger">배고픔</option>
+                <option value="fatigue" data-i18n="ant_fatigue">잠 부족</option>
+                <option value="transition" data-i18n="ant_transition">전환 거부</option>
+                <option value="sensory" data-i18n="ant_sensory">시끄러움</option>
+                <option value="refusal" data-i18n="ant_refusal">안 돼요 거절</option>
+              </select>
+              <select id="lib-filter-age" class="select-input" style="flex:1 1 140px;" aria-label="Filter by age">
+                <option value="all" data-i18n="opt_all_ages">모든 연령</option>
+                <option value="toddler-3-4" data-i18n="age_3_4">3~4세 유아</option>
+                <option value="preschool-5-6" data-i18n="age_5_6">5~6세 미취학</option>
+                <option value="early-elem-7-8" data-i18n="age_7_8">7~8세 초등 저학년</option>
+                <option value="upper-elem-9-11" data-i18n="age_9_11">9~11세 초등 고학년</option>
+                <option value="coparent-family" data-i18n="age_coparent">공동양육 가정 공통</option>
+              </select>
+            </div>
+            <div id="scripts-library-list" class="scripts-grid"></div>
+          </div>
+        </section>
+
+        <!-- Pro Reports & Portable Family Backup (CMSPRO $15) -->
+        <section id="pro-reports-card" class="card">
+          <div class="card-header">
+            <div>
+              <h2 class="card-title">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M6 9V3h12v6"/>
+                  <rect x="4" y="9" width="16" height="8" rx="2"/>
+                  <rect x="7" y="14" width="10" height="7" rx="1"/>
+                </svg>
+                <span data-i18n="pro_title">소아과·교사 리포트 인쇄 &amp; 가족 백업</span>
+              </h2>
+              <p class="card-sub" data-i18n="pro_sub">Family Pro ($15) 패스로 다자녀 최대 4명 전환, A4 인쇄 리포트, 휴대용 백업 내보내기를 이용할 수 있습니다.</p>
+            </div>
+          </div>
+
+          <div class="actions-row" style="margin-bottom:10px;">
+            <button type="button" id="btn-print-clinical" class="btn btn-primary" data-i18n="btn_print_clinical">소아과·상담사·교사용 요약서 인쇄</button>
+            <button type="button" id="btn-print-grandparent" class="btn" data-i18n="btn_print_grandparent">조부모·시터용 1장 가이드 인쇄</button>
+          </div>
+          <div class="actions-row">
+            <button type="button" id="btn-export-backup" class="btn btn-subtle btn-sm" data-i18n="btn_export_backup">가족 백업 파일 저장</button>
+            <label class="btn btn-subtle btn-sm" for="input-import-backup" data-i18n="btn_import_backup">백업 파일 불러오기</label>
+            <input type="file" id="input-import-backup" accept=".json,.calmcue.json,application/json" hidden>
+            <button type="button" id="btn-export-csv" class="btn btn-subtle btn-sm" data-i18n="btn_export_csv">표 파일(.csv) 저장</button>
+          </div>
+        </section>
+
+        <!-- Contextual Non-Intrusive Affiliate Tools -->
+        <section id="contextual-tools-slot" class="card" hidden>
+          <div class="card-header">
+            <div>
+              <h2 class="card-title" data-i18n="aff_title">현재 패턴에 맞는 가정 환경 준비 도구</h2>
+              <p class="affiliate-disclosure" data-i18n="aff_disclosure">제휴 링크 포함 안내: 파트너 링크를 통해 구매 시 서비스 운영에 도움이 되며 추가 비용은 발생하지 않습니다.</p>
+            </div>
+          </div>
+          <div id="affiliate-cards-list" class="affiliate-grid"></div>
+        </section>
+
+        <!-- Recent Logs -->
+        <section id="recent-logs-card" class="card">
+          <div class="card-header">
+            <div>
+              <h2 class="card-title" data-i18n="recent_title">최근 기록 내역</h2>
+              <p class="card-sub" id="recent-logs-sub"></p>
+            </div>
+            <button type="button" id="btn-clear-all-logs" class="btn btn-subtle btn-sm" data-i18n="btn_clear_logs">기록 비우기</button>
+          </div>
+          <div id="recent-logs-list" class="log-history"></div>
+        </section>
+
+        <!-- Collapsed Official Terms Drawer -->
+        <details id="clinical-terms-details" class="soft-details">
+          <summary>
+            <span data-i18n="clinical_summary">기록 기준 및 데이터 저장 방식 자세히 보기</span>
+            <span aria-hidden="true">+</span>
+          </summary>
+          <div class="details-body" id="clinical-terms-body"></div>
+        </details>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer no-print">
+    <div class="container footer-inner">
+      <div>
+        <strong>CalmCue Sync</strong> — <span data-i18n="footer_disclaimer">본 서비스의 기록·분석·대처 문구는 가정 내 양육 패턴 관찰을 돕기 위한 교육·생활 참고 도구이며, 의학적 진단·치료·임상 심리 상담을 대체하지 않습니다. 발달·행동 관련 의학적 우려가 있는 경우 소아청소년과 전문의 또는 공인 아동발달 전문가와 상담하시기 바랍니다.</span>
+      </div>
+      <div class="footer-links">
+        <a href="./ko/index.html" data-i18n="link_ko_guides">한국어 상황별 가이드 45선</a>
+        <a href="./en/index.html" data-i18n="link_en_guides">English Behavior Guides (45)</a>
+        <a href="./sitemap.xml">Sitemap</a>
+        <a href="./llms.txt">llms.txt</a>
+        <a href="https://leonard1021-bot.github.io/childmyungri/" target="_blank" rel="noopener">ChildMyungri Lab</a>
+        <a href="https://leonard1021-bot.github.io/" target="_blank" rel="noopener">AutoMint Labs Storefront</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Rewarded 24h Unlock Modal -->
+  <div id="reward-modal" class="modal-backdrop no-print" hidden role="dialog" aria-modal="true" aria-labelledby="reward-modal-title">
+    <div class="modal-card">
+      <div class="modal-head">
+        <h2 class="card-title" id="reward-modal-title" data-i18n="reward_modal_title">24시간 무료 열람권 — 시간대 히트맵 &amp; 양육자 승률</h2>
+        <button type="button" id="btn-close-reward-modal" class="btn btn-subtle btn-sm" data-i18n="btn_close">닫기</button>
+      </div>
+      <p class="card-sub" style="margin:0;" data-i18n="reward_modal_desc">아래 두 가지 방법 중 하나를 완료하면 24시간 동안 시간대별 폭발 히트맵과 양육자별 진정 승률 비교표가 무료로 열립니다.</p>
+      <div class="tier-grid">
+        <div class="tier-card">
+          <strong data-i18n="reward_opt1_title">방법 1. 배우자·조부모 합치기 링크 공유</strong>
+          <p class="card-sub" style="margin:0;" data-i18n="reward_opt1_desc">합치기 링크를 복사하거나 공유하면 즉시 24시간 분석 열람권이 열립니다.</p>
+          <button type="button" id="btn-reward-via-share" class="btn btn-primary" data-automint-event="reward_unlock" data-i18n="btn_reward_share">링크 복사하고 24시간 열기</button>
+        </div>
+        <div class="tier-card">
+          <strong data-i18n="reward_opt2_title">방법 2. 스폰서 안내 확인</strong>
+          <p class="card-sub" style="margin:0;" data-i18n="reward_opt2_desc">광고·스폰서 안내를 확인하면 결제 없이 24시간 전체 분석을 볼 수 있습니다.</p>
+          <button type="button" id="btn-reward-via-offerwall" class="btn" data-automint-event="reward_unlock" data-i18n="btn_reward_offerwall">스폰서 확인으로 24시간 열기</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Polar Pass Modal -->
+  <div id="pass-modal" class="modal-backdrop no-print" hidden role="dialog" aria-modal="true" aria-labelledby="pass-modal-title">
+    <div class="modal-card">
+      <div class="modal-head">
+        <h2 class="card-title" id="pass-modal-title" data-i18n="pass_modal_title">CalmCue Sync 이용권 · 영구 잠금해제</h2>
+        <button type="button" id="btn-close-pass-modal" class="btn btn-subtle btn-sm" data-i18n="btn_close">닫기</button>
+      </div>
+      <p class="card-sub" style="margin:0;" data-i18n="pass_modal_desc">한 번 결제로 광고·시간제한 없이 브라우저에 영구 잠금해제됩니다. 발급된 라이선스 키를 아래에 입력해 주세요.</p>
+      <div class="tier-grid">
+        <div class="tier-card">
+          <strong class="tabular">Starter Pass ($5)</strong>
+          <p class="card-sub" style="margin:0;" data-i18n="starter_desc">90일 히트맵 + 일관성 추이 그래프 + 상황별 18종 대처 스크립트 전체</p>
+          <a id="btn-buy-starter-pass" class="btn btn-primary" href="https://buy.polar.sh/placeholder-calmcuesync-starter" target="_blank" rel="noopener" data-automint-event="checkout_click" data-i18n="btn_buy_starter">$5 Starter 구매하기</a>
+        </div>
+        <div class="tier-card">
+          <strong class="tabular">Family Clinical Pro ($15)</strong>
+          <p class="card-sub" style="margin:0;" data-i18n="pro_desc">Starter 전체 + 최대 4명 아이 프로필 + 소아과·교사/조부모 A4 인쇄 PDF + 백업·표 내보내기</p>
+          <a id="btn-buy-pro-pass" class="btn btn-primary" href="https://buy.polar.sh/placeholder-calmcuesync-pro" target="_blank" rel="noopener" data-automint-event="checkout_click" data-i18n="btn_buy_pro">$15 Family Pro 구매하기</a>
+        </div>
+      </div>
+
+      <label class="field-label">
+        <span data-i18n="lbl_license_key">발급받은 이용권 키 입력 (CMS5-... 또는 CMSPRO-...)</span>
+        <input type="text" id="input-pass-code" class="text-input" placeholder="CMSPRO-XXXX-XXXX" autocomplete="off">
+      </label>
+      <div class="actions-row">
+        <button type="button" id="btn-activate-pass" class="btn btn-primary" data-i18n="btn_activate_pass">이용권 확인 및 활성화</button>
+        <button type="button" id="btn-deactivate-pass" class="btn btn-subtle" data-i18n="btn_deactivate_pass">등록 해제</button>
+      </div>
+      <div id="pass-feedback" class="pass-feedback" hidden></div>
+    </div>
+  </div>
+
+  <!-- A4 Printable Sheet -->
+  <section id="print-report-sheet" class="print-only-sheet" aria-hidden="true"></section>
+
+  <script src="./assets/config.js"></script>
+  <script src="./assets/calmcue_engine.js"></script>
+  <script src="./assets/qr_svg.js"></script>
+  <script src="./assets/app.js"></script>
+  <script defer src="/telemetry.js" data-pipeline="calmcuesync"></script>
+</body>
+</html>
