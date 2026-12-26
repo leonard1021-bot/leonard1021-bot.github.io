@@ -1,7 +1,7 @@
 (function () {
   "use strict";
 
-  const STATIC_SLUGS = new Set(["ai-1mv-1mv", "ai-3droomdesign-3droomdesign-mcp", "ai-agent-reach-agent-reach", "ai-aistlabs-aistlabs", "ai-aizona-directory", "ai-apipod-mcp", "ai-bowmark-bowmark", "ai-boxfor-boxfor", "ai-brainmemory-brain", "ai-bvlabs-eodata-fair-eo", "ai-callmcp-server", "ai-cappz-cappz-market", "ai-cartesia-mcp", "ai-customdomain-mcp", "ai-cvil-deepchart", "ai-dabyte-mesh-capsulenet", "ai-doad-tiktok-ads", "ai-dos-law", "ai-duami-intent-exchange", "ai-duzz-devices", "ai-edgechat-edgepedia", "ai-egbe-egbe", "ai-evonx-mcp", "ai-flinger-mcp", "ai-geoffreyemerson-singularity-weekly"]);
+  const STATIC_SLUGS = new Set(["ac-newscience-biotech-catalyst-calendar", "ac-newscience-clinical-evidence", "ac-newscience-clinical-trial-readouts", "ac-newscience-fda-complete-response-letters", "ac-newscience-pdufa-calendar", "ai-1mv-1mv", "ai-agent-reach-agent-reach", "ai-aistlabs-aistlabs", "ai-aizona-directory", "ai-botpolis-botpolis", "ai-bowmark-bowmark", "ai-boxfor-boxfor", "ai-brainmemory-brain", "ai-cartesia-mcp", "ai-corebee-corebee", "ai-crabtalk-mcp", "ai-crawlhub-mcp", "ai-customdomain-mcp", "ai-dabyte-mesh-capsulenet", "ai-diagramzu-mcp", "ai-doad-tiktok-ads", "ai-doffice-office", "ai-dos-law", "ai-edgechat-edgepedia", "ai-enginy-mcp"]);
   const PAGE_SIZE = 30;
 
   const state = {
