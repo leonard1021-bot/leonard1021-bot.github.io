@@ -1,7 +1,7 @@
 (function () {
   "use strict";
 
-  const STATIC_SLUGS = new Set(["ac-newscience-biotech-catalyst-calendar", "ac-newscience-clinical-evidence", "ac-newscience-clinical-trial-readouts", "ac-newscience-fda-complete-response-letters", "ac-newscience-pdufa-calendar", "ai-1mv-1mv", "ai-agent-reach-agent-reach", "ai-aistlabs-aistlabs", "ai-aizona-directory", "ai-botpolis-botpolis", "ai-bowmark-bowmark", "ai-boxfor-boxfor", "ai-brainmemory-brain", "ai-cartesia-mcp", "ai-corebee-corebee", "ai-crabtalk-mcp", "ai-crawlhub-mcp", "ai-customdomain-mcp", "ai-dabyte-mesh-capsulenet", "ai-diagramzu-mcp", "ai-doad-tiktok-ads", "ai-doffice-office", "ai-dos-law", "ai-edgechat-edgepedia", "ai-enginy-mcp"]);
+  const STATIC_SLUGS = new Set(["ac-newscience-biotech-acquisitions-2026", "ac-newscience-biotech-catalyst-calendar", "ac-newscience-biotech-stock-screener", "ac-newscience-biotech-watchlist", "ac-newscience-clinical-evidence", "ac-newscience-clinical-trial-failures-2026", "ac-newscience-clinical-trial-readouts", "ac-newscience-fda-complete-response-letters", "ac-newscience-jpm-healthcare-conference-2027", "ac-newscience-pdufa-calendar", "ac-newscience-trial-delays", "ai-a7s-a7s", "ai-associatepro-associatepro", "ai-augmentev-fabric-verify", "ai-beatra-beatra", "ai-botpolis-botpolis", "ai-botsgo-plaza", "ai-bowmark-bowmark", "ai-brainmemory-brain", "ai-cartesia-mcp", "ai-corebee-corebee", "ai-crabtalk-mcp", "ai-crawlhub-mcp", "ai-diagramzu-mcp", "ai-dos-law"]);
   const PAGE_SIZE = 30;
 
   const state = {
