@@ -1,11 +1,4 @@
 User-agent: *
 Allow: /
-User-agent: OAI-SearchBot
-Allow: /
-User-agent: ChatGPT-User
-Allow: /
-User-agent: PerplexityBot
-Allow: /
-User-agent: ClaudeBot
-Allow: /
+
 Sitemap: https://leonard1021-bot.github.io/calmcuepress/sitemap.xml

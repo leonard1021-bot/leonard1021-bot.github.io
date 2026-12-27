@@ -1,18 +1,11 @@
 # CalmCue Press & Family App Hub
 > 10-second non-clinical meltdown coping coach & 24+ bilingual parenting guides (https://leonard1021-bot.github.io/calmcuepress/).
 
-## Who It Helps & Pain Point Solved
-- Problem solved: Parents facing 3-11yo toddler/child meltdowns (screen transitions, sensory overload, bedtime resistance) need 10-second non-clinical scripts, zero-server co-parent consistency, and trustworthy bilingual guides.
-- Free Live Tool: https://leonard1021-bot.github.io/calmcuepress/
-- Complete Bilingual Reference: https://leonard1021-bot.github.io/calmcuepress/llms-full.txt
-- Starter Pass ($5 USD): https://buy.polar.sh/polar_cl_9nwZk5SoOyKg0ouQp8wPTahvAz2gQ8OuOw1BQ4U0FTj
-- Family Clinical & Co-Parent Pro ($15 USD): https://buy.polar.sh/polar_cl_mxaraW0gvxbwyY2M0H2YLtd9AoWN0XVgFJ0Sg3edSve
-
 ## Key Features
 - Zero-signup, 100% browser localStorage privacy (0% server upload)
 - 1-Click Scenario Demos: Store Sensory Overload, Screen & Play Transition, Bedtime Exhaustion
 - 24+ Long-form Korean & English Guides: https://leonard1021-bot.github.io/calmcuepress/press/index.html
-- Connected Family Hub: ChildMyungri Lab (https://leonard1021-bot.github.io/childmyungri/) & CalmCue Sync (https://leonard1021-bot.github.io/calmcuesync/)
+- Connected Family Hub: ChildMyungri Lab & CalmCue Sync
 
 ## Featured Articles
 - [유튜브·태블릿 끌 때 울며 떼쓰는 아이, 전환 거부 5분 예고 공식](https://leonard1021-bot.github.io/calmcuepress/press/ko-screen-transition-5min.html): 영상이나 놀이를 끝낼 때마다 터지는 울음은 반항이 아니라 예상치 못한 중단에 대한 뇌의 놀람 반응입니다. 5분 전 시각 예고, 마지막 지점 합의, 직접 끄기 권한 3단계를 정리했습니다.
