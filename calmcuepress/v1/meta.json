@@ -1,0 +1,30 @@
+{
+  "ok": true,
+  "pipeline_id": "calmcuepress",
+  "idea_id": "IDEA-20261227-102",
+  "version": "2026.12.27",
+  "rule_count": 18,
+  "sample_count": 3,
+  "articles_count": 24,
+  "ko_articles": 12,
+  "en_articles": 12,
+  "trust_files": [
+    "about.html",
+    "privacy.html",
+    "terms.html",
+    "contact.html",
+    "ads.txt"
+  ],
+  "icons": {
+    "icon-192.png": "192x192",
+    "icon-512.png": "512x512",
+    "icon-maskable-512.png": "512x512",
+    "screenshot-mobile.png": "720x1280",
+    "screenshot-desktop.png": "1280x720"
+  },
+  "sitemap_urls": 30,
+  "updated_at": "2026-12-27T12:19:53Z",
+  "built_at": "2026-12-27T12:19:53Z",
+  "health_url": "https://leonard1021-bot.github.io/calmcuepress/v1/meta.json",
+  "freshness_glob": "pipelines/calmcuepress/dist/v1/meta.json"
+}

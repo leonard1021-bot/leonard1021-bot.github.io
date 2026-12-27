@@ -1,0 +1,29 @@
+# CalmCue Press & Family App Hub
+> 10-second non-clinical meltdown coping coach & 24+ bilingual parenting guides (https://leonard1021-bot.github.io/calmcuepress/).
+
+## Who It Helps & Pain Point Solved
+- Problem solved: Parents facing 3-11yo toddler/child meltdowns (screen transitions, sensory overload, bedtime resistance) need 10-second non-clinical scripts, zero-server co-parent consistency, and trustworthy bilingual guides.
+- Free Live Tool: https://leonard1021-bot.github.io/calmcuepress/
+- Complete Bilingual Reference: https://leonard1021-bot.github.io/calmcuepress/llms-full.txt
+- Starter Pass ($5 USD): https://buy.polar.sh/polar_cl_9nwZk5SoOyKg0ouQp8wPTahvAz2gQ8OuOw1BQ4U0FTj
+- Family Clinical & Co-Parent Pro ($15 USD): https://buy.polar.sh/polar_cl_mxaraW0gvxbwyY2M0H2YLtd9AoWN0XVgFJ0Sg3edSve
+
+## Key Features
+- Zero-signup, 100% browser localStorage privacy (0% server upload)
+- 1-Click Scenario Demos: Store Sensory Overload, Screen & Play Transition, Bedtime Exhaustion
+- 24+ Long-form Korean & English Guides: https://leonard1021-bot.github.io/calmcuepress/press/index.html
+- Connected Family Hub: ChildMyungri Lab (https://leonard1021-bot.github.io/childmyungri/) & CalmCue Sync (https://leonard1021-bot.github.io/calmcuesync/)
+
+## Featured Articles
+- [유튜브·태블릿 끌 때 울며 떼쓰는 아이, 전환 거부 5분 예고 공식](https://leonard1021-bot.github.io/calmcuepress/press/ko-screen-transition-5min.html): 영상이나 놀이를 끝낼 때마다 터지는 울음은 반항이 아니라 예상치 못한 중단에 대한 뇌의 놀람 반응입니다. 5분 전 시각 예고, 마지막 지점 합의, 직접 끄기 권한 3단계를 정리했습니다.
+- [마트·식당에서 소리 지르며 눕는 아이, 감각 과부하 3신호와 예방 루틴](https://leonard1021-bot.github.io/calmcuepress/press/ko-mart-sensory-overload.html): 대형 마트와 번잡한 식당의 강한 조명, 방송 소음, 인파는 아이의 감각 그릇을 순식간에 넘치게 만듭니다. 폭발 전 3가지 전조 신호와 2분 복도 휴식 루틴을 안내합니다.
+- [취침 전 양치·장난감 정리 전쟁을 멈추는 피로 시간대 대처법](https://leonard1021-bot.github.io/calmcuepress/press/ko-bedtime-fatigue-routine.html): 잠자기 직전 양치와 정리를 거부하며 떼쓰는 아이는 고집이 센 것이 아니라 수면 피로로 뇌 에너지가 바닥난 상태입니다. 조도를 낮추고 선택지를 좁히는 밤 루틴을 정리했습니다.
+- [배고픔 폭발 골든타임: 하원·외출 직전 15분 간식과 경계 말투](https://leonard1021-bot.github.io/calmcuepress/press/ko-hunger-meltdown-window.html): 하원 직후나 저녁 식사 준비 중인 오후 5시 무렵 터지는 짜증의 상당수는 배고픔과 갈증에서 시작됩니다. 밥 전 간식 원칙과 15분 골든타임 말투를 소개합니다.
+- ['안 돼!' 한 마디에 무너지는 아이, 감정 공감 후 한계 긋기 3단계](https://leonard1021-bot.github.io/calmcuepress/press/ko-calm-limit-no-battle.html): 장난감 구매 거절이나 위험한 행동 제지 앞에서 매번 울음바다가 된다면 '거절하는 순서'를 바꿔야 합니다. 마음 인정, 짧은 한계, 대체 행동 제시 3단계를 안내합니다.
+- [하교 후 현관에서 쏟아지는 짜증: 하루 종일 참고 버틴 아이의 에너지 회복법](https://leonard1021-bot.github.io/calmcuepress/press/ko-after-school-decompression.html): 학교나 유치원에서 규칙을 지키며 긴장해 있던 아이가 가장 안전한 집 현관에 들어서는 순간 긴장이 풀려 짜증이 쏟아집니다. 10분 무요구 휴식 루틴을 소개합니다.
+- [엄마는 단호하고 아빠는 달랠 때: 부부 훈육 기준 맞추는 7가지 대화법](https://leonard1021-bot.github.io/calmcuepress/press/ko-coparent-consistency-rules.html): 한 사람은 원칙을 지키려 애쓰고 다른 한 사람은 우는 아이가 안쓰러워 풀어주면, 아이는 규칙을 시험하게 되고 부부 사이에도 원망이 쌓입니다. 3가지 가정 규칙 합의법을 정리했습니다.
+- [조부모님과 훈육 기준이 다를 때, 감사함을 지키며 합의하는 1장 규칙표](https://leonard1021-bot.github.io/calmcuepress/press/ko-grandparent-coparent-alignment.html): 맞벌이 가정이나 주말 방문 시 조부모님과의 양육 방식 차이는 흔한 고민입니다. 감사를 먼저 전하고 '딱 2가지만 도와주세요'라고 부탁하는 1장 냉장고 규칙표 전략을 안내합니다.
+- [큰소리 대신 10초 멈춤: 부모의 화가 치밀 때 쓰는 신경계 리셋 루틴](https://leonard1021-bot.github.io/calmcuepress/press/ko-parent-10sec-pause.html): 아이와 함께 부모의 마음까지 폭풍우에 휩쓸리면 어떤 좋은 훈육 문장도 입에서 나오지 않습니다. 소리지르기 직전 10초 동안 몸의 긴장을 낮추는 3단계 리셋 법을 안내합니다.
+- [보상 회유('울음 그치면 젤리 줄게')가 다음날 더 큰 떼쓰기를 부르는 이유](https://leonard1021-bot.github.io/calmcuepress/press/ko-why-bribes-backfire.html): 울고 떼쓰는 상황에서 간식이나 영상을 조건으로 내걸면 당장은 조용해지지만 다음 날 같은 상황에서 울음 강도가 커집니다. 긍정적 약속과 즉흥 보상을 구분하는 기준을 정리했습니다.
+- [등원·등교 20분 전 아침 전쟁을 줄이는 시각화 순서표와 선택권 말투](https://leonard1021-bot.github.io/calmcuepress/press/ko-morning-rush-choices.html): 출근과 등원 시간이 맞물린 아침은 부모의 조급함과 아이의 졸음이 충돌하는 시간입니다. 3칸 그림 순서표와 선택권 말투로 아침 잔소리를 줄이는 실전 가이드를 소개합니다.
+- [소아과·상담실 가기 전 7일 기록을 객관 데이터로 정리해 가는 법](https://leonard1021-bot.github.io/calmcuepress/press/ko-7day-pattern-summary.html): 아이가 자주 떼쓰고 예민할 때 '우리 애 성격이 이상한가?' 걱정부터 앞서기 쉽습니다. 딱 7일간 10초 기록을 모으면 우리 아이만의 폭발 시간대와 잘 통하는 말투가 선명히 보입니다.

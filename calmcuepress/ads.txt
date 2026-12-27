@@ -1,0 +1,2 @@
+# CalmCue Press ads.txt — replace pub-0000000000000000 with active Google AdSense publisher ID upon Phase 2 activation
+google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0

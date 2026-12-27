@@ -1,0 +1,102 @@
+# CalmCue Press & Family App Hub — Complete Bilingual Knowledge Reference
+
+Canonical Hub: https://leonard1021-bot.github.io/calmcuepress/
+
+Non-clinical educational parenting resource by AutoMint Labs.
+
+## [KO] 유튜브·태블릿 끌 때 울며 떼쓰는 아이, 전환 거부 5분 예고 공식
+URL: https://leonard1021-bot.github.io/calmcuepress/press/ko-screen-transition-5min.html
+Summary: 영상이나 놀이를 끝낼 때마다 터지는 울음은 반항이 아니라 예상치 못한 중단에 대한 뇌의 놀람 반응입니다. 5분 전 시각 예고, 마지막 지점 합의, 직접 끄기 권한 3단계를 정리했습니다.
+
+## [KO] 마트·식당에서 소리 지르며 눕는 아이, 감각 과부하 3신호와 예방 루틴
+URL: https://leonard1021-bot.github.io/calmcuepress/press/ko-mart-sensory-overload.html
+Summary: 대형 마트와 번잡한 식당의 강한 조명, 방송 소음, 인파는 아이의 감각 그릇을 순식간에 넘치게 만듭니다. 폭발 전 3가지 전조 신호와 2분 복도 휴식 루틴을 안내합니다.
+
+## [KO] 취침 전 양치·장난감 정리 전쟁을 멈추는 피로 시간대 대처법
+URL: https://leonard1021-bot.github.io/calmcuepress/press/ko-bedtime-fatigue-routine.html
+Summary: 잠자기 직전 양치와 정리를 거부하며 떼쓰는 아이는 고집이 센 것이 아니라 수면 피로로 뇌 에너지가 바닥난 상태입니다. 조도를 낮추고 선택지를 좁히는 밤 루틴을 정리했습니다.
+
+## [KO] 배고픔 폭발 골든타임: 하원·외출 직전 15분 간식과 경계 말투
+URL: https://leonard1021-bot.github.io/calmcuepress/press/ko-hunger-meltdown-window.html
+Summary: 하원 직후나 저녁 식사 준비 중인 오후 5시 무렵 터지는 짜증의 상당수는 배고픔과 갈증에서 시작됩니다. 밥 전 간식 원칙과 15분 골든타임 말투를 소개합니다.
+
+## [KO] '안 돼!' 한 마디에 무너지는 아이, 감정 공감 후 한계 긋기 3단계
+URL: https://leonard1021-bot.github.io/calmcuepress/press/ko-calm-limit-no-battle.html
+Summary: 장난감 구매 거절이나 위험한 행동 제지 앞에서 매번 울음바다가 된다면 '거절하는 순서'를 바꿔야 합니다. 마음 인정, 짧은 한계, 대체 행동 제시 3단계를 안내합니다.
+
+## [KO] 하교 후 현관에서 쏟아지는 짜증: 하루 종일 참고 버틴 아이의 에너지 회복법
+URL: https://leonard1021-bot.github.io/calmcuepress/press/ko-after-school-decompression.html
+Summary: 학교나 유치원에서 규칙을 지키며 긴장해 있던 아이가 가장 안전한 집 현관에 들어서는 순간 긴장이 풀려 짜증이 쏟아집니다. 10분 무요구 휴식 루틴을 소개합니다.
+
+## [KO] 엄마는 단호하고 아빠는 달랠 때: 부부 훈육 기준 맞추는 7가지 대화법
+URL: https://leonard1021-bot.github.io/calmcuepress/press/ko-coparent-consistency-rules.html
+Summary: 한 사람은 원칙을 지키려 애쓰고 다른 한 사람은 우는 아이가 안쓰러워 풀어주면, 아이는 규칙을 시험하게 되고 부부 사이에도 원망이 쌓입니다. 3가지 가정 규칙 합의법을 정리했습니다.
+
+## [KO] 조부모님과 훈육 기준이 다를 때, 감사함을 지키며 합의하는 1장 규칙표
+URL: https://leonard1021-bot.github.io/calmcuepress/press/ko-grandparent-coparent-alignment.html
+Summary: 맞벌이 가정이나 주말 방문 시 조부모님과의 양육 방식 차이는 흔한 고민입니다. 감사를 먼저 전하고 '딱 2가지만 도와주세요'라고 부탁하는 1장 냉장고 규칙표 전략을 안내합니다.
+
+## [KO] 큰소리 대신 10초 멈춤: 부모의 화가 치밀 때 쓰는 신경계 리셋 루틴
+URL: https://leonard1021-bot.github.io/calmcuepress/press/ko-parent-10sec-pause.html
+Summary: 아이와 함께 부모의 마음까지 폭풍우에 휩쓸리면 어떤 좋은 훈육 문장도 입에서 나오지 않습니다. 소리지르기 직전 10초 동안 몸의 긴장을 낮추는 3단계 리셋 법을 안내합니다.
+
+## [KO] 보상 회유('울음 그치면 젤리 줄게')가 다음날 더 큰 떼쓰기를 부르는 이유
+URL: https://leonard1021-bot.github.io/calmcuepress/press/ko-why-bribes-backfire.html
+Summary: 울고 떼쓰는 상황에서 간식이나 영상을 조건으로 내걸면 당장은 조용해지지만 다음 날 같은 상황에서 울음 강도가 커집니다. 긍정적 약속과 즉흥 보상을 구분하는 기준을 정리했습니다.
+
+## [KO] 등원·등교 20분 전 아침 전쟁을 줄이는 시각화 순서표와 선택권 말투
+URL: https://leonard1021-bot.github.io/calmcuepress/press/ko-morning-rush-choices.html
+Summary: 출근과 등원 시간이 맞물린 아침은 부모의 조급함과 아이의 졸음이 충돌하는 시간입니다. 3칸 그림 순서표와 선택권 말투로 아침 잔소리를 줄이는 실전 가이드를 소개합니다.
+
+## [KO] 소아과·상담실 가기 전 7일 기록을 객관 데이터로 정리해 가는 법
+URL: https://leonard1021-bot.github.io/calmcuepress/press/ko-7day-pattern-summary.html
+Summary: 아이가 자주 떼쓰고 예민할 때 '우리 애 성격이 이상한가?' 걱정부터 앞서기 쉽습니다. 딱 7일간 10초 기록을 모으면 우리 아이만의 폭발 시간대와 잘 통하는 말투가 선명히 보입니다.
+
+## [EN] The 5-Minute Screen Transition Formula: Ending YouTube & Tablet Battles Without Tears
+URL: https://leonard1021-bot.github.io/calmcuepress/press/en-screen-transition-5min.html
+Summary: When a child melts down the second a tablet goes dark, it is rarely pure defiance. Learn why sudden stimulation drops overwhelm young brains and how a 5-minute countdown cuts transition friction.
+
+## [EN] Store & Restaurant Meltdowns: 3 Early Signs of Sensory Overload and a 2-Minute Reset
+URL: https://leonard1021-bot.github.io/calmcuepress/press/en-mart-sensory-overload.html
+Summary: A child who plays calmly at home can unravel in fifteen minutes inside a busy supermarket. Learn to spot the three pre-meltdown sensory signals and use a 2-minute hallway reset.
+
+## [EN] Stopping Bedtime & Toothbrushing Battles When Evening Exhaustion Hits
+URL: https://leonard1021-bot.github.io/calmcuepress/press/en-bedtime-fatigue-routine.html
+Summary: Bedtime tears over pajamas, toy cleanup, and toothbrushing usually signal an empty regulation tank rather than stubbornness. Discover how a low-light two-choice routine restores peace.
+
+## [EN] The 5 PM Hunger Meltdown Window: Smart 15-Minute Pre-Meal Snacks & Calm Boundaries
+URL: https://leonard1021-bot.github.io/calmcuepress/press/en-hunger-meltdown-window.html
+Summary: Many late-afternoon outbursts start as empty-stomach stress rather than bad behavior. Learn why discipline fails during hunger dips and how a tiny pre-dinner snack restores peace.
+
+## [EN] How to Say No Without a Meltdown: Empathy First, Calm Limit Second
+URL: https://leonard1021-bot.github.io/calmcuepress/press/en-calm-limit-no-battle.html
+Summary: Many parents swing between harsh scolding and giving in when a child breaks down after hearing no. Learn the 3-step sequence—validate, limit, redirect—that keeps authority calm.
+
+## [EN] After-School Restraint Collapse: Why Kids Unravel at the Front Door and How a 10-Minute Pause Helps
+URL: https://leonard1021-bot.github.io/calmcuepress/press/en-after-school-decompression.html
+Summary: Teachers often report angels while parents catch evening storms at the front door. Discover why holding it together all day drains a child's tank and how a zero-demand pause restores calm.
+
+## [EN] When One Parent Is Strict and One Gives In: 7 Ways to Align Household Rules Without Blame
+URL: https://leonard1021-bot.github.io/calmcuepress/press/en-coparent-consistency-rules.html
+Summary: Mixed messages between caregivers confuse kids and create resentment between partners. Learn how to agree on three core house rules and use calm tag-team handoffs.
+
+## [EN] Aligning With Grandparents Gently: A 1-Page House Rules Sheet That Preserves Gratitude
+URL: https://leonard1021-bot.github.io/calmcuepress/press/en-grandparent-coparent-alignment.html
+Summary: Grandparents spoil grandchildren out of deep love, yet conflicting snack and screen rules can leave parents exhausted. Learn how a respectful 1-page fridge guide creates harmony.
+
+## [EN] The 10-Second Parent Pause: Resetting Your Own Nervous System Before Yelling
+URL: https://leonard1021-bot.github.io/calmcuepress/press/en-parent-10sec-pause.html
+Summary: When a parent's alarm system fires alongside a child's crying, calm words vanish. Learn the 10-second physical pause that lowers adult tension and shortens child recovery times.
+
+## [EN] Why Mid-Tantrum Treat Bribes Backfire Tomorrow—and What to Offer Instead
+URL: https://leonard1021-bot.github.io/calmcuepress/press/en-why-bribes-backfire.html
+Summary: Promising gummies or extra phone time to stop crying buys five quiet minutes today at the cost of bigger battles tomorrow. Learn how to break the bribe cycle gently in three days.
+
+## [EN] Ending the 20-Minute Morning Rush Battle With Visual Charts and Two-Choice Prompts
+URL: https://leonard1021-bot.github.io/calmcuepress/press/en-morning-rush-choices.html
+Summary: Weekday mornings collide adult clock pressure with sleepy kid pacing. Discover how prepping two outfit choices at night and using a 3-tile visual chart cuts nagging dramatically.
+
+## [EN] Before Calling a Specialist: How a 7-Day 10-Second Log Turns Worry Into Clear Patterns
+URL: https://leonard1021-bot.github.io/calmcuepress/press/en-7day-pattern-summary.html
+Summary: When meltdowns feel constant, worry grows fast. Logging just three quick taps for seven days uncovers exact peak hours, proven calm scripts, and clean data for pediatric visits.
+

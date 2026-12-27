@@ -1,0 +1,337 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CalmCue Press — 10초 육아 대처 코치 &amp; 한·영 양육 매거진</title>
+  <meta name="description" content="로그인 없이 3가지만 선택해 오늘 쓸 10초 대처 말을 확인하고, 24편 이상의 오프라인 실전 양육 매거진을 무료로 열어보세요.">
+  <meta name="theme-color" content="#2D6A62">
+  <link rel="canonical" href="https://leonard1021-bot.github.io/calmcuepress/">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" type="image/png" sizes="192x192" href="./assets/icon-192.png">
+  <link rel="apple-touch-icon" href="./assets/icon-192.png">
+  <link rel="stylesheet" href="./assets/styles.css">
+</head>
+<body>
+  <div class="page-shell">
+    <!-- Group 1: Header, Hero, Privacy Pill & 1-Click Sample Bar -->
+    <section id="hub-hero-group" class="hub-group">
+      <header class="hub-header">
+        <div class="brand-lockup">
+          <a class="brand-title" href="./index.html">
+            <span class="brand-mark" aria-hidden="true">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>
+            </span>
+            <span>CalmCue Press</span>
+          </a>
+          <span class="brand-sub" data-i18n="brand_sub">10초 육아 대처 코치 · 한·영 양육 매거진</span>
+        </div>
+
+        <div class="header-actions no-print">
+          <div class="seg-track" role="group" aria-label="Language switch">
+            <button id="lang-ko-btn" type="button" class="seg-btn is-active">KO</button>
+            <button id="lang-en-btn" type="button" class="seg-btn">EN</button>
+          </div>
+          <button id="btn-install-app" type="button" class="btn">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v10"/><path d="M8.5 10.5L12 14l3.5-3.5"/><path d="M5 17v2a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-2"/></svg>
+            <span data-i18n="install_btn">앱 설치</span>
+          </button>
+        </div>
+      </header>
+
+      <div class="card hero-card">
+        <h1 class="hero-h1" data-i18n="hero_h1">아이가 울고 떼쓸 때, 10초 대처 말투와 근거 매거진을 한곳에서</h1>
+        <p class="hero-sub" data-i18n="hero_sub">로그인 없이 3가지만 선택해 오늘 쓸 대처 말을 확인하고, 24편 이상의 실전 육아 매거진을 인터넷 없이도 열어보세요.</p>
+
+        <div class="privacy-pill">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6l7-3z"/><path d="M9.5 12l2 2 3.5-4"/></svg>
+          <span data-i18n="privacy_badge">모든 기록은 내 기기 안에만 저장됩니다 (서버 전송 0%)</span>
+        </div>
+
+        <div class="sample-bar-wrap no-print">
+          <span class="sample-bar-label" data-i18n="sample_bar_label">1클릭 상황 체험 (유튜브·현장 사례 바로 보기)</span>
+          <div id="sample-launcher" class="sample-launcher"></div>
+          <div id="sample-banner" class="sample-banner hidden">
+            <span id="sample-banner-text"></span>
+            <button id="sample-exit-btn" type="button" class="btn btn-subtle" data-i18n="sample_exit">내 기록으로 돌아가기</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Group 2: 10-Second Mini Coach & Live Script Preview + Pass Unlock -->
+    <section id="mini-coach-group" class="hub-group">
+      <div class="coach-grid">
+        <!-- Left: <= 3 Input Step Groups -->
+        <div class="card no-print">
+          <div class="section-head">
+            <h2 class="section-title">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+              <span data-i18n="coach_title">10초 맞춤 코치</span>
+            </h2>
+            <span class="brand-sub" data-i18n="coach_hint">3단계만 선택하면 바로 대처 말이 바뀝니다</span>
+          </div>
+
+          <div class="step-group">
+            <span class="step-label" data-i18n="step1_label">1. 터지기 직전 상황</span>
+            <div id="group-antecedent" class="pill-group"></div>
+          </div>
+
+          <div class="step-group">
+            <span class="step-label" data-i18n="step2_label">2. 떼쓰기 강도 (1-5) &amp; 진정까지 걸린 시간</span>
+            <div class="sub-row">
+              <div>
+                <span class="step-label" data-i18n="intensity_sub">강도</span>
+                <div id="group-intensity" class="pill-group tabular-nums"></div>
+              </div>
+              <div>
+                <span class="step-label" data-i18n="recovery_sub">진정 시간</span>
+                <div id="group-recovery" class="pill-group tabular-nums"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="step-group">
+            <span class="step-label" data-i18n="step3_label">3. 어른의 대처 &amp; 함께 본 양육자</span>
+            <div style="margin-bottom: 10px;">
+              <span class="step-label" data-i18n="response_sub">어른의 대처</span>
+              <div id="group-response" class="pill-group"></div>
+            </div>
+            <div>
+              <span class="step-label" data-i18n="caregiver_sub">양육자</span>
+              <div id="group-caregiver" class="pill-group"></div>
+            </div>
+          </div>
+
+          <details id="optional-notes-details" class="accordion">
+            <summary data-i18n="optional_summary">아이 별칭 · 한 줄 메모 · 부부 기록 합치기 (선택)</summary>
+            <div class="details-body">
+              <div>
+                <label class="step-label" for="input-child-alias" data-i18n="child_alias_label">아이 이름/별칭</label>
+                <input id="input-child-alias" class="field-input" type="text" maxlength="16" placeholder="c1">
+              </div>
+              <div>
+                <label class="step-label" for="input-note" data-i18n="note_label">짧은 메모 (120자 이내)</label>
+                <input id="input-note" class="field-input" type="text" maxlength="120" data-i18n-placeholder="note_placeholder" placeholder="예: 마트 계산대 앞, 바나나 선택 안내">
+              </div>
+              <div>
+                <button id="btn-generate-sync" type="button" class="btn btn-subtle">
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
+                  <span data-i18n="sync_btn">부부 합치기 링크·QR 만들기</span>
+                </button>
+                <p id="sync-qr-status" class="brand-sub" style="margin: 8px 0 0;"></p>
+                <div id="sync-qr-wrap" class="hidden" style="margin-top: 10px;">
+                  <div id="sync-qr-box" class="qr-box"></div>
+                  <input id="sync-url-output" class="field-input" type="text" readonly style="margin-top: 8px;">
+                </div>
+              </div>
+            </div>
+          </details>
+
+          <button id="btn-save-log" type="button" class="btn btn-primary btn-block" data-i18n="save_btn">10초 기록 저장하고 맞춤 말투 보기</button>
+          <p id="save-feedback" class="status-tag tag-emerald hidden" style="margin-top: 10px;"></p>
+        </div>
+
+        <!-- Right: Live Script Preview, 7-Day Stats, Contextual Affiliates -->
+        <div id="live-script-preview" class="card" style="display: flex; flex-direction: column; gap: 14px;">
+          <div class="section-head" style="margin-bottom: 0;">
+            <h2 class="section-title" data-i18n="preview_title">지금 바로 쓸 10초 대처 말투</h2>
+            <span id="preview-win-tag" class="status-tag tag-emerald">82%</span>
+          </div>
+
+          <blockquote id="preview-script-text" class="script-quote"></blockquote>
+          <p id="preview-why-text" class="hero-sub" style="font-size: 14px;"></p>
+          <div id="preview-avoid-text" class="avoid-box"></div>
+
+          <div class="action-row no-print">
+            <button id="btn-copy-script" type="button" class="btn">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>
+              <span id="btn-copy-script-label" data-i18n="copy_btn">대처 말 복사</span>
+            </button>
+            <a id="preview-article-link" class="btn btn-subtle" href="./press/ko-screen-transition-5min.html">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H12v17H6.5A2.5 2.5 0 0 0 4 22V5.5z"/><path d="M20 5.5A2.5 2.5 0 0 0 17.5 3H12v17h5.5a2.5 2.5 0 0 1 2.5 2V5.5z"/></svg>
+              <span data-i18n="read_article_btn">이 상황 심층 매거진 읽기</span>
+            </a>
+            <a id="preview-full-coach-link" class="btn btn-subtle" href="https://leonard1021-bot.github.io/calmcuesync/" target="_blank" rel="noopener noreferrer">
+              <span data-i18n="full_coach_btn">풀 코치 열기 (CalmCue Sync)</span>
+            </a>
+          </div>
+
+          <div class="stat-strip">
+            <div class="stat-cell">
+              <div id="stat-total-logs" class="stat-val">0</div>
+              <div class="stat-key" data-i18n="stat_logs">최근 7일 기록</div>
+            </div>
+            <div class="stat-cell">
+              <div id="stat-avg-min" class="stat-val">--</div>
+              <div class="stat-key" data-i18n="stat_avg">평균 진정(분)</div>
+            </div>
+            <div class="stat-cell">
+              <div id="stat-win-pct" class="stat-val">--</div>
+              <div class="stat-key" data-i18n="stat_win">7분 내 진정</div>
+            </div>
+          </div>
+
+          <div style="border-top: 1px solid var(--border-hairline); padding-top: 12px;">
+            <span class="step-label" data-i18n="tools_title">상황 맞춤 추천 도구 (제휴 고지 포함)</span>
+            <div id="contextual-tools-slot" class="affiliate-grid"></div>
+            <p class="brand-sub" style="margin: 8px 0 0; font-size: 12px;" data-i18n="tools_note">일부 도구 추천 링크에는 Amazon 제휴 수익이 포함될 수 있습니다.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Family Pass & 24h Share Unlock Panel -->
+      <div class="pass-panel no-print">
+        <div class="section-head">
+          <h2 class="section-title" data-i18n="pass_title">가족 패스 · 24시간 무료 열람권 &amp; 라이선스 해금</h2>
+          <span id="pass-status-badge" class="status-tag tag-amber">무료 버전 사용 중</span>
+        </div>
+        <p class="hero-sub" data-i18n="pass_sub">기본 코치와 24편 매거진은 무료입니다. 24시간 심층 요약권은 링크 공유로 바로 열 수 있고, 가족 패스 라이선스 키로 영구 해금됩니다.</p>
+
+        <div class="tier-grid">
+          <div class="tier-card">
+            <div>
+              <div class="tier-price tabular-nums">$0</div>
+              <h3 class="affiliate-title" style="margin-top: 4px;" data-i18n="tier_free_name">무료 가족 허브</h3>
+              <p class="affiliate-desc" data-i18n="tier_free_desc">10초 코치, 3종 샘플, 24편 한·영 매거진 및 오프라인 열기</p>
+            </div>
+            <button id="btn-share-unlock" type="button" class="btn" data-i18n="share_unlock_btn">지인에게 공유하고 24시간 열람권 받기</button>
+          </div>
+
+          <div class="tier-card">
+            <div>
+              <div class="tier-price tabular-nums">$5</div>
+              <h3 class="affiliate-title" style="margin-top: 4px;" data-i18n="tier_starter_name">Starter 패스</h3>
+              <p class="affiliate-desc" data-i18n="tier_starter_desc">90일 패턴 요약 + 대처 말투 18종 묶음 + 오프라인 핵심 카드</p>
+            </div>
+            <a id="link-checkout-starter" class="btn btn-primary" style="min-height: 44px;" href="https://buy.polar.sh/polar_cl_9nwZk5SoOyKg0ouQp8wPTahvAz2gQ8OuOw1BQ4U0FTj" target="_blank" rel="noopener noreferrer" data-i18n="buy_starter">Starter 열기 ($5)</a>
+          </div>
+
+          <div class="tier-card">
+            <div>
+              <div class="tier-price tabular-nums">$15</div>
+              <h3 class="affiliate-title" style="margin-top: 4px;" data-i18n="tier_pro_name">Family Pro 패스</h3>
+              <p class="affiliate-desc" data-i18n="tier_pro_desc">Starter 전체 + 소아과·조부모 A4 인쇄 리포트 + CSV 내보내기</p>
+            </div>
+            <a id="link-checkout-pro" class="btn btn-primary" style="min-height: 44px;" href="https://buy.polar.sh/polar_cl_mxaraW0gvxbwyY2M0H2YLtd9AoWN0XVgFJ0Sg3edSve" target="_blank" rel="noopener noreferrer" data-i18n="buy_pro">Family Pro 열기 ($15)</a>
+          </div>
+        </div>
+
+        <div class="license-form">
+          <input id="input-license-key" class="field-input" type="text" data-i18n-placeholder="license_placeholder" placeholder="결제 후 받은 라이선스 키 입력 (예: CMS5-...)">
+          <button id="btn-apply-license" type="button" class="btn" data-i18n="license_apply">라이선스 적용</button>
+          <button id="btn-print-summary" type="button" class="btn btn-subtle">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9V3h12v6"/><rect x="4" y="9" width="16" height="8" rx="2"/><rect x="7" y="14" width="10" height="7" rx="1"/></svg>
+            <span data-i18n="print_btn">A4 요약서 인쇄</span>
+          </button>
+          <button id="btn-export-csv" type="button" class="btn btn-subtle" data-i18n="csv_btn">내 기록 CSV 저장</button>
+        </div>
+        <p id="license-feedback" class="status-tag tag-emerald hidden" style="margin-top: 10px;"></p>
+      </div>
+    </section>
+
+    <!-- Group 3: 24+ Bilingual Editorial Magazine Showcase & Bidirectional Family Hub -->
+    <section id="press-and-family-group" class="hub-group">
+      <div class="section-head">
+        <div>
+          <h2 class="section-title">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H12v17H6.5A2.5 2.5 0 0 0 4 22V5.5z"/><path d="M20 5.5A2.5 2.5 0 0 0 17.5 3H12v17h5.5a2.5 2.5 0 0 1 2.5 2V5.5z"/></svg>
+            <span data-i18n="press_title">24편+ 한·영 실전 육아 매거진</span>
+          </h2>
+          <p class="brand-sub" style="margin: 4px 0 0;" data-i18n="press_sub">불안 마케팅 없이 일상 관찰과 구체적인 한 줄 말투로 정리한 장문 가이드</p>
+        </div>
+        <a class="btn btn-subtle" href="./press/index.html" data-i18n="archive_btn">전체 아카이브 (24+)</a>
+      </div>
+
+      <div class="press-controls no-print">
+        <div class="pill-group" role="group" aria-label="Article categories">
+          <button id="cat-btn-all" type="button" class="choice-pill is-selected" data-i18n="cat_all">전체</button>
+          <button id="cat-btn-transition" type="button" class="choice-pill" data-i18n="cat_transition">전환 거부</button>
+          <button id="cat-btn-sensory" type="button" class="choice-pill" data-i18n="cat_sensory">감각·외출</button>
+          <button id="cat-btn-sleep" type="button" class="choice-pill" data-i18n="cat_sleep">수면·피로</button>
+          <button id="cat-btn-coparent" type="button" class="choice-pill" data-i18n="cat_coparent">공동양육 합의</button>
+        </div>
+        <div class="search-box">
+          <input id="press-search" class="field-input" type="search" data-i18n-placeholder="search_placeholder" placeholder="주제 또는 상황 검색 (예: 유튜브, 마트, 양치)">
+        </div>
+      </div>
+
+      <div id="press-grid" class="press-grid"></div>
+
+      <!-- Bidirectional Family Hub -->
+      <div id="family-hub-strip" style="margin-top: 28px;">
+        <h2 class="section-title" style="margin-bottom: 12px;" data-i18n="hub_title">우리 가족 통합 허브</h2>
+        <div class="family-hub-grid">
+          <div class="hub-card">
+            <div>
+              <h3 class="section-title">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><polygon points="15.5 8.5 13.5 13.5 8.5 15.5 10.5 10.5 15.5 8.5"/></svg>
+                <span data-i18n="hub_a_title">아이기질 명리연구소 (ChildMyungri)</span>
+              </h3>
+              <p class="hero-sub" style="margin-top: 8px;" data-i18n="hub_a_desc">우리 아이가 유독 예민하거나 고집이 센 타고난 기질과 강점이 궁금하다면 3초 만에 함께 확인해 보세요.</p>
+            </div>
+            <a id="link-hub-childmyungri" class="btn" href="https://leonard1021-bot.github.io/childmyungri/?utm_source=calmcuepress&amp;utm_medium=family_hub" target="_blank" rel="noopener noreferrer" data-i18n="hub_a_cta">아이 타고난 기질 보기</a>
+          </div>
+
+          <div class="hub-card">
+            <div>
+              <h3 class="section-title">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
+                <span data-i18n="hub_b_title">CalmCue Sync 풀 버전</span>
+              </h3>
+              <p class="hero-sub" style="margin-top: 8px;" data-i18n="hub_b_desc">10초 기록을 부부 폰끼리 QR로 합치고 90일 시간대 분석과 조부모 1장 규칙표까지 인쇄해 보세요.</p>
+            </div>
+            <a id="link-hub-calmcuesync" class="btn" href="https://leonard1021-bot.github.io/calmcuesync/?utm_source=calmcuepress&amp;utm_medium=family_hub" target="_blank" rel="noopener noreferrer" data-i18n="hub_b_cta">풀 코치 앱 열기</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Collapsed Methodology & Technical Transparency -->
+      <details id="editorial-methodology-details" class="accordion" style="margin-top: 24px;">
+        <summary data-i18n="methodology_summary">관찰 원리 및 기기 저장 안내 (접기/펼치기)</summary>
+        <div class="details-body">
+          <p class="hero-sub" style="font-size: 14px;" data-i18n="methodology_body">본 허브의 기록은 행동 전후 맥락(ABC 관찰 모델)과 공동 조절 원리를 일상어로 풀어낸 도구입니다. 입력한 모든 기록과 해금 상태는 외부 서버가 아닌 사용자 기기 브라우저 저장소(localStorage)에만 보관되며, 부부 합치기는 암호화된 URL 해시(#sync=)로 직접 전달됩니다.</p>
+        </div>
+      </details>
+    </section>
+
+    <!-- Global Footer -->
+    <footer class="global-footer">
+      <div class="disclaimer-box" data-i18n="disclaimer">본 서비스의 매거진·기록·대처 문구는 가정 내 양육 소통과 일상 패턴 관찰을 돕기 위한 일반 교육·생활 참고 도구이며, 소아청소년과 진료·의학적 진단·임상 심리 치료를 대체하지 않습니다. 아이의 발달이나 행동과 관련해 의학적 우려가 있는 경우 전문의 또는 공인 전문가와 상담하시기 바랍니다.</div>
+
+      <nav class="footer-links" aria-label="Trust and legal pages">
+        <a href="./about.html">About</a>
+        <a href="./privacy.html">Privacy Policy</a>
+        <a href="./terms.html">Terms of Service</a>
+        <a href="./contact.html">Contact</a>
+        <a href="./ads.txt">ads.txt</a>
+        <a href="./press/index.html">Press Archive</a>
+        <a href="https://leonard1021-bot.github.io/calmcuesync/" target="_blank" rel="noopener noreferrer">CalmCue Sync</a>
+        <a href="https://leonard1021-bot.github.io/childmyungri/" target="_blank" rel="noopener noreferrer">ChildMyungri Lab</a>
+        <a href="https://leonard1021-bot.github.io/" target="_blank" rel="noopener noreferrer">AutoMint Storefront</a>
+        <a href="./llms.txt">llms.txt</a>
+      </nav>
+      <div>CalmCue Press &amp; Family App Hub · AutoMint Labs</div>
+    </footer>
+  </div>
+
+  <!-- Install App Modal -->
+  <div id="install-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="install-modal-title">
+    <div class="modal-card">
+      <h2 id="install-modal-title" class="section-title" data-i18n="install_modal_title">홈화면 및 PC 앱으로 설치하기</h2>
+      <p class="hero-sub" style="margin-top: 8px;" data-i18n="install_modal_desc">인터넷이 약한 마트나 외출길에서도 1초 만에 바로 열 수 있습니다.</p>
+      <ul id="install-steps-list" class="press-checklist" style="margin-top: 14px; font-size: 14px;"></ul>
+      <div class="action-row" style="margin-top: 16px;">
+        <button id="btn-modal-install-now" type="button" class="btn btn-primary hidden" data-i18n="install_now">지금 설치하기</button>
+        <button id="btn-modal-close" type="button" class="btn" data-i18n="close_modal">닫기</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="./assets/config.js"></script>
+  <script src="./assets/qr_svg.js"></script>
+  <script src="./assets/calmcue_press_engine.js"></script>
+  <script src="./assets/app.js"></script>
+  <script defer src="/telemetry.js" data-pipeline="calmcuepress"></script>
+</body>
+</html>
