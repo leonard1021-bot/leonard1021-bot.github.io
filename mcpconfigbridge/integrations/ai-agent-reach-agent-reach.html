@@ -3,41 +3,41 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Bourdon (ai.bourdon/bourdon) — 8-Client MCP Config &amp; TOML | MCPConfigBridge</title>
-  <meta name="description" content="Copy Bourdon MCP configs for Claude Desktop, Claude Code, Cursor, VS Code, Windsurf, Zed, OpenAI Codex TOML, and Cline.">
-  <link rel="canonical" href="https://leonard1021-bot.github.io/mcpconfigbridge/integrations/ai-bourdon-bourdon.html">
+  <title>Agent Reach Cloud (ai.agent-reach/agent-reach) — 8-Client MCP Config &amp; TOML | MCPConfigBridge</title>
+  <meta name="description" content="Copy Agent Reach Cloud MCP configs for Claude Desktop, Claude Code, Cursor, VS Code, Windsurf, Zed, OpenAI Codex TOML, and Cline.">
+  <link rel="canonical" href="https://leonard1021-bot.github.io/mcpconfigbridge/integrations/ai-agent-reach-agent-reach.html">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Bourdon (ai.bourdon/bourdon) — 8-Client MCP Config &amp; TOML | MCPConfigBridge">
-  <meta property="og:description" content="Copy Bourdon MCP configs for Claude Desktop, Claude Code, Cursor, VS Code, Windsurf, Zed, OpenAI Codex TOML, and Cline.">
-  <meta property="og:url" content="https://leonard1021-bot.github.io/mcpconfigbridge/integrations/ai-bourdon-bourdon.html">
+  <meta property="og:title" content="Agent Reach Cloud (ai.agent-reach/agent-reach) — 8-Client MCP Config &amp; TOML | MCPConfigBridge">
+  <meta property="og:description" content="Copy Agent Reach Cloud MCP configs for Claude Desktop, Claude Code, Cursor, VS Code, Windsurf, Zed, OpenAI Codex TOML, and Cline.">
+  <meta property="og:url" content="https://leonard1021-bot.github.io/mcpconfigbridge/integrations/ai-agent-reach-agent-reach.html">
   <link rel="stylesheet" href="../assets/styles.css">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "SoftwareApplication",
-  "name": "Bourdon",
-  "alternateName": "ai.bourdon/bourdon",
-  "softwareVersion": "0.32.10",
+  "name": "Agent Reach Cloud",
+  "alternateName": "ai.agent-reach/agent-reach",
+  "softwareVersion": "1.0.1",
   "applicationCategory": "DeveloperApplication",
-  "description": "Recognition-first cross-agent memory federation. One shared memory across all your agents.",
-  "url": "https://leonard1021-bot.github.io/mcpconfigbridge/integrations/ai-bourdon-bourdon.html"
+  "description": "Search & read 30+ social, e-commerce, hiring & web platforms (Reddit, X, Xiaohongshu, Douyin).",
+  "url": "https://leonard1021-bot.github.io/mcpconfigbridge/integrations/ai-agent-reach-agent-reach.html"
 }
 </script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "HowTo",
-  "name": "How to configure Bourdon across Cursor, Claude Code, VS Code, Windsurf, Zed, and Codex",
+  "name": "How to configure Agent Reach Cloud across Cursor, Claude Code, VS Code, Windsurf, Zed, and Codex",
   "step": [
     {
       "@type": "HowToStep",
       "name": "Select your target AI client format",
-      "text": "Pick your client tab to get the exact JSON or Codex TOML entry for @getbourdon/mcp-server."
+      "text": "Pick your client tab to get the exact JSON or Codex TOML entry for https://agent-reach.ai/mcp/."
     },
     {
       "@type": "HowToStep",
       "name": "Configure environment secrets safely",
-      "text": "Store BOURDON_API_KEY in your local environment rather than hardcoding plaintext keys."
+      "text": "Store REACH_BEARER_TOKEN in your local environment rather than hardcoding plaintext keys."
     }
   ]
 }
@@ -49,10 +49,10 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How do I add Bourdon to OpenAI Codex CLI or Claude Code?",
+      "name": "How do I add Agent Reach Cloud to OpenAI Codex CLI or Claude Code?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "For Claude Code run `claude mcp add ai-bourdon-bourdon -- npx -y @getbourdon/mcp-server`. For OpenAI Codex CLI copy the `[mcp_servers.ai-bourdon-bourdon]` TOML block into `~/.codex/config.toml`."
+        "text": "For Claude Code run `claude mcp add --transport http ai-agent-reach-agent-reach https://agent-reach.ai/mcp/`. For OpenAI Codex CLI copy the `[mcp_servers.ai-agent-reach-agent-reach]` TOML block into `~/.codex/config.toml`."
       }
     }
   ]
@@ -80,149 +80,135 @@
   <main class="container">
     
 <nav class="muted" style="margin:18px 0 6px;font-size:0.85rem;">
-  <a href="../index.html">MCPConfigBridge Studio</a> / <a href="../index.html#integrations-hub">8-Client Integrations</a> / <span>Bourdon</span>
+  <a href="../index.html">MCPConfigBridge Studio</a> / <a href="../index.html#integrations-hub">8-Client Integrations</a> / <span>Agent Reach Cloud</span>
 </nav>
 <section class="hero" style="padding-top:14px;">
   <div class="controls-row" style="margin-bottom:8px;">
-    <span class="badge">stdio-npm</span>
-    <span class="badge badge-violet">ai-media</span>
-    <span class="badge badge-muted">v0.32.10</span>
+    <span class="badge">streamable-http</span>
+    <span class="badge badge-violet">finance-commerce</span>
+    <span class="badge badge-muted">v1.0.1</span>
   </div>
-  <h1>Bourdon (<code>ai.bourdon/bourdon</code>) &mdash; 8-Client MCP Config</h1>
-  <p>Recognition-first cross-agent memory federation. One shared memory across all your agents.</p>
+  <h1>Agent Reach Cloud (<code>ai.agent-reach/agent-reach</code>) &mdash; 8-Client MCP Config</h1>
+  <p>Search &amp; read 30+ social, e-commerce, hiring &amp; web platforms (Reddit, X, Xiaohongshu, Douyin).</p>
   <div class="controls-row">
-    <a class="btn btn-primary" href="../index.html?server=ai-bourdon-bourdon">Customize in 8-Client Studio</a>
-    <a class="btn btn-sm" href="https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-bourdon-bourdon" target="_blank" rel="noopener noreferrer">View on MCPAtlas Directory &nearr;</a><a class="btn btn-sm" href="https://leonard1021-bot.github.io/mcpatlas/categories/ai-media.html" target="_blank" rel="noopener noreferrer">MCPAtlas ai-media Hub &nearr;</a>
+    <a class="btn btn-primary" href="../index.html?server=ai-agent-reach-agent-reach">Customize in 8-Client Studio</a>
+    <a class="btn btn-sm" href="https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-agent-reach-agent-reach" target="_blank" rel="noopener noreferrer">View on MCPAtlas Directory &nearr;</a><a class="btn btn-sm" href="https://leonard1021-bot.github.io/mcpatlas/categories/finance-commerce.html" target="_blank" rel="noopener noreferrer">MCPAtlas finance-commerce Hub &nearr;</a><a class="btn btn-sm" href="https://github.com/Panniantong/Agent-Reach" target="_blank" rel="noopener noreferrer">Source Repo &nearr;</a>
   </div>
 </section>
 
 <section class="section-block panel">
   <div class="panel-head">
     <h2 class="panel-title">Ready-to-Copy Config Across All 8 AI Clients</h2>
-    <span class="muted" style="font-size:0.8rem;">Package / Endpoint: <code>@getbourdon/mcp-server</code></span>
+    <span class="muted" style="font-size:0.8rem;">Package / Endpoint: <code>https://agent-reach.ai/mcp/</code></span>
   </div>
-  <div class="tabs" data-tab-group="int-ai-bourdon-bourdon"><button type="button" class="static-tab-btn active" data-target="int-ai-bourdon-bourdon-panel-claude-desktop">Claude Desktop</button><button type="button" class="static-tab-btn " data-target="int-ai-bourdon-bourdon-panel-claude-code">Claude Code</button><button type="button" class="static-tab-btn " data-target="int-ai-bourdon-bourdon-panel-cursor">Cursor</button><button type="button" class="static-tab-btn " data-target="int-ai-bourdon-bourdon-panel-vscode">VS Code</button><button type="button" class="static-tab-btn " data-target="int-ai-bourdon-bourdon-panel-windsurf">Windsurf</button><button type="button" class="static-tab-btn " data-target="int-ai-bourdon-bourdon-panel-zed">Zed</button><button type="button" class="static-tab-btn " data-target="int-ai-bourdon-bourdon-panel-codex">Codex (TOML)</button><button type="button" class="static-tab-btn " data-target="int-ai-bourdon-bourdon-panel-cline">Cline</button></div>
-<div id="int-ai-bourdon-bourdon-panel-claude-desktop" data-tab-panel="int-ai-bourdon-bourdon" class="">
+  <div class="tabs" data-tab-group="int-ai-agent-reach-agent-reach"><button type="button" class="static-tab-btn active" data-target="int-ai-agent-reach-agent-reach-panel-claude-desktop">Claude Desktop</button><button type="button" class="static-tab-btn " data-target="int-ai-agent-reach-agent-reach-panel-claude-code">Claude Code</button><button type="button" class="static-tab-btn " data-target="int-ai-agent-reach-agent-reach-panel-cursor">Cursor</button><button type="button" class="static-tab-btn " data-target="int-ai-agent-reach-agent-reach-panel-vscode">VS Code</button><button type="button" class="static-tab-btn " data-target="int-ai-agent-reach-agent-reach-panel-windsurf">Windsurf</button><button type="button" class="static-tab-btn " data-target="int-ai-agent-reach-agent-reach-panel-zed">Zed</button><button type="button" class="static-tab-btn " data-target="int-ai-agent-reach-agent-reach-panel-codex">Codex (TOML)</button><button type="button" class="static-tab-btn " data-target="int-ai-agent-reach-agent-reach-panel-cline">Cline</button></div>
+<div id="int-ai-agent-reach-agent-reach-panel-claude-desktop" data-tab-panel="int-ai-agent-reach-agent-reach" class="">
   <div class="path-hint">
     <strong>Claude Desktop</strong> (JSON &middot; root <code>mcpServers</code>) &mdash;
     macOS/Linux: <code>~/Library/Application Support/Claude/claude_desktop_config.json</code> | Windows: <code>%APPDATA%\Claude\claude_desktop_config.json</code>
   </div>
-  <pre class="code-box" id="int-ai-bourdon-bourdon-code-claude-desktop">{
+  <pre class="code-box" id="int-ai-agent-reach-agent-reach-code-claude-desktop">{
   &quot;mcpServers&quot;: {
-    &quot;ai-bourdon-bourdon&quot;: {
+    &quot;ai-agent-reach-agent-reach&quot;: {
       &quot;command&quot;: &quot;npx&quot;,
       &quot;args&quot;: [
         &quot;-y&quot;,
-        &quot;@getbourdon/mcp-server&quot;
+        &quot;mcp-remote&quot;,
+        &quot;https://agent-reach.ai/mcp/&quot;
       ]
     }
   }
 }
 </pre>
   <div class="controls-row" style="margin-top:10px;margin-bottom:0;">
-    <button type="button" class="btn btn-primary" data-copy-target="#int-ai-bourdon-bourdon-code-claude-desktop">Copy Claude Desktop Config (Free)</button>
+    <button type="button" class="btn btn-primary" data-copy-target="#int-ai-agent-reach-agent-reach-code-claude-desktop">Copy Claude Desktop Config (Free)</button>
     <button type="button" class="btn btn-pro" data-open-pro-modal="1">Export All 8 Clients + .env.example Bundle ($19 Pro)</button>
   </div>
-</div><div id="int-ai-bourdon-bourdon-panel-claude-code" data-tab-panel="int-ai-bourdon-bourdon" class="hidden">
+</div><div id="int-ai-agent-reach-agent-reach-panel-claude-code" data-tab-panel="int-ai-agent-reach-agent-reach" class="hidden">
   <div class="path-hint">
     <strong>Claude Code CLI</strong> (JSON &middot; root <code>mcpServers</code>) &mdash;
     macOS/Linux: <code>.mcp.json (project) or ~/.claude.json</code> | Windows: <code>.mcp.json (project) or %USERPROFILE%\.claude.json</code>
   </div>
-  <pre class="code-box" id="int-ai-bourdon-bourdon-code-claude-code">{
+  <pre class="code-box" id="int-ai-agent-reach-agent-reach-code-claude-code">{
   &quot;mcpServers&quot;: {
-    &quot;ai-bourdon-bourdon&quot;: {
-      &quot;type&quot;: &quot;stdio&quot;,
-      &quot;command&quot;: &quot;npx&quot;,
-      &quot;args&quot;: [
-        &quot;-y&quot;,
-        &quot;@getbourdon/mcp-server&quot;
-      ]
+    &quot;ai-agent-reach-agent-reach&quot;: {
+      &quot;type&quot;: &quot;http&quot;,
+      &quot;url&quot;: &quot;https://agent-reach.ai/mcp/&quot;
     }
   }
 }
 </pre>
   <div class="controls-row" style="margin-top:10px;margin-bottom:0;">
-    <button type="button" class="btn btn-primary" data-copy-target="#int-ai-bourdon-bourdon-code-claude-code">Copy Claude Code Config (Free)</button>
+    <button type="button" class="btn btn-primary" data-copy-target="#int-ai-agent-reach-agent-reach-code-claude-code">Copy Claude Code Config (Free)</button>
     <button type="button" class="btn btn-pro" data-open-pro-modal="1">Export All 8 Clients + .env.example Bundle ($19 Pro)</button>
   </div>
-</div><div id="int-ai-bourdon-bourdon-panel-cursor" data-tab-panel="int-ai-bourdon-bourdon" class="hidden">
+</div><div id="int-ai-agent-reach-agent-reach-panel-cursor" data-tab-panel="int-ai-agent-reach-agent-reach" class="hidden">
   <div class="path-hint">
     <strong>Cursor</strong> (JSON &middot; root <code>mcpServers</code>) &mdash;
     macOS/Linux: <code>.cursor/mcp.json or ~/.cursor/mcp.json</code> | Windows: <code>.cursor\mcp.json or %USERPROFILE%\.cursor\mcp.json</code>
   </div>
-  <pre class="code-box" id="int-ai-bourdon-bourdon-code-cursor">{
+  <pre class="code-box" id="int-ai-agent-reach-agent-reach-code-cursor">{
   &quot;mcpServers&quot;: {
-    &quot;ai-bourdon-bourdon&quot;: {
-      &quot;command&quot;: &quot;npx&quot;,
-      &quot;args&quot;: [
-        &quot;-y&quot;,
-        &quot;@getbourdon/mcp-server&quot;
-      ]
+    &quot;ai-agent-reach-agent-reach&quot;: {
+      &quot;url&quot;: &quot;https://agent-reach.ai/mcp/&quot;
     }
   }
 }
 </pre>
   <div class="controls-row" style="margin-top:10px;margin-bottom:0;">
-    <button type="button" class="btn btn-primary" data-copy-target="#int-ai-bourdon-bourdon-code-cursor">Copy Cursor Config (Free)</button>
+    <button type="button" class="btn btn-primary" data-copy-target="#int-ai-agent-reach-agent-reach-code-cursor">Copy Cursor Config (Free)</button>
     <button type="button" class="btn btn-pro" data-open-pro-modal="1">Export All 8 Clients + .env.example Bundle ($19 Pro)</button>
   </div>
-</div><div id="int-ai-bourdon-bourdon-panel-vscode" data-tab-panel="int-ai-bourdon-bourdon" class="hidden">
+</div><div id="int-ai-agent-reach-agent-reach-panel-vscode" data-tab-panel="int-ai-agent-reach-agent-reach" class="hidden">
   <div class="path-hint">
     <strong>VS Code / Copilot</strong> (JSON &middot; root <code>servers</code>) &mdash;
     macOS/Linux: <code>.vscode/mcp.json</code> | Windows: <code>.vscode\mcp.json</code>
   </div>
-  <pre class="code-box" id="int-ai-bourdon-bourdon-code-vscode">{
+  <pre class="code-box" id="int-ai-agent-reach-agent-reach-code-vscode">{
   &quot;servers&quot;: {
-    &quot;ai-bourdon-bourdon&quot;: {
-      &quot;type&quot;: &quot;stdio&quot;,
-      &quot;command&quot;: &quot;npx&quot;,
-      &quot;args&quot;: [
-        &quot;-y&quot;,
-        &quot;@getbourdon/mcp-server&quot;
-      ]
+    &quot;ai-agent-reach-agent-reach&quot;: {
+      &quot;type&quot;: &quot;http&quot;,
+      &quot;url&quot;: &quot;https://agent-reach.ai/mcp/&quot;
     }
   }
 }
 </pre>
   <div class="controls-row" style="margin-top:10px;margin-bottom:0;">
-    <button type="button" class="btn btn-primary" data-copy-target="#int-ai-bourdon-bourdon-code-vscode">Copy VS Code Config (Free)</button>
+    <button type="button" class="btn btn-primary" data-copy-target="#int-ai-agent-reach-agent-reach-code-vscode">Copy VS Code Config (Free)</button>
     <button type="button" class="btn btn-pro" data-open-pro-modal="1">Export All 8 Clients + .env.example Bundle ($19 Pro)</button>
   </div>
-</div><div id="int-ai-bourdon-bourdon-panel-windsurf" data-tab-panel="int-ai-bourdon-bourdon" class="hidden">
+</div><div id="int-ai-agent-reach-agent-reach-panel-windsurf" data-tab-panel="int-ai-agent-reach-agent-reach" class="hidden">
   <div class="path-hint">
     <strong>Windsurf</strong> (JSON &middot; root <code>mcpServers</code>) &mdash;
     macOS/Linux: <code>~/.codeium/windsurf/mcp_config.json</code> | Windows: <code>%USERPROFILE%\.codeium\windsurf\mcp_config.json</code>
   </div>
-  <pre class="code-box" id="int-ai-bourdon-bourdon-code-windsurf">{
+  <pre class="code-box" id="int-ai-agent-reach-agent-reach-code-windsurf">{
   &quot;mcpServers&quot;: {
-    &quot;ai-bourdon-bourdon&quot;: {
-      &quot;command&quot;: &quot;npx&quot;,
-      &quot;args&quot;: [
-        &quot;-y&quot;,
-        &quot;@getbourdon/mcp-server&quot;
-      ]
+    &quot;ai-agent-reach-agent-reach&quot;: {
+      &quot;serverUrl&quot;: &quot;https://agent-reach.ai/mcp/&quot;
     }
   }
 }
 </pre>
   <div class="controls-row" style="margin-top:10px;margin-bottom:0;">
-    <button type="button" class="btn btn-primary" data-copy-target="#int-ai-bourdon-bourdon-code-windsurf">Copy Windsurf Config (Free)</button>
+    <button type="button" class="btn btn-primary" data-copy-target="#int-ai-agent-reach-agent-reach-code-windsurf">Copy Windsurf Config (Free)</button>
     <button type="button" class="btn btn-pro" data-open-pro-modal="1">Export All 8 Clients + .env.example Bundle ($19 Pro)</button>
   </div>
-</div><div id="int-ai-bourdon-bourdon-panel-zed" data-tab-panel="int-ai-bourdon-bourdon" class="hidden">
+</div><div id="int-ai-agent-reach-agent-reach-panel-zed" data-tab-panel="int-ai-agent-reach-agent-reach" class="hidden">
   <div class="path-hint">
     <strong>Zed Editor</strong> (JSON &middot; root <code>context_servers</code>) &mdash;
     macOS/Linux: <code>~/.config/zed/settings.json</code> | Windows: <code>%APPDATA%\Zed\settings.json</code>
   </div>
-  <pre class="code-box" id="int-ai-bourdon-bourdon-code-zed">{
+  <pre class="code-box" id="int-ai-agent-reach-agent-reach-code-zed">{
   &quot;context_servers&quot;: {
-    &quot;ai-bourdon-bourdon&quot;: {
+    &quot;ai-agent-reach-agent-reach&quot;: {
       &quot;source&quot;: &quot;custom&quot;,
       &quot;command&quot;: {
         &quot;path&quot;: &quot;npx&quot;,
         &quot;args&quot;: [
           &quot;-y&quot;,
-          &quot;@getbourdon/mcp-server&quot;
+          &quot;mcp-remote&quot;,
+          &quot;https://agent-reach.ai/mcp/&quot;
         ],
         &quot;env&quot;: {}
       }
@@ -231,35 +217,31 @@
 }
 </pre>
   <div class="controls-row" style="margin-top:10px;margin-bottom:0;">
-    <button type="button" class="btn btn-primary" data-copy-target="#int-ai-bourdon-bourdon-code-zed">Copy Zed Config (Free)</button>
+    <button type="button" class="btn btn-primary" data-copy-target="#int-ai-agent-reach-agent-reach-code-zed">Copy Zed Config (Free)</button>
     <button type="button" class="btn btn-pro" data-open-pro-modal="1">Export All 8 Clients + .env.example Bundle ($19 Pro)</button>
   </div>
-</div><div id="int-ai-bourdon-bourdon-panel-codex" data-tab-panel="int-ai-bourdon-bourdon" class="hidden">
+</div><div id="int-ai-agent-reach-agent-reach-panel-codex" data-tab-panel="int-ai-agent-reach-agent-reach" class="hidden">
   <div class="path-hint">
     <strong>OpenAI Codex CLI</strong> (TOML &middot; root <code>mcp_servers</code>) &mdash;
     macOS/Linux: <code>~/.codex/config.toml</code> | Windows: <code>%USERPROFILE%\.codex\config.toml</code>
   </div>
-  <pre class="code-box" id="int-ai-bourdon-bourdon-code-codex">[mcp_servers.ai-bourdon-bourdon]
-command = &quot;npx&quot;
-args = [&quot;-y&quot;, &quot;@getbourdon/mcp-server&quot;]
+  <pre class="code-box" id="int-ai-agent-reach-agent-reach-code-codex">[mcp_servers.ai-agent-reach-agent-reach]
+url = &quot;https://agent-reach.ai/mcp/&quot;
 </pre>
   <div class="controls-row" style="margin-top:10px;margin-bottom:0;">
-    <button type="button" class="btn btn-primary" data-copy-target="#int-ai-bourdon-bourdon-code-codex">Copy Codex (TOML) Config (Free)</button>
+    <button type="button" class="btn btn-primary" data-copy-target="#int-ai-agent-reach-agent-reach-code-codex">Copy Codex (TOML) Config (Free)</button>
     <button type="button" class="btn btn-pro" data-open-pro-modal="1">Export All 8 Clients + .env.example Bundle ($19 Pro)</button>
   </div>
-</div><div id="int-ai-bourdon-bourdon-panel-cline" data-tab-panel="int-ai-bourdon-bourdon" class="hidden">
+</div><div id="int-ai-agent-reach-agent-reach-panel-cline" data-tab-panel="int-ai-agent-reach-agent-reach" class="hidden">
   <div class="path-hint">
     <strong>Cline / Roo Code</strong> (JSON &middot; root <code>mcpServers</code>) &mdash;
     macOS/Linux: <code>~/Library/Application Support/Code/User/globalStorage/saoudrizwan.claude-dev/settings/cline_mcp_settings.json</code> | Windows: <code>%APPDATA%\Code\User\globalStorage\saoudrizwan.claude-dev\settings\cline_mcp_settings.json</code>
   </div>
-  <pre class="code-box" id="int-ai-bourdon-bourdon-code-cline">{
+  <pre class="code-box" id="int-ai-agent-reach-agent-reach-code-cline">{
   &quot;mcpServers&quot;: {
-    &quot;ai-bourdon-bourdon&quot;: {
-      &quot;command&quot;: &quot;npx&quot;,
-      &quot;args&quot;: [
-        &quot;-y&quot;,
-        &quot;@getbourdon/mcp-server&quot;
-      ],
+    &quot;ai-agent-reach-agent-reach&quot;: {
+      &quot;type&quot;: &quot;streamableHttp&quot;,
+      &quot;url&quot;: &quot;https://agent-reach.ai/mcp/&quot;,
       &quot;disabled&quot;: false,
       &quot;alwaysAllow&quot;: []
     }
@@ -267,7 +249,7 @@ args = [&quot;-y&quot;, &quot;@getbourdon/mcp-server&quot;]
 }
 </pre>
   <div class="controls-row" style="margin-top:10px;margin-bottom:0;">
-    <button type="button" class="btn btn-primary" data-copy-target="#int-ai-bourdon-bourdon-code-cline">Copy Cline Config (Free)</button>
+    <button type="button" class="btn btn-primary" data-copy-target="#int-ai-agent-reach-agent-reach-code-cline">Copy Cline Config (Free)</button>
     <button type="button" class="btn btn-pro" data-open-pro-modal="1">Export All 8 Clients + .env.example Bundle ($19 Pro)</button>
   </div>
 </div>
@@ -277,20 +259,14 @@ args = [&quot;-y&quot;, &quot;@getbourdon/mcp-server&quot;]
   <div class="panel">
     <div class="panel-head">
       <h2 class="panel-title">Claude Code CLI &amp; Windows <code>cmd /c</code></h2>
-      <button type="button" class="btn btn-sm" data-copy-target="#int-cli-ai-bourdon-bourdon">Copy CLI</button>
+      <button type="button" class="btn btn-sm" data-copy-target="#int-cli-ai-agent-reach-agent-reach">Copy CLI</button>
     </div>
-    <pre class="code-box" id="int-cli-ai-bourdon-bourdon" style="min-height:90px;">claude mcp add ai-bourdon-bourdon -- npx -y @getbourdon/mcp-server</pre>
+    <pre class="code-box" id="int-cli-ai-agent-reach-agent-reach" style="min-height:90px;">claude mcp add --transport http ai-agent-reach-agent-reach https://agent-reach.ai/mcp/</pre>
     <div class="muted" style="font-size:0.78rem;margin:10px 0 6px;">Windows <code>cmd /c</code> Cursor/Claude snippet:</div>
     <pre class="code-box" style="min-height:120px;">{
   &quot;mcpServers&quot;: {
-    &quot;ai-bourdon-bourdon&quot;: {
-      &quot;command&quot;: &quot;cmd&quot;,
-      &quot;args&quot;: [
-        &quot;/c&quot;,
-        &quot;npx&quot;,
-        &quot;-y&quot;,
-        &quot;@getbourdon/mcp-server&quot;
-      ]
+    &quot;ai-agent-reach-agent-reach&quot;: {
+      &quot;url&quot;: &quot;https://agent-reach.ai/mcp/&quot;
     }
   }
 }
@@ -299,43 +275,43 @@ args = [&quot;-y&quot;, &quot;@getbourdon/mcp-server&quot;]
   <div class="panel">
     <div class="panel-head">
       <h2 class="panel-title">Secret Hygiene &amp; <code>.env.example</code> Checklist</h2>
-      <button type="button" class="btn btn-sm" data-copy-target="#int-env-ai-bourdon-bourdon">Copy .env.example</button>
+      <button type="button" class="btn btn-sm" data-copy-target="#int-env-ai-agent-reach-agent-reach">Copy .env.example</button>
     </div>
     <p class="muted" style="font-size:0.83rem;margin-top:0;">
       Never hardcode plaintext tokens inside committed <code>.mcp.json</code> or <code>config.toml</code> files. Reference environment placeholders instead:
     </p>
-    <pre class="code-box" id="int-env-ai-bourdon-bourdon" style="min-height:120px;">BOURDON_API_KEY=your_bourdon_api_key_here</pre>
+    <pre class="code-box" id="int-env-ai-agent-reach-agent-reach" style="min-height:120px;">REACH_BEARER_TOKEN=your_reach_bearer_token_here</pre>
   </div>
 </section>
 
-<section class="section-block"><div class="section-head"><h2>Related ai-media 8-Client Guides</h2></div><div class="card-grid"><article class="card">
+<section class="section-block"><div class="section-head"><h2>Related finance-commerce 8-Client Guides</h2></div><div class="card-grid"><article class="card">
   <div>
     <span class="badge">stdio-npm</span>
-    <h3 style="margin-top:8px;"><a href="ai-2kw-mcp-server.html">2kw.ai</a></h3>
-    <p>EU-hosted AI platform: OpenAI-compatible LLM gateway, document extraction, transcription, agents.</p>
+    <h3 style="margin-top:8px;"><a href="ai-agentutility-mcp-edge-finance.html">AgentUtility Edge Finance</a></h3>
+    <p>MCP server for the @agentutility edge-finance cluster — pay-per-call x402 tools, no API keys, USDC…</p>
   </div>
-  <a href="ai-2kw-mcp-server.html">8-Client Snippets &rarr;</a>
+  <a href="ai-agentutility-mcp-edge-finance.html">8-Client Snippets &rarr;</a>
+</article><article class="card">
+  <div>
+    <span class="badge">stdio-pypi</span>
+    <h3 style="margin-top:8px;"><a href="agency-shipmate-shipready-mcp.html">agency.shipmate/shipready-mcp</a></h3>
+    <p>Local scan of Next.js, Supabase and Stripe repos for missing RLS, leaked secrets, unsigned webhooks</p>
+  </div>
+  <a href="agency-shipmate-shipready-mcp.html">8-Client Snippets &rarr;</a>
 </article><article class="card">
   <div>
     <span class="badge">streamable-http</span>
-    <h3 style="margin-top:8px;"><a href="ai-aitopia-aitopia.html">AITOPIA</a></h3>
-    <p>Generate and edit images, video and audio: 300+ AI models, video tools, voice cloning, transcripts.</p>
+    <h3 style="margin-top:8px;"><a href="ai-adrails-adrails.html">Adrails</a></h3>
+    <p>AI agent that runs Meta Ads and Google Ads for Shopify stores, with store revenue next to ad spend.</p>
   </div>
-  <a href="ai-aitopia-aitopia.html">8-Client Snippets &rarr;</a>
+  <a href="ai-adrails-adrails.html">8-Client Snippets &rarr;</a>
 </article><article class="card">
   <div>
     <span class="badge">streamable-http</span>
-    <h3 style="margin-top:8px;"><a href="ai-apipod-mcp.html">APIPod</a></h3>
-    <p>Generate images, videos and audio (dubbing, scoring, stems) with top models via APIPod.</p>
+    <h3 style="margin-top:8px;"><a href="ai-agenticshelf-mcp.html">Agentic Shelf</a></h3>
+    <p>Hosted MCP for e-commerce: live product catalog, stock, and pricing for AI agents.</p>
   </div>
-  <a href="ai-apipod-mcp.html">8-Client Snippets &rarr;</a>
-</article><article class="card">
-  <div>
-    <span class="badge">streamable-http</span>
-    <h3 style="margin-top:8px;"><a href="ai-audo-audo.html">Audo</a></h3>
-    <p>Audio and video tools for your AI assistant: remove noise, enhance voices, transcribe, and more.</p>
-  </div>
-  <a href="ai-audo-audo.html">8-Client Snippets &rarr;</a>
+  <a href="ai-agenticshelf-mcp.html">8-Client Snippets &rarr;</a>
 </article></div></section>
 
   </main>
@@ -343,7 +319,7 @@ args = [&quot;-y&quot;, &quot;@getbourdon/mcp-server&quot;]
   <div class="container footer-inner">
     <div>
       <strong style="color:var(--text);">MCPConfigBridge</strong> &mdash; Deterministic 8-Client MCP Config Transpiler &amp; Secret Hygiene Guard.
-      <div>Synced official servers: <strong>1465</strong> &middot; Curated stacks: <strong>20</strong> &middot; Last build: <code>2026-12-26T23:31:56Z</code></div>
+      <div>Synced official servers: <strong>1466</strong> &middot; Curated stacks: <strong>20</strong> &middot; Last build: <code>2026-12-27T23:32:16Z</code></div>
     </div>
     <div class="footer-links">
       <a href="../index.html">Transpiler Studio</a>

@@ -34,26 +34,26 @@
     {
       "@type": "ListItem",
       "position": 3,
-      "name": "FutureInfra",
-      "url": "https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-futureinfra-futureinfra"
-    },
-    {
-      "@type": "ListItem",
-      "position": 4,
       "name": "Synapse RMCP",
       "url": "https://leonard1021-bot.github.io/mcpconfigbridge/integrations/ai-dinglebear-synapse.html"
     },
     {
       "@type": "ListItem",
-      "position": 5,
+      "position": 4,
       "name": "Celesto Cloud Computers",
       "url": "https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-celesto-mcp"
     },
     {
       "@type": "ListItem",
-      "position": 6,
+      "position": 5,
       "name": "Alchemist Cloud Tickets",
       "url": "https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-chipp-alchemist-cloud-tickets"
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "Chipp Releases",
+      "url": "https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-chipp-chipp-releases"
     }
   ]
 }
@@ -72,7 +72,7 @@
     {
       "@type": "HowToStep",
       "name": "Copy unified configuration and populate .env",
-      "text": "Copy the merged snippet and configure environment variables (CLOUD_API_TOKEN, AWS_ACCESS_KEY_ID, BOREALHOST_BEARER_TOKEN, CLOUDWORLDMODEL_BEARER_TOKEN, FUTUREINFRA_BEARER_TOKEN, DINGLEBEAR_API_KEY, CELESTO_BEARER_TOKEN, CHIPP_BEARER_TOKEN) locally."
+      "text": "Copy the merged snippet and configure environment variables (CLOUD_API_TOKEN, AWS_ACCESS_KEY_ID, BOREALHOST_BEARER_TOKEN, CLOUDWORLDMODEL_BEARER_TOKEN, DINGLEBEAR_API_KEY, CELESTO_BEARER_TOKEN, CHIPP_BEARER_TOKEN) locally."
     }
   ]
 }
@@ -87,7 +87,7 @@
       "name": "Which MCP servers are bundled in Cloud Infrastructure, Containers & DevOps MCP Stack?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "It bundles 6 verified servers: BorealHost, Cloud World Model, FutureInfra, Synapse RMCP, Celesto Cloud Computers, Alchemist Cloud Tickets."
+        "text": "It bundles 6 verified servers: BorealHost, Cloud World Model, Synapse RMCP, Celesto Cloud Computers, Alchemist Cloud Tickets, Chipp Releases."
       }
     }
   ]
@@ -159,14 +159,6 @@
         &quot;https://www.cloudworldmodel.ai/mcp&quot;
       ]
     },
-    &quot;ai-futureinfra-futureinfra&quot;: {
-      &quot;command&quot;: &quot;npx&quot;,
-      &quot;args&quot;: [
-        &quot;-y&quot;,
-        &quot;mcp-remote&quot;,
-        &quot;https://futureinfra.ai/v1/mcp&quot;
-      ]
-    },
     &quot;ai-dinglebear-synapse&quot;: {
       &quot;command&quot;: &quot;npx&quot;,
       &quot;args&quot;: [
@@ -188,6 +180,14 @@
         &quot;-y&quot;,
         &quot;mcp-remote&quot;,
         &quot;https://build.chipp.ai/alchemist-api/api/mcp&quot;
+      ]
+    },
+    &quot;ai-chipp-chipp-releases&quot;: {
+      &quot;command&quot;: &quot;npx&quot;,
+      &quot;args&quot;: [
+        &quot;-y&quot;,
+        &quot;mcp-remote&quot;,
+        &quot;https://mcp.chipp.ai/mcp/releases&quot;
       ]
     }
   }
@@ -212,10 +212,6 @@
       &quot;type&quot;: &quot;http&quot;,
       &quot;url&quot;: &quot;https://www.cloudworldmodel.ai/mcp&quot;
     },
-    &quot;ai-futureinfra-futureinfra&quot;: {
-      &quot;type&quot;: &quot;http&quot;,
-      &quot;url&quot;: &quot;https://futureinfra.ai/v1/mcp&quot;
-    },
     &quot;ai-dinglebear-synapse&quot;: {
       &quot;type&quot;: &quot;stdio&quot;,
       &quot;command&quot;: &quot;npx&quot;,
@@ -231,6 +227,10 @@
     &quot;ai-chipp-alchemist-cloud-tickets&quot;: {
       &quot;type&quot;: &quot;http&quot;,
       &quot;url&quot;: &quot;https://build.chipp.ai/alchemist-api/api/mcp&quot;
+    },
+    &quot;ai-chipp-chipp-releases&quot;: {
+      &quot;type&quot;: &quot;http&quot;,
+      &quot;url&quot;: &quot;https://mcp.chipp.ai/mcp/releases&quot;
     }
   }
 }
@@ -252,9 +252,6 @@
     &quot;ai-cloudworldmodel-cloud-world-model&quot;: {
       &quot;url&quot;: &quot;https://www.cloudworldmodel.ai/mcp&quot;
     },
-    &quot;ai-futureinfra-futureinfra&quot;: {
-      &quot;url&quot;: &quot;https://futureinfra.ai/v1/mcp&quot;
-    },
     &quot;ai-dinglebear-synapse&quot;: {
       &quot;command&quot;: &quot;npx&quot;,
       &quot;args&quot;: [
@@ -267,6 +264,9 @@
     },
     &quot;ai-chipp-alchemist-cloud-tickets&quot;: {
       &quot;url&quot;: &quot;https://build.chipp.ai/alchemist-api/api/mcp&quot;
+    },
+    &quot;ai-chipp-chipp-releases&quot;: {
+      &quot;url&quot;: &quot;https://mcp.chipp.ai/mcp/releases&quot;
     }
   }
 }
@@ -290,10 +290,6 @@
       &quot;type&quot;: &quot;http&quot;,
       &quot;url&quot;: &quot;https://www.cloudworldmodel.ai/mcp&quot;
     },
-    &quot;ai-futureinfra-futureinfra&quot;: {
-      &quot;type&quot;: &quot;http&quot;,
-      &quot;url&quot;: &quot;https://futureinfra.ai/v1/mcp&quot;
-    },
     &quot;ai-dinglebear-synapse&quot;: {
       &quot;type&quot;: &quot;stdio&quot;,
       &quot;command&quot;: &quot;npx&quot;,
@@ -309,6 +305,10 @@
     &quot;ai-chipp-alchemist-cloud-tickets&quot;: {
       &quot;type&quot;: &quot;http&quot;,
       &quot;url&quot;: &quot;https://build.chipp.ai/alchemist-api/api/mcp&quot;
+    },
+    &quot;ai-chipp-chipp-releases&quot;: {
+      &quot;type&quot;: &quot;http&quot;,
+      &quot;url&quot;: &quot;https://mcp.chipp.ai/mcp/releases&quot;
     }
   }
 }
@@ -330,9 +330,6 @@
     &quot;ai-cloudworldmodel-cloud-world-model&quot;: {
       &quot;serverUrl&quot;: &quot;https://www.cloudworldmodel.ai/mcp&quot;
     },
-    &quot;ai-futureinfra-futureinfra&quot;: {
-      &quot;serverUrl&quot;: &quot;https://futureinfra.ai/v1/mcp&quot;
-    },
     &quot;ai-dinglebear-synapse&quot;: {
       &quot;command&quot;: &quot;npx&quot;,
       &quot;args&quot;: [
@@ -345,6 +342,9 @@
     },
     &quot;ai-chipp-alchemist-cloud-tickets&quot;: {
       &quot;serverUrl&quot;: &quot;https://build.chipp.ai/alchemist-api/api/mcp&quot;
+    },
+    &quot;ai-chipp-chipp-releases&quot;: {
+      &quot;serverUrl&quot;: &quot;https://mcp.chipp.ai/mcp/releases&quot;
     }
   }
 }
@@ -384,18 +384,6 @@
         &quot;env&quot;: {}
       }
     },
-    &quot;ai-futureinfra-futureinfra&quot;: {
-      &quot;source&quot;: &quot;custom&quot;,
-      &quot;command&quot;: {
-        &quot;path&quot;: &quot;npx&quot;,
-        &quot;args&quot;: [
-          &quot;-y&quot;,
-          &quot;mcp-remote&quot;,
-          &quot;https://futureinfra.ai/v1/mcp&quot;
-        ],
-        &quot;env&quot;: {}
-      }
-    },
     &quot;ai-dinglebear-synapse&quot;: {
       &quot;source&quot;: &quot;custom&quot;,
       &quot;command&quot;: {
@@ -430,6 +418,18 @@
         ],
         &quot;env&quot;: {}
       }
+    },
+    &quot;ai-chipp-chipp-releases&quot;: {
+      &quot;source&quot;: &quot;custom&quot;,
+      &quot;command&quot;: {
+        &quot;path&quot;: &quot;npx&quot;,
+        &quot;args&quot;: [
+          &quot;-y&quot;,
+          &quot;mcp-remote&quot;,
+          &quot;https://mcp.chipp.ai/mcp/releases&quot;
+        ],
+        &quot;env&quot;: {}
+      }
     }
   }
 }
@@ -449,9 +449,6 @@ url = &quot;https://borealhost.ai/mcp/&quot;
 [mcp_servers.ai-cloudworldmodel-cloud-world-model]
 url = &quot;https://www.cloudworldmodel.ai/mcp&quot;
 
-[mcp_servers.ai-futureinfra-futureinfra]
-url = &quot;https://futureinfra.ai/v1/mcp&quot;
-
 [mcp_servers.ai-dinglebear-synapse]
 command = &quot;npx&quot;
 args = [&quot;-y&quot;, &quot;@dinglebear/synapse&quot;]
@@ -461,6 +458,9 @@ url = &quot;https://mcp.celesto.ai/mcp&quot;
 
 [mcp_servers.ai-chipp-alchemist-cloud-tickets]
 url = &quot;https://build.chipp.ai/alchemist-api/api/mcp&quot;
+
+[mcp_servers.ai-chipp-chipp-releases]
+url = &quot;https://mcp.chipp.ai/mcp/releases&quot;
 </pre>
   <div class="controls-row" style="margin-top:10px;margin-bottom:0;">
     <button type="button" class="btn btn-primary" data-copy-target="#stack-devops-cloud-infra-mcp-code-codex">Copy Codex (TOML) Config (Free)</button>
@@ -485,12 +485,6 @@ url = &quot;https://build.chipp.ai/alchemist-api/api/mcp&quot;
       &quot;disabled&quot;: false,
       &quot;alwaysAllow&quot;: []
     },
-    &quot;ai-futureinfra-futureinfra&quot;: {
-      &quot;type&quot;: &quot;streamableHttp&quot;,
-      &quot;url&quot;: &quot;https://futureinfra.ai/v1/mcp&quot;,
-      &quot;disabled&quot;: false,
-      &quot;alwaysAllow&quot;: []
-    },
     &quot;ai-dinglebear-synapse&quot;: {
       &quot;command&quot;: &quot;npx&quot;,
       &quot;args&quot;: [
@@ -509,6 +503,12 @@ url = &quot;https://build.chipp.ai/alchemist-api/api/mcp&quot;
     &quot;ai-chipp-alchemist-cloud-tickets&quot;: {
       &quot;type&quot;: &quot;streamableHttp&quot;,
       &quot;url&quot;: &quot;https://build.chipp.ai/alchemist-api/api/mcp&quot;,
+      &quot;disabled&quot;: false,
+      &quot;alwaysAllow&quot;: []
+    },
+    &quot;ai-chipp-chipp-releases&quot;: {
+      &quot;type&quot;: &quot;streamableHttp&quot;,
+      &quot;url&quot;: &quot;https://mcp.chipp.ai/mcp/releases&quot;,
       &quot;disabled&quot;: false,
       &quot;alwaysAllow&quot;: []
     }
@@ -530,10 +530,10 @@ url = &quot;https://build.chipp.ai/alchemist-api/api/mcp&quot;
     </div>
     <pre class="code-box" id="stack-cli-devops-cloud-infra-mcp" style="min-height:140px;">claude mcp add --transport http ai-borealhost-mcp https://borealhost.ai/mcp/
 claude mcp add --transport http ai-cloudworldmodel-cloud-world-model https://www.cloudworldmodel.ai/mcp
-claude mcp add --transport http ai-futureinfra-futureinfra https://futureinfra.ai/v1/mcp
 claude mcp add ai-dinglebear-synapse -- npx -y @dinglebear/synapse
 claude mcp add --transport http ai-celesto-mcp https://mcp.celesto.ai/mcp
-claude mcp add --transport http ai-chipp-alchemist-cloud-tickets https://build.chipp.ai/alchemist-api/api/mcp</pre>
+claude mcp add --transport http ai-chipp-alchemist-cloud-tickets https://build.chipp.ai/alchemist-api/api/mcp
+claude mcp add --transport http ai-chipp-chipp-releases https://mcp.chipp.ai/mcp/releases</pre>
   </div>
   <div class="panel">
     <div class="panel-head">
@@ -544,7 +544,6 @@ claude mcp add --transport http ai-chipp-alchemist-cloud-tickets https://build.c
 AWS_ACCESS_KEY_ID=your_aws_access_key_id_here
 BOREALHOST_BEARER_TOKEN=your_borealhost_bearer_token_here
 CLOUDWORLDMODEL_BEARER_TOKEN=your_cloudworldmodel_bearer_token_here
-FUTUREINFRA_BEARER_TOKEN=your_futureinfra_bearer_token_here
 DINGLEBEAR_API_KEY=your_dinglebear_api_key_here
 CELESTO_BEARER_TOKEN=your_celesto_bearer_token_here
 CHIPP_BEARER_TOKEN=your_chipp_bearer_token_here</pre>
@@ -583,20 +582,6 @@ CHIPP_BEARER_TOKEN=your_chipp_bearer_token_here</pre>
   <div class="controls-row" style="margin-bottom:0;">
     <a class="btn btn-sm" href="../index.html?server=ai-cloudworldmodel-cloud-world-model">Customize in Studio</a>
     <a class="btn btn-sm" href="https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-cloudworldmodel-cloud-world-model" target="_blank" rel="noopener noreferrer">MCPAtlas Specs &nearr;</a>
-  </div>
-</article><article class="card">
-  <div>
-    <div class="controls-row" style="margin-bottom:6px;">
-      <span class="badge">streamable-http</span>
-      <span class="badge badge-muted">v1.0.1</span>
-    </div>
-    <h3><a href="https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-futureinfra-futureinfra">FutureInfra</a></h3>
-    <div class="muted" style="font-family:var(--mono);font-size:0.76rem;margin-bottom:6px;">ai.futureinfra/futureinfra</div>
-    <p>Korean cloud for AI agents — servers, Docker apps with HTTPS, domains, scraping, 300+ AI models</p>
-  </div>
-  <div class="controls-row" style="margin-bottom:0;">
-    <a class="btn btn-sm" href="../index.html?server=ai-futureinfra-futureinfra">Customize in Studio</a>
-    <a class="btn btn-sm" href="https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-futureinfra-futureinfra" target="_blank" rel="noopener noreferrer">MCPAtlas Specs &nearr;</a>
   </div>
 </article><article class="card">
   <div>
@@ -640,6 +625,20 @@ CHIPP_BEARER_TOKEN=your_chipp_bearer_token_here</pre>
     <a class="btn btn-sm" href="../index.html?server=ai-chipp-alchemist-cloud-tickets">Customize in Studio</a>
     <a class="btn btn-sm" href="https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-chipp-alchemist-cloud-tickets" target="_blank" rel="noopener noreferrer">MCPAtlas Specs &nearr;</a>
   </div>
+</article><article class="card">
+  <div>
+    <div class="controls-row" style="margin-bottom:6px;">
+      <span class="badge">streamable-http</span>
+      <span class="badge badge-muted">v1.0.0</span>
+    </div>
+    <h3><a href="https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-chipp-chipp-releases">Chipp Releases</a></h3>
+    <div class="muted" style="font-family:var(--mono);font-size:0.76rem;margin-bottom:6px;">ai.chipp/chipp-releases</div>
+    <p>Chipp: software factory deploys and releases: history, the deploy gate, Deploy now, rollbacks.</p>
+  </div>
+  <div class="controls-row" style="margin-bottom:0;">
+    <a class="btn btn-sm" href="../index.html?server=ai-chipp-chipp-releases">Customize in Studio</a>
+    <a class="btn btn-sm" href="https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-chipp-chipp-releases" target="_blank" rel="noopener noreferrer">MCPAtlas Specs &nearr;</a>
+  </div>
 </article></div>
 </section>
 
@@ -648,7 +647,7 @@ CHIPP_BEARER_TOKEN=your_chipp_bearer_token_here</pre>
   <div class="container footer-inner">
     <div>
       <strong style="color:var(--text);">MCPConfigBridge</strong> &mdash; Deterministic 8-Client MCP Config Transpiler &amp; Secret Hygiene Guard.
-      <div>Synced official servers: <strong>1465</strong> &middot; Curated stacks: <strong>20</strong> &middot; Last build: <code>2026-12-26T23:31:56Z</code></div>
+      <div>Synced official servers: <strong>1466</strong> &middot; Curated stacks: <strong>20</strong> &middot; Last build: <code>2026-12-27T23:32:16Z</code></div>
     </div>
     <div class="footer-links">
       <a href="../index.html">Transpiler Studio</a>

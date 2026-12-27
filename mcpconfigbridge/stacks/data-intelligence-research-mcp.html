@@ -34,26 +34,26 @@
     {
       "@type": "ListItem",
       "position": 3,
+      "name": "A7s Analytics",
+      "url": "https://leonard1021-bot.github.io/mcpatlas/servers/ai-a7s-a7s.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
       "name": "Exa",
       "url": "https://leonard1021-bot.github.io/mcpconfigbridge/integrations/ai-exa-exa.html"
     },
     {
       "@type": "ListItem",
-      "position": 4,
+      "position": 5,
       "name": "CatalystDesk",
       "url": "https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-catalystdesk-mcp-server"
     },
     {
       "@type": "ListItem",
-      "position": 5,
+      "position": 6,
       "name": "compare.ac: HVAC Quote Check, 2027 Rebates, Central & Diesel Heaters, AC Prices",
       "url": "https://leonard1021-bot.github.io/mcpconfigbridge/integrations/ac-compare-air-conditioners.html"
-    },
-    {
-      "@type": "ListItem",
-      "position": 6,
-      "name": "Spiral",
-      "url": "https://leonard1021-bot.github.io/mcpatlas/index.html?server=ad-spiral-spiral"
     }
   ]
 }
@@ -72,7 +72,7 @@
     {
       "@type": "HowToStep",
       "name": "Copy unified configuration and populate .env",
-      "text": "Copy the merged snippet and configure environment variables (DATA_API_KEY, EXMXC_BEARER_TOKEN, DATABASE_URL, EXA_BEARER_TOKEN, CATALYSTDESK_BEARER_TOKEN, COMPARE_BEARER_TOKEN, SPIRAL_BEARER_TOKEN) locally."
+      "text": "Copy the merged snippet and configure environment variables (DATA_API_KEY, EXMXC_BEARER_TOKEN, DATABASE_URL, A7S_BEARER_TOKEN, EXA_BEARER_TOKEN, CATALYSTDESK_BEARER_TOKEN, COMPARE_BEARER_TOKEN) locally."
     }
   ]
 }
@@ -87,7 +87,7 @@
       "name": "Which MCP servers are bundled in Public Datasets, Benchmarks & Research Intelligence Stack?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "It bundles 6 verified servers: exmxc, ExoBench, Exa, CatalystDesk, compare.ac: HVAC Quote Check, 2027 Rebates, Central & Diesel Heaters, AC Prices, Spiral."
+        "text": "It bundles 6 verified servers: exmxc, ExoBench, A7s Analytics, Exa, CatalystDesk, compare.ac: HVAC Quote Check, 2027 Rebates, Central & Diesel Heaters, AC Prices."
       }
     }
   ]
@@ -159,6 +159,14 @@
         &quot;https://connect.exobench.ai/mcp&quot;
       ]
     },
+    &quot;ai-a7s-a7s&quot;: {
+      &quot;command&quot;: &quot;npx&quot;,
+      &quot;args&quot;: [
+        &quot;-y&quot;,
+        &quot;mcp-remote&quot;,
+        &quot;https://a7s.ai/mcp&quot;
+      ]
+    },
     &quot;ai-exa-exa&quot;: {
       &quot;command&quot;: &quot;npx&quot;,
       &quot;args&quot;: [
@@ -181,14 +189,6 @@
         &quot;-y&quot;,
         &quot;mcp-remote&quot;,
         &quot;https://compare.ac/api/mcp&quot;
-      ]
-    },
-    &quot;ad-spiral-spiral&quot;: {
-      &quot;command&quot;: &quot;npx&quot;,
-      &quot;args&quot;: [
-        &quot;-y&quot;,
-        &quot;mcp-remote&quot;,
-        &quot;https://public-api.spiral.ad/mcp&quot;
       ]
     }
   }
@@ -213,6 +213,10 @@
       &quot;type&quot;: &quot;http&quot;,
       &quot;url&quot;: &quot;https://connect.exobench.ai/mcp&quot;
     },
+    &quot;ai-a7s-a7s&quot;: {
+      &quot;type&quot;: &quot;http&quot;,
+      &quot;url&quot;: &quot;https://a7s.ai/mcp&quot;
+    },
     &quot;ai-exa-exa&quot;: {
       &quot;type&quot;: &quot;http&quot;,
       &quot;url&quot;: &quot;https://mcp.exa.ai/mcp&quot;
@@ -224,10 +228,6 @@
     &quot;ac-compare-air-conditioners&quot;: {
       &quot;type&quot;: &quot;http&quot;,
       &quot;url&quot;: &quot;https://compare.ac/api/mcp&quot;
-    },
-    &quot;ad-spiral-spiral&quot;: {
-      &quot;type&quot;: &quot;http&quot;,
-      &quot;url&quot;: &quot;https://public-api.spiral.ad/mcp&quot;
     }
   }
 }
@@ -249,6 +249,9 @@
     &quot;ai-exobench-exobench&quot;: {
       &quot;url&quot;: &quot;https://connect.exobench.ai/mcp&quot;
     },
+    &quot;ai-a7s-a7s&quot;: {
+      &quot;url&quot;: &quot;https://a7s.ai/mcp&quot;
+    },
     &quot;ai-exa-exa&quot;: {
       &quot;url&quot;: &quot;https://mcp.exa.ai/mcp&quot;
     },
@@ -257,9 +260,6 @@
     },
     &quot;ac-compare-air-conditioners&quot;: {
       &quot;url&quot;: &quot;https://compare.ac/api/mcp&quot;
-    },
-    &quot;ad-spiral-spiral&quot;: {
-      &quot;url&quot;: &quot;https://public-api.spiral.ad/mcp&quot;
     }
   }
 }
@@ -283,6 +283,10 @@
       &quot;type&quot;: &quot;http&quot;,
       &quot;url&quot;: &quot;https://connect.exobench.ai/mcp&quot;
     },
+    &quot;ai-a7s-a7s&quot;: {
+      &quot;type&quot;: &quot;http&quot;,
+      &quot;url&quot;: &quot;https://a7s.ai/mcp&quot;
+    },
     &quot;ai-exa-exa&quot;: {
       &quot;type&quot;: &quot;http&quot;,
       &quot;url&quot;: &quot;https://mcp.exa.ai/mcp&quot;
@@ -294,10 +298,6 @@
     &quot;ac-compare-air-conditioners&quot;: {
       &quot;type&quot;: &quot;http&quot;,
       &quot;url&quot;: &quot;https://compare.ac/api/mcp&quot;
-    },
-    &quot;ad-spiral-spiral&quot;: {
-      &quot;type&quot;: &quot;http&quot;,
-      &quot;url&quot;: &quot;https://public-api.spiral.ad/mcp&quot;
     }
   }
 }
@@ -319,6 +319,9 @@
     &quot;ai-exobench-exobench&quot;: {
       &quot;serverUrl&quot;: &quot;https://connect.exobench.ai/mcp&quot;
     },
+    &quot;ai-a7s-a7s&quot;: {
+      &quot;serverUrl&quot;: &quot;https://a7s.ai/mcp&quot;
+    },
     &quot;ai-exa-exa&quot;: {
       &quot;serverUrl&quot;: &quot;https://mcp.exa.ai/mcp&quot;
     },
@@ -327,9 +330,6 @@
     },
     &quot;ac-compare-air-conditioners&quot;: {
       &quot;serverUrl&quot;: &quot;https://compare.ac/api/mcp&quot;
-    },
-    &quot;ad-spiral-spiral&quot;: {
-      &quot;serverUrl&quot;: &quot;https://public-api.spiral.ad/mcp&quot;
     }
   }
 }
@@ -369,6 +369,18 @@
         &quot;env&quot;: {}
       }
     },
+    &quot;ai-a7s-a7s&quot;: {
+      &quot;source&quot;: &quot;custom&quot;,
+      &quot;command&quot;: {
+        &quot;path&quot;: &quot;npx&quot;,
+        &quot;args&quot;: [
+          &quot;-y&quot;,
+          &quot;mcp-remote&quot;,
+          &quot;https://a7s.ai/mcp&quot;
+        ],
+        &quot;env&quot;: {}
+      }
+    },
     &quot;ai-exa-exa&quot;: {
       &quot;source&quot;: &quot;custom&quot;,
       &quot;command&quot;: {
@@ -404,18 +416,6 @@
         ],
         &quot;env&quot;: {}
       }
-    },
-    &quot;ad-spiral-spiral&quot;: {
-      &quot;source&quot;: &quot;custom&quot;,
-      &quot;command&quot;: {
-        &quot;path&quot;: &quot;npx&quot;,
-        &quot;args&quot;: [
-          &quot;-y&quot;,
-          &quot;mcp-remote&quot;,
-          &quot;https://public-api.spiral.ad/mcp&quot;
-        ],
-        &quot;env&quot;: {}
-      }
     }
   }
 }
@@ -435,6 +435,9 @@ url = &quot;https://mcp.exmxc.ai/mcp&quot;
 [mcp_servers.ai-exobench-exobench]
 url = &quot;https://connect.exobench.ai/mcp&quot;
 
+[mcp_servers.ai-a7s-a7s]
+url = &quot;https://a7s.ai/mcp&quot;
+
 [mcp_servers.ai-exa-exa]
 url = &quot;https://mcp.exa.ai/mcp&quot;
 
@@ -443,9 +446,6 @@ url = &quot;https://x402.catalystdesk.ai/mcp&quot;
 
 [mcp_servers.ac-compare-air-conditioners]
 url = &quot;https://compare.ac/api/mcp&quot;
-
-[mcp_servers.ad-spiral-spiral]
-url = &quot;https://public-api.spiral.ad/mcp&quot;
 </pre>
   <div class="controls-row" style="margin-top:10px;margin-bottom:0;">
     <button type="button" class="btn btn-primary" data-copy-target="#stack-data-intelligence-research-mcp-code-codex">Copy Codex (TOML) Config (Free)</button>
@@ -470,6 +470,12 @@ url = &quot;https://public-api.spiral.ad/mcp&quot;
       &quot;disabled&quot;: false,
       &quot;alwaysAllow&quot;: []
     },
+    &quot;ai-a7s-a7s&quot;: {
+      &quot;type&quot;: &quot;streamableHttp&quot;,
+      &quot;url&quot;: &quot;https://a7s.ai/mcp&quot;,
+      &quot;disabled&quot;: false,
+      &quot;alwaysAllow&quot;: []
+    },
     &quot;ai-exa-exa&quot;: {
       &quot;type&quot;: &quot;streamableHttp&quot;,
       &quot;url&quot;: &quot;https://mcp.exa.ai/mcp&quot;,
@@ -485,12 +491,6 @@ url = &quot;https://public-api.spiral.ad/mcp&quot;
     &quot;ac-compare-air-conditioners&quot;: {
       &quot;type&quot;: &quot;streamableHttp&quot;,
       &quot;url&quot;: &quot;https://compare.ac/api/mcp&quot;,
-      &quot;disabled&quot;: false,
-      &quot;alwaysAllow&quot;: []
-    },
-    &quot;ad-spiral-spiral&quot;: {
-      &quot;type&quot;: &quot;streamableHttp&quot;,
-      &quot;url&quot;: &quot;https://public-api.spiral.ad/mcp&quot;,
       &quot;disabled&quot;: false,
       &quot;alwaysAllow&quot;: []
     }
@@ -512,10 +512,10 @@ url = &quot;https://public-api.spiral.ad/mcp&quot;
     </div>
     <pre class="code-box" id="stack-cli-data-intelligence-research-mcp" style="min-height:140px;">claude mcp add --transport http ai-exmxc-exmxc https://mcp.exmxc.ai/mcp
 claude mcp add --transport http ai-exobench-exobench https://connect.exobench.ai/mcp
+claude mcp add --transport http ai-a7s-a7s https://a7s.ai/mcp
 claude mcp add --transport http ai-exa-exa https://mcp.exa.ai/mcp
 claude mcp add --transport http ai-catalystdesk-mcp-server https://x402.catalystdesk.ai/mcp
-claude mcp add --transport http ac-compare-air-conditioners https://compare.ac/api/mcp
-claude mcp add --transport http ad-spiral-spiral https://public-api.spiral.ad/mcp</pre>
+claude mcp add --transport http ac-compare-air-conditioners https://compare.ac/api/mcp</pre>
   </div>
   <div class="panel">
     <div class="panel-head">
@@ -525,10 +525,10 @@ claude mcp add --transport http ad-spiral-spiral https://public-api.spiral.ad/mc
     <pre class="code-box" id="stack-env-data-intelligence-research-mcp" style="min-height:140px;">DATA_API_KEY=your_data_api_key_here
 EXMXC_BEARER_TOKEN=your_exmxc_bearer_token_here
 DATABASE_URL=your_database_url_here
+A7S_BEARER_TOKEN=your_a7s_bearer_token_here
 EXA_BEARER_TOKEN=your_exa_bearer_token_here
 CATALYSTDESK_BEARER_TOKEN=your_catalystdesk_bearer_token_here
-COMPARE_BEARER_TOKEN=your_compare_bearer_token_here
-SPIRAL_BEARER_TOKEN=your_spiral_bearer_token_here</pre>
+COMPARE_BEARER_TOKEN=your_compare_bearer_token_here</pre>
   </div>
 </section>
 
@@ -564,6 +564,20 @@ SPIRAL_BEARER_TOKEN=your_spiral_bearer_token_here</pre>
   <div class="controls-row" style="margin-bottom:0;">
     <a class="btn btn-sm" href="../index.html?server=ai-exobench-exobench">Customize in Studio</a>
     <a class="btn btn-sm" href="https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-exobench-exobench" target="_blank" rel="noopener noreferrer">MCPAtlas Specs &nearr;</a>
+  </div>
+</article><article class="card">
+  <div>
+    <div class="controls-row" style="margin-bottom:6px;">
+      <span class="badge">streamable-http</span>
+      <span class="badge badge-muted">v1.0.2</span>
+    </div>
+    <h3><a href="https://leonard1021-bot.github.io/mcpatlas/servers/ai-a7s-a7s.html">A7s Analytics</a></h3>
+    <div class="muted" style="font-family:var(--mono);font-size:0.76rem;margin-bottom:6px;">ai.a7s/a7s</div>
+    <p>Remote MCP server for web analytics, AI crawler tracking, revenue attribution, and SEO.</p>
+  </div>
+  <div class="controls-row" style="margin-bottom:0;">
+    <a class="btn btn-sm" href="../index.html?server=ai-a7s-a7s">Customize in Studio</a>
+    <a class="btn btn-sm" href="https://leonard1021-bot.github.io/mcpatlas/servers/ai-a7s-a7s.html" target="_blank" rel="noopener noreferrer">MCPAtlas Specs &nearr;</a>
   </div>
 </article><article class="card">
   <div>
@@ -607,20 +621,6 @@ SPIRAL_BEARER_TOKEN=your_spiral_bearer_token_here</pre>
     <a class="btn btn-sm" href="../index.html?server=ac-compare-air-conditioners">Customize in Studio</a>
     <a class="btn btn-sm" href="https://leonard1021-bot.github.io/mcpatlas/index.html?server=ac-compare-air-conditioners" target="_blank" rel="noopener noreferrer">MCPAtlas Specs &nearr;</a>
   </div>
-</article><article class="card">
-  <div>
-    <div class="controls-row" style="margin-bottom:6px;">
-      <span class="badge">streamable-http</span>
-      <span class="badge badge-muted">v1.0.1</span>
-    </div>
-    <h3><a href="https://leonard1021-bot.github.io/mcpatlas/index.html?server=ad-spiral-spiral">Spiral</a></h3>
-    <div class="muted" style="font-family:var(--mono);font-size:0.76rem;margin-bottom:6px;">ad.spiral/spiral</div>
-    <p>Research Meta, TikTok, Google &amp; Snapchat ads, spot trends, and create ads for mobile apps.</p>
-  </div>
-  <div class="controls-row" style="margin-bottom:0;">
-    <a class="btn btn-sm" href="../index.html?server=ad-spiral-spiral">Customize in Studio</a>
-    <a class="btn btn-sm" href="https://leonard1021-bot.github.io/mcpatlas/index.html?server=ad-spiral-spiral" target="_blank" rel="noopener noreferrer">MCPAtlas Specs &nearr;</a>
-  </div>
 </article></div>
 </section>
 
@@ -629,7 +629,7 @@ SPIRAL_BEARER_TOKEN=your_spiral_bearer_token_here</pre>
   <div class="container footer-inner">
     <div>
       <strong style="color:var(--text);">MCPConfigBridge</strong> &mdash; Deterministic 8-Client MCP Config Transpiler &amp; Secret Hygiene Guard.
-      <div>Synced official servers: <strong>1465</strong> &middot; Curated stacks: <strong>20</strong> &middot; Last build: <code>2026-12-26T23:31:56Z</code></div>
+      <div>Synced official servers: <strong>1466</strong> &middot; Curated stacks: <strong>20</strong> &middot; Last build: <code>2026-12-27T23:32:16Z</code></div>
     </div>
     <div class="footer-links">
       <a href="../index.html">Transpiler Studio</a>

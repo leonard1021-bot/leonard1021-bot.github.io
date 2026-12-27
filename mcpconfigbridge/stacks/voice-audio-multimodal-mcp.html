@@ -34,26 +34,26 @@
     {
       "@type": "ListItem",
       "position": 3,
+      "name": "Beatra",
+      "url": "https://leonard1021-bot.github.io/mcpatlas/servers/ai-beatra-beatra.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
       "name": "each::labs",
       "url": "https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-eachlabs-mcp"
     },
     {
       "@type": "ListItem",
-      "position": 4,
+      "position": 5,
       "name": "Cleanvoice",
       "url": "https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-cleanvoice-cleanvoice"
     },
     {
       "@type": "ListItem",
-      "position": 5,
-      "name": "AISTLabs",
-      "url": "https://leonard1021-bot.github.io/mcpatlas/servers/ai-aistlabs-aistlabs.html"
-    },
-    {
-      "@type": "ListItem",
       "position": 6,
-      "name": "APIPod",
-      "url": "https://leonard1021-bot.github.io/mcpconfigbridge/integrations/ai-apipod-mcp.html"
+      "name": "AISTLabs",
+      "url": "https://leonard1021-bot.github.io/mcpconfigbridge/integrations/ai-aistlabs-aistlabs.html"
     }
   ]
 }
@@ -72,7 +72,7 @@
     {
       "@type": "HowToStep",
       "name": "Copy unified configuration and populate .env",
-      "text": "Copy the merged snippet and configure environment variables (MEDIA_API_KEY, B77_BEARER_TOKEN, AITOPIA_BEARER_TOKEN, EACHLABS_BEARER_TOKEN, CLEANVOICE_BEARER_TOKEN, AISTLABS_BEARER_TOKEN, APIPOD_BEARER_TOKEN) locally."
+      "text": "Copy the merged snippet and configure environment variables (MEDIA_API_KEY, B77_BEARER_TOKEN, AITOPIA_BEARER_TOKEN, BEATRA_BEARER_TOKEN, EACHLABS_BEARER_TOKEN, CLEANVOICE_BEARER_TOKEN, AISTLABS_BEARER_TOKEN) locally."
     }
   ]
 }
@@ -87,7 +87,7 @@
       "name": "Which MCP servers are bundled in Voice AI, Speech, Audio & Multimodal Media MCP Stack?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "It bundles 6 verified servers: AI Media Studio, AITOPIA, each::labs, Cleanvoice, AISTLabs, APIPod."
+        "text": "It bundles 6 verified servers: AI Media Studio, AITOPIA, Beatra, each::labs, Cleanvoice, AISTLabs."
       }
     }
   ]
@@ -159,6 +159,14 @@
         &quot;https://mcp.aitopia.ai/mcp&quot;
       ]
     },
+    &quot;ai-beatra-beatra&quot;: {
+      &quot;command&quot;: &quot;npx&quot;,
+      &quot;args&quot;: [
+        &quot;-y&quot;,
+        &quot;mcp-remote&quot;,
+        &quot;https://mcp.beatra.ai/mcp&quot;
+      ]
+    },
     &quot;ai-eachlabs-mcp&quot;: {
       &quot;command&quot;: &quot;npx&quot;,
       &quot;args&quot;: [
@@ -181,14 +189,6 @@
         &quot;-y&quot;,
         &quot;mcp-remote&quot;,
         &quot;https://aistlabs.ai/mcp&quot;
-      ]
-    },
-    &quot;ai-apipod-mcp&quot;: {
-      &quot;command&quot;: &quot;npx&quot;,
-      &quot;args&quot;: [
-        &quot;-y&quot;,
-        &quot;mcp-remote&quot;,
-        &quot;https://api.apipod.ai/mcp&quot;
       ]
     }
   }
@@ -213,6 +213,10 @@
       &quot;type&quot;: &quot;http&quot;,
       &quot;url&quot;: &quot;https://mcp.aitopia.ai/mcp&quot;
     },
+    &quot;ai-beatra-beatra&quot;: {
+      &quot;type&quot;: &quot;http&quot;,
+      &quot;url&quot;: &quot;https://mcp.beatra.ai/mcp&quot;
+    },
     &quot;ai-eachlabs-mcp&quot;: {
       &quot;type&quot;: &quot;http&quot;,
       &quot;url&quot;: &quot;https://mcp.eachlabs.ai/mcp&quot;
@@ -224,10 +228,6 @@
     &quot;ai-aistlabs-aistlabs&quot;: {
       &quot;type&quot;: &quot;http&quot;,
       &quot;url&quot;: &quot;https://aistlabs.ai/mcp&quot;
-    },
-    &quot;ai-apipod-mcp&quot;: {
-      &quot;type&quot;: &quot;http&quot;,
-      &quot;url&quot;: &quot;https://api.apipod.ai/mcp&quot;
     }
   }
 }
@@ -249,6 +249,9 @@
     &quot;ai-aitopia-aitopia&quot;: {
       &quot;url&quot;: &quot;https://mcp.aitopia.ai/mcp&quot;
     },
+    &quot;ai-beatra-beatra&quot;: {
+      &quot;url&quot;: &quot;https://mcp.beatra.ai/mcp&quot;
+    },
     &quot;ai-eachlabs-mcp&quot;: {
       &quot;url&quot;: &quot;https://mcp.eachlabs.ai/mcp&quot;
     },
@@ -257,9 +260,6 @@
     },
     &quot;ai-aistlabs-aistlabs&quot;: {
       &quot;url&quot;: &quot;https://aistlabs.ai/mcp&quot;
-    },
-    &quot;ai-apipod-mcp&quot;: {
-      &quot;url&quot;: &quot;https://api.apipod.ai/mcp&quot;
     }
   }
 }
@@ -283,6 +283,10 @@
       &quot;type&quot;: &quot;http&quot;,
       &quot;url&quot;: &quot;https://mcp.aitopia.ai/mcp&quot;
     },
+    &quot;ai-beatra-beatra&quot;: {
+      &quot;type&quot;: &quot;http&quot;,
+      &quot;url&quot;: &quot;https://mcp.beatra.ai/mcp&quot;
+    },
     &quot;ai-eachlabs-mcp&quot;: {
       &quot;type&quot;: &quot;http&quot;,
       &quot;url&quot;: &quot;https://mcp.eachlabs.ai/mcp&quot;
@@ -294,10 +298,6 @@
     &quot;ai-aistlabs-aistlabs&quot;: {
       &quot;type&quot;: &quot;http&quot;,
       &quot;url&quot;: &quot;https://aistlabs.ai/mcp&quot;
-    },
-    &quot;ai-apipod-mcp&quot;: {
-      &quot;type&quot;: &quot;http&quot;,
-      &quot;url&quot;: &quot;https://api.apipod.ai/mcp&quot;
     }
   }
 }
@@ -319,6 +319,9 @@
     &quot;ai-aitopia-aitopia&quot;: {
       &quot;serverUrl&quot;: &quot;https://mcp.aitopia.ai/mcp&quot;
     },
+    &quot;ai-beatra-beatra&quot;: {
+      &quot;serverUrl&quot;: &quot;https://mcp.beatra.ai/mcp&quot;
+    },
     &quot;ai-eachlabs-mcp&quot;: {
       &quot;serverUrl&quot;: &quot;https://mcp.eachlabs.ai/mcp&quot;
     },
@@ -327,9 +330,6 @@
     },
     &quot;ai-aistlabs-aistlabs&quot;: {
       &quot;serverUrl&quot;: &quot;https://aistlabs.ai/mcp&quot;
-    },
-    &quot;ai-apipod-mcp&quot;: {
-      &quot;serverUrl&quot;: &quot;https://api.apipod.ai/mcp&quot;
     }
   }
 }
@@ -369,6 +369,18 @@
         &quot;env&quot;: {}
       }
     },
+    &quot;ai-beatra-beatra&quot;: {
+      &quot;source&quot;: &quot;custom&quot;,
+      &quot;command&quot;: {
+        &quot;path&quot;: &quot;npx&quot;,
+        &quot;args&quot;: [
+          &quot;-y&quot;,
+          &quot;mcp-remote&quot;,
+          &quot;https://mcp.beatra.ai/mcp&quot;
+        ],
+        &quot;env&quot;: {}
+      }
+    },
     &quot;ai-eachlabs-mcp&quot;: {
       &quot;source&quot;: &quot;custom&quot;,
       &quot;command&quot;: {
@@ -404,18 +416,6 @@
         ],
         &quot;env&quot;: {}
       }
-    },
-    &quot;ai-apipod-mcp&quot;: {
-      &quot;source&quot;: &quot;custom&quot;,
-      &quot;command&quot;: {
-        &quot;path&quot;: &quot;npx&quot;,
-        &quot;args&quot;: [
-          &quot;-y&quot;,
-          &quot;mcp-remote&quot;,
-          &quot;https://api.apipod.ai/mcp&quot;
-        ],
-        &quot;env&quot;: {}
-      }
     }
   }
 }
@@ -435,6 +435,9 @@ url = &quot;https://ai-media-studio.b77.ai/mcp&quot;
 [mcp_servers.ai-aitopia-aitopia]
 url = &quot;https://mcp.aitopia.ai/mcp&quot;
 
+[mcp_servers.ai-beatra-beatra]
+url = &quot;https://mcp.beatra.ai/mcp&quot;
+
 [mcp_servers.ai-eachlabs-mcp]
 url = &quot;https://mcp.eachlabs.ai/mcp&quot;
 
@@ -443,9 +446,6 @@ url = &quot;https://api.cleanvoice.ai/mcp&quot;
 
 [mcp_servers.ai-aistlabs-aistlabs]
 url = &quot;https://aistlabs.ai/mcp&quot;
-
-[mcp_servers.ai-apipod-mcp]
-url = &quot;https://api.apipod.ai/mcp&quot;
 </pre>
   <div class="controls-row" style="margin-top:10px;margin-bottom:0;">
     <button type="button" class="btn btn-primary" data-copy-target="#stack-voice-audio-multimodal-mcp-code-codex">Copy Codex (TOML) Config (Free)</button>
@@ -470,6 +470,12 @@ url = &quot;https://api.apipod.ai/mcp&quot;
       &quot;disabled&quot;: false,
       &quot;alwaysAllow&quot;: []
     },
+    &quot;ai-beatra-beatra&quot;: {
+      &quot;type&quot;: &quot;streamableHttp&quot;,
+      &quot;url&quot;: &quot;https://mcp.beatra.ai/mcp&quot;,
+      &quot;disabled&quot;: false,
+      &quot;alwaysAllow&quot;: []
+    },
     &quot;ai-eachlabs-mcp&quot;: {
       &quot;type&quot;: &quot;streamableHttp&quot;,
       &quot;url&quot;: &quot;https://mcp.eachlabs.ai/mcp&quot;,
@@ -485,12 +491,6 @@ url = &quot;https://api.apipod.ai/mcp&quot;
     &quot;ai-aistlabs-aistlabs&quot;: {
       &quot;type&quot;: &quot;streamableHttp&quot;,
       &quot;url&quot;: &quot;https://aistlabs.ai/mcp&quot;,
-      &quot;disabled&quot;: false,
-      &quot;alwaysAllow&quot;: []
-    },
-    &quot;ai-apipod-mcp&quot;: {
-      &quot;type&quot;: &quot;streamableHttp&quot;,
-      &quot;url&quot;: &quot;https://api.apipod.ai/mcp&quot;,
       &quot;disabled&quot;: false,
       &quot;alwaysAllow&quot;: []
     }
@@ -512,10 +512,10 @@ url = &quot;https://api.apipod.ai/mcp&quot;
     </div>
     <pre class="code-box" id="stack-cli-voice-audio-multimodal-mcp" style="min-height:140px;">claude mcp add --transport http ai-b77-ai-media-studio https://ai-media-studio.b77.ai/mcp
 claude mcp add --transport http ai-aitopia-aitopia https://mcp.aitopia.ai/mcp
+claude mcp add --transport http ai-beatra-beatra https://mcp.beatra.ai/mcp
 claude mcp add --transport http ai-eachlabs-mcp https://mcp.eachlabs.ai/mcp
 claude mcp add --transport http ai-cleanvoice-cleanvoice https://api.cleanvoice.ai/mcp
-claude mcp add --transport http ai-aistlabs-aistlabs https://aistlabs.ai/mcp
-claude mcp add --transport http ai-apipod-mcp https://api.apipod.ai/mcp</pre>
+claude mcp add --transport http ai-aistlabs-aistlabs https://aistlabs.ai/mcp</pre>
   </div>
   <div class="panel">
     <div class="panel-head">
@@ -525,10 +525,10 @@ claude mcp add --transport http ai-apipod-mcp https://api.apipod.ai/mcp</pre>
     <pre class="code-box" id="stack-env-voice-audio-multimodal-mcp" style="min-height:140px;">MEDIA_API_KEY=your_media_api_key_here
 B77_BEARER_TOKEN=your_b77_bearer_token_here
 AITOPIA_BEARER_TOKEN=your_aitopia_bearer_token_here
+BEATRA_BEARER_TOKEN=your_beatra_bearer_token_here
 EACHLABS_BEARER_TOKEN=your_eachlabs_bearer_token_here
 CLEANVOICE_BEARER_TOKEN=your_cleanvoice_bearer_token_here
-AISTLABS_BEARER_TOKEN=your_aistlabs_bearer_token_here
-APIPOD_BEARER_TOKEN=your_apipod_bearer_token_here</pre>
+AISTLABS_BEARER_TOKEN=your_aistlabs_bearer_token_here</pre>
   </div>
 </section>
 
@@ -569,6 +569,20 @@ APIPOD_BEARER_TOKEN=your_apipod_bearer_token_here</pre>
   <div>
     <div class="controls-row" style="margin-bottom:6px;">
       <span class="badge">streamable-http</span>
+      <span class="badge badge-muted">v2.9.1</span>
+    </div>
+    <h3><a href="https://leonard1021-bot.github.io/mcpatlas/servers/ai-beatra-beatra.html">Beatra</a></h3>
+    <div class="muted" style="font-family:var(--mono);font-size:0.76rem;margin-bottom:6px;">ai.beatra/beatra</div>
+    <p>AI voice cloning, TTS, music, image, video, and public social data for AI agents.</p>
+  </div>
+  <div class="controls-row" style="margin-bottom:0;">
+    <a class="btn btn-sm" href="../index.html?server=ai-beatra-beatra">Customize in Studio</a>
+    <a class="btn btn-sm" href="https://leonard1021-bot.github.io/mcpatlas/servers/ai-beatra-beatra.html" target="_blank" rel="noopener noreferrer">MCPAtlas Specs &nearr;</a>
+  </div>
+</article><article class="card">
+  <div>
+    <div class="controls-row" style="margin-bottom:6px;">
+      <span class="badge">streamable-http</span>
       <span class="badge badge-muted">v0.4.4</span>
     </div>
     <h3><a href="https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-eachlabs-mcp">each::labs</a></h3>
@@ -599,27 +613,13 @@ APIPOD_BEARER_TOKEN=your_apipod_bearer_token_here</pre>
       <span class="badge">streamable-http</span>
       <span class="badge badge-muted">v1.117.0</span>
     </div>
-    <h3><a href="https://leonard1021-bot.github.io/mcpatlas/servers/ai-aistlabs-aistlabs.html">AISTLabs</a></h3>
+    <h3><a href="../integrations/ai-aistlabs-aistlabs.html">AISTLabs</a></h3>
     <div class="muted" style="font-family:var(--mono);font-size:0.76rem;margin-bottom:6px;">ai.aistlabs/aistlabs</div>
     <p>Video, image and audio generation on top AI models for agents, with an AI director built in.</p>
   </div>
   <div class="controls-row" style="margin-bottom:0;">
     <a class="btn btn-sm" href="../index.html?server=ai-aistlabs-aistlabs">Customize in Studio</a>
-    <a class="btn btn-sm" href="https://leonard1021-bot.github.io/mcpatlas/servers/ai-aistlabs-aistlabs.html" target="_blank" rel="noopener noreferrer">MCPAtlas Specs &nearr;</a>
-  </div>
-</article><article class="card">
-  <div>
-    <div class="controls-row" style="margin-bottom:6px;">
-      <span class="badge">streamable-http</span>
-      <span class="badge badge-muted">v0.3.0</span>
-    </div>
-    <h3><a href="../integrations/ai-apipod-mcp.html">APIPod</a></h3>
-    <div class="muted" style="font-family:var(--mono);font-size:0.76rem;margin-bottom:6px;">ai.apipod/mcp</div>
-    <p>Generate images, videos and audio (dubbing, scoring, stems) with top models via APIPod.</p>
-  </div>
-  <div class="controls-row" style="margin-bottom:0;">
-    <a class="btn btn-sm" href="../index.html?server=ai-apipod-mcp">Customize in Studio</a>
-    <a class="btn btn-sm" href="https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-apipod-mcp" target="_blank" rel="noopener noreferrer">MCPAtlas Specs &nearr;</a>
+    <a class="btn btn-sm" href="https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-aistlabs-aistlabs" target="_blank" rel="noopener noreferrer">MCPAtlas Specs &nearr;</a>
   </div>
 </article></div>
 </section>
@@ -629,7 +629,7 @@ APIPOD_BEARER_TOKEN=your_apipod_bearer_token_here</pre>
   <div class="container footer-inner">
     <div>
       <strong style="color:var(--text);">MCPConfigBridge</strong> &mdash; Deterministic 8-Client MCP Config Transpiler &amp; Secret Hygiene Guard.
-      <div>Synced official servers: <strong>1465</strong> &middot; Curated stacks: <strong>20</strong> &middot; Last build: <code>2026-12-26T23:31:56Z</code></div>
+      <div>Synced official servers: <strong>1466</strong> &middot; Curated stacks: <strong>20</strong> &middot; Last build: <code>2026-12-27T23:32:16Z</code></div>
     </div>
     <div class="footer-links">
       <a href="../index.html">Transpiler Studio</a>

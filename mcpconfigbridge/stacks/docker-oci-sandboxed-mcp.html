@@ -46,14 +46,14 @@
     {
       "@type": "ListItem",
       "position": 5,
-      "name": "FutureInfra",
-      "url": "https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-futureinfra-futureinfra"
+      "name": "Synapse RMCP",
+      "url": "https://leonard1021-bot.github.io/mcpconfigbridge/integrations/ai-dinglebear-synapse.html"
     },
     {
       "@type": "ListItem",
       "position": 6,
-      "name": "Synapse RMCP",
-      "url": "https://leonard1021-bot.github.io/mcpconfigbridge/integrations/ai-dinglebear-synapse.html"
+      "name": "Celesto Cloud Computers",
+      "url": "https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-celesto-mcp"
     }
   ]
 }
@@ -72,7 +72,7 @@
     {
       "@type": "HowToStep",
       "name": "Copy unified configuration and populate .env",
-      "text": "Copy the merged snippet and configure environment variables (DOCKER_HOST, ALIENGIRAFFE_API_KEY, MCP_API_KEY, STRIPE_SECRET_KEY, DINGLEBEAR_API_KEY, FUTUREINFRA_BEARER_TOKEN) locally."
+      "text": "Copy the merged snippet and configure environment variables (DOCKER_HOST, ALIENGIRAFFE_API_KEY, MCP_API_KEY, STRIPE_SECRET_KEY, DINGLEBEAR_API_KEY, CELESTO_BEARER_TOKEN) locally."
     }
   ]
 }
@@ -87,7 +87,7 @@
       "name": "Which MCP servers are bundled in Docker & OCI Containerized Sandbox MCP Stack?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "It bundles 6 verified servers: ai.aliengiraffe/spotdb, HAPI MCP Server, APIThreshold, Soma, FutureInfra, Synapse RMCP."
+        "text": "It bundles 6 verified servers: ai.aliengiraffe/spotdb, HAPI MCP Server, APIThreshold, Soma, Synapse RMCP, Celesto Cloud Computers."
       }
     }
   ]
@@ -177,19 +177,19 @@
         &quot;@dinglebear/soma&quot;
       ]
     },
-    &quot;ai-futureinfra-futureinfra&quot;: {
-      &quot;command&quot;: &quot;npx&quot;,
-      &quot;args&quot;: [
-        &quot;-y&quot;,
-        &quot;mcp-remote&quot;,
-        &quot;https://futureinfra.ai/v1/mcp&quot;
-      ]
-    },
     &quot;ai-dinglebear-synapse&quot;: {
       &quot;command&quot;: &quot;npx&quot;,
       &quot;args&quot;: [
         &quot;-y&quot;,
         &quot;@dinglebear/synapse&quot;
+      ]
+    },
+    &quot;ai-celesto-mcp&quot;: {
+      &quot;command&quot;: &quot;npx&quot;,
+      &quot;args&quot;: [
+        &quot;-y&quot;,
+        &quot;mcp-remote&quot;,
+        &quot;https://mcp.celesto.ai/mcp&quot;
       ]
     }
   }
@@ -244,10 +244,6 @@
         &quot;@dinglebear/soma&quot;
       ]
     },
-    &quot;ai-futureinfra-futureinfra&quot;: {
-      &quot;type&quot;: &quot;http&quot;,
-      &quot;url&quot;: &quot;https://futureinfra.ai/v1/mcp&quot;
-    },
     &quot;ai-dinglebear-synapse&quot;: {
       &quot;type&quot;: &quot;stdio&quot;,
       &quot;command&quot;: &quot;npx&quot;,
@@ -255,6 +251,10 @@
         &quot;-y&quot;,
         &quot;@dinglebear/synapse&quot;
       ]
+    },
+    &quot;ai-celesto-mcp&quot;: {
+      &quot;type&quot;: &quot;http&quot;,
+      &quot;url&quot;: &quot;https://mcp.celesto.ai/mcp&quot;
     }
   }
 }
@@ -304,15 +304,15 @@
         &quot;@dinglebear/soma&quot;
       ]
     },
-    &quot;ai-futureinfra-futureinfra&quot;: {
-      &quot;url&quot;: &quot;https://futureinfra.ai/v1/mcp&quot;
-    },
     &quot;ai-dinglebear-synapse&quot;: {
       &quot;command&quot;: &quot;npx&quot;,
       &quot;args&quot;: [
         &quot;-y&quot;,
         &quot;@dinglebear/synapse&quot;
       ]
+    },
+    &quot;ai-celesto-mcp&quot;: {
+      &quot;url&quot;: &quot;https://mcp.celesto.ai/mcp&quot;
     }
   }
 }
@@ -366,10 +366,6 @@
         &quot;@dinglebear/soma&quot;
       ]
     },
-    &quot;ai-futureinfra-futureinfra&quot;: {
-      &quot;type&quot;: &quot;http&quot;,
-      &quot;url&quot;: &quot;https://futureinfra.ai/v1/mcp&quot;
-    },
     &quot;ai-dinglebear-synapse&quot;: {
       &quot;type&quot;: &quot;stdio&quot;,
       &quot;command&quot;: &quot;npx&quot;,
@@ -377,6 +373,10 @@
         &quot;-y&quot;,
         &quot;@dinglebear/synapse&quot;
       ]
+    },
+    &quot;ai-celesto-mcp&quot;: {
+      &quot;type&quot;: &quot;http&quot;,
+      &quot;url&quot;: &quot;https://mcp.celesto.ai/mcp&quot;
     }
   }
 }
@@ -426,15 +426,15 @@
         &quot;@dinglebear/soma&quot;
       ]
     },
-    &quot;ai-futureinfra-futureinfra&quot;: {
-      &quot;serverUrl&quot;: &quot;https://futureinfra.ai/v1/mcp&quot;
-    },
     &quot;ai-dinglebear-synapse&quot;: {
       &quot;command&quot;: &quot;npx&quot;,
       &quot;args&quot;: [
         &quot;-y&quot;,
         &quot;@dinglebear/synapse&quot;
       ]
+    },
+    &quot;ai-celesto-mcp&quot;: {
+      &quot;serverUrl&quot;: &quot;https://mcp.celesto.ai/mcp&quot;
     }
   }
 }
@@ -500,18 +500,6 @@
         &quot;env&quot;: {}
       }
     },
-    &quot;ai-futureinfra-futureinfra&quot;: {
-      &quot;source&quot;: &quot;custom&quot;,
-      &quot;command&quot;: {
-        &quot;path&quot;: &quot;npx&quot;,
-        &quot;args&quot;: [
-          &quot;-y&quot;,
-          &quot;mcp-remote&quot;,
-          &quot;https://futureinfra.ai/v1/mcp&quot;
-        ],
-        &quot;env&quot;: {}
-      }
-    },
     &quot;ai-dinglebear-synapse&quot;: {
       &quot;source&quot;: &quot;custom&quot;,
       &quot;command&quot;: {
@@ -519,6 +507,18 @@
         &quot;args&quot;: [
           &quot;-y&quot;,
           &quot;@dinglebear/synapse&quot;
+        ],
+        &quot;env&quot;: {}
+      }
+    },
+    &quot;ai-celesto-mcp&quot;: {
+      &quot;source&quot;: &quot;custom&quot;,
+      &quot;command&quot;: {
+        &quot;path&quot;: &quot;npx&quot;,
+        &quot;args&quot;: [
+          &quot;-y&quot;,
+          &quot;mcp-remote&quot;,
+          &quot;https://mcp.celesto.ai/mcp&quot;
         ],
         &quot;env&quot;: {}
       }
@@ -551,12 +551,12 @@ args = [&quot;run&quot;, &quot;-i&quot;, &quot;--rm&quot;, &quot;ghcr.io/apithre
 command = &quot;npx&quot;
 args = [&quot;-y&quot;, &quot;@dinglebear/soma&quot;]
 
-[mcp_servers.ai-futureinfra-futureinfra]
-url = &quot;https://futureinfra.ai/v1/mcp&quot;
-
 [mcp_servers.ai-dinglebear-synapse]
 command = &quot;npx&quot;
 args = [&quot;-y&quot;, &quot;@dinglebear/synapse&quot;]
+
+[mcp_servers.ai-celesto-mcp]
+url = &quot;https://mcp.celesto.ai/mcp&quot;
 </pre>
   <div class="controls-row" style="margin-top:10px;margin-bottom:0;">
     <button type="button" class="btn btn-primary" data-copy-target="#stack-docker-oci-sandboxed-mcp-code-codex">Copy Codex (TOML) Config (Free)</button>
@@ -611,18 +611,18 @@ args = [&quot;-y&quot;, &quot;@dinglebear/synapse&quot;]
       &quot;disabled&quot;: false,
       &quot;alwaysAllow&quot;: []
     },
-    &quot;ai-futureinfra-futureinfra&quot;: {
-      &quot;type&quot;: &quot;streamableHttp&quot;,
-      &quot;url&quot;: &quot;https://futureinfra.ai/v1/mcp&quot;,
-      &quot;disabled&quot;: false,
-      &quot;alwaysAllow&quot;: []
-    },
     &quot;ai-dinglebear-synapse&quot;: {
       &quot;command&quot;: &quot;npx&quot;,
       &quot;args&quot;: [
         &quot;-y&quot;,
         &quot;@dinglebear/synapse&quot;
       ],
+      &quot;disabled&quot;: false,
+      &quot;alwaysAllow&quot;: []
+    },
+    &quot;ai-celesto-mcp&quot;: {
+      &quot;type&quot;: &quot;streamableHttp&quot;,
+      &quot;url&quot;: &quot;https://mcp.celesto.ai/mcp&quot;,
       &quot;disabled&quot;: false,
       &quot;alwaysAllow&quot;: []
     }
@@ -646,8 +646,8 @@ args = [&quot;-y&quot;, &quot;@dinglebear/synapse&quot;]
 claude mcp add ai-com-mcp-hapi-mcp -- docker run -i --rm docker.io/hapimcp/hapi-cli:0.6.0
 claude mcp add ai-apithreshold-apithreshold -- docker run -i --rm ghcr.io/apithreshold/apithreshold:0.1.0
 claude mcp add ai-dinglebear-soma -- npx -y @dinglebear/soma
-claude mcp add --transport http ai-futureinfra-futureinfra https://futureinfra.ai/v1/mcp
-claude mcp add ai-dinglebear-synapse -- npx -y @dinglebear/synapse</pre>
+claude mcp add ai-dinglebear-synapse -- npx -y @dinglebear/synapse
+claude mcp add --transport http ai-celesto-mcp https://mcp.celesto.ai/mcp</pre>
   </div>
   <div class="panel">
     <div class="panel-head">
@@ -659,7 +659,7 @@ ALIENGIRAFFE_API_KEY=your_aliengiraffe_api_key_here
 MCP_API_KEY=your_mcp_api_key_here
 STRIPE_SECRET_KEY=your_stripe_secret_key_here
 DINGLEBEAR_API_KEY=your_dinglebear_api_key_here
-FUTUREINFRA_BEARER_TOKEN=your_futureinfra_bearer_token_here</pre>
+CELESTO_BEARER_TOKEN=your_celesto_bearer_token_here</pre>
   </div>
 </section>
 
@@ -727,20 +727,6 @@ FUTUREINFRA_BEARER_TOKEN=your_futureinfra_bearer_token_here</pre>
 </article><article class="card">
   <div>
     <div class="controls-row" style="margin-bottom:6px;">
-      <span class="badge">streamable-http</span>
-      <span class="badge badge-muted">v1.0.1</span>
-    </div>
-    <h3><a href="https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-futureinfra-futureinfra">FutureInfra</a></h3>
-    <div class="muted" style="font-family:var(--mono);font-size:0.76rem;margin-bottom:6px;">ai.futureinfra/futureinfra</div>
-    <p>Korean cloud for AI agents — servers, Docker apps with HTTPS, domains, scraping, 300+ AI models</p>
-  </div>
-  <div class="controls-row" style="margin-bottom:0;">
-    <a class="btn btn-sm" href="../index.html?server=ai-futureinfra-futureinfra">Customize in Studio</a>
-    <a class="btn btn-sm" href="https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-futureinfra-futureinfra" target="_blank" rel="noopener noreferrer">MCPAtlas Specs &nearr;</a>
-  </div>
-</article><article class="card">
-  <div>
-    <div class="controls-row" style="margin-bottom:6px;">
       <span class="badge">stdio-npm</span>
       <span class="badge badge-muted">v1.0.0</span>
     </div>
@@ -752,6 +738,20 @@ FUTUREINFRA_BEARER_TOKEN=your_futureinfra_bearer_token_here</pre>
     <a class="btn btn-sm" href="../index.html?server=ai-dinglebear-synapse">Customize in Studio</a>
     <a class="btn btn-sm" href="https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-dinglebear-synapse" target="_blank" rel="noopener noreferrer">MCPAtlas Specs &nearr;</a>
   </div>
+</article><article class="card">
+  <div>
+    <div class="controls-row" style="margin-bottom:6px;">
+      <span class="badge">streamable-http</span>
+      <span class="badge badge-muted">v1.0.1</span>
+    </div>
+    <h3><a href="https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-celesto-mcp">Celesto Cloud Computers</a></h3>
+    <div class="muted" style="font-family:var(--mono);font-size:0.76rem;margin-bottom:6px;">ai.celesto/mcp</div>
+    <p>Hosted MCP for Celesto cloud computers: create, exec, ports, start/stop/delete.</p>
+  </div>
+  <div class="controls-row" style="margin-bottom:0;">
+    <a class="btn btn-sm" href="../index.html?server=ai-celesto-mcp">Customize in Studio</a>
+    <a class="btn btn-sm" href="https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-celesto-mcp" target="_blank" rel="noopener noreferrer">MCPAtlas Specs &nearr;</a>
+  </div>
 </article></div>
 </section>
 
@@ -760,7 +760,7 @@ FUTUREINFRA_BEARER_TOKEN=your_futureinfra_bearer_token_here</pre>
   <div class="container footer-inner">
     <div>
       <strong style="color:var(--text);">MCPConfigBridge</strong> &mdash; Deterministic 8-Client MCP Config Transpiler &amp; Secret Hygiene Guard.
-      <div>Synced official servers: <strong>1465</strong> &middot; Curated stacks: <strong>20</strong> &middot; Last build: <code>2026-12-26T23:31:56Z</code></div>
+      <div>Synced official servers: <strong>1466</strong> &middot; Curated stacks: <strong>20</strong> &middot; Last build: <code>2026-12-27T23:32:16Z</code></div>
     </div>
     <div class="footer-links">
       <a href="../index.html">Transpiler Studio</a>
