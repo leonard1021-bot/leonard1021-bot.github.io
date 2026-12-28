@@ -1,8 +1,8 @@
 {
-  "built_at": "2026-12-27T23:38:29Z",
+  "built_at": "2026-12-28T23:37:40Z",
   "source_mode": "live_api",
   "cities_count": 17,
-  "spots_count": 614,
+  "spots_count": 613,
   "cities": [
     {
       "id": "seoul-jongno",
@@ -11059,30 +11059,6 @@
           "founded_year": null,
           "section": "Mid-range",
           "style_tags": [
-            "local"
-          ],
-          "source_page": "Mexico City/Centro",
-          "source_url": "https://en.wikivoyage.org/wiki/Mexico_City/Centro"
-        },
-        {
-          "name": "Paxia",
-          "alt_name": "",
-          "neighborhood": "rooftop of the Umbral Hotel",
-          "address": "Venustiano Carranza 69",
-          "directions": "rooftop of the Umbral Hotel",
-          "hours": "Tue-Sat 13:00 - 23:00, Sun 13:00 - 19:00, closed Mon",
-          "price_raw": "M$300",
-          "price_tier": "$$",
-          "signature_dish": "Elegant rooftop restaurant with innovative nuevo Mexican",
-          "description": "Elegant rooftop restaurant with innovative nuevo Mexican cuisine and spectacular views of the historic downtown area.",
-          "lat": 19.431341,
-          "lon": -99.135726,
-          "website": "https://bullandtank.com/paxia",
-          "wikidata_qid": "",
-          "founded_year": null,
-          "section": "Mid-range",
-          "style_tags": [
-            "heritage",
             "local"
           ],
           "source_page": "Mexico City/Centro",

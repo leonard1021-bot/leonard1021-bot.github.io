@@ -26,7 +26,7 @@
 - [Osaka (15 spots)](https://leonard1021-bot.github.io/noadbitesatlas/cities/osaka-ura-namba-kita-local-eats-guide.html)
 - [Kyoto (25 spots)](https://leonard1021-bot.github.io/noadbitesatlas/cities/kyoto-higashiyama-central-local-food-guide.html)
 - [Chiang Mai (42 spots)](https://leonard1021-bot.github.io/noadbitesatlas/cities/chiang-mai-local-northern-food-guide.html)
-- [Mexico City (47 spots)](https://leonard1021-bot.github.io/noadbitesatlas/cities/mexico-city-centro-coyoacan-local-eats.html)
+- [Mexico City (46 spots)](https://leonard1021-bot.github.io/noadbitesatlas/cities/mexico-city-centro-coyoacan-local-eats.html)
 - [Istanbul (44 spots)](https://leonard1021-bot.github.io/noadbitesatlas/cities/istanbul-kadikoy-galata-local-food-guide.html)
 - [Florence (21 spots)](https://leonard1021-bot.github.io/noadbitesatlas/cities/florence-oltrarno-local-trattoria-guide.html)
 - [Prague (81 spots)](https://leonard1021-bot.github.io/noadbitesatlas/cities/prague-local-hospoda-zero-ad-guide.html)
