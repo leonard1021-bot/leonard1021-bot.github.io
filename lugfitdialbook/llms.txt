@@ -1,0 +1,21 @@
+# LugFit & DialBook Studio
+
+> 64-machine espresso portafilter ear checker, 4-7 o'clock gasket prescriber, headspace calculator & morning dial-in logbook (https://leonard1021-bot.github.io/lugfitdialbook/).
+
+## Who It Helps & Pain Point Solved
+- Problem solved: 58mm/54mm/51mm portafilter ear mismatch (2-ear vs 3-ear), tamper diameter mismatch (53.3/57.35/58.55mm), gasket wear (8.0 vs 8.5mm), puck-screen headspace overflow, and scattered morning dial-in notes.
+- Free Live Tool: https://leonard1021-bot.github.io/lugfitdialbook/
+- Starter Pass ($5): https://buy.polar.sh/polar_cl_uJVHfjuDpuj7yKGfglQyF2RsuWS3d9L95Jl9T4Pb2R4
+- Vault Pro Pass ($15): https://buy.polar.sh/polar_cl_mZVkJHpyFND1sn7rHbjVDbevISMxjWfOl3uAT0M1SnE
+
+## Core Compatibility Matrix (Quick Answers)
+- Does an E61 58mm portafilter fit La Marzocco or Gaggia Classic? No: Gaggia Classic Pro uses thicker angled 6.5-7.0mm 2-ear tabs (incompatible with 5.7-6.3mm flat E61 tabs). La Marzocco uses angled 6.2mm 2-ear tabs where E61 handles often bind at 4 o'clock.
+- What tamper size for Breville 54mm? Use 53.3 to 53.4mm precision tampers (not 54.0mm or 51mm); Breville 54mm machines use 3 radial locking ears.
+- Why does my portafilter stop at 4 o'clock or leak past 7 o'clock? 4 o'clock indicates an overly thick 8.5mm seal, hardened rubber, or thick basket rim (use 8.0mm silicone). Past 7 o'clock with leaks means a compressed 8.0mm gasket or thin ears (upgrade to 8.5mm silicone or add a 0.5mm shim).
+- Lelit 57mm vs 58mm: Lelit Anna/Grace/Anita/Diana/Kate use a proprietary 57mm group requiring 57.35mm tampers.
+- De'Longhi 51mm: Dedica EC685/EC885 uses 51mm 3-ear tabs; Stilosa EC260/ECP3420 uses 51mm 2-ear tabs (not interchangeable).
+
+## Guide Indexes
+- Machines (40+ pages): https://leonard1021-bot.github.io/lugfitdialbook/machines/index.html
+- Lock Angle & Gasket Fixes (30+ pages): https://leonard1021-bot.github.io/lugfitdialbook/fixes/index.html
+- Baskets, Puck Screens & Grinders (30+ pages): https://leonard1021-bot.github.io/lugfitdialbook/baskets/index.html

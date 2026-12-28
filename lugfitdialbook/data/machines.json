@@ -1,0 +1,2818 @@
+{
+  "version": "2026.12.28",
+  "machine_count": 64,
+  "quick_chips": [
+    "breville_bes870",
+    "breville_bes450",
+    "gaggia_classic_pro",
+    "la_marzocco_linea_micra",
+    "rocket_appartamento",
+    "delonghi_dedica_ec685"
+  ],
+  "samples": {
+    "sample_breville_express": {
+      "id": "sample_breville_express",
+      "label_ko": "Breville Barista Express · 54mm 3귀",
+      "label_en": "Breville Barista Express · 54mm 3-Ear",
+      "machine_id": "breville_bes870",
+      "tab": "tamper",
+      "clock_pos": "6",
+      "basket_id": "18g_24",
+      "dose_g": 18.0,
+      "roast": "medium",
+      "puck_screen_mm": 1.0,
+      "grinder": "1zpresso_j_ultra",
+      "setting": "1.0.8",
+      "yield_g": 36.0,
+      "time_s": 28,
+      "temp_c": 93,
+      "taste": "balanced",
+      "bean": "에티오피아 예가체프 코케 허니",
+      "roaster": "로컬 로스터리 샘플"
+    },
+    "sample_gaggia_classic": {
+      "id": "sample_gaggia_classic",
+      "label_ko": "Gaggia Classic Pro · 58mm 2귀",
+      "label_en": "Gaggia Classic Pro · 58mm 2-Ear",
+      "machine_id": "gaggia_classic_pro",
+      "tab": "gasket",
+      "clock_pos": "7plus",
+      "basket_id": "18g_24",
+      "dose_g": 18.0,
+      "roast": "dark",
+      "puck_screen_mm": 0.0,
+      "grinder": "baratza_esp",
+      "setting": "15",
+      "yield_g": 34.0,
+      "time_s": 26,
+      "temp_c": 92,
+      "taste": "balanced",
+      "bean": "콜롬비아 수프리모 다크 블렌드",
+      "roaster": "클래식 에스프레소 샘플"
+    },
+    "sample_linea_micra": {
+      "id": "sample_linea_micra",
+      "label_ko": "La Marzocco Linea Micra · 58mm 2귀",
+      "label_en": "La Marzocco Linea Micra · 58mm 2-Ear",
+      "machine_id": "la_marzocco_linea_micra",
+      "tab": "lug",
+      "clock_pos": "6",
+      "basket_id": "20g_26",
+      "dose_g": 18.0,
+      "roast": "light",
+      "puck_screen_mm": 1.7,
+      "grinder": "df64",
+      "setting": "12",
+      "yield_g": 40.0,
+      "time_s": 27,
+      "temp_c": 94,
+      "taste": "balanced",
+      "bean": "케냐 AA 워시드 라이트",
+      "roaster": "아침 싱글오리진 샘플"
+    }
+  },
+  "machines": [
+    {
+      "id": "breville_bes870",
+      "brand": "Breville / Sage",
+      "name": "Barista Express (BES870)",
+      "aliases": [
+        "BES870XL",
+        "바리스타 익스프레스",
+        "Sage Barista Express"
+      ],
+      "group_family": "breville_54_3ear",
+      "brand_group": "breville",
+      "nominal_mm": 54,
+      "precision_tamper_mm": "53.3 ~ 53.4",
+      "basket_id_mm": 54.0,
+      "ear_count": 3,
+      "ear_thickness_mm": "6.0",
+      "ear_angle_type": "radial_120_tab",
+      "compatible_families": [
+        "breville_54_3ear"
+      ],
+      "incompatible_warnings": [
+        {
+          "target": "delonghi_51_3ear",
+          "level": "danger",
+          "reason_ko": "같은 3귀 구조라도 지름(54mm vs 51mm)이 달라 장착할 수 없습니다.",
+          "reason_en": "Both use 3 ears, but diameters differ (54mm vs 51mm) and will not lock."
+        },
+        {
+          "target": "e61_58_2ear",
+          "level": "danger",
+          "reason_ko": "58mm 2귀 포터필터·탬퍼·바스켓은 54mm 그룹헤드에 들어가지 않습니다.",
+          "reason_en": "58mm 2-ear portafilters, tampers, and baskets do not fit 54mm group heads."
+        }
+      ],
+      "default_gasket_mm": 8.0,
+      "upgrade_gasket_mm": 8.5,
+      "gasket_note_ko": "브레빌 54mm 전용 실리콘 링 (내경 47mm / 외경 57mm 계열)",
+      "gasket_note_en": "Breville 54mm silicone group ring (47mm ID / 57mm OD family).",
+      "stock_spout_max_basket_height_mm": 24.5,
+      "shower_screw_protrusion_mm": 1.2,
+      "affiliate_keys": [
+        "normcore_tamper_53_3",
+        "normcore_54_portafilter",
+        "ims_precision_baskets",
+        "espressoparts_silicone_gasket"
+      ]
+    },
+    {
+      "id": "breville_bes876",
+      "brand": "Breville / Sage",
+      "name": "Barista Express Impress (BES876)",
+      "aliases": [
+        "BES876",
+        "바리스타 익스프레스 임프레스"
+      ],
+      "group_family": "breville_54_3ear",
+      "brand_group": "breville",
+      "nominal_mm": 54,
+      "precision_tamper_mm": "53.3 ~ 53.4",
+      "basket_id_mm": 54.0,
+      "ear_count": 3,
+      "ear_thickness_mm": "6.0",
+      "ear_angle_type": "radial_120_tab",
+      "compatible_families": [
+        "breville_54_3ear"
+      ],
+      "incompatible_warnings": [
+        {
+          "target": "delonghi_51_3ear",
+          "level": "danger",
+          "reason_ko": "같은 3귀 구조라도 지름(54mm vs 51mm)이 달라 장착할 수 없습니다.",
+          "reason_en": "Both use 3 ears, but diameters differ (54mm vs 51mm) and will not lock."
+        },
+        {
+          "target": "e61_58_2ear",
+          "level": "danger",
+          "reason_ko": "58mm 2귀 포터필터·탬퍼·바스켓은 54mm 그룹헤드에 들어가지 않습니다.",
+          "reason_en": "58mm 2-ear portafilters, tampers, and baskets do not fit 54mm group heads."
+        }
+      ],
+      "default_gasket_mm": 8.0,
+      "upgrade_gasket_mm": 8.5,
+      "gasket_note_ko": "브레빌 54mm 전용 실리콘 링 (내경 47mm / 외경 57mm 계열)",
+      "gasket_note_en": "Breville 54mm silicone group ring (47mm ID / 57mm OD family).",
+      "stock_spout_max_basket_height_mm": 24.5,
+      "shower_screw_protrusion_mm": 1.2,
+      "affiliate_keys": [
+        "normcore_tamper_53_3",
+        "normcore_54_portafilter",
+        "ims_precision_baskets",
+        "espressoparts_silicone_gasket"
+      ]
+    },
+    {
+      "id": "breville_bes878",
+      "brand": "Breville / Sage",
+      "name": "Barista Pro (BES878)",
+      "aliases": [
+        "BES878",
+        "바리스타 프로",
+        "Sage Barista Pro"
+      ],
+      "group_family": "breville_54_3ear",
+      "brand_group": "breville",
+      "nominal_mm": 54,
+      "precision_tamper_mm": "53.3 ~ 53.4",
+      "basket_id_mm": 54.0,
+      "ear_count": 3,
+      "ear_thickness_mm": "6.0",
+      "ear_angle_type": "radial_120_tab",
+      "compatible_families": [
+        "breville_54_3ear"
+      ],
+      "incompatible_warnings": [
+        {
+          "target": "delonghi_51_3ear",
+          "level": "danger",
+          "reason_ko": "같은 3귀 구조라도 지름(54mm vs 51mm)이 달라 장착할 수 없습니다.",
+          "reason_en": "Both use 3 ears, but diameters differ (54mm vs 51mm) and will not lock."
+        },
+        {
+          "target": "e61_58_2ear",
+          "level": "danger",
+          "reason_ko": "58mm 2귀 포터필터·탬퍼·바스켓은 54mm 그룹헤드에 들어가지 않습니다.",
+          "reason_en": "58mm 2-ear portafilters, tampers, and baskets do not fit 54mm group heads."
+        }
+      ],
+      "default_gasket_mm": 8.0,
+      "upgrade_gasket_mm": 8.5,
+      "gasket_note_ko": "브레빌 54mm 전용 실리콘 링 (내경 47mm / 외경 57mm 계열)",
+      "gasket_note_en": "Breville 54mm silicone group ring (47mm ID / 57mm OD family).",
+      "stock_spout_max_basket_height_mm": 24.5,
+      "shower_screw_protrusion_mm": 1.2,
+      "affiliate_keys": [
+        "normcore_tamper_53_3",
+        "normcore_54_portafilter",
+        "ims_precision_baskets",
+        "espressoparts_silicone_gasket"
+      ]
+    },
+    {
+      "id": "breville_bes880",
+      "brand": "Breville / Sage",
+      "name": "Barista Touch (BES880)",
+      "aliases": [
+        "BES880",
+        "바리스타 터치"
+      ],
+      "group_family": "breville_54_3ear",
+      "brand_group": "breville",
+      "nominal_mm": 54,
+      "precision_tamper_mm": "53.3 ~ 53.4",
+      "basket_id_mm": 54.0,
+      "ear_count": 3,
+      "ear_thickness_mm": "6.0",
+      "ear_angle_type": "radial_120_tab",
+      "compatible_families": [
+        "breville_54_3ear"
+      ],
+      "incompatible_warnings": [
+        {
+          "target": "delonghi_51_3ear",
+          "level": "danger",
+          "reason_ko": "같은 3귀 구조라도 지름(54mm vs 51mm)이 달라 장착할 수 없습니다.",
+          "reason_en": "Both use 3 ears, but diameters differ (54mm vs 51mm) and will not lock."
+        },
+        {
+          "target": "e61_58_2ear",
+          "level": "danger",
+          "reason_ko": "58mm 2귀 포터필터·탬퍼·바스켓은 54mm 그룹헤드에 들어가지 않습니다.",
+          "reason_en": "58mm 2-ear portafilters, tampers, and baskets do not fit 54mm group heads."
+        }
+      ],
+      "default_gasket_mm": 8.0,
+      "upgrade_gasket_mm": 8.5,
+      "gasket_note_ko": "브레빌 54mm 전용 실리콘 링 (내경 47mm / 외경 57mm 계열)",
+      "gasket_note_en": "Breville 54mm silicone group ring (47mm ID / 57mm OD family).",
+      "stock_spout_max_basket_height_mm": 24.5,
+      "shower_screw_protrusion_mm": 1.2,
+      "affiliate_keys": [
+        "normcore_tamper_53_3",
+        "normcore_54_portafilter",
+        "ims_precision_baskets",
+        "espressoparts_silicone_gasket"
+      ]
+    },
+    {
+      "id": "breville_bes881",
+      "brand": "Breville / Sage",
+      "name": "Barista Touch Impress (BES881)",
+      "aliases": [
+        "BES881",
+        "터치 임프레스"
+      ],
+      "group_family": "breville_54_3ear",
+      "brand_group": "breville",
+      "nominal_mm": 54,
+      "precision_tamper_mm": "53.3 ~ 53.4",
+      "basket_id_mm": 54.0,
+      "ear_count": 3,
+      "ear_thickness_mm": "6.0",
+      "ear_angle_type": "radial_120_tab",
+      "compatible_families": [
+        "breville_54_3ear"
+      ],
+      "incompatible_warnings": [
+        {
+          "target": "delonghi_51_3ear",
+          "level": "danger",
+          "reason_ko": "같은 3귀 구조라도 지름(54mm vs 51mm)이 달라 장착할 수 없습니다.",
+          "reason_en": "Both use 3 ears, but diameters differ (54mm vs 51mm) and will not lock."
+        },
+        {
+          "target": "e61_58_2ear",
+          "level": "danger",
+          "reason_ko": "58mm 2귀 포터필터·탬퍼·바스켓은 54mm 그룹헤드에 들어가지 않습니다.",
+          "reason_en": "58mm 2-ear portafilters, tampers, and baskets do not fit 54mm group heads."
+        }
+      ],
+      "default_gasket_mm": 8.0,
+      "upgrade_gasket_mm": 8.5,
+      "gasket_note_ko": "브레빌 54mm 전용 실리콘 링 (내경 47mm / 외경 57mm 계열)",
+      "gasket_note_en": "Breville 54mm silicone group ring (47mm ID / 57mm OD family).",
+      "stock_spout_max_basket_height_mm": 24.5,
+      "shower_screw_protrusion_mm": 1.2,
+      "affiliate_keys": [
+        "normcore_tamper_53_3",
+        "normcore_54_portafilter",
+        "ims_precision_baskets",
+        "espressoparts_silicone_gasket"
+      ]
+    },
+    {
+      "id": "breville_bes450",
+      "brand": "Breville / Sage",
+      "name": "Bambino (BES450)",
+      "aliases": [
+        "BES450",
+        "밤비노",
+        "Sage Bambino"
+      ],
+      "group_family": "breville_54_3ear",
+      "brand_group": "breville",
+      "nominal_mm": 54,
+      "precision_tamper_mm": "53.3 ~ 53.4",
+      "basket_id_mm": 54.0,
+      "ear_count": 3,
+      "ear_thickness_mm": "6.0",
+      "ear_angle_type": "radial_120_tab",
+      "compatible_families": [
+        "breville_54_3ear"
+      ],
+      "incompatible_warnings": [
+        {
+          "target": "delonghi_51_3ear",
+          "level": "danger",
+          "reason_ko": "같은 3귀 구조라도 지름(54mm vs 51mm)이 달라 장착할 수 없습니다.",
+          "reason_en": "Both use 3 ears, but diameters differ (54mm vs 51mm) and will not lock."
+        },
+        {
+          "target": "e61_58_2ear",
+          "level": "danger",
+          "reason_ko": "58mm 2귀 포터필터·탬퍼·바스켓은 54mm 그룹헤드에 들어가지 않습니다.",
+          "reason_en": "58mm 2-ear portafilters, tampers, and baskets do not fit 54mm group heads."
+        }
+      ],
+      "default_gasket_mm": 8.0,
+      "upgrade_gasket_mm": 8.5,
+      "gasket_note_ko": "브레빌 54mm 전용 실리콘 링 (내경 47mm / 외경 57mm 계열)",
+      "gasket_note_en": "Breville 54mm silicone group ring (47mm ID / 57mm OD family).",
+      "stock_spout_max_basket_height_mm": 24.5,
+      "shower_screw_protrusion_mm": 0.4,
+      "affiliate_keys": [
+        "normcore_tamper_53_3",
+        "normcore_54_portafilter",
+        "ims_precision_baskets",
+        "espressoparts_silicone_gasket"
+      ]
+    },
+    {
+      "id": "breville_bes500",
+      "brand": "Breville / Sage",
+      "name": "Bambino Plus (BES500)",
+      "aliases": [
+        "BES500",
+        "밤비노 플러스",
+        "Sage Bambino Plus"
+      ],
+      "group_family": "breville_54_3ear",
+      "brand_group": "breville",
+      "nominal_mm": 54,
+      "precision_tamper_mm": "53.3 ~ 53.4",
+      "basket_id_mm": 54.0,
+      "ear_count": 3,
+      "ear_thickness_mm": "6.0",
+      "ear_angle_type": "radial_120_tab",
+      "compatible_families": [
+        "breville_54_3ear"
+      ],
+      "incompatible_warnings": [
+        {
+          "target": "delonghi_51_3ear",
+          "level": "danger",
+          "reason_ko": "같은 3귀 구조라도 지름(54mm vs 51mm)이 달라 장착할 수 없습니다.",
+          "reason_en": "Both use 3 ears, but diameters differ (54mm vs 51mm) and will not lock."
+        },
+        {
+          "target": "e61_58_2ear",
+          "level": "danger",
+          "reason_ko": "58mm 2귀 포터필터·탬퍼·바스켓은 54mm 그룹헤드에 들어가지 않습니다.",
+          "reason_en": "58mm 2-ear portafilters, tampers, and baskets do not fit 54mm group heads."
+        }
+      ],
+      "default_gasket_mm": 8.0,
+      "upgrade_gasket_mm": 8.5,
+      "gasket_note_ko": "브레빌 54mm 전용 실리콘 링 (내경 47mm / 외경 57mm 계열)",
+      "gasket_note_en": "Breville 54mm silicone group ring (47mm ID / 57mm OD family).",
+      "stock_spout_max_basket_height_mm": 24.5,
+      "shower_screw_protrusion_mm": 0.4,
+      "affiliate_keys": [
+        "normcore_tamper_53_3",
+        "normcore_54_portafilter",
+        "ims_precision_baskets",
+        "espressoparts_silicone_gasket"
+      ]
+    },
+    {
+      "id": "breville_bes840",
+      "brand": "Breville / Sage",
+      "name": "Infuser (BES840)",
+      "aliases": [
+        "BES840XL",
+        "인퓨저"
+      ],
+      "group_family": "breville_54_3ear",
+      "brand_group": "breville",
+      "nominal_mm": 54,
+      "precision_tamper_mm": "53.3 ~ 53.4",
+      "basket_id_mm": 54.0,
+      "ear_count": 3,
+      "ear_thickness_mm": "6.0",
+      "ear_angle_type": "radial_120_tab",
+      "compatible_families": [
+        "breville_54_3ear"
+      ],
+      "incompatible_warnings": [
+        {
+          "target": "delonghi_51_3ear",
+          "level": "danger",
+          "reason_ko": "같은 3귀 구조라도 지름(54mm vs 51mm)이 달라 장착할 수 없습니다.",
+          "reason_en": "Both use 3 ears, but diameters differ (54mm vs 51mm) and will not lock."
+        },
+        {
+          "target": "e61_58_2ear",
+          "level": "danger",
+          "reason_ko": "58mm 2귀 포터필터·탬퍼·바스켓은 54mm 그룹헤드에 들어가지 않습니다.",
+          "reason_en": "58mm 2-ear portafilters, tampers, and baskets do not fit 54mm group heads."
+        }
+      ],
+      "default_gasket_mm": 8.0,
+      "upgrade_gasket_mm": 8.5,
+      "gasket_note_ko": "브레빌 54mm 전용 실리콘 링 (내경 47mm / 외경 57mm 계열)",
+      "gasket_note_en": "Breville 54mm silicone group ring (47mm ID / 57mm OD family).",
+      "stock_spout_max_basket_height_mm": 24.5,
+      "shower_screw_protrusion_mm": 1.2,
+      "affiliate_keys": [
+        "normcore_tamper_53_3",
+        "normcore_54_portafilter",
+        "ims_precision_baskets",
+        "espressoparts_silicone_gasket"
+      ]
+    },
+    {
+      "id": "breville_bes810",
+      "brand": "Breville / Sage",
+      "name": "Duo-Temp Pro (BES810)",
+      "aliases": [
+        "BES810BSS",
+        "듀오템프 프로"
+      ],
+      "group_family": "breville_54_3ear",
+      "brand_group": "breville",
+      "nominal_mm": 54,
+      "precision_tamper_mm": "53.3 ~ 53.4",
+      "basket_id_mm": 54.0,
+      "ear_count": 3,
+      "ear_thickness_mm": "6.0",
+      "ear_angle_type": "radial_120_tab",
+      "compatible_families": [
+        "breville_54_3ear"
+      ],
+      "incompatible_warnings": [
+        {
+          "target": "delonghi_51_3ear",
+          "level": "danger",
+          "reason_ko": "같은 3귀 구조라도 지름(54mm vs 51mm)이 달라 장착할 수 없습니다.",
+          "reason_en": "Both use 3 ears, but diameters differ (54mm vs 51mm) and will not lock."
+        },
+        {
+          "target": "e61_58_2ear",
+          "level": "danger",
+          "reason_ko": "58mm 2귀 포터필터·탬퍼·바스켓은 54mm 그룹헤드에 들어가지 않습니다.",
+          "reason_en": "58mm 2-ear portafilters, tampers, and baskets do not fit 54mm group heads."
+        }
+      ],
+      "default_gasket_mm": 8.0,
+      "upgrade_gasket_mm": 8.5,
+      "gasket_note_ko": "브레빌 54mm 전용 실리콘 링 (내경 47mm / 외경 57mm 계열)",
+      "gasket_note_en": "Breville 54mm silicone group ring (47mm ID / 57mm OD family).",
+      "stock_spout_max_basket_height_mm": 24.5,
+      "shower_screw_protrusion_mm": 1.2,
+      "affiliate_keys": [
+        "normcore_tamper_53_3",
+        "normcore_54_portafilter",
+        "ims_precision_baskets",
+        "espressoparts_silicone_gasket"
+      ]
+    },
+    {
+      "id": "breville_bes920",
+      "brand": "Breville / Sage",
+      "name": "Dual Boiler (BES920)",
+      "aliases": [
+        "BES920XL",
+        "BDB",
+        "듀얼 보일러",
+        "Sage Dual Boiler"
+      ],
+      "group_family": "breville_58_3ear",
+      "brand_group": "breville",
+      "nominal_mm": 58,
+      "precision_tamper_mm": "58.5 ~ 58.55",
+      "basket_id_mm": 58.5,
+      "ear_count": 3,
+      "ear_thickness_mm": "5.9",
+      "ear_angle_type": "radial_120_58_breville",
+      "compatible_families": [
+        "breville_58_3ear"
+      ],
+      "incompatible_warnings": [
+        {
+          "target": "e61_58_2ear",
+          "level": "danger",
+          "reason_ko": "58mm이지만 브레빌 독자 3귀 규격입니다. 범용 E61 2귀 포터필터는 절대 장착되지 않습니다.",
+          "reason_en": "Despite being 58mm, Breville uses a proprietary 3-ear layout. Standard E61 2-ear portafilters will not fit."
+        }
+      ],
+      "default_gasket_mm": 8.0,
+      "upgrade_gasket_mm": 8.5,
+      "gasket_note_ko": "브레빌 58mm(BES920/980/990) 전용 실리콘 개스킷",
+      "gasket_note_en": "Breville 58mm (BES920/980/990) dedicated silicone group gasket.",
+      "stock_spout_max_basket_height_mm": 26.0,
+      "shower_screw_protrusion_mm": 0.5,
+      "affiliate_keys": [
+        "normcore_tamper_58_5",
+        "ims_precision_baskets",
+        "espressoparts_silicone_gasket",
+        "amazon_puck_screen_kit"
+      ]
+    },
+    {
+      "id": "breville_bes980",
+      "brand": "Breville / Sage",
+      "name": "Oracle (BES980)",
+      "aliases": [
+        "BES980XL",
+        "오라클"
+      ],
+      "group_family": "breville_58_3ear",
+      "brand_group": "breville",
+      "nominal_mm": 58,
+      "precision_tamper_mm": "58.5 ~ 58.55",
+      "basket_id_mm": 58.5,
+      "ear_count": 3,
+      "ear_thickness_mm": "5.9",
+      "ear_angle_type": "radial_120_58_breville",
+      "compatible_families": [
+        "breville_58_3ear"
+      ],
+      "incompatible_warnings": [
+        {
+          "target": "e61_58_2ear",
+          "level": "danger",
+          "reason_ko": "58mm이지만 브레빌 독자 3귀 규격입니다. 범용 E61 2귀 포터필터는 절대 장착되지 않습니다.",
+          "reason_en": "Despite being 58mm, Breville uses a proprietary 3-ear layout. Standard E61 2-ear portafilters will not fit."
+        }
+      ],
+      "default_gasket_mm": 8.0,
+      "upgrade_gasket_mm": 8.5,
+      "gasket_note_ko": "브레빌 58mm(BES920/980/990) 전용 실리콘 개스킷",
+      "gasket_note_en": "Breville 58mm (BES920/980/990) dedicated silicone group gasket.",
+      "stock_spout_max_basket_height_mm": 26.0,
+      "shower_screw_protrusion_mm": 0.5,
+      "affiliate_keys": [
+        "normcore_tamper_58_5",
+        "ims_precision_baskets",
+        "espressoparts_silicone_gasket",
+        "amazon_puck_screen_kit"
+      ]
+    },
+    {
+      "id": "breville_bes990",
+      "brand": "Breville / Sage",
+      "name": "Oracle Touch (BES990)",
+      "aliases": [
+        "BES990BSS",
+        "오라클 터치"
+      ],
+      "group_family": "breville_58_3ear",
+      "brand_group": "breville",
+      "nominal_mm": 58,
+      "precision_tamper_mm": "58.5 ~ 58.55",
+      "basket_id_mm": 58.5,
+      "ear_count": 3,
+      "ear_thickness_mm": "5.9",
+      "ear_angle_type": "radial_120_58_breville",
+      "compatible_families": [
+        "breville_58_3ear"
+      ],
+      "incompatible_warnings": [
+        {
+          "target": "e61_58_2ear",
+          "level": "danger",
+          "reason_ko": "58mm이지만 브레빌 독자 3귀 규격입니다. 범용 E61 2귀 포터필터는 절대 장착되지 않습니다.",
+          "reason_en": "Despite being 58mm, Breville uses a proprietary 3-ear layout. Standard E61 2-ear portafilters will not fit."
+        }
+      ],
+      "default_gasket_mm": 8.0,
+      "upgrade_gasket_mm": 8.5,
+      "gasket_note_ko": "브레빌 58mm(BES920/980/990) 전용 실리콘 개스킷",
+      "gasket_note_en": "Breville 58mm (BES920/980/990) dedicated silicone group gasket.",
+      "stock_spout_max_basket_height_mm": 26.0,
+      "shower_screw_protrusion_mm": 0.5,
+      "affiliate_keys": [
+        "normcore_tamper_58_5",
+        "ims_precision_baskets",
+        "espressoparts_silicone_gasket",
+        "amazon_puck_screen_kit"
+      ]
+    },
+    {
+      "id": "gaggia_classic_pro",
+      "brand": "Gaggia",
+      "name": "Classic Pro (RI9380)",
+      "aliases": [
+        "GCP",
+        "가찌아 클래식 프로",
+        "RI9380"
+      ],
+      "group_family": "gaggia_58_2ear",
+      "brand_group": "gaggia_lm",
+      "nominal_mm": 58,
+      "precision_tamper_mm": "58.5",
+      "basket_id_mm": 58.5,
+      "ear_count": 2,
+      "ear_thickness_mm": "6.5 ~ 7.0",
+      "ear_angle_type": "angled_gaggia_2ear",
+      "compatible_families": [
+        "gaggia_58_2ear"
+      ],
+      "incompatible_warnings": [
+        {
+          "target": "e61_58_2ear",
+          "level": "danger",
+          "reason_ko": "E61 범용 58mm 포터필터 장착 불가 — 귀 두께(6.8mm vs 6.0mm)와 경사각이 달라 억지로 돌리면 그룹헤드가 손상됩니다.",
+          "reason_en": "E61 58mm portafilters will not lock cleanly: ear thickness (6.5-7.0mm vs 5.7-6.3mm) and ramp angle differ and can damage the group ring."
+        }
+      ],
+      "default_gasket_mm": 8.0,
+      "upgrade_gasket_mm": 8.5,
+      "gasket_note_ko": "Gaggia 58mm 표준 8.0mm 실리콘 개스킷 (7시 이상 과회전 시 8.5mm 권장)",
+      "gasket_note_en": "Gaggia 58mm 8.0mm silicone gasket (upgrade to 8.5mm if handle passes 7 o'clock).",
+      "stock_spout_max_basket_height_mm": 25.0,
+      "shower_screw_protrusion_mm": 1.4,
+      "affiliate_keys": [
+        "espressoparts_silicone_gasket",
+        "normcore_tamper_58_5",
+        "ims_precision_baskets",
+        "amazon_puck_screen_kit"
+      ]
+    },
+    {
+      "id": "gaggia_classic_evo",
+      "brand": "Gaggia",
+      "name": "Classic Evo Pro (RI9481)",
+      "aliases": [
+        "가찌아 에보 프로",
+        "Evo Pro"
+      ],
+      "group_family": "gaggia_58_2ear",
+      "brand_group": "gaggia_lm",
+      "nominal_mm": 58,
+      "precision_tamper_mm": "58.5",
+      "basket_id_mm": 58.5,
+      "ear_count": 2,
+      "ear_thickness_mm": "6.5 ~ 7.0",
+      "ear_angle_type": "angled_gaggia_2ear",
+      "compatible_families": [
+        "gaggia_58_2ear"
+      ],
+      "incompatible_warnings": [
+        {
+          "target": "e61_58_2ear",
+          "level": "danger",
+          "reason_ko": "E61 범용 58mm 포터필터 장착 불가 — 귀 두께(6.8mm vs 6.0mm)와 경사각이 달라 억지로 돌리면 그룹헤드가 손상됩니다.",
+          "reason_en": "E61 58mm portafilters will not lock cleanly: ear thickness (6.5-7.0mm vs 5.7-6.3mm) and ramp angle differ and can damage the group ring."
+        }
+      ],
+      "default_gasket_mm": 8.0,
+      "upgrade_gasket_mm": 8.5,
+      "gasket_note_ko": "Gaggia 58mm 표준 8.0mm 실리콘 개스킷 (7시 이상 과회전 시 8.5mm 권장)",
+      "gasket_note_en": "Gaggia 58mm 8.0mm silicone gasket (upgrade to 8.5mm if handle passes 7 o'clock).",
+      "stock_spout_max_basket_height_mm": 25.0,
+      "shower_screw_protrusion_mm": 1.4,
+      "affiliate_keys": [
+        "espressoparts_silicone_gasket",
+        "normcore_tamper_58_5",
+        "ims_precision_baskets",
+        "amazon_puck_screen_kit"
+      ]
+    },
+    {
+      "id": "gaggia_classic_e24",
+      "brand": "Gaggia",
+      "name": "Classic E24 (Brass Boiler)",
+      "aliases": [
+        "가찌아 E24",
+        "E24"
+      ],
+      "group_family": "gaggia_58_2ear",
+      "brand_group": "gaggia_lm",
+      "nominal_mm": 58,
+      "precision_tamper_mm": "58.5",
+      "basket_id_mm": 58.5,
+      "ear_count": 2,
+      "ear_thickness_mm": "6.5 ~ 7.0",
+      "ear_angle_type": "angled_gaggia_2ear",
+      "compatible_families": [
+        "gaggia_58_2ear"
+      ],
+      "incompatible_warnings": [
+        {
+          "target": "e61_58_2ear",
+          "level": "danger",
+          "reason_ko": "E61 범용 58mm 포터필터 장착 불가 — 귀 두께(6.8mm vs 6.0mm)와 경사각이 달라 억지로 돌리면 그룹헤드가 손상됩니다.",
+          "reason_en": "E61 58mm portafilters will not lock cleanly: ear thickness (6.5-7.0mm vs 5.7-6.3mm) and ramp angle differ and can damage the group ring."
+        }
+      ],
+      "default_gasket_mm": 8.0,
+      "upgrade_gasket_mm": 8.5,
+      "gasket_note_ko": "Gaggia 58mm 표준 8.0mm 실리콘 개스킷 (7시 이상 과회전 시 8.5mm 권장)",
+      "gasket_note_en": "Gaggia 58mm 8.0mm silicone gasket (upgrade to 8.5mm if handle passes 7 o'clock).",
+      "stock_spout_max_basket_height_mm": 25.0,
+      "shower_screw_protrusion_mm": 1.4,
+      "affiliate_keys": [
+        "espressoparts_silicone_gasket",
+        "normcore_tamper_58_5",
+        "ims_precision_baskets",
+        "amazon_puck_screen_kit"
+      ]
+    },
+    {
+      "id": "gaggia_new_classic",
+      "brand": "Gaggia",
+      "name": "New Classic (2019+)",
+      "aliases": [
+        "뉴 클래식"
+      ],
+      "group_family": "gaggia_58_2ear",
+      "brand_group": "gaggia_lm",
+      "nominal_mm": 58,
+      "precision_tamper_mm": "58.5",
+      "basket_id_mm": 58.5,
+      "ear_count": 2,
+      "ear_thickness_mm": "6.5 ~ 7.0",
+      "ear_angle_type": "angled_gaggia_2ear",
+      "compatible_families": [
+        "gaggia_58_2ear"
+      ],
+      "incompatible_warnings": [
+        {
+          "target": "e61_58_2ear",
+          "level": "danger",
+          "reason_ko": "E61 범용 58mm 포터필터 장착 불가 — 귀 두께(6.8mm vs 6.0mm)와 경사각이 달라 억지로 돌리면 그룹헤드가 손상됩니다.",
+          "reason_en": "E61 58mm portafilters will not lock cleanly: ear thickness (6.5-7.0mm vs 5.7-6.3mm) and ramp angle differ and can damage the group ring."
+        }
+      ],
+      "default_gasket_mm": 8.0,
+      "upgrade_gasket_mm": 8.5,
+      "gasket_note_ko": "Gaggia 58mm 표준 8.0mm 실리콘 개스킷 (7시 이상 과회전 시 8.5mm 권장)",
+      "gasket_note_en": "Gaggia 58mm 8.0mm silicone gasket (upgrade to 8.5mm if handle passes 7 o'clock).",
+      "stock_spout_max_basket_height_mm": 25.0,
+      "shower_screw_protrusion_mm": 1.4,
+      "affiliate_keys": [
+        "espressoparts_silicone_gasket",
+        "normcore_tamper_58_5",
+        "ims_precision_baskets",
+        "amazon_puck_screen_kit"
+      ]
+    },
+    {
+      "id": "gaggia_classic_vintage",
+      "brand": "Gaggia",
+      "name": "Classic (1991-2014)",
+      "aliases": [
+        "구형 가찌아 클래식",
+        "Gaggia Classic Old"
+      ],
+      "group_family": "gaggia_58_2ear",
+      "brand_group": "gaggia_lm",
+      "nominal_mm": 58,
+      "precision_tamper_mm": "58.5",
+      "basket_id_mm": 58.5,
+      "ear_count": 2,
+      "ear_thickness_mm": "6.5 ~ 7.0",
+      "ear_angle_type": "angled_gaggia_2ear",
+      "compatible_families": [
+        "gaggia_58_2ear"
+      ],
+      "incompatible_warnings": [
+        {
+          "target": "e61_58_2ear",
+          "level": "danger",
+          "reason_ko": "E61 범용 58mm 포터필터 장착 불가 — 귀 두께(6.8mm vs 6.0mm)와 경사각이 달라 억지로 돌리면 그룹헤드가 손상됩니다.",
+          "reason_en": "E61 58mm portafilters will not lock cleanly: ear thickness (6.5-7.0mm vs 5.7-6.3mm) and ramp angle differ and can damage the group ring."
+        }
+      ],
+      "default_gasket_mm": 8.0,
+      "upgrade_gasket_mm": 8.5,
+      "gasket_note_ko": "Gaggia 58mm 표준 8.0mm 실리콘 개스킷 (7시 이상 과회전 시 8.5mm 권장)",
+      "gasket_note_en": "Gaggia 58mm 8.0mm silicone gasket (upgrade to 8.5mm if handle passes 7 o'clock).",
+      "stock_spout_max_basket_height_mm": 25.0,
+      "shower_screw_protrusion_mm": 1.4,
+      "affiliate_keys": [
+        "espressoparts_silicone_gasket",
+        "normcore_tamper_58_5",
+        "ims_precision_baskets",
+        "amazon_puck_screen_kit"
+      ]
+    },
+    {
+      "id": "la_marzocco_linea_micra",
+      "brand": "La Marzocco",
+      "name": "Linea Micra",
+      "aliases": [
+        "미크라",
+        "리네아 미크라",
+        "LM Micra"
+      ],
+      "group_family": "lamarzocco_58_2ear",
+      "brand_group": "gaggia_lm",
+      "nominal_mm": 58,
+      "precision_tamper_mm": "58.55",
+      "basket_id_mm": 58.5,
+      "ear_count": 2,
+      "ear_thickness_mm": "6.2",
+      "ear_angle_type": "angled_lamarzocco_2ear",
+      "compatible_families": [
+        "lamarzocco_58_2ear"
+      ],
+      "incompatible_warnings": [
+        {
+          "target": "e61_58_2ear",
+          "level": "warn",
+          "reason_ko": "E61 포터필터와 같은 58mm 2귀지만 귀 경사각이 다릅니다. 4시 조기 멈춤이나 유격이 생길 수 있어 LM 전용 러그를 권장합니다.",
+          "reason_en": "Same 58mm 2-ear count as E61, but ear ramp angle differs. E61 handles often stop early at 4 o'clock or feel loose; use LM-spec ears."
+        }
+      ],
+      "default_gasket_mm": 8.0,
+      "upgrade_gasket_mm": 8.5,
+      "gasket_note_ko": "La Marzocco 원뿔형/표준 8.0mm 실리콘 개스킷 (과회전 시 8.5mm 또는 0.5mm 심)",
+      "gasket_note_en": "La Marzocco 8.0mm conical/silicone group gasket (8.5mm or 0.5mm shim for over-rotation).",
+      "stock_spout_max_basket_height_mm": 27.5,
+      "shower_screw_protrusion_mm": 0.6,
+      "affiliate_keys": [
+        "normcore_tamper_58_5",
+        "ims_precision_baskets",
+        "espressoparts_silicone_gasket",
+        "amazon_puck_screen_kit"
+      ]
+    },
+    {
+      "id": "la_marzocco_linea_mini",
+      "brand": "La Marzocco",
+      "name": "Linea Mini",
+      "aliases": [
+        "리네아 미니",
+        "LMLM"
+      ],
+      "group_family": "lamarzocco_58_2ear",
+      "brand_group": "gaggia_lm",
+      "nominal_mm": 58,
+      "precision_tamper_mm": "58.55",
+      "basket_id_mm": 58.5,
+      "ear_count": 2,
+      "ear_thickness_mm": "6.2",
+      "ear_angle_type": "angled_lamarzocco_2ear",
+      "compatible_families": [
+        "lamarzocco_58_2ear"
+      ],
+      "incompatible_warnings": [
+        {
+          "target": "e61_58_2ear",
+          "level": "warn",
+          "reason_ko": "E61 포터필터와 같은 58mm 2귀지만 귀 경사각이 다릅니다. 4시 조기 멈춤이나 유격이 생길 수 있어 LM 전용 러그를 권장합니다.",
+          "reason_en": "Same 58mm 2-ear count as E61, but ear ramp angle differs. E61 handles often stop early at 4 o'clock or feel loose; use LM-spec ears."
+        }
+      ],
+      "default_gasket_mm": 8.0,
+      "upgrade_gasket_mm": 8.5,
+      "gasket_note_ko": "La Marzocco 원뿔형/표준 8.0mm 실리콘 개스킷 (과회전 시 8.5mm 또는 0.5mm 심)",
+      "gasket_note_en": "La Marzocco 8.0mm conical/silicone group gasket (8.5mm or 0.5mm shim for over-rotation).",
+      "stock_spout_max_basket_height_mm": 27.5,
+      "shower_screw_protrusion_mm": 0.9,
+      "affiliate_keys": [
+        "normcore_tamper_58_5",
+        "ims_precision_baskets",
+        "espressoparts_silicone_gasket",
+        "amazon_puck_screen_kit"
+      ]
+    },
+    {
+      "id": "la_marzocco_linea_mini_r",
+      "brand": "La Marzocco",
+      "name": "Linea Mini R (2024+)",
+      "aliases": [
+        "리네아 미니 R",
+        "LMLM R"
+      ],
+      "group_family": "lamarzocco_58_2ear",
+      "brand_group": "gaggia_lm",
+      "nominal_mm": 58,
+      "precision_tamper_mm": "58.55",
+      "basket_id_mm": 58.5,
+      "ear_count": 2,
+      "ear_thickness_mm": "6.2",
+      "ear_angle_type": "angled_lamarzocco_2ear",
+      "compatible_families": [
+        "lamarzocco_58_2ear"
+      ],
+      "incompatible_warnings": [
+        {
+          "target": "e61_58_2ear",
+          "level": "warn",
+          "reason_ko": "E61 포터필터와 같은 58mm 2귀지만 귀 경사각이 다릅니다. 4시 조기 멈춤이나 유격이 생길 수 있어 LM 전용 러그를 권장합니다.",
+          "reason_en": "Same 58mm 2-ear count as E61, but ear ramp angle differs. E61 handles often stop early at 4 o'clock or feel loose; use LM-spec ears."
+        }
+      ],
+      "default_gasket_mm": 8.0,
+      "upgrade_gasket_mm": 8.5,
+      "gasket_note_ko": "La Marzocco 원뿔형/표준 8.0mm 실리콘 개스킷 (과회전 시 8.5mm 또는 0.5mm 심)",
+      "gasket_note_en": "La Marzocco 8.0mm conical/silicone group gasket (8.5mm or 0.5mm shim for over-rotation).",
+      "stock_spout_max_basket_height_mm": 27.5,
+      "shower_screw_protrusion_mm": 0.7,
+      "affiliate_keys": [
+        "normcore_tamper_58_5",
+        "ims_precision_baskets",
+        "espressoparts_silicone_gasket",
+        "amazon_puck_screen_kit"
+      ]
+    },
+    {
+      "id": "la_marzocco_gs3",
+      "brand": "La Marzocco",
+      "name": "GS3 AV / MP",
+      "aliases": [
+        "GS3",
+        "라마르조꼬 GS3"
+      ],
+      "group_family": "lamarzocco_58_2ear",
+      "brand_group": "gaggia_lm",
+      "nominal_mm": 58,
+      "precision_tamper_mm": "58.55",
+      "basket_id_mm": 58.5,
+      "ear_count": 2,
+      "ear_thickness_mm": "6.2",
+      "ear_angle_type": "angled_lamarzocco_2ear",
+      "compatible_families": [
+        "lamarzocco_58_2ear"
+      ],
+      "incompatible_warnings": [
+        {
+          "target": "e61_58_2ear",
+          "level": "warn",
+          "reason_ko": "E61 포터필터와 같은 58mm 2귀지만 귀 경사각이 다릅니다. 4시 조기 멈춤이나 유격이 생길 수 있어 LM 전용 러그를 권장합니다.",
+          "reason_en": "Same 58mm 2-ear count as E61, but ear ramp angle differs. E61 handles often stop early at 4 o'clock or feel loose; use LM-spec ears."
+        }
+      ],
+      "default_gasket_mm": 8.0,
+      "upgrade_gasket_mm": 8.5,
+      "gasket_note_ko": "La Marzocco 원뿔형/표준 8.0mm 실리콘 개스킷 (과회전 시 8.5mm 또는 0.5mm 심)",
+      "gasket_note_en": "La Marzocco 8.0mm conical/silicone group gasket (8.5mm or 0.5mm shim for over-rotation).",
+      "stock_spout_max_basket_height_mm": 27.5,
+      "shower_screw_protrusion_mm": 0.8,
+      "affiliate_keys": [
+        "normcore_tamper_58_5",
+        "ims_precision_baskets",
+        "espressoparts_silicone_gasket",
+        "amazon_puck_screen_kit"
+      ]
+    },
+    {
+      "id": "la_marzocco_linea_classic",
+      "brand": "La Marzocco",
+      "name": "Linea Classic Home",
+      "aliases": [
+        "리네아 클래식"
+      ],
+      "group_family": "lamarzocco_58_2ear",
+      "brand_group": "gaggia_lm",
+      "nominal_mm": 58,
+      "precision_tamper_mm": "58.55",
+      "basket_id_mm": 58.5,
+      "ear_count": 2,
+      "ear_thickness_mm": "6.2",
+      "ear_angle_type": "angled_lamarzocco_2ear",
+      "compatible_families": [
+        "lamarzocco_58_2ear"
+      ],
+      "incompatible_warnings": [
+        {
+          "target": "e61_58_2ear",
+          "level": "warn",
+          "reason_ko": "E61 포터필터와 같은 58mm 2귀지만 귀 경사각이 다릅니다. 4시 조기 멈춤이나 유격이 생길 수 있어 LM 전용 러그를 권장합니다.",
+          "reason_en": "Same 58mm 2-ear count as E61, but ear ramp angle differs. E61 handles often stop early at 4 o'clock or feel loose; use LM-spec ears."
+        }
+      ],
+      "default_gasket_mm": 8.0,
+      "upgrade_gasket_mm": 8.5,
+      "gasket_note_ko": "La Marzocco 원뿔형/표준 8.0mm 실리콘 개스킷 (과회전 시 8.5mm 또는 0.5mm 심)",
+      "gasket_note_en": "La Marzocco 8.0mm conical/silicone group gasket (8.5mm or 0.5mm shim for over-rotation).",
+      "stock_spout_max_basket_height_mm": 27.5,
+      "shower_screw_protrusion_mm": 0.9,
+      "affiliate_keys": [
+        "normcore_tamper_58_5",
+        "ims_precision_baskets",
+        "espressoparts_silicone_gasket",
+        "amazon_puck_screen_kit"
+      ]
+    },
+    {
+      "id": "rocket_appartamento",
+      "brand": "Rocket",
+      "name": "Appartamento",
+      "aliases": [
+        "로켓 아파르타멘토",
+        "TCA"
+      ],
+      "group_family": "e61_58_2ear",
+      "brand_group": "e61",
+      "nominal_mm": 58,
+      "precision_tamper_mm": "58.5 ~ 58.55",
+      "basket_id_mm": 58.5,
+      "ear_count": 2,
+      "ear_thickness_mm": "5.7 ~ 6.3",
+      "ear_angle_type": "flat_e61_2ear",
+      "compatible_families": [
+        "e61_58_2ear"
+      ],
+      "incompatible_warnings": [
+        {
+          "target": "gaggia_58_2ear",
+          "level": "danger",
+          "reason_ko": "Gaggia 58mm 포터필터는 귀가 두껍고 각도가 달라 E61 그룹에 무리하게 끼우면 개스킷이 찢어집니다.",
+          "reason_en": "Gaggia 58mm ears are thicker and angled; forcing them into an E61 group damages the gasket."
+        },
+        {
+          "target": "breville_58_3ear",
+          "level": "danger",
+          "reason_ko": "브레빌 58mm는 3귀 구조이므로 E61 2귀와 호환되지 않습니다.",
+          "reason_en": "Breville 58mm uses 3 ears and cannot lock into a 2-ear E61 group."
+        }
+      ],
+      "default_gasket_mm": 8.0,
+      "upgrade_gasket_mm": 8.5,
+      "gasket_note_ko": "E61 표준 8.0mm 실리콘 개스킷 (핸들이 7시로 넘어가면 8.5mm 교체)",
+      "gasket_note_en": "Standard E61 8.0mm silicone gasket (switch to 8.5mm when handle turns past 7 o'clock).",
+      "stock_spout_max_basket_height_mm": 26.5,
+      "shower_screw_protrusion_mm": 0.4,
+      "affiliate_keys": [
+        "normcore_tamper_58_5",
+        "ims_precision_baskets",
+        "espressoparts_silicone_gasket",
+        "amazon_puck_screen_kit"
+      ]
+    },
+    {
+      "id": "rocket_mozzafiato",
+      "brand": "Rocket",
+      "name": "Mozzafiato Cronometro",
+      "aliases": [
+        "로켓 모짜피아토"
+      ],
+      "group_family": "e61_58_2ear",
+      "brand_group": "e61",
+      "nominal_mm": 58,
+      "precision_tamper_mm": "58.5 ~ 58.55",
+      "basket_id_mm": 58.5,
+      "ear_count": 2,
+      "ear_thickness_mm": "5.7 ~ 6.3",
+      "ear_angle_type": "flat_e61_2ear",
+      "compatible_families": [
+        "e61_58_2ear"
+      ],
+      "incompatible_warnings": [
+        {
+          "target": "gaggia_58_2ear",
+          "level": "danger",
+          "reason_ko": "Gaggia 58mm 포터필터는 귀가 두껍고 각도가 달라 E61 그룹에 무리하게 끼우면 개스킷이 찢어집니다.",
+          "reason_en": "Gaggia 58mm ears are thicker and angled; forcing them into an E61 group damages the gasket."
+        },
+        {
+          "target": "breville_58_3ear",
+          "level": "danger",
+          "reason_ko": "브레빌 58mm는 3귀 구조이므로 E61 2귀와 호환되지 않습니다.",
+          "reason_en": "Breville 58mm uses 3 ears and cannot lock into a 2-ear E61 group."
+        }
+      ],
+      "default_gasket_mm": 8.0,
+      "upgrade_gasket_mm": 8.5,
+      "gasket_note_ko": "E61 표준 8.0mm 실리콘 개스킷 (핸들이 7시로 넘어가면 8.5mm 교체)",
+      "gasket_note_en": "Standard E61 8.0mm silicone gasket (switch to 8.5mm when handle turns past 7 o'clock).",
+      "stock_spout_max_basket_height_mm": 26.5,
+      "shower_screw_protrusion_mm": 0.4,
+      "affiliate_keys": [
+        "normcore_tamper_58_5",
+        "ims_precision_baskets",
+        "espressoparts_silicone_gasket",
+        "amazon_puck_screen_kit"
+      ]
+    },
+    {
+      "id": "rocket_r58",
+      "brand": "Rocket",
+      "name": "R Cinquantotto (R58)",
+      "aliases": [
+        "로켓 R58"
+      ],
+      "group_family": "e61_58_2ear",
+      "brand_group": "e61",
+      "nominal_mm": 58,
+      "precision_tamper_mm": "58.5 ~ 58.55",
+      "basket_id_mm": 58.5,
+      "ear_count": 2,
+      "ear_thickness_mm": "5.7 ~ 6.3",
+      "ear_angle_type": "flat_e61_2ear",
+      "compatible_families": [
+        "e61_58_2ear"
+      ],
+      "incompatible_warnings": [
+        {
+          "target": "gaggia_58_2ear",
+          "level": "danger",
+          "reason_ko": "Gaggia 58mm 포터필터는 귀가 두껍고 각도가 달라 E61 그룹에 무리하게 끼우면 개스킷이 찢어집니다.",
+          "reason_en": "Gaggia 58mm ears are thicker and angled; forcing them into an E61 group damages the gasket."
+        },
+        {
+          "target": "breville_58_3ear",
+          "level": "danger",
+          "reason_ko": "브레빌 58mm는 3귀 구조이므로 E61 2귀와 호환되지 않습니다.",
+          "reason_en": "Breville 58mm uses 3 ears and cannot lock into a 2-ear E61 group."
+        }
+      ],
+      "default_gasket_mm": 8.0,
+      "upgrade_gasket_mm": 8.5,
+      "gasket_note_ko": "E61 표준 8.0mm 실리콘 개스킷 (핸들이 7시로 넘어가면 8.5mm 교체)",
+      "gasket_note_en": "Standard E61 8.0mm silicone gasket (switch to 8.5mm when handle turns past 7 o'clock).",
+      "stock_spout_max_basket_height_mm": 26.5,
+      "shower_screw_protrusion_mm": 0.4,
+      "affiliate_keys": [
+        "normcore_tamper_58_5",
+        "ims_precision_baskets",
+        "espressoparts_silicone_gasket",
+        "amazon_puck_screen_kit"
+      ]
+    },
+    {
+      "id": "lelit_bianca",
+      "brand": "Lelit",
+      "name": "Bianca (PL162T)",
+      "aliases": [
+        "레릿 비앙카",
+        "PL162T"
+      ],
+      "group_family": "e61_58_2ear",
+      "brand_group": "e61",
+      "nominal_mm": 58,
+      "precision_tamper_mm": "58.5 ~ 58.55",
+      "basket_id_mm": 58.5,
+      "ear_count": 2,
+      "ear_thickness_mm": "5.7 ~ 6.3",
+      "ear_angle_type": "flat_e61_2ear",
+      "compatible_families": [
+        "e61_58_2ear"
+      ],
+      "incompatible_warnings": [
+        {
+          "target": "gaggia_58_2ear",
+          "level": "danger",
+          "reason_ko": "Gaggia 58mm 포터필터는 귀가 두껍고 각도가 달라 E61 그룹에 무리하게 끼우면 개스킷이 찢어집니다.",
+          "reason_en": "Gaggia 58mm ears are thicker and angled; forcing them into an E61 group damages the gasket."
+        },
+        {
+          "target": "breville_58_3ear",
+          "level": "danger",
+          "reason_ko": "브레빌 58mm는 3귀 구조이므로 E61 2귀와 호환되지 않습니다.",
+          "reason_en": "Breville 58mm uses 3 ears and cannot lock into a 2-ear E61 group."
+        }
+      ],
+      "default_gasket_mm": 8.0,
+      "upgrade_gasket_mm": 8.5,
+      "gasket_note_ko": "E61 표준 8.0mm 실리콘 개스킷 (핸들이 7시로 넘어가면 8.5mm 교체)",
+      "gasket_note_en": "Standard E61 8.0mm silicone gasket (switch to 8.5mm when handle turns past 7 o'clock).",
+      "stock_spout_max_basket_height_mm": 26.5,
+      "shower_screw_protrusion_mm": 0.4,
+      "affiliate_keys": [
+        "normcore_tamper_58_5",
+        "ims_precision_baskets",
+        "espressoparts_silicone_gasket",
+        "amazon_puck_screen_kit"
+      ]
+    },
+    {
+      "id": "lelit_marax",
+      "brand": "Lelit",
+      "name": "MaraX (PL62X)",
+      "aliases": [
+        "레릿 마라X",
+        "PL62X"
+      ],
+      "group_family": "e61_58_2ear",
+      "brand_group": "e61",
+      "nominal_mm": 58,
+      "precision_tamper_mm": "58.5 ~ 58.55",
+      "basket_id_mm": 58.5,
+      "ear_count": 2,
+      "ear_thickness_mm": "5.7 ~ 6.3",
+      "ear_angle_type": "flat_e61_2ear",
+      "compatible_families": [
+        "e61_58_2ear"
+      ],
+      "incompatible_warnings": [
+        {
+          "target": "gaggia_58_2ear",
+          "level": "danger",
+          "reason_ko": "Gaggia 58mm 포터필터는 귀가 두껍고 각도가 달라 E61 그룹에 무리하게 끼우면 개스킷이 찢어집니다.",
+          "reason_en": "Gaggia 58mm ears are thicker and angled; forcing them into an E61 group damages the gasket."
+        },
+        {
+          "target": "breville_58_3ear",
+          "level": "danger",
+          "reason_ko": "브레빌 58mm는 3귀 구조이므로 E61 2귀와 호환되지 않습니다.",
+          "reason_en": "Breville 58mm uses 3 ears and cannot lock into a 2-ear E61 group."
+        }
+      ],
+      "default_gasket_mm": 8.0,
+      "upgrade_gasket_mm": 8.5,
+      "gasket_note_ko": "E61 표준 8.0mm 실리콘 개스킷 (핸들이 7시로 넘어가면 8.5mm 교체)",
+      "gasket_note_en": "Standard E61 8.0mm silicone gasket (switch to 8.5mm when handle turns past 7 o'clock).",
+      "stock_spout_max_basket_height_mm": 26.5,
+      "shower_screw_protrusion_mm": 0.4,
+      "affiliate_keys": [
+        "normcore_tamper_58_5",
+        "ims_precision_baskets",
+        "espressoparts_silicone_gasket",
+        "amazon_puck_screen_kit"
+      ]
+    },
+    {
+      "id": "profitec_pro_400",
+      "brand": "Profitec",
+      "name": "Pro 400",
+      "aliases": [
+        "프로피텍 400"
+      ],
+      "group_family": "e61_58_2ear",
+      "brand_group": "e61",
+      "nominal_mm": 58,
+      "precision_tamper_mm": "58.5 ~ 58.55",
+      "basket_id_mm": 58.5,
+      "ear_count": 2,
+      "ear_thickness_mm": "5.7 ~ 6.3",
+      "ear_angle_type": "flat_e61_2ear",
+      "compatible_families": [
+        "e61_58_2ear"
+      ],
+      "incompatible_warnings": [
+        {
+          "target": "gaggia_58_2ear",
+          "level": "danger",
+          "reason_ko": "Gaggia 58mm 포터필터는 귀가 두껍고 각도가 달라 E61 그룹에 무리하게 끼우면 개스킷이 찢어집니다.",
+          "reason_en": "Gaggia 58mm ears are thicker and angled; forcing them into an E61 group damages the gasket."
+        },
+        {
+          "target": "breville_58_3ear",
+          "level": "danger",
+          "reason_ko": "브레빌 58mm는 3귀 구조이므로 E61 2귀와 호환되지 않습니다.",
+          "reason_en": "Breville 58mm uses 3 ears and cannot lock into a 2-ear E61 group."
+        }
+      ],
+      "default_gasket_mm": 8.0,
+      "upgrade_gasket_mm": 8.5,
+      "gasket_note_ko": "E61 표준 8.0mm 실리콘 개스킷 (핸들이 7시로 넘어가면 8.5mm 교체)",
+      "gasket_note_en": "Standard E61 8.0mm silicone gasket (switch to 8.5mm when handle turns past 7 o'clock).",
+      "stock_spout_max_basket_height_mm": 26.5,
+      "shower_screw_protrusion_mm": 0.4,
+      "affiliate_keys": [
+        "normcore_tamper_58_5",
+        "ims_precision_baskets",
+        "espressoparts_silicone_gasket",
+        "amazon_puck_screen_kit"
+      ]
+    },
+    {
+      "id": "profitec_pro_500",
+      "brand": "Profitec",
+      "name": "Pro 500 PID",
+      "aliases": [
+        "프로피텍 500"
+      ],
+      "group_family": "e61_58_2ear",
+      "brand_group": "e61",
+      "nominal_mm": 58,
+      "precision_tamper_mm": "58.5 ~ 58.55",
+      "basket_id_mm": 58.5,
+      "ear_count": 2,
+      "ear_thickness_mm": "5.7 ~ 6.3",
+      "ear_angle_type": "flat_e61_2ear",
+      "compatible_families": [
+        "e61_58_2ear"
+      ],
+      "incompatible_warnings": [
+        {
+          "target": "gaggia_58_2ear",
+          "level": "danger",
+          "reason_ko": "Gaggia 58mm 포터필터는 귀가 두껍고 각도가 달라 E61 그룹에 무리하게 끼우면 개스킷이 찢어집니다.",
+          "reason_en": "Gaggia 58mm ears are thicker and angled; forcing them into an E61 group damages the gasket."
+        },
+        {
+          "target": "breville_58_3ear",
+          "level": "danger",
+          "reason_ko": "브레빌 58mm는 3귀 구조이므로 E61 2귀와 호환되지 않습니다.",
+          "reason_en": "Breville 58mm uses 3 ears and cannot lock into a 2-ear E61 group."
+        }
+      ],
+      "default_gasket_mm": 8.0,
+      "upgrade_gasket_mm": 8.5,
+      "gasket_note_ko": "E61 표준 8.0mm 실리콘 개스킷 (핸들이 7시로 넘어가면 8.5mm 교체)",
+      "gasket_note_en": "Standard E61 8.0mm silicone gasket (switch to 8.5mm when handle turns past 7 o'clock).",
+      "stock_spout_max_basket_height_mm": 26.5,
+      "shower_screw_protrusion_mm": 0.4,
+      "affiliate_keys": [
+        "normcore_tamper_58_5",
+        "ims_precision_baskets",
+        "espressoparts_silicone_gasket",
+        "amazon_puck_screen_kit"
+      ]
+    },
+    {
+      "id": "profitec_pro_600",
+      "brand": "Profitec",
+      "name": "Pro 600",
+      "aliases": [
+        "프로피텍 600"
+      ],
+      "group_family": "e61_58_2ear",
+      "brand_group": "e61",
+      "nominal_mm": 58,
+      "precision_tamper_mm": "58.5 ~ 58.55",
+      "basket_id_mm": 58.5,
+      "ear_count": 2,
+      "ear_thickness_mm": "5.7 ~ 6.3",
+      "ear_angle_type": "flat_e61_2ear",
+      "compatible_families": [
+        "e61_58_2ear"
+      ],
+      "incompatible_warnings": [
+        {
+          "target": "gaggia_58_2ear",
+          "level": "danger",
+          "reason_ko": "Gaggia 58mm 포터필터는 귀가 두껍고 각도가 달라 E61 그룹에 무리하게 끼우면 개스킷이 찢어집니다.",
+          "reason_en": "Gaggia 58mm ears are thicker and angled; forcing them into an E61 group damages the gasket."
+        },
+        {
+          "target": "breville_58_3ear",
+          "level": "danger",
+          "reason_ko": "브레빌 58mm는 3귀 구조이므로 E61 2귀와 호환되지 않습니다.",
+          "reason_en": "Breville 58mm uses 3 ears and cannot lock into a 2-ear E61 group."
+        }
+      ],
+      "default_gasket_mm": 8.0,
+      "upgrade_gasket_mm": 8.5,
+      "gasket_note_ko": "E61 표준 8.0mm 실리콘 개스킷 (핸들이 7시로 넘어가면 8.5mm 교체)",
+      "gasket_note_en": "Standard E61 8.0mm silicone gasket (switch to 8.5mm when handle turns past 7 o'clock).",
+      "stock_spout_max_basket_height_mm": 26.5,
+      "shower_screw_protrusion_mm": 0.4,
+      "affiliate_keys": [
+        "normcore_tamper_58_5",
+        "ims_precision_baskets",
+        "espressoparts_silicone_gasket",
+        "amazon_puck_screen_kit"
+      ]
+    },
+    {
+      "id": "profitec_pro_700",
+      "brand": "Profitec",
+      "name": "Pro 700",
+      "aliases": [
+        "프로피텍 700"
+      ],
+      "group_family": "e61_58_2ear",
+      "brand_group": "e61",
+      "nominal_mm": 58,
+      "precision_tamper_mm": "58.5 ~ 58.55",
+      "basket_id_mm": 58.5,
+      "ear_count": 2,
+      "ear_thickness_mm": "5.7 ~ 6.3",
+      "ear_angle_type": "flat_e61_2ear",
+      "compatible_families": [
+        "e61_58_2ear"
+      ],
+      "incompatible_warnings": [
+        {
+          "target": "gaggia_58_2ear",
+          "level": "danger",
+          "reason_ko": "Gaggia 58mm 포터필터는 귀가 두껍고 각도가 달라 E61 그룹에 무리하게 끼우면 개스킷이 찢어집니다.",
+          "reason_en": "Gaggia 58mm ears are thicker and angled; forcing them into an E61 group damages the gasket."
+        },
+        {
+          "target": "breville_58_3ear",
+          "level": "danger",
+          "reason_ko": "브레빌 58mm는 3귀 구조이므로 E61 2귀와 호환되지 않습니다.",
+          "reason_en": "Breville 58mm uses 3 ears and cannot lock into a 2-ear E61 group."
+        }
+      ],
+      "default_gasket_mm": 8.0,
+      "upgrade_gasket_mm": 8.5,
+      "gasket_note_ko": "E61 표준 8.0mm 실리콘 개스킷 (핸들이 7시로 넘어가면 8.5mm 교체)",
+      "gasket_note_en": "Standard E61 8.0mm silicone gasket (switch to 8.5mm when handle turns past 7 o'clock).",
+      "stock_spout_max_basket_height_mm": 26.5,
+      "shower_screw_protrusion_mm": 0.4,
+      "affiliate_keys": [
+        "normcore_tamper_58_5",
+        "ims_precision_baskets",
+        "espressoparts_silicone_gasket",
+        "amazon_puck_screen_kit"
+      ]
+    },
+    {
+      "id": "profitec_drive",
+      "brand": "Profitec",
+      "name": "Drive",
+      "aliases": [
+        "프로피텍 드라이브"
+      ],
+      "group_family": "e61_58_2ear",
+      "brand_group": "e61",
+      "nominal_mm": 58,
+      "precision_tamper_mm": "58.5 ~ 58.55",
+      "basket_id_mm": 58.5,
+      "ear_count": 2,
+      "ear_thickness_mm": "5.7 ~ 6.3",
+      "ear_angle_type": "flat_e61_2ear",
+      "compatible_families": [
+        "e61_58_2ear"
+      ],
+      "incompatible_warnings": [
+        {
+          "target": "gaggia_58_2ear",
+          "level": "danger",
+          "reason_ko": "Gaggia 58mm 포터필터는 귀가 두껍고 각도가 달라 E61 그룹에 무리하게 끼우면 개스킷이 찢어집니다.",
+          "reason_en": "Gaggia 58mm ears are thicker and angled; forcing them into an E61 group damages the gasket."
+        },
+        {
+          "target": "breville_58_3ear",
+          "level": "danger",
+          "reason_ko": "브레빌 58mm는 3귀 구조이므로 E61 2귀와 호환되지 않습니다.",
+          "reason_en": "Breville 58mm uses 3 ears and cannot lock into a 2-ear E61 group."
+        }
+      ],
+      "default_gasket_mm": 8.0,
+      "upgrade_gasket_mm": 8.5,
+      "gasket_note_ko": "E61 표준 8.0mm 실리콘 개스킷 (핸들이 7시로 넘어가면 8.5mm 교체)",
+      "gasket_note_en": "Standard E61 8.0mm silicone gasket (switch to 8.5mm when handle turns past 7 o'clock).",
+      "stock_spout_max_basket_height_mm": 26.5,
+      "shower_screw_protrusion_mm": 0.4,
+      "affiliate_keys": [
+        "normcore_tamper_58_5",
+        "ims_precision_baskets",
+        "espressoparts_silicone_gasket",
+        "amazon_puck_screen_kit"
+      ]
+    },
+    {
+      "id": "profitec_go",
+      "brand": "Profitec",
+      "name": "Go (58mm 2-Ear Ring)",
+      "aliases": [
+        "프로피텍 고",
+        "Profitec Go"
+      ],
+      "group_family": "e61_58_2ear",
+      "brand_group": "e61",
+      "nominal_mm": 58,
+      "precision_tamper_mm": "58.5 ~ 58.55",
+      "basket_id_mm": 58.5,
+      "ear_count": 2,
+      "ear_thickness_mm": "5.7 ~ 6.3",
+      "ear_angle_type": "flat_e61_2ear",
+      "compatible_families": [
+        "e61_58_2ear"
+      ],
+      "incompatible_warnings": [
+        {
+          "target": "gaggia_58_2ear",
+          "level": "danger",
+          "reason_ko": "Gaggia 58mm 포터필터는 귀가 두껍고 각도가 달라 E61 그룹에 무리하게 끼우면 개스킷이 찢어집니다.",
+          "reason_en": "Gaggia 58mm ears are thicker and angled; forcing them into an E61 group damages the gasket."
+        },
+        {
+          "target": "breville_58_3ear",
+          "level": "danger",
+          "reason_ko": "브레빌 58mm는 3귀 구조이므로 E61 2귀와 호환되지 않습니다.",
+          "reason_en": "Breville 58mm uses 3 ears and cannot lock into a 2-ear E61 group."
+        }
+      ],
+      "default_gasket_mm": 8.0,
+      "upgrade_gasket_mm": 8.5,
+      "gasket_note_ko": "Profitec Go 링 그룹(58mm 2귀 E61 바스켓·포터필터 호환, 8.0mm 실리콘 개스킷)",
+      "gasket_note_en": "Profitec Go ring group accepts E61 58mm 2-ear portafilters with 8.0mm silicone gasket.",
+      "stock_spout_max_basket_height_mm": 26.5,
+      "shower_screw_protrusion_mm": 0.6,
+      "affiliate_keys": [
+        "normcore_tamper_58_5",
+        "ims_precision_baskets",
+        "espressoparts_silicone_gasket",
+        "amazon_puck_screen_kit"
+      ]
+    },
+    {
+      "id": "ecm_synchronika",
+      "brand": "ECM",
+      "name": "Synchronika",
+      "aliases": [
+        "싱크로니카",
+        "ECM Synchronika II"
+      ],
+      "group_family": "e61_58_2ear",
+      "brand_group": "e61",
+      "nominal_mm": 58,
+      "precision_tamper_mm": "58.5 ~ 58.55",
+      "basket_id_mm": 58.5,
+      "ear_count": 2,
+      "ear_thickness_mm": "5.7 ~ 6.3",
+      "ear_angle_type": "flat_e61_2ear",
+      "compatible_families": [
+        "e61_58_2ear"
+      ],
+      "incompatible_warnings": [
+        {
+          "target": "gaggia_58_2ear",
+          "level": "danger",
+          "reason_ko": "Gaggia 58mm 포터필터는 귀가 두껍고 각도가 달라 E61 그룹에 무리하게 끼우면 개스킷이 찢어집니다.",
+          "reason_en": "Gaggia 58mm ears are thicker and angled; forcing them into an E61 group damages the gasket."
+        },
+        {
+          "target": "breville_58_3ear",
+          "level": "danger",
+          "reason_ko": "브레빌 58mm는 3귀 구조이므로 E61 2귀와 호환되지 않습니다.",
+          "reason_en": "Breville 58mm uses 3 ears and cannot lock into a 2-ear E61 group."
+        }
+      ],
+      "default_gasket_mm": 8.0,
+      "upgrade_gasket_mm": 8.5,
+      "gasket_note_ko": "E61 표준 8.0mm 실리콘 개스킷 (핸들이 7시로 넘어가면 8.5mm 교체)",
+      "gasket_note_en": "Standard E61 8.0mm silicone gasket (switch to 8.5mm when handle turns past 7 o'clock).",
+      "stock_spout_max_basket_height_mm": 26.5,
+      "shower_screw_protrusion_mm": 0.4,
+      "affiliate_keys": [
+        "normcore_tamper_58_5",
+        "ims_precision_baskets",
+        "espressoparts_silicone_gasket",
+        "amazon_puck_screen_kit"
+      ]
+    },
+    {
+      "id": "ecm_mechanika",
+      "brand": "ECM",
+      "name": "Mechanika V Slim / VI",
+      "aliases": [
+        "메카니카"
+      ],
+      "group_family": "e61_58_2ear",
+      "brand_group": "e61",
+      "nominal_mm": 58,
+      "precision_tamper_mm": "58.5 ~ 58.55",
+      "basket_id_mm": 58.5,
+      "ear_count": 2,
+      "ear_thickness_mm": "5.7 ~ 6.3",
+      "ear_angle_type": "flat_e61_2ear",
+      "compatible_families": [
+        "e61_58_2ear"
+      ],
+      "incompatible_warnings": [
+        {
+          "target": "gaggia_58_2ear",
+          "level": "danger",
+          "reason_ko": "Gaggia 58mm 포터필터는 귀가 두껍고 각도가 달라 E61 그룹에 무리하게 끼우면 개스킷이 찢어집니다.",
+          "reason_en": "Gaggia 58mm ears are thicker and angled; forcing them into an E61 group damages the gasket."
+        },
+        {
+          "target": "breville_58_3ear",
+          "level": "danger",
+          "reason_ko": "브레빌 58mm는 3귀 구조이므로 E61 2귀와 호환되지 않습니다.",
+          "reason_en": "Breville 58mm uses 3 ears and cannot lock into a 2-ear E61 group."
+        }
+      ],
+      "default_gasket_mm": 8.0,
+      "upgrade_gasket_mm": 8.5,
+      "gasket_note_ko": "E61 표준 8.0mm 실리콘 개스킷 (핸들이 7시로 넘어가면 8.5mm 교체)",
+      "gasket_note_en": "Standard E61 8.0mm silicone gasket (switch to 8.5mm when handle turns past 7 o'clock).",
+      "stock_spout_max_basket_height_mm": 26.5,
+      "shower_screw_protrusion_mm": 0.4,
+      "affiliate_keys": [
+        "normcore_tamper_58_5",
+        "ims_precision_baskets",
+        "espressoparts_silicone_gasket",
+        "amazon_puck_screen_kit"
+      ]
+    },
+    {
+      "id": "ecm_classika",
+      "brand": "ECM",
+      "name": "Classika PID",
+      "aliases": [
+        "클라시카 PID"
+      ],
+      "group_family": "e61_58_2ear",
+      "brand_group": "e61",
+      "nominal_mm": 58,
+      "precision_tamper_mm": "58.5 ~ 58.55",
+      "basket_id_mm": 58.5,
+      "ear_count": 2,
+      "ear_thickness_mm": "5.7 ~ 6.3",
+      "ear_angle_type": "flat_e61_2ear",
+      "compatible_families": [
+        "e61_58_2ear"
+      ],
+      "incompatible_warnings": [
+        {
+          "target": "gaggia_58_2ear",
+          "level": "danger",
+          "reason_ko": "Gaggia 58mm 포터필터는 귀가 두껍고 각도가 달라 E61 그룹에 무리하게 끼우면 개스킷이 찢어집니다.",
+          "reason_en": "Gaggia 58mm ears are thicker and angled; forcing them into an E61 group damages the gasket."
+        },
+        {
+          "target": "breville_58_3ear",
+          "level": "danger",
+          "reason_ko": "브레빌 58mm는 3귀 구조이므로 E61 2귀와 호환되지 않습니다.",
+          "reason_en": "Breville 58mm uses 3 ears and cannot lock into a 2-ear E61 group."
+        }
+      ],
+      "default_gasket_mm": 8.0,
+      "upgrade_gasket_mm": 8.5,
+      "gasket_note_ko": "E61 표준 8.0mm 실리콘 개스킷 (핸들이 7시로 넘어가면 8.5mm 교체)",
+      "gasket_note_en": "Standard E61 8.0mm silicone gasket (switch to 8.5mm when handle turns past 7 o'clock).",
+      "stock_spout_max_basket_height_mm": 26.5,
+      "shower_screw_protrusion_mm": 0.4,
+      "affiliate_keys": [
+        "normcore_tamper_58_5",
+        "ims_precision_baskets",
+        "espressoparts_silicone_gasket",
+        "amazon_puck_screen_kit"
+      ]
+    },
+    {
+      "id": "bezzera_magica",
+      "brand": "Bezzera",
+      "name": "Magica S PID",
+      "aliases": [
+        "베제라 마지카"
+      ],
+      "group_family": "e61_58_2ear",
+      "brand_group": "e61",
+      "nominal_mm": 58,
+      "precision_tamper_mm": "58.5 ~ 58.55",
+      "basket_id_mm": 58.5,
+      "ear_count": 2,
+      "ear_thickness_mm": "5.7 ~ 6.3",
+      "ear_angle_type": "flat_e61_2ear",
+      "compatible_families": [
+        "e61_58_2ear"
+      ],
+      "incompatible_warnings": [
+        {
+          "target": "gaggia_58_2ear",
+          "level": "danger",
+          "reason_ko": "Gaggia 58mm 포터필터는 귀가 두껍고 각도가 달라 E61 그룹에 무리하게 끼우면 개스킷이 찢어집니다.",
+          "reason_en": "Gaggia 58mm ears are thicker and angled; forcing them into an E61 group damages the gasket."
+        },
+        {
+          "target": "breville_58_3ear",
+          "level": "danger",
+          "reason_ko": "브레빌 58mm는 3귀 구조이므로 E61 2귀와 호환되지 않습니다.",
+          "reason_en": "Breville 58mm uses 3 ears and cannot lock into a 2-ear E61 group."
+        }
+      ],
+      "default_gasket_mm": 8.0,
+      "upgrade_gasket_mm": 8.5,
+      "gasket_note_ko": "E61 표준 8.0mm 실리콘 개스킷 (핸들이 7시로 넘어가면 8.5mm 교체)",
+      "gasket_note_en": "Standard E61 8.0mm silicone gasket (switch to 8.5mm when handle turns past 7 o'clock).",
+      "stock_spout_max_basket_height_mm": 26.5,
+      "shower_screw_protrusion_mm": 0.4,
+      "affiliate_keys": [
+        "normcore_tamper_58_5",
+        "ims_precision_baskets",
+        "espressoparts_silicone_gasket",
+        "amazon_puck_screen_kit"
+      ]
+    },
+    {
+      "id": "bezzera_mitica",
+      "brand": "Bezzera",
+      "name": "Mitica Top PID",
+      "aliases": [
+        "베제라 미티카"
+      ],
+      "group_family": "e61_58_2ear",
+      "brand_group": "e61",
+      "nominal_mm": 58,
+      "precision_tamper_mm": "58.5 ~ 58.55",
+      "basket_id_mm": 58.5,
+      "ear_count": 2,
+      "ear_thickness_mm": "5.7 ~ 6.3",
+      "ear_angle_type": "flat_e61_2ear",
+      "compatible_families": [
+        "e61_58_2ear"
+      ],
+      "incompatible_warnings": [
+        {
+          "target": "gaggia_58_2ear",
+          "level": "danger",
+          "reason_ko": "Gaggia 58mm 포터필터는 귀가 두껍고 각도가 달라 E61 그룹에 무리하게 끼우면 개스킷이 찢어집니다.",
+          "reason_en": "Gaggia 58mm ears are thicker and angled; forcing them into an E61 group damages the gasket."
+        },
+        {
+          "target": "breville_58_3ear",
+          "level": "danger",
+          "reason_ko": "브레빌 58mm는 3귀 구조이므로 E61 2귀와 호환되지 않습니다.",
+          "reason_en": "Breville 58mm uses 3 ears and cannot lock into a 2-ear E61 group."
+        }
+      ],
+      "default_gasket_mm": 8.0,
+      "upgrade_gasket_mm": 8.5,
+      "gasket_note_ko": "E61 표준 8.0mm 실리콘 개스킷 (핸들이 7시로 넘어가면 8.5mm 교체)",
+      "gasket_note_en": "Standard E61 8.0mm silicone gasket (switch to 8.5mm when handle turns past 7 o'clock).",
+      "stock_spout_max_basket_height_mm": 26.5,
+      "shower_screw_protrusion_mm": 0.4,
+      "affiliate_keys": [
+        "normcore_tamper_58_5",
+        "ims_precision_baskets",
+        "espressoparts_silicone_gasket",
+        "amazon_puck_screen_kit"
+      ]
+    },
+    {
+      "id": "quick_mill_andreja",
+      "brand": "Quick Mill",
+      "name": "Andreja Premium",
+      "aliases": [
+        "퀵밀 안드레아"
+      ],
+      "group_family": "e61_58_2ear",
+      "brand_group": "e61",
+      "nominal_mm": 58,
+      "precision_tamper_mm": "58.5 ~ 58.55",
+      "basket_id_mm": 58.5,
+      "ear_count": 2,
+      "ear_thickness_mm": "5.7 ~ 6.3",
+      "ear_angle_type": "flat_e61_2ear",
+      "compatible_families": [
+        "e61_58_2ear"
+      ],
+      "incompatible_warnings": [
+        {
+          "target": "gaggia_58_2ear",
+          "level": "danger",
+          "reason_ko": "Gaggia 58mm 포터필터는 귀가 두껍고 각도가 달라 E61 그룹에 무리하게 끼우면 개스킷이 찢어집니다.",
+          "reason_en": "Gaggia 58mm ears are thicker and angled; forcing them into an E61 group damages the gasket."
+        },
+        {
+          "target": "breville_58_3ear",
+          "level": "danger",
+          "reason_ko": "브레빌 58mm는 3귀 구조이므로 E61 2귀와 호환되지 않습니다.",
+          "reason_en": "Breville 58mm uses 3 ears and cannot lock into a 2-ear E61 group."
+        }
+      ],
+      "default_gasket_mm": 8.0,
+      "upgrade_gasket_mm": 8.5,
+      "gasket_note_ko": "E61 표준 8.0mm 실리콘 개스킷 (핸들이 7시로 넘어가면 8.5mm 교체)",
+      "gasket_note_en": "Standard E61 8.0mm silicone gasket (switch to 8.5mm when handle turns past 7 o'clock).",
+      "stock_spout_max_basket_height_mm": 26.5,
+      "shower_screw_protrusion_mm": 0.4,
+      "affiliate_keys": [
+        "normcore_tamper_58_5",
+        "ims_precision_baskets",
+        "espressoparts_silicone_gasket",
+        "amazon_puck_screen_kit"
+      ]
+    },
+    {
+      "id": "quick_mill_vetrano",
+      "brand": "Quick Mill",
+      "name": "Vetrano 2B Evo",
+      "aliases": [
+        "퀵밀 베트라노"
+      ],
+      "group_family": "e61_58_2ear",
+      "brand_group": "e61",
+      "nominal_mm": 58,
+      "precision_tamper_mm": "58.5 ~ 58.55",
+      "basket_id_mm": 58.5,
+      "ear_count": 2,
+      "ear_thickness_mm": "5.7 ~ 6.3",
+      "ear_angle_type": "flat_e61_2ear",
+      "compatible_families": [
+        "e61_58_2ear"
+      ],
+      "incompatible_warnings": [
+        {
+          "target": "gaggia_58_2ear",
+          "level": "danger",
+          "reason_ko": "Gaggia 58mm 포터필터는 귀가 두껍고 각도가 달라 E61 그룹에 무리하게 끼우면 개스킷이 찢어집니다.",
+          "reason_en": "Gaggia 58mm ears are thicker and angled; forcing them into an E61 group damages the gasket."
+        },
+        {
+          "target": "breville_58_3ear",
+          "level": "danger",
+          "reason_ko": "브레빌 58mm는 3귀 구조이므로 E61 2귀와 호환되지 않습니다.",
+          "reason_en": "Breville 58mm uses 3 ears and cannot lock into a 2-ear E61 group."
+        }
+      ],
+      "default_gasket_mm": 8.0,
+      "upgrade_gasket_mm": 8.5,
+      "gasket_note_ko": "E61 표준 8.0mm 실리콘 개스킷 (핸들이 7시로 넘어가면 8.5mm 교체)",
+      "gasket_note_en": "Standard E61 8.0mm silicone gasket (switch to 8.5mm when handle turns past 7 o'clock).",
+      "stock_spout_max_basket_height_mm": 26.5,
+      "shower_screw_protrusion_mm": 0.4,
+      "affiliate_keys": [
+        "normcore_tamper_58_5",
+        "ims_precision_baskets",
+        "espressoparts_silicone_gasket",
+        "amazon_puck_screen_kit"
+      ]
+    },
+    {
+      "id": "vbm_domobar",
+      "brand": "VBM",
+      "name": "Domobar Super",
+      "aliases": [
+        "비비엠 도모바"
+      ],
+      "group_family": "e61_58_2ear",
+      "brand_group": "e61",
+      "nominal_mm": 58,
+      "precision_tamper_mm": "58.5 ~ 58.55",
+      "basket_id_mm": 58.5,
+      "ear_count": 2,
+      "ear_thickness_mm": "5.7 ~ 6.3",
+      "ear_angle_type": "flat_e61_2ear",
+      "compatible_families": [
+        "e61_58_2ear"
+      ],
+      "incompatible_warnings": [
+        {
+          "target": "gaggia_58_2ear",
+          "level": "danger",
+          "reason_ko": "Gaggia 58mm 포터필터는 귀가 두껍고 각도가 달라 E61 그룹에 무리하게 끼우면 개스킷이 찢어집니다.",
+          "reason_en": "Gaggia 58mm ears are thicker and angled; forcing them into an E61 group damages the gasket."
+        },
+        {
+          "target": "breville_58_3ear",
+          "level": "danger",
+          "reason_ko": "브레빌 58mm는 3귀 구조이므로 E61 2귀와 호환되지 않습니다.",
+          "reason_en": "Breville 58mm uses 3 ears and cannot lock into a 2-ear E61 group."
+        }
+      ],
+      "default_gasket_mm": 8.0,
+      "upgrade_gasket_mm": 8.5,
+      "gasket_note_ko": "E61 표준 8.0mm 실리콘 개스킷 (핸들이 7시로 넘어가면 8.5mm 교체)",
+      "gasket_note_en": "Standard E61 8.0mm silicone gasket (switch to 8.5mm when handle turns past 7 o'clock).",
+      "stock_spout_max_basket_height_mm": 26.5,
+      "shower_screw_protrusion_mm": 0.4,
+      "affiliate_keys": [
+        "normcore_tamper_58_5",
+        "ims_precision_baskets",
+        "espressoparts_silicone_gasket",
+        "amazon_puck_screen_kit"
+      ]
+    },
+    {
+      "id": "izzo_alex_duetto",
+      "brand": "Izzo",
+      "name": "Alex Duetto IV+",
+      "aliases": [
+        "이조 알렉스 듀에토"
+      ],
+      "group_family": "e61_58_2ear",
+      "brand_group": "e61",
+      "nominal_mm": 58,
+      "precision_tamper_mm": "58.5 ~ 58.55",
+      "basket_id_mm": 58.5,
+      "ear_count": 2,
+      "ear_thickness_mm": "5.7 ~ 6.3",
+      "ear_angle_type": "flat_e61_2ear",
+      "compatible_families": [
+        "e61_58_2ear"
+      ],
+      "incompatible_warnings": [
+        {
+          "target": "gaggia_58_2ear",
+          "level": "danger",
+          "reason_ko": "Gaggia 58mm 포터필터는 귀가 두껍고 각도가 달라 E61 그룹에 무리하게 끼우면 개스킷이 찢어집니다.",
+          "reason_en": "Gaggia 58mm ears are thicker and angled; forcing them into an E61 group damages the gasket."
+        },
+        {
+          "target": "breville_58_3ear",
+          "level": "danger",
+          "reason_ko": "브레빌 58mm는 3귀 구조이므로 E61 2귀와 호환되지 않습니다.",
+          "reason_en": "Breville 58mm uses 3 ears and cannot lock into a 2-ear E61 group."
+        }
+      ],
+      "default_gasket_mm": 8.0,
+      "upgrade_gasket_mm": 8.5,
+      "gasket_note_ko": "E61 표준 8.0mm 실리콘 개스킷 (핸들이 7시로 넘어가면 8.5mm 교체)",
+      "gasket_note_en": "Standard E61 8.0mm silicone gasket (switch to 8.5mm when handle turns past 7 o'clock).",
+      "stock_spout_max_basket_height_mm": 26.5,
+      "shower_screw_protrusion_mm": 0.4,
+      "affiliate_keys": [
+        "normcore_tamper_58_5",
+        "ims_precision_baskets",
+        "espressoparts_silicone_gasket",
+        "amazon_puck_screen_kit"
+      ]
+    },
+    {
+      "id": "ascaso_steel_duo",
+      "brand": "Ascaso",
+      "name": "Steel Duo PID (58mm)",
+      "aliases": [
+        "아스카소 스틸 듀오"
+      ],
+      "group_family": "e61_58_2ear",
+      "brand_group": "e61",
+      "nominal_mm": 58,
+      "precision_tamper_mm": "58.5 ~ 58.55",
+      "basket_id_mm": 58.5,
+      "ear_count": 2,
+      "ear_thickness_mm": "5.7 ~ 6.3",
+      "ear_angle_type": "flat_e61_2ear",
+      "compatible_families": [
+        "e61_58_2ear"
+      ],
+      "incompatible_warnings": [
+        {
+          "target": "gaggia_58_2ear",
+          "level": "danger",
+          "reason_ko": "Gaggia 58mm 포터필터는 귀가 두껍고 각도가 달라 E61 그룹에 무리하게 끼우면 개스킷이 찢어집니다.",
+          "reason_en": "Gaggia 58mm ears are thicker and angled; forcing them into an E61 group damages the gasket."
+        },
+        {
+          "target": "breville_58_3ear",
+          "level": "danger",
+          "reason_ko": "브레빌 58mm는 3귀 구조이므로 E61 2귀와 호환되지 않습니다.",
+          "reason_en": "Breville 58mm uses 3 ears and cannot lock into a 2-ear E61 group."
+        }
+      ],
+      "default_gasket_mm": 8.0,
+      "upgrade_gasket_mm": 8.5,
+      "gasket_note_ko": "58mm 2귀 E61 포터필터 장착 가능하나 일부 핸들에서 5시 초반 멈춤이 있을 수 있습니다.",
+      "gasket_note_en": "Accepts 58mm E61 2-ear portafilters; some handles lock slightly right around 5 o'clock.",
+      "stock_spout_max_basket_height_mm": 26.5,
+      "shower_screw_protrusion_mm": 0.7,
+      "affiliate_keys": [
+        "normcore_tamper_58_5",
+        "ims_precision_baskets",
+        "espressoparts_silicone_gasket",
+        "amazon_puck_screen_kit"
+      ]
+    },
+    {
+      "id": "flair_58",
+      "brand": "Flair",
+      "name": "Flair 58 / 58+",
+      "aliases": [
+        "플레어 58",
+        "Flair 58 Plus"
+      ],
+      "group_family": "e61_58_2ear",
+      "brand_group": "e61",
+      "nominal_mm": 58,
+      "precision_tamper_mm": "58.5 ~ 58.55",
+      "basket_id_mm": 58.5,
+      "ear_count": 2,
+      "ear_thickness_mm": "5.7 ~ 6.3",
+      "ear_angle_type": "flat_e61_2ear",
+      "compatible_families": [
+        "e61_58_2ear"
+      ],
+      "incompatible_warnings": [
+        {
+          "target": "gaggia_58_2ear",
+          "level": "danger",
+          "reason_ko": "Gaggia 58mm 포터필터는 귀가 두껍고 각도가 달라 E61 그룹에 무리하게 끼우면 개스킷이 찢어집니다.",
+          "reason_en": "Gaggia 58mm ears are thicker and angled; forcing them into an E61 group damages the gasket."
+        },
+        {
+          "target": "breville_58_3ear",
+          "level": "danger",
+          "reason_ko": "브레빌 58mm는 3귀 구조이므로 E61 2귀와 호환되지 않습니다.",
+          "reason_en": "Breville 58mm uses 3 ears and cannot lock into a 2-ear E61 group."
+        }
+      ],
+      "default_gasket_mm": 0.0,
+      "upgrade_gasket_mm": 0.0,
+      "gasket_note_ko": "범용 E61 58mm 2귀 바스켓·포터필터 호환. 단, 그룹 개스킷 대신 레버 피스톤 O-링 씰을 사용합니다.",
+      "gasket_note_en": "Accepts universal E61 58mm 2-ear portafilters & baskets; uses lever piston O-ring seals instead of a group gasket.",
+      "stock_spout_max_basket_height_mm": 28.5,
+      "shower_screw_protrusion_mm": 0.0,
+      "affiliate_keys": [
+        "normcore_tamper_58_5",
+        "ims_precision_baskets",
+        "espressoparts_silicone_gasket",
+        "amazon_puck_screen_kit"
+      ]
+    },
+    {
+      "id": "rancilio_silvia",
+      "brand": "Rancilio",
+      "name": "Silvia (V1 - V6)",
+      "aliases": [
+        "란실리오 실비아",
+        "Silvia V6"
+      ],
+      "group_family": "rancilio_58_2ear",
+      "brand_group": "gaggia_lm",
+      "nominal_mm": 58,
+      "precision_tamper_mm": "58.5",
+      "basket_id_mm": 58.5,
+      "ear_count": 2,
+      "ear_thickness_mm": "6.0 ~ 6.4",
+      "ear_angle_type": "flat_rancilio_2ear",
+      "compatible_families": [
+        "rancilio_58_2ear"
+      ],
+      "incompatible_warnings": [
+        {
+          "target": "e61_58_2ear",
+          "level": "warn",
+          "reason_ko": "E61 2귀와 지름은 같으나 귀 위치·두께 미세 차이로 5시~7시 각도 편차가 생길 수 있습니다. Rancilio 전용 2귀를 권장합니다.",
+          "reason_en": "Shares 58mm 2-ear layout with E61, but slight ear thickness/tab differences alter lock angle. Prefer Rancilio-spec portafilters."
+        }
+      ],
+      "default_gasket_mm": 8.0,
+      "upgrade_gasket_mm": 8.5,
+      "gasket_note_ko": "Rancilio 58mm 8.0mm 실리콘 개스킷 (V1~V5는 중앙 나사 돌출이 커 헤드스페이스 주의)",
+      "gasket_note_en": "Rancilio 58mm 8.0mm silicone gasket (watch hex screw protrusion on V1-V5).",
+      "stock_spout_max_basket_height_mm": 25.5,
+      "shower_screw_protrusion_mm": 1.5,
+      "affiliate_keys": [
+        "normcore_tamper_58_5",
+        "ims_precision_baskets",
+        "espressoparts_silicone_gasket",
+        "amazon_puck_screen_kit"
+      ]
+    },
+    {
+      "id": "rancilio_silvia_pro_x",
+      "brand": "Rancilio",
+      "name": "Silvia Pro X",
+      "aliases": [
+        "실비아 프로 X"
+      ],
+      "group_family": "rancilio_58_2ear",
+      "brand_group": "gaggia_lm",
+      "nominal_mm": 58,
+      "precision_tamper_mm": "58.5",
+      "basket_id_mm": 58.5,
+      "ear_count": 2,
+      "ear_thickness_mm": "6.0 ~ 6.4",
+      "ear_angle_type": "flat_rancilio_2ear",
+      "compatible_families": [
+        "rancilio_58_2ear"
+      ],
+      "incompatible_warnings": [
+        {
+          "target": "e61_58_2ear",
+          "level": "warn",
+          "reason_ko": "E61 2귀와 지름은 같으나 귀 위치·두께 미세 차이로 5시~7시 각도 편차가 생길 수 있습니다. Rancilio 전용 2귀를 권장합니다.",
+          "reason_en": "Shares 58mm 2-ear layout with E61, but slight ear thickness/tab differences alter lock angle. Prefer Rancilio-spec portafilters."
+        }
+      ],
+      "default_gasket_mm": 8.0,
+      "upgrade_gasket_mm": 8.5,
+      "gasket_note_ko": "Rancilio 58mm 8.0mm 실리콘 개스킷 (V1~V5는 중앙 나사 돌출이 커 헤드스페이스 주의)",
+      "gasket_note_en": "Rancilio 58mm 8.0mm silicone gasket (watch hex screw protrusion on V1-V5).",
+      "stock_spout_max_basket_height_mm": 25.5,
+      "shower_screw_protrusion_mm": 0.6,
+      "affiliate_keys": [
+        "normcore_tamper_58_5",
+        "ims_precision_baskets",
+        "espressoparts_silicone_gasket",
+        "amazon_puck_screen_kit"
+      ]
+    },
+    {
+      "id": "nuova_simonelli_oscar2",
+      "brand": "Nuova Simonelli",
+      "name": "Oscar II",
+      "aliases": [
+        "오스카 2",
+        "누오바 시모넬리 오스카"
+      ],
+      "group_family": "ns_58_2ear",
+      "brand_group": "gaggia_lm",
+      "nominal_mm": 58,
+      "precision_tamper_mm": "58.5 ~ 58.55",
+      "basket_id_mm": 58.5,
+      "ear_count": 2,
+      "ear_thickness_mm": "6.0",
+      "ear_angle_type": "angled_ns_2ear",
+      "compatible_families": [
+        "ns_58_2ear"
+      ],
+      "incompatible_warnings": [
+        {
+          "target": "e61_58_2ear",
+          "level": "warn",
+          "reason_ko": "Nuova Simonelli / Victoria Arduino는 고유 경사각 2귀를 사용해 일부 E61 포터필터가 4시에서 멈출 수 있습니다.",
+          "reason_en": "Nuova Simonelli / VA groups use angled tabs; generic E61 handles may bind early at 4 o'clock."
+        }
+      ],
+      "default_gasket_mm": 8.0,
+      "upgrade_gasket_mm": 8.5,
+      "gasket_note_ko": "Nuova Simonelli / VA 58mm 실리콘 개스킷 (8.0mm 기본 / 8.5mm 보정)",
+      "gasket_note_en": "Nuova Simonelli / VA 58mm silicone gasket (8.0mm standard / 8.5mm oversize).",
+      "stock_spout_max_basket_height_mm": 26.5,
+      "shower_screw_protrusion_mm": 0.5,
+      "affiliate_keys": [
+        "normcore_tamper_58_5",
+        "ims_precision_baskets",
+        "espressoparts_silicone_gasket",
+        "amazon_puck_screen_kit"
+      ]
+    },
+    {
+      "id": "nuova_simonelli_musica",
+      "brand": "Nuova Simonelli",
+      "name": "Musica",
+      "aliases": [
+        "무지카"
+      ],
+      "group_family": "ns_58_2ear",
+      "brand_group": "gaggia_lm",
+      "nominal_mm": 58,
+      "precision_tamper_mm": "58.5 ~ 58.55",
+      "basket_id_mm": 58.5,
+      "ear_count": 2,
+      "ear_thickness_mm": "6.0",
+      "ear_angle_type": "angled_ns_2ear",
+      "compatible_families": [
+        "ns_58_2ear"
+      ],
+      "incompatible_warnings": [
+        {
+          "target": "e61_58_2ear",
+          "level": "warn",
+          "reason_ko": "Nuova Simonelli / Victoria Arduino는 고유 경사각 2귀를 사용해 일부 E61 포터필터가 4시에서 멈출 수 있습니다.",
+          "reason_en": "Nuova Simonelli / VA groups use angled tabs; generic E61 handles may bind early at 4 o'clock."
+        }
+      ],
+      "default_gasket_mm": 8.0,
+      "upgrade_gasket_mm": 8.5,
+      "gasket_note_ko": "Nuova Simonelli / VA 58mm 실리콘 개스킷 (8.0mm 기본 / 8.5mm 보정)",
+      "gasket_note_en": "Nuova Simonelli / VA 58mm silicone gasket (8.0mm standard / 8.5mm oversize).",
+      "stock_spout_max_basket_height_mm": 26.5,
+      "shower_screw_protrusion_mm": 0.5,
+      "affiliate_keys": [
+        "normcore_tamper_58_5",
+        "ims_precision_baskets",
+        "espressoparts_silicone_gasket",
+        "amazon_puck_screen_kit"
+      ]
+    },
+    {
+      "id": "nuova_simonelli_appia",
+      "brand": "Nuova Simonelli",
+      "name": "Appia Life Compact",
+      "aliases": [
+        "아피아 라이프"
+      ],
+      "group_family": "ns_58_2ear",
+      "brand_group": "gaggia_lm",
+      "nominal_mm": 58,
+      "precision_tamper_mm": "58.5 ~ 58.55",
+      "basket_id_mm": 58.5,
+      "ear_count": 2,
+      "ear_thickness_mm": "6.0",
+      "ear_angle_type": "angled_ns_2ear",
+      "compatible_families": [
+        "ns_58_2ear"
+      ],
+      "incompatible_warnings": [
+        {
+          "target": "e61_58_2ear",
+          "level": "warn",
+          "reason_ko": "Nuova Simonelli / Victoria Arduino는 고유 경사각 2귀를 사용해 일부 E61 포터필터가 4시에서 멈출 수 있습니다.",
+          "reason_en": "Nuova Simonelli / VA groups use angled tabs; generic E61 handles may bind early at 4 o'clock."
+        }
+      ],
+      "default_gasket_mm": 8.0,
+      "upgrade_gasket_mm": 8.5,
+      "gasket_note_ko": "Nuova Simonelli / VA 58mm 실리콘 개스킷 (8.0mm 기본 / 8.5mm 보정)",
+      "gasket_note_en": "Nuova Simonelli / VA 58mm silicone gasket (8.0mm standard / 8.5mm oversize).",
+      "stock_spout_max_basket_height_mm": 26.5,
+      "shower_screw_protrusion_mm": 0.5,
+      "affiliate_keys": [
+        "normcore_tamper_58_5",
+        "ims_precision_baskets",
+        "espressoparts_silicone_gasket",
+        "amazon_puck_screen_kit"
+      ]
+    },
+    {
+      "id": "victoria_arduino_prima",
+      "brand": "Victoria Arduino",
+      "name": "Eagle One Prima",
+      "aliases": [
+        "이글원 프리마",
+        "VA Prima"
+      ],
+      "group_family": "ns_58_2ear",
+      "brand_group": "gaggia_lm",
+      "nominal_mm": 58,
+      "precision_tamper_mm": "58.5 ~ 58.55",
+      "basket_id_mm": 58.5,
+      "ear_count": 2,
+      "ear_thickness_mm": "6.0",
+      "ear_angle_type": "angled_ns_2ear",
+      "compatible_families": [
+        "ns_58_2ear"
+      ],
+      "incompatible_warnings": [
+        {
+          "target": "e61_58_2ear",
+          "level": "warn",
+          "reason_ko": "Nuova Simonelli / Victoria Arduino는 고유 경사각 2귀를 사용해 일부 E61 포터필터가 4시에서 멈출 수 있습니다.",
+          "reason_en": "Nuova Simonelli / VA groups use angled tabs; generic E61 handles may bind early at 4 o'clock."
+        }
+      ],
+      "default_gasket_mm": 8.0,
+      "upgrade_gasket_mm": 8.5,
+      "gasket_note_ko": "Nuova Simonelli / VA 58mm 실리콘 개스킷 (8.0mm 기본 / 8.5mm 보정)",
+      "gasket_note_en": "Nuova Simonelli / VA 58mm silicone gasket (8.0mm standard / 8.5mm oversize).",
+      "stock_spout_max_basket_height_mm": 26.5,
+      "shower_screw_protrusion_mm": 0.4,
+      "affiliate_keys": [
+        "normcore_tamper_58_5",
+        "ims_precision_baskets",
+        "espressoparts_silicone_gasket",
+        "amazon_puck_screen_kit"
+      ]
+    },
+    {
+      "id": "lelit_anna",
+      "brand": "Lelit",
+      "name": "Anna (PL41TEM / PL41LEM)",
+      "aliases": [
+        "레릿 안나",
+        "PL41TEM",
+        "PL41LEM"
+      ],
+      "group_family": "lelit_57_2ear",
+      "brand_group": "lelit",
+      "nominal_mm": 57,
+      "precision_tamper_mm": "57.35",
+      "basket_id_mm": 57.35,
+      "ear_count": 2,
+      "ear_thickness_mm": "5.8",
+      "ear_angle_type": "flat_lelit57_2ear",
+      "compatible_families": [
+        "lelit_57_2ear"
+      ],
+      "incompatible_warnings": [
+        {
+          "target": "e61_58_2ear",
+          "level": "danger",
+          "reason_ko": "58mm 탬퍼·바스켓·포터필터와 1mm 차이로 절대 호환되지 않습니다. 반드시 Lelit 57mm(57.35mm 탬퍼) 전용을 선택하세요.",
+          "reason_en": "Incompatible with 58mm accessories by 1mm. Only Lelit 57mm portafilters, baskets, and 57.35mm tampers fit."
+        }
+      ],
+      "default_gasket_mm": 8.0,
+      "upgrade_gasket_mm": 8.5,
+      "gasket_note_ko": "Lelit 57mm(PL41/PL81/PL82) 전용 개스킷",
+      "gasket_note_en": "Lelit 57mm (PL41/PL81/PL82) dedicated group gasket.",
+      "stock_spout_max_basket_height_mm": 24.5,
+      "shower_screw_protrusion_mm": 1.1,
+      "affiliate_keys": [
+        "ims_precision_baskets",
+        "espressoparts_silicone_gasket",
+        "amazon_puck_screen_kit"
+      ]
+    },
+    {
+      "id": "lelit_grace",
+      "brand": "Lelit",
+      "name": "Grace (PL81T)",
+      "aliases": [
+        "레릿 그레이스",
+        "PL81T"
+      ],
+      "group_family": "lelit_57_2ear",
+      "brand_group": "lelit",
+      "nominal_mm": 57,
+      "precision_tamper_mm": "57.35",
+      "basket_id_mm": 57.35,
+      "ear_count": 2,
+      "ear_thickness_mm": "5.8",
+      "ear_angle_type": "flat_lelit57_2ear",
+      "compatible_families": [
+        "lelit_57_2ear"
+      ],
+      "incompatible_warnings": [
+        {
+          "target": "e61_58_2ear",
+          "level": "danger",
+          "reason_ko": "58mm 탬퍼·바스켓·포터필터와 1mm 차이로 절대 호환되지 않습니다. 반드시 Lelit 57mm(57.35mm 탬퍼) 전용을 선택하세요.",
+          "reason_en": "Incompatible with 58mm accessories by 1mm. Only Lelit 57mm portafilters, baskets, and 57.35mm tampers fit."
+        }
+      ],
+      "default_gasket_mm": 8.0,
+      "upgrade_gasket_mm": 8.5,
+      "gasket_note_ko": "Lelit 57mm(PL41/PL81/PL82) 전용 개스킷",
+      "gasket_note_en": "Lelit 57mm (PL41/PL81/PL82) dedicated group gasket.",
+      "stock_spout_max_basket_height_mm": 24.5,
+      "shower_screw_protrusion_mm": 1.1,
+      "affiliate_keys": [
+        "ims_precision_baskets",
+        "espressoparts_silicone_gasket",
+        "amazon_puck_screen_kit"
+      ]
+    },
+    {
+      "id": "lelit_anita",
+      "brand": "Lelit",
+      "name": "Anita (PL042TEMD)",
+      "aliases": [
+        "레릿 아니타",
+        "PL042TEMD"
+      ],
+      "group_family": "lelit_57_2ear",
+      "brand_group": "lelit",
+      "nominal_mm": 57,
+      "precision_tamper_mm": "57.35",
+      "basket_id_mm": 57.35,
+      "ear_count": 2,
+      "ear_thickness_mm": "5.8",
+      "ear_angle_type": "flat_lelit57_2ear",
+      "compatible_families": [
+        "lelit_57_2ear"
+      ],
+      "incompatible_warnings": [
+        {
+          "target": "e61_58_2ear",
+          "level": "danger",
+          "reason_ko": "58mm 탬퍼·바스켓·포터필터와 1mm 차이로 절대 호환되지 않습니다. 반드시 Lelit 57mm(57.35mm 탬퍼) 전용을 선택하세요.",
+          "reason_en": "Incompatible with 58mm accessories by 1mm. Only Lelit 57mm portafilters, baskets, and 57.35mm tampers fit."
+        }
+      ],
+      "default_gasket_mm": 8.0,
+      "upgrade_gasket_mm": 8.5,
+      "gasket_note_ko": "Lelit 57mm(PL41/PL81/PL82) 전용 개스킷",
+      "gasket_note_en": "Lelit 57mm (PL41/PL81/PL82) dedicated group gasket.",
+      "stock_spout_max_basket_height_mm": 24.5,
+      "shower_screw_protrusion_mm": 1.1,
+      "affiliate_keys": [
+        "ims_precision_baskets",
+        "espressoparts_silicone_gasket",
+        "amazon_puck_screen_kit"
+      ]
+    },
+    {
+      "id": "lelit_diana",
+      "brand": "Lelit",
+      "name": "Diana (PL60R1)",
+      "aliases": [
+        "레릿 다이애나",
+        "PL60R1"
+      ],
+      "group_family": "lelit_57_2ear",
+      "brand_group": "lelit",
+      "nominal_mm": 57,
+      "precision_tamper_mm": "57.35",
+      "basket_id_mm": 57.35,
+      "ear_count": 2,
+      "ear_thickness_mm": "5.8",
+      "ear_angle_type": "flat_lelit57_2ear",
+      "compatible_families": [
+        "lelit_57_2ear"
+      ],
+      "incompatible_warnings": [
+        {
+          "target": "e61_58_2ear",
+          "level": "danger",
+          "reason_ko": "58mm 탬퍼·바스켓·포터필터와 1mm 차이로 절대 호환되지 않습니다. 반드시 Lelit 57mm(57.35mm 탬퍼) 전용을 선택하세요.",
+          "reason_en": "Incompatible with 58mm accessories by 1mm. Only Lelit 57mm portafilters, baskets, and 57.35mm tampers fit."
+        }
+      ],
+      "default_gasket_mm": 8.0,
+      "upgrade_gasket_mm": 8.5,
+      "gasket_note_ko": "Lelit 57mm(PL41/PL81/PL82) 전용 개스킷",
+      "gasket_note_en": "Lelit 57mm (PL41/PL81/PL82) dedicated group gasket.",
+      "stock_spout_max_basket_height_mm": 24.5,
+      "shower_screw_protrusion_mm": 1.1,
+      "affiliate_keys": [
+        "ims_precision_baskets",
+        "espressoparts_silicone_gasket",
+        "amazon_puck_screen_kit"
+      ]
+    },
+    {
+      "id": "lelit_kate",
+      "brand": "Lelit",
+      "name": "Kate (PL82T)",
+      "aliases": [
+        "레릿 케이트",
+        "PL82T"
+      ],
+      "group_family": "lelit_57_2ear",
+      "brand_group": "lelit",
+      "nominal_mm": 57,
+      "precision_tamper_mm": "57.35",
+      "basket_id_mm": 57.35,
+      "ear_count": 2,
+      "ear_thickness_mm": "5.8",
+      "ear_angle_type": "flat_lelit57_2ear",
+      "compatible_families": [
+        "lelit_57_2ear"
+      ],
+      "incompatible_warnings": [
+        {
+          "target": "e61_58_2ear",
+          "level": "danger",
+          "reason_ko": "58mm 탬퍼·바스켓·포터필터와 1mm 차이로 절대 호환되지 않습니다. 반드시 Lelit 57mm(57.35mm 탬퍼) 전용을 선택하세요.",
+          "reason_en": "Incompatible with 58mm accessories by 1mm. Only Lelit 57mm portafilters, baskets, and 57.35mm tampers fit."
+        }
+      ],
+      "default_gasket_mm": 8.0,
+      "upgrade_gasket_mm": 8.5,
+      "gasket_note_ko": "Lelit 57mm(PL41/PL81/PL82) 전용 개스킷",
+      "gasket_note_en": "Lelit 57mm (PL41/PL81/PL82) dedicated group gasket.",
+      "stock_spout_max_basket_height_mm": 24.5,
+      "shower_screw_protrusion_mm": 1.1,
+      "affiliate_keys": [
+        "ims_precision_baskets",
+        "espressoparts_silicone_gasket",
+        "amazon_puck_screen_kit"
+      ]
+    },
+    {
+      "id": "delonghi_dedica_ec685",
+      "brand": "De'Longhi",
+      "name": "Dedica (EC685)",
+      "aliases": [
+        "드롱기 데디카",
+        "EC685",
+        "EC680"
+      ],
+      "group_family": "delonghi_51_3ear",
+      "brand_group": "delonghi_other",
+      "nominal_mm": 51,
+      "precision_tamper_mm": "51.0 ~ 51.3",
+      "basket_id_mm": 51.5,
+      "ear_count": 3,
+      "ear_thickness_mm": "4.2",
+      "ear_angle_type": "radial_120_51_3ear",
+      "compatible_families": [
+        "delonghi_51_3ear"
+      ],
+      "incompatible_warnings": [
+        {
+          "target": "delonghi_51_2ear",
+          "level": "danger",
+          "reason_ko": "같은 드롱기 51mm라도 Dedica(3귀)와 Stilosa/ECP(2귀)는 포터필터가 전혀 호환되지 않습니다.",
+          "reason_en": "Even within De'Longhi 51mm, Dedica (3-ear) and Stilosa/ECP (2-ear) portafilters are not interchangeable."
+        },
+        {
+          "target": "breville_54_3ear",
+          "level": "danger",
+          "reason_ko": "브레빌 54mm 3귀와는 지름(51mm vs 54mm)이 달라 장착할 수 없습니다.",
+          "reason_en": "51mm 3-ear cannot fit Breville 54mm 3-ear groups."
+        }
+      ],
+      "default_gasket_mm": 8.0,
+      "upgrade_gasket_mm": 8.5,
+      "gasket_note_ko": "51mm 3귀 전용 실리콘 개스킷 (장착 전 링 외경·두께 확인 필수)",
+      "gasket_note_en": "51mm 3-ear silicone group seal ring.",
+      "stock_spout_max_basket_height_mm": 24.0,
+      "shower_screw_protrusion_mm": 0.9,
+      "affiliate_keys": [
+        "ims_precision_baskets",
+        "amazon_puck_screen_kit"
+      ]
+    },
+    {
+      "id": "delonghi_dedica_arte",
+      "brand": "De'Longhi",
+      "name": "Dedica Arte (EC885)",
+      "aliases": [
+        "데디카 아르테",
+        "EC885"
+      ],
+      "group_family": "delonghi_51_3ear",
+      "brand_group": "delonghi_other",
+      "nominal_mm": 51,
+      "precision_tamper_mm": "51.0 ~ 51.3",
+      "basket_id_mm": 51.5,
+      "ear_count": 3,
+      "ear_thickness_mm": "4.2",
+      "ear_angle_type": "radial_120_51_3ear",
+      "compatible_families": [
+        "delonghi_51_3ear"
+      ],
+      "incompatible_warnings": [
+        {
+          "target": "delonghi_51_2ear",
+          "level": "danger",
+          "reason_ko": "같은 드롱기 51mm라도 Dedica(3귀)와 Stilosa/ECP(2귀)는 포터필터가 전혀 호환되지 않습니다.",
+          "reason_en": "Even within De'Longhi 51mm, Dedica (3-ear) and Stilosa/ECP (2-ear) portafilters are not interchangeable."
+        },
+        {
+          "target": "breville_54_3ear",
+          "level": "danger",
+          "reason_ko": "브레빌 54mm 3귀와는 지름(51mm vs 54mm)이 달라 장착할 수 없습니다.",
+          "reason_en": "51mm 3-ear cannot fit Breville 54mm 3-ear groups."
+        }
+      ],
+      "default_gasket_mm": 8.0,
+      "upgrade_gasket_mm": 8.5,
+      "gasket_note_ko": "51mm 3귀 전용 실리콘 개스킷 (장착 전 링 외경·두께 확인 필수)",
+      "gasket_note_en": "51mm 3-ear silicone group seal ring.",
+      "stock_spout_max_basket_height_mm": 24.0,
+      "shower_screw_protrusion_mm": 0.9,
+      "affiliate_keys": [
+        "ims_precision_baskets",
+        "amazon_puck_screen_kit"
+      ]
+    },
+    {
+      "id": "delonghi_la_specialista_arte",
+      "brand": "De'Longhi",
+      "name": "La Specialista Arte (EC9155)",
+      "aliases": [
+        "라 스페셜리스타 아르테",
+        "EC9155"
+      ],
+      "group_family": "delonghi_51_3ear",
+      "brand_group": "delonghi_other",
+      "nominal_mm": 51,
+      "precision_tamper_mm": "51.0 ~ 51.3",
+      "basket_id_mm": 51.5,
+      "ear_count": 3,
+      "ear_thickness_mm": "4.2",
+      "ear_angle_type": "radial_120_51_3ear",
+      "compatible_families": [
+        "delonghi_51_3ear"
+      ],
+      "incompatible_warnings": [
+        {
+          "target": "delonghi_51_2ear",
+          "level": "danger",
+          "reason_ko": "같은 드롱기 51mm라도 Dedica(3귀)와 Stilosa/ECP(2귀)는 포터필터가 전혀 호환되지 않습니다.",
+          "reason_en": "Even within De'Longhi 51mm, Dedica (3-ear) and Stilosa/ECP (2-ear) portafilters are not interchangeable."
+        },
+        {
+          "target": "breville_54_3ear",
+          "level": "danger",
+          "reason_ko": "브레빌 54mm 3귀와는 지름(51mm vs 54mm)이 달라 장착할 수 없습니다.",
+          "reason_en": "51mm 3-ear cannot fit Breville 54mm 3-ear groups."
+        }
+      ],
+      "default_gasket_mm": 8.0,
+      "upgrade_gasket_mm": 8.5,
+      "gasket_note_ko": "51mm 3귀 전용 실리콘 개스킷 (장착 전 링 외경·두께 확인 필수)",
+      "gasket_note_en": "51mm 3-ear silicone group seal ring.",
+      "stock_spout_max_basket_height_mm": 24.0,
+      "shower_screw_protrusion_mm": 0.9,
+      "affiliate_keys": [
+        "ims_precision_baskets",
+        "amazon_puck_screen_kit"
+      ]
+    },
+    {
+      "id": "delonghi_stilosa_ec260",
+      "brand": "De'Longhi",
+      "name": "Stilosa (EC260)",
+      "aliases": [
+        "드롱기 스틸로사",
+        "EC260"
+      ],
+      "group_family": "delonghi_51_2ear",
+      "brand_group": "delonghi_other",
+      "nominal_mm": 51,
+      "precision_tamper_mm": "51.0 ~ 51.3",
+      "basket_id_mm": 51.5,
+      "ear_count": 2,
+      "ear_thickness_mm": "4.5",
+      "ear_angle_type": "flat_51_2ear",
+      "compatible_families": [
+        "delonghi_51_2ear"
+      ],
+      "incompatible_warnings": [
+        {
+          "target": "delonghi_51_3ear",
+          "level": "danger",
+          "reason_ko": "Dedica EC685(3귀)용 포터필터는 Stilosa/ECP(2귀) 그룹에 잠기지 않습니다.",
+          "reason_en": "Dedica EC685 3-ear portafilters cannot lock into Stilosa/ECP 2-ear groups."
+        }
+      ],
+      "default_gasket_mm": 8.0,
+      "upgrade_gasket_mm": 8.5,
+      "gasket_note_ko": "De'Longhi Stilosa / ECP 51mm 2귀 전용 고무·실리콘 개스킷",
+      "gasket_note_en": "De'Longhi Stilosa / ECP 51mm 2-ear group gasket.",
+      "stock_spout_max_basket_height_mm": 23.5,
+      "shower_screw_protrusion_mm": 1.0,
+      "affiliate_keys": [
+        "ims_precision_baskets",
+        "amazon_puck_screen_kit"
+      ]
+    },
+    {
+      "id": "delonghi_ecp3420",
+      "brand": "De'Longhi",
+      "name": "ECP3420 / ECP3630",
+      "aliases": [
+        "ECP3420",
+        "ECP3630",
+        "ECP3220"
+      ],
+      "group_family": "delonghi_51_2ear",
+      "brand_group": "delonghi_other",
+      "nominal_mm": 51,
+      "precision_tamper_mm": "51.0 ~ 51.3",
+      "basket_id_mm": 51.5,
+      "ear_count": 2,
+      "ear_thickness_mm": "4.5",
+      "ear_angle_type": "flat_51_2ear",
+      "compatible_families": [
+        "delonghi_51_2ear"
+      ],
+      "incompatible_warnings": [
+        {
+          "target": "delonghi_51_3ear",
+          "level": "danger",
+          "reason_ko": "Dedica EC685(3귀)용 포터필터는 Stilosa/ECP(2귀) 그룹에 잠기지 않습니다.",
+          "reason_en": "Dedica EC685 3-ear portafilters cannot lock into Stilosa/ECP 2-ear groups."
+        }
+      ],
+      "default_gasket_mm": 8.0,
+      "upgrade_gasket_mm": 8.5,
+      "gasket_note_ko": "De'Longhi Stilosa / ECP 51mm 2귀 전용 고무·실리콘 개스킷",
+      "gasket_note_en": "De'Longhi Stilosa / ECP 51mm 2-ear group gasket.",
+      "stock_spout_max_basket_height_mm": 23.5,
+      "shower_screw_protrusion_mm": 1.0,
+      "affiliate_keys": [
+        "ims_precision_baskets",
+        "amazon_puck_screen_kit"
+      ]
+    },
+    {
+      "id": "casabrews_cm5418",
+      "brand": "Casabrews",
+      "name": "CM5418 (51mm 3-Ear)",
+      "aliases": [
+        "카사브루스",
+        "CM5418"
+      ],
+      "group_family": "delonghi_51_3ear",
+      "brand_group": "delonghi_other",
+      "nominal_mm": 51,
+      "precision_tamper_mm": "51.0 ~ 51.3",
+      "basket_id_mm": 51.5,
+      "ear_count": 3,
+      "ear_thickness_mm": "4.2",
+      "ear_angle_type": "radial_120_51_3ear",
+      "compatible_families": [
+        "delonghi_51_3ear"
+      ],
+      "incompatible_warnings": [
+        {
+          "target": "delonghi_51_2ear",
+          "level": "danger",
+          "reason_ko": "같은 드롱기 51mm라도 Dedica(3귀)와 Stilosa/ECP(2귀)는 포터필터가 전혀 호환되지 않습니다.",
+          "reason_en": "Even within De'Longhi 51mm, Dedica (3-ear) and Stilosa/ECP (2-ear) portafilters are not interchangeable."
+        },
+        {
+          "target": "breville_54_3ear",
+          "level": "danger",
+          "reason_ko": "브레빌 54mm 3귀와는 지름(51mm vs 54mm)이 달라 장착할 수 없습니다.",
+          "reason_en": "51mm 3-ear cannot fit Breville 54mm 3-ear groups."
+        }
+      ],
+      "default_gasket_mm": 8.0,
+      "upgrade_gasket_mm": 8.5,
+      "gasket_note_ko": "51mm 3귀 전용 실리콘 개스킷 (장착 전 링 외경·두께 확인 필수)",
+      "gasket_note_en": "51mm 3-ear silicone group seal ring.",
+      "stock_spout_max_basket_height_mm": 24.0,
+      "shower_screw_protrusion_mm": 0.9,
+      "affiliate_keys": [
+        "ims_precision_baskets",
+        "amazon_puck_screen_kit"
+      ]
+    },
+    {
+      "id": "hibrew_h10a",
+      "brand": "HiBREW",
+      "name": "H10A (58mm 3-Ear)",
+      "aliases": [
+        "하이브루 H10A"
+      ],
+      "group_family": "hibrew_58_3ear",
+      "brand_group": "delonghi_other",
+      "nominal_mm": 58,
+      "precision_tamper_mm": "58.5",
+      "basket_id_mm": 58.5,
+      "ear_count": 3,
+      "ear_thickness_mm": "5.5",
+      "ear_angle_type": "radial_120_58_hibrew",
+      "compatible_families": [
+        "hibrew_58_3ear"
+      ],
+      "incompatible_warnings": [
+        {
+          "target": "e61_58_2ear",
+          "level": "danger",
+          "reason_ko": "58mm 3귀 규격이므로 E61/Gaggia 2귀 포터필터와 호환되지 않습니다.",
+          "reason_en": "Uses a 58mm 3-ear ring; incompatible with 2-ear E61 or Gaggia portafilters."
+        }
+      ],
+      "default_gasket_mm": 8.0,
+      "upgrade_gasket_mm": 8.5,
+      "gasket_note_ko": "HiBREW H10A 58mm 3귀 전용 실리콘 개스킷",
+      "gasket_note_en": "HiBREW H10A 58mm 3-ear silicone gasket.",
+      "stock_spout_max_basket_height_mm": 25.0,
+      "shower_screw_protrusion_mm": 0.8,
+      "affiliate_keys": [
+        "normcore_tamper_58_5",
+        "ims_precision_baskets",
+        "amazon_puck_screen_kit"
+      ]
+    },
+    {
+      "id": "hibrew_h10b",
+      "brand": "HiBREW",
+      "name": "H10B (51mm 3-Ear)",
+      "aliases": [
+        "하이브루 H10B"
+      ],
+      "group_family": "delonghi_51_3ear",
+      "brand_group": "delonghi_other",
+      "nominal_mm": 51,
+      "precision_tamper_mm": "51.0 ~ 51.3",
+      "basket_id_mm": 51.5,
+      "ear_count": 3,
+      "ear_thickness_mm": "4.2",
+      "ear_angle_type": "radial_120_51_3ear",
+      "compatible_families": [
+        "delonghi_51_3ear"
+      ],
+      "incompatible_warnings": [
+        {
+          "target": "delonghi_51_2ear",
+          "level": "danger",
+          "reason_ko": "같은 드롱기 51mm라도 Dedica(3귀)와 Stilosa/ECP(2귀)는 포터필터가 전혀 호환되지 않습니다.",
+          "reason_en": "Even within De'Longhi 51mm, Dedica (3-ear) and Stilosa/ECP (2-ear) portafilters are not interchangeable."
+        },
+        {
+          "target": "breville_54_3ear",
+          "level": "danger",
+          "reason_ko": "브레빌 54mm 3귀와는 지름(51mm vs 54mm)이 달라 장착할 수 없습니다.",
+          "reason_en": "51mm 3-ear cannot fit Breville 54mm 3-ear groups."
+        }
+      ],
+      "default_gasket_mm": 8.0,
+      "upgrade_gasket_mm": 8.5,
+      "gasket_note_ko": "51mm 3귀 전용 실리콘 개스킷 (장착 전 링 외경·두께 확인 필수)",
+      "gasket_note_en": "51mm 3-ear silicone group seal ring.",
+      "stock_spout_max_basket_height_mm": 24.0,
+      "shower_screw_protrusion_mm": 0.9,
+      "affiliate_keys": [
+        "ims_precision_baskets",
+        "amazon_puck_screen_kit"
+      ]
+    },
+    {
+      "id": "flair_neo_classic",
+      "brand": "Flair",
+      "name": "Neo / Classic (40mm Lever)",
+      "aliases": [
+        "플레어 네오",
+        "플레어 클래식"
+      ],
+      "group_family": "entry_40_lever",
+      "brand_group": "delonghi_other",
+      "nominal_mm": 40,
+      "precision_tamper_mm": "39.5",
+      "basket_id_mm": 40.0,
+      "ear_count": 0,
+      "ear_thickness_mm": "0.0",
+      "ear_angle_type": "drop_in_lever_chamber",
+      "compatible_families": [
+        "entry_40_lever"
+      ],
+      "incompatible_warnings": [
+        {
+          "target": "e61_58_2ear",
+          "level": "danger",
+          "reason_ko": "Flair Neo/Classic은 걸쇠형 포터필터가 아닌 40mm 독립 레버 챔버를 사용합니다. 51/54/58mm 부품과 호환되지 않습니다.",
+          "reason_en": "Flair Neo/Classic uses a drop-in 40mm lever chamber with no bayonet ears; incompatible with 51/54/58mm hardware."
+        }
+      ],
+      "default_gasket_mm": 0.0,
+      "upgrade_gasket_mm": 0.0,
+      "gasket_note_ko": "걸쇠형 개스킷 대신 플런저 O-링 씰을 사용하는 수동 레버 구조입니다.",
+      "gasket_note_en": "Uses manual plunger O-ring seals rather than a bayonet group gasket.",
+      "stock_spout_max_basket_height_mm": 26.0,
+      "shower_screw_protrusion_mm": 0.0,
+      "affiliate_keys": [
+        "amazon_puck_screen_kit"
+      ]
+    }
+  ],
+  "updated_at": "2026-12-28T12:18:03Z"
+}

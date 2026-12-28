@@ -1,0 +1,4 @@
+# Phase 2 Custom Domain Template for LugFit & DialBook Studio
+# Copy this file to `CNAME` inside `dist/` only after DNS A/CNAME records
+# point to GitHub Pages (185.199.108.153 .. 185.199.111.153) and TLS is verified.
+lugfitdialbook.com

@@ -1,0 +1,141 @@
+{
+  "version": "2026.12.28",
+  "baskets": [
+    {
+      "id": "18g_24",
+      "label_ko": "18g 표준 (높이 24.0mm)",
+      "label_en": "18g Standard (24.0mm)",
+      "height_mm": 24.0,
+      "recommended_dose_g": 18.0
+    },
+    {
+      "id": "20g_26",
+      "label_ko": "20g 정밀 IMS/VST (높이 26.0mm)",
+      "label_en": "20g Precision IMS/VST (26.0mm)",
+      "height_mm": 26.0,
+      "recommended_dose_g": 20.0
+    },
+    {
+      "id": "22g_28",
+      "label_ko": "22g 대용량 (높이 28.0mm)",
+      "label_en": "22g Triple/Deep (28.0mm)",
+      "height_mm": 28.0,
+      "recommended_dose_g": 22.0
+    },
+    {
+      "id": "custom",
+      "label_ko": "직접 높이 지정 (22.0~28.5mm)",
+      "label_en": "Custom Height (22.0-28.5mm)",
+      "height_mm": 25.0,
+      "recommended_dose_g": 18.5
+    }
+  ],
+  "roast_levels": [
+    {
+      "id": "light",
+      "label_ko": "약배전 (라이트)",
+      "label_en": "Light Roast",
+      "density_factor": 0.92,
+      "note_ko": "밀도가 높아 같은 무게라도 부피가 작습니다.",
+      "note_en": "High bean density occupies less vertical volume per gram."
+    },
+    {
+      "id": "medium",
+      "label_ko": "중배전 (미디엄)",
+      "label_en": "Medium Roast",
+      "density_factor": 1.0,
+      "note_ko": "표준 에스프레소 부피 기준(1.22 mm/g)입니다.",
+      "note_en": "Baseline espresso puck volume (1.22 mm/g)."
+    },
+    {
+      "id": "dark",
+      "label_ko": "강배전 (다크)",
+      "label_en": "Dark Roast",
+      "density_factor": 1.12,
+      "note_ko": "밀도가 낮아 같은 무게여도 부피가 크게 부풀어 오릅니다.",
+      "note_en": "Lower density puffs up more and consumes extra upper clearance."
+    }
+  ],
+  "puck_screens": [
+    {
+      "id": "none",
+      "thickness_mm": 0.0,
+      "label_ko": "사용 안 함 (0mm)",
+      "label_en": "None (0mm)"
+    },
+    {
+      "id": "thin_1_0",
+      "thickness_mm": 1.0,
+      "label_ko": "얇은 메쉬 (1.0mm)",
+      "label_en": "Thin Mesh (1.0mm)"
+    },
+    {
+      "id": "std_1_7",
+      "thickness_mm": 1.7,
+      "label_ko": "표준 소결 (1.7mm)",
+      "label_en": "Standard Sintered (1.7mm)"
+    }
+  ],
+  "headspace_formula": {
+    "base_mm_per_g": 1.22,
+    "diameter_reference_mm": 58.0,
+    "ideal_min_mm": 2.0,
+    "ideal_max_mm": 3.5,
+    "tight_min_mm": 1.5
+  },
+  "grinders": [
+    {
+      "id": "df64",
+      "name": "DF64 (Gen 1 / Gen 2)",
+      "burr_ko": "64mm 플랫버",
+      "burr_en": "64mm Flat Burr",
+      "ranges": {
+        "light": "10 ~ 13",
+        "medium": "13 ~ 16",
+        "dark": "16 ~ 19"
+      },
+      "note_ko": "0점(버 터치 지점) 보정 편차가 있을 수 있으므로 첫 샷은 중간값에서 시작하세요.",
+      "note_en": "Zero-point calibration varies slightly by unit; start at the midpoint of the range."
+    },
+    {
+      "id": "niche_zero",
+      "name": "Niche Zero",
+      "burr_ko": "63mm 코니컬버",
+      "burr_en": "63mm Conical Burr",
+      "ranges": {
+        "light": "12 ~ 15",
+        "medium": "15 ~ 18",
+        "dark": "18 ~ 21"
+      },
+      "note_ko": "54mm 바스켓이나 18g 미만 얕은 바스켓에서는 1~2눈금 가늘게 조이세요.",
+      "note_en": "Move 1 to 2 marks finer when dialing smaller 54mm/51mm or shallow 15-17g baskets."
+    },
+    {
+      "id": "1zpresso_j_ultra",
+      "name": "1Zpresso J-Ultra",
+      "burr_ko": "48mm 코니컬 핸드 그라인더",
+      "burr_en": "48mm Conical Hand Grinder",
+      "ranges": {
+        "light": "0.9.5 ~ 1.0.5 (95~105클릭)",
+        "medium": "1.0.5 ~ 1.1.5 (105~115클릭)",
+        "dark": "1.1.5 ~ 1.2.5 (115~125클릭)"
+      },
+      "note_ko": "표기는 [회전수.숫자.클릭] 기준입니다. 약배전은 수직 유지 속도에 따라 2클릭 보정이 필요할 수 있습니다.",
+      "note_en": "Format is [Rotations.Number.Clicks] from zero. Keep tilt consistent during grinding."
+    },
+    {
+      "id": "baratza_esp",
+      "name": "Baratza Encore ESP",
+      "burr_ko": "40mm M2 코니컬 입문 전동",
+      "burr_en": "40mm M2 Conical",
+      "ranges": {
+        "light": "8 ~ 12",
+        "medium": "12 ~ 16",
+        "dark": "15 ~ 19"
+      },
+      "note_ko": "1~20 구간이 에스프레소 고해상도 구간입니다. 10 이하에서 막히면 12 이상으로 올리세요.",
+      "note_en": "Settings 1-20 are high-resolution espresso steps. Step up to 12+ if choking occurs."
+    }
+  ],
+  "updated_at": "2026-12-28T12:18:03Z"
+}

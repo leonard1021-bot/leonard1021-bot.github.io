@@ -1,0 +1,902 @@
+[
+  {
+    "axis": "machines",
+    "lang": "ko",
+    "slug": "브레빌-밤비노-바텀리스-포터필터-54mm-탬퍼-규격",
+    "machine_id": "breville_bes450",
+    "sample_key": "sample_breville_express",
+    "title": "브레빌 밤비노(BES450) 바텀리스 포터필터 3귀 규격 & 53.3mm 정밀 탬퍼 가이드",
+    "summary": "브레빌 밤비노(BES450)는 54mm 바스켓을 쓰지만 54.0mm 탬퍼를 넣으면 걸리고, 53.0mm 순정 탬퍼는 가장자리에 틈이 남습니다. 정확한 53.3~53.4mm 정밀 탬퍼와 3귀 바텀리스 포터필터 기준을 정리합니다."
+  },
+  {
+    "axis": "machines",
+    "lang": "en",
+    "slug": "breville-bambino-portafilter-tamper-53-3mm",
+    "machine_id": "breville_bes450",
+    "sample_key": "sample_breville_express",
+    "title": "Breville Bambino (BES450) Portafilter 3-Ear Fit & 53.3mm Precision Tamper Guide",
+    "summary": "The Breville Bambino (BES450) uses a nominal 54mm portafilter with 3 radial locking ears, yet requires a 53.3-53.4mm precision tamper rather than 54.0mm or 51mm tools."
+  },
+  {
+    "axis": "machines",
+    "lang": "ko",
+    "slug": "라마르조꼬-리네아-미크라-e61-포터필터-차이",
+    "machine_id": "la_marzocco_linea_micra",
+    "sample_key": "sample_linea_micra",
+    "title": "라 마르조꼬 리네아 미크라(Linea Micra) 포터필터 규격: E61 58mm와 다른 러그 경사각",
+    "summary": "리네아 미크라는 58mm 2귀 포터필터와 58.55mm 정밀 탬퍼를 사용하지만, 범용 E61과 귀의 경사각이 달라 일부 E61 바텀리스가 4시에서 멈추거나 헐겁게 잠깁니다."
+  },
+  {
+    "axis": "machines",
+    "lang": "en",
+    "slug": "la-marzocco-linea-micra-vs-e61-portafilter",
+    "machine_id": "la_marzocco_linea_micra",
+    "sample_key": "sample_linea_micra",
+    "title": "La Marzocco Linea Micra vs E61 Portafilter: 58mm 2-Ear Lug Angle & Fit Guide",
+    "summary": "The La Marzocco Linea Micra takes a 58.55mm tamper and 58mm baskets, but its bayonet ear ramp differs from flat E61 tabs, causing early 4 o'clock stops or loose locks."
+  },
+  {
+    "axis": "machines",
+    "lang": "ko",
+    "slug": "가찌아-클래식-프로-e61-포터필터-호환-불가-이유",
+    "machine_id": "gaggia_classic_pro",
+    "sample_key": "sample_gaggia_classic",
+    "title": "가찌아 클래식 프로(RI9380) 58mm 포터필터: 왜 E61 호환 제품이 안 잠길까?",
+    "summary": "가찌아 클래식 프로는 바스켓 지름은 58mm이지만 걸쇠(귀) 두께가 6.5~7.0mm로 두껍고 경사각이 있어 E61용(5.7~6.3mm) 포터필터를 꽂으면 7시로 넘어가거나 4시에서 걸립니다."
+  },
+  {
+    "axis": "machines",
+    "lang": "en",
+    "slug": "gaggia-classic-pro-58mm-e61-compatibility",
+    "machine_id": "gaggia_classic_pro",
+    "sample_key": "sample_gaggia_classic",
+    "title": "Gaggia Classic Pro 58mm vs E61 Compatibility: Why Standard 58mm Handles Fail",
+    "summary": "Although Gaggia Classic Pro uses 58mm baskets and a 58.5mm tamper, its 6.5-7.0mm angled ears are incompatible with flat 5.7-6.3mm E61 portafilters."
+  },
+  {
+    "axis": "machines",
+    "lang": "ko",
+    "slug": "브레빌-바리스타-익스프레스-bes870-포터필터-바스켓-규격",
+    "machine_id": "breville_bes870",
+    "sample_key": "sample_breville_express",
+    "title": "브레빌 바리스타 익스프레스(BES870) 54mm 3귀 포터필터·탬퍼·바스켓 완전 정리",
+    "summary": "국내 홈바리스타 입문 1순위 BES870의 54mm 3귀 규격, 순정 스파웃 내부 높이 한계(24.5mm), 53.3~53.4mm 탬퍼 및 8.0mm 실리콘 링 교체 기준을 정리합니다."
+  },
+  {
+    "axis": "machines",
+    "lang": "en",
+    "slug": "breville-barista-express-bes870-portafilter-specs",
+    "machine_id": "breville_bes870",
+    "sample_key": "sample_breville_express",
+    "title": "Breville Barista Express (BES870) Portafilter, 53.3mm Tamper & Gasket Specs",
+    "summary": "Complete hardware reference for the BES870 Barista Express: 54mm 3-ear bayonet fit, 53.3-53.4mm precision tamper sizing, and 24.5mm spout basket depth limit."
+  },
+  {
+    "axis": "machines",
+    "lang": "ko",
+    "slug": "브레빌-듀얼보일러-bes920-58mm-3귀-주의사항",
+    "machine_id": "breville_bes920",
+    "sample_key": "sample_breville_express",
+    "title": "브레빌 듀얼보일러(BES920) 58mm 3귀 규격: E61 포터필터가 안 들어가는 이유",
+    "summary": "브레빌 듀얼보일러(BES920)는 58.5mm 정밀 바스켓·탬퍼를 E61과 공유하지만, 포터필터 본체는 브레빌 독자 58mm 3귀라서 E61 2귀 핸들을 쓸 수 없습니다."
+  },
+  {
+    "axis": "machines",
+    "lang": "en",
+    "slug": "breville-dual-boiler-bes920-58mm-3-ear-fit",
+    "machine_id": "breville_bes920",
+    "sample_key": "sample_breville_express",
+    "title": "Breville Dual Boiler (BES920) 58mm 3-Ear Guide: Why E61 Handles Do Not Fit",
+    "summary": "The Breville Dual Boiler uses standard 58mm baskets and a 58.55mm tamper, yet relies on a proprietary 3-ear bayonet collar that rejects 2-ear E61 portafilters."
+  },
+  {
+    "axis": "machines",
+    "lang": "ko",
+    "slug": "브레빌-밤비노-플러스-bes500-바스켓-퍽스크린-가이드",
+    "machine_id": "breville_bes500",
+    "sample_key": "sample_breville_express",
+    "title": "브레빌 밤비노 플러스(BES500) 54mm 포터필터·샤워스크린 간격·탬퍼 규격",
+    "summary": "자동 스팀이 강점인 밤비노 플러스(BES500)는 54mm 3귀 규격이며 샤워스크린 중앙 돌출이 0.4mm로 낮아 1.0~1.7mm 퍽스크린 운용이 수월합니다."
+  },
+  {
+    "axis": "machines",
+    "lang": "en",
+    "slug": "breville-bambino-plus-bes500-basket-tamper-fit",
+    "machine_id": "breville_bes500",
+    "sample_key": "sample_breville_express",
+    "title": "Breville Bambino Plus (BES500) 54mm Portafilter, Basket Depth & Tamper Fit",
+    "summary": "The Bambino Plus shares the 54mm 3-ear collar and benefits from a low 0.4mm shower screen profile, making 1.0mm and 1.7mm puck screens easier to clear."
+  },
+  {
+    "axis": "machines",
+    "lang": "ko",
+    "slug": "브레빌-바리스타-프로-bes878-54mm-호환표",
+    "machine_id": "breville_bes878",
+    "sample_key": "sample_breville_express",
+    "title": "브레빌 바리스타 프로(BES878) 54mm 3귀 포터필터·개스킷·내장 그라인더 조율",
+    "summary": "써모젯 예열을 쓰는 BES878의 54mm 3귀 러그(6.0mm), 53.3mm 정밀 탬퍼, 8.0mm 실리콘 개스킷 교체 시기와 바텀리스 선택 기준을 안내합니다."
+  },
+  {
+    "axis": "machines",
+    "lang": "en",
+    "slug": "breville-barista-pro-bes878-portafilter-gasket-guide",
+    "machine_id": "breville_bes878",
+    "sample_key": "sample_breville_express",
+    "title": "Breville Barista Pro (BES878) 54mm 3-Ear Portafilter, Gasket & Dial Guide",
+    "summary": "Sizing checklist for the ThermoJet Barista Pro (BES878): 54mm 3-ear tabs (6.0mm), 53.3mm tampers, and 8.0mm vs 8.5mm silicone seal maintenance."
+  },
+  {
+    "axis": "machines",
+    "lang": "ko",
+    "slug": "가찌아-클래식-에보-프로-e24-포터필터-스펙",
+    "machine_id": "gaggia_classic_e24",
+    "sample_key": "sample_gaggia_classic",
+    "title": "가찌아 클래식 에보 프로 & E24 포터필터·나사 돌출·8.5mm 개스킷 완벽 가이드",
+    "summary": "황동 보일러 E24와 에보 프로 역시 58mm 2귀(6.5~7.0mm) Gaggia 독자 러그와 중앙 샤워스크린 나사 돌출(1.4mm)을 그대로 유지합니다."
+  },
+  {
+    "axis": "machines",
+    "lang": "en",
+    "slug": "gaggia-classic-evo-pro-e24-portafilter-specs",
+    "machine_id": "gaggia_classic_e24",
+    "sample_key": "sample_gaggia_classic",
+    "title": "Gaggia Classic Evo Pro & E24 Portafilter, Screw Headroom & 8.5mm Gasket Specs",
+    "summary": "Both Classic Evo Pro and Brass-Boiler E24 retain Gaggia's 6.5-7.0mm angled 2-ear bayonet and 1.4mm central shower screw protrusion."
+  },
+  {
+    "axis": "machines",
+    "lang": "ko",
+    "slug": "라마르조꼬-리네아-미니-r-58mm-바스켓-탬퍼-규격",
+    "machine_id": "la_marzocco_linea_mini_r",
+    "sample_key": "sample_linea_micra",
+    "title": "라 마르조꼬 리네아 미니 & 미니 R 포터필터 러그·58.55mm 탬퍼·개스킷 가이드",
+    "summary": "리네아 미니 및 미니 R은 상업용 58mm La Marzocco 2귀 경사각(6.2mm)과 58.55mm 정밀 탬퍼, 27.5mm 넉넉한 스파웃 내부 높이를 갖춥니다."
+  },
+  {
+    "axis": "machines",
+    "lang": "en",
+    "slug": "la-marzocco-linea-mini-r-portafilter-tamper-specs",
+    "machine_id": "la_marzocco_linea_mini_r",
+    "sample_key": "sample_linea_micra",
+    "title": "La Marzocco Linea Mini & Mini R Portafilter Lugs, 58.55mm Tamper & Gasket",
+    "summary": "Linea Mini and Mini R use commercial 58mm La Marzocco angled 2-ear tabs (6.2mm), 58.55mm tampers, and deep 27.5mm spouted basket clearance."
+  },
+  {
+    "axis": "machines",
+    "lang": "ko",
+    "slug": "로켓-아파르타멘토-e61-58mm-2귀-표준-가이드",
+    "machine_id": "rocket_appartamento",
+    "sample_key": "sample_linea_micra",
+    "title": "로켓 아파르타멘토 E61 58mm 2귀 포터필터·58.5mm 탬퍼·8.0mm 개스킷 정리",
+    "summary": "E61 표준 그룹헤드의 대표 모델인 로켓 아파르타멘토는 5.7~6.3mm 수평 2귀 포터필터와 58.5~58.55mm 탬퍼, 8.0mm 실리콘 개스킷과 완벽 호환됩니다."
+  },
+  {
+    "axis": "machines",
+    "lang": "en",
+    "slug": "rocket-appartamento-e61-portafilter-tamper-gasket",
+    "machine_id": "rocket_appartamento",
+    "sample_key": "sample_linea_micra",
+    "title": "Rocket Appartamento E61 58mm 2-Ear Portafilter, Tamper & 8.0mm Gasket Fit",
+    "summary": "The Rocket Appartamento follows the canonical E61 58mm flat 2-ear specification (5.7-6.3mm), pairing cleanly with 58.5-58.55mm tampers and 8.0mm silicone gaskets."
+  },
+  {
+    "axis": "machines",
+    "lang": "ko",
+    "slug": "레릿-비앙카-pl162t-e61-바텀리스-헤드스페이스-가이드",
+    "machine_id": "lelit_bianca",
+    "sample_key": "sample_linea_micra",
+    "title": "레릿 비앙카(PL162T) E61 58mm 포터필터·IMS 바스켓·개스킷 호환 가이드",
+    "summary": "플로우 컨트롤 E61 머신 비앙카(PL162T)는 58mm 범용 E61 2귀 규격이며, 스파웃 내부 깊이가 26.5mm로 18~20g 정밀 바스켓 호환성이 높습니다."
+  },
+  {
+    "axis": "machines",
+    "lang": "en",
+    "slug": "lelit-bianca-pl162t-e61-portafilter-headspace",
+    "machine_id": "lelit_bianca",
+    "sample_key": "sample_linea_micra",
+    "title": "Lelit Bianca (PL162T) E61 58mm Portafilter, IMS Basket & Gasket Fit",
+    "summary": "Lelit Bianca uses standard 58mm E61 2-ear geometry, 58.55mm tampers, and a screwless dispersion screen (0.4mm) ideal for 1.7mm puck screens."
+  },
+  {
+    "axis": "machines",
+    "lang": "ko",
+    "slug": "레릿-마라x-pl62x-58mm-포터필터-탬퍼-규격",
+    "machine_id": "lelit_marax",
+    "sample_key": "sample_linea_micra",
+    "title": "레릿 마라X(PL62X) E61 58mm 2귀 포터필터·58.55mm 탬퍼·실리콘 패킹 안내",
+    "summary": "컴팩트 E61 머신 마라X(PL62X)는 표준 58mm E61 2귀(5.7~6.3mm)와 58.5~58.55mm 정밀 탬퍼, 8.0mm 실리콘 개스킷 규격을 따릅니다."
+  },
+  {
+    "axis": "machines",
+    "lang": "en",
+    "slug": "lelit-marax-pl62x-e61-portafilter-tamper-specs",
+    "machine_id": "lelit_marax",
+    "sample_key": "sample_linea_micra",
+    "title": "Lelit MaraX (PL62X) E61 58mm 2-Ear Portafilter, Tamper & Silicone Gasket",
+    "summary": "Lelit MaraX uses true E61 58mm 2-ear portafilters, 58.5-58.55mm tampers, and standard 8.0mm silicone gaskets."
+  },
+  {
+    "axis": "machines",
+    "lang": "ko",
+    "slug": "프로피텍-고-go-58mm-링그룹-포터필터-호환성",
+    "machine_id": "profitec_go",
+    "sample_key": "sample_linea_micra",
+    "title": "프로피텍 고(Profitec Go) 58mm 포터필터 호환성: E61 바텀리스 장착 가능 여부",
+    "summary": "싱글보일러 인기 머신 프로피텍 고는 E61 레버 그룹은 아니지만 58mm 2귀 E61 표준(5.7~6.3mm) 포터필터와 58.5mm 탬퍼, 8.0mm 실리콘 개스킷을 호환합니다."
+  },
+  {
+    "axis": "machines",
+    "lang": "en",
+    "slug": "profitec-go-58mm-portafilter-ear-gasket-fit",
+    "machine_id": "profitec_go",
+    "sample_key": "sample_linea_micra",
+    "title": "Profitec Go 58mm Portafilter Compatibility: E61 Bottomless & Tamper Fit",
+    "summary": "Though built with a fast-heating ring group, Profitec Go accepts standard E61 58mm 2-ear portafilters, 58.5mm tampers, and 8.0mm silicone gaskets."
+  },
+  {
+    "axis": "machines",
+    "lang": "ko",
+    "slug": "프로피텍-프로-600-ecm-싱크로니카-e61-규격표",
+    "machine_id": "ecm_synchronika",
+    "sample_key": "sample_linea_micra",
+    "title": "ECM 싱크로니카 & 프로피텍 Pro 600 E61 58mm 포터필터·개스킷·바스켓 표준",
+    "summary": "독일 프리미엄 E61 듀얼보일러 ECM 싱크로니카와 프로피텍 Pro 600/700의 58.55mm 정밀 탬퍼, 8.0mm 실리콘 개스킷, 20g/22g 바스켓 호환 기준입니다."
+  },
+  {
+    "axis": "machines",
+    "lang": "en",
+    "slug": "profitec-pro-600-ecm-synchronika-e61-specs",
+    "machine_id": "ecm_synchronika",
+    "sample_key": "sample_linea_micra",
+    "title": "ECM Synchronika & Profitec Pro 600 E61 58mm Portafilter & Gasket Guide",
+    "summary": "Reference dimensions for ECM Synchronika and Profitec Pro 600/700: 58.55mm tampers, flat 5.7-6.3mm E61 lugs, and 8.0mm silicone seals."
+  },
+  {
+    "axis": "machines",
+    "lang": "ko",
+    "slug": "란실리오-실비아-v6-포터필터-e61-차이-나사-주의",
+    "machine_id": "rancilio_silvia",
+    "sample_key": "sample_gaggia_classic",
+    "title": "란실리오 실비아(V1~V6) 58mm 2귀 포터필터: E61 차이와 중앙 나사 돌출 주의",
+    "summary": "란실리오 실비아는 58mm 2귀(6.0~6.4mm)와 58.5mm 탬퍼를 쓰지만, 구형 V1~V5의 돌출형 중앙 나사(1.5mm) 때문에 퍽스크린·바스켓 헤드스페이스 계산이 필수입니다."
+  },
+  {
+    "axis": "machines",
+    "lang": "en",
+    "slug": "rancilio-silvia-v6-portafilter-tamper-headspace",
+    "machine_id": "rancilio_silvia",
+    "sample_key": "sample_gaggia_classic",
+    "title": "Rancilio Silvia (V1-V6) 58mm Portafilter, Tamper Fit & Hex Screw Headspace",
+    "summary": "Rancilio Silvia takes 58.5mm tampers and 58mm 2-ear portafilters (6.0-6.4mm tabs), while V1-V5 models feature a 1.5mm central hex screw affecting headroom."
+  },
+  {
+    "axis": "machines",
+    "lang": "ko",
+    "slug": "누오바-시모넬리-오스카2-58mm-경사각-포터필터",
+    "machine_id": "nuova_simonelli_oscar2",
+    "sample_key": "sample_gaggia_classic",
+    "title": "누오바 시모넬리 오스카 2(Oscar II) 58mm 포터필터 러그 경사각 & 바스켓 호환",
+    "summary": "오스카 2는 58mm 2귀(6.0mm) 규격이지만 귀에 경사각이 있어 범용 E61 포터필터를 꽂으면 4시 방향에서 꽉 끼어 멈추는 현상이 잦습니다."
+  },
+  {
+    "axis": "machines",
+    "lang": "en",
+    "slug": "nuova-simonelli-oscar-2-portafilter-lug-fit",
+    "machine_id": "nuova_simonelli_oscar2",
+    "sample_key": "sample_gaggia_classic",
+    "title": "Nuova Simonelli Oscar II 58mm Portafilter Lug Angle & Tamper Guide",
+    "summary": "Oscar II uses 58mm baskets and 58.5mm tampers, yet its angled bayonet ramp often causes generic flat E61 portafilters to bind at 4 o'clock."
+  },
+  {
+    "axis": "machines",
+    "lang": "ko",
+    "slug": "레릿-안나-pl41tem-57mm-정밀-탬퍼-57-35mm-필수",
+    "machine_id": "lelit_anna",
+    "sample_key": "sample_breville_express",
+    "title": "레릿 안나(PL41TEM) 57mm 독자 규격: 왜 58mm 탬퍼·바스켓이 절대 안 맞을까?",
+    "summary": "레릿 안나·그레이스·아니타·케이트는 58mm가 아닌 57mm 독자 그룹을 사용합니다. 57.35mm 정밀 탬퍼와 Lelit 57mm 전용 바스켓·포터필터만 장착됩니다."
+  },
+  {
+    "axis": "machines",
+    "lang": "en",
+    "slug": "lelit-anna-pl41tem-57mm-portafilter-tamper-57-35mm",
+    "machine_id": "lelit_anna",
+    "sample_key": "sample_breville_express",
+    "title": "Lelit Anna (PL41TEM) 57mm Proprietary Specs: Why 58mm Tools Never Fit",
+    "summary": "Lelit Anna, Grace, Anita, and Kate operate on a proprietary 57mm platform requiring 57.35mm tampers and 57mm 2-ear portafilters."
+  },
+  {
+    "axis": "machines",
+    "lang": "ko",
+    "slug": "드롱기-데디카-ec685-51mm-3귀-바텀리스-규격",
+    "machine_id": "delonghi_dedica_ec685",
+    "sample_key": "sample_breville_express",
+    "title": "드롱기 데디카(EC685/EC885) 51mm 3귀 바텀리스 포터필터 & 51mm 탬퍼 가이드",
+    "summary": "초슬림 머신 데디카 EC685와 아르테 EC885는 51mm 3귀(두께 4.2mm)를 씁니다. 같은 51mm라도 2귀 스틸로사 제품과 절대 호환되지 않습니다."
+  },
+  {
+    "axis": "machines",
+    "lang": "en",
+    "slug": "delonghi-dedica-ec685-51mm-3-ear-portafilter",
+    "machine_id": "delonghi_dedica_ec685",
+    "sample_key": "sample_breville_express",
+    "title": "De'Longhi Dedica (EC685 / EC885) 51mm 3-Ear Portafilter & Tamper Fit",
+    "summary": "De'Longhi Dedica EC685 and EC885 Arte require 51mm 3-ear portafilters (4.2mm ears) and 51.0-51.3mm tampers, distinct from 2-ear Stilosa models."
+  },
+  {
+    "axis": "machines",
+    "lang": "ko",
+    "slug": "플레어-58-범용-e61-바스켓-포터필터-호환-가이드",
+    "machine_id": "flair_58",
+    "sample_key": "sample_linea_micra",
+    "title": "플레어 58 / 58+(Flair 58) E61 포터필터·바스켓 호환성 & 개스킷 없는 레버 구조",
+    "summary": "수동 레버 머신 Flair 58은 범용 E61 58mm 2귀 포터필터·정밀 바스켓·58.55mm 탬퍼와 호환되지만, 그룹 개스킷 대신 피스톤 O-링을 사용합니다."
+  },
+  {
+    "axis": "machines",
+    "lang": "en",
+    "slug": "flair-58-e61-portafilter-basket-compatibility",
+    "machine_id": "flair_58",
+    "sample_key": "sample_linea_micra",
+    "title": "Flair 58 / 58+ Portafilter & Basket Compatibility: E61 Fit & O-Ring Seal",
+    "summary": "Flair 58 accepts universal E61 58mm 2-ear portafilters, 58.55mm tampers, and deep 22g baskets, sealing via piston O-rings rather than a group gasket."
+  },
+  {
+    "axis": "machines",
+    "lang": "ko",
+    "slug": "하이브루-h10a-58mm-3귀-vs-h10b-51mm-3귀-비교",
+    "machine_id": "hibrew_h10a",
+    "sample_key": "sample_breville_express",
+    "title": "하이브루 H10A(58mm 3귀) vs H10B(51mm 3귀): 포터필터·탬퍼 규격 혼동 주의",
+    "summary": "가성비 PID 머신 하이브루 H10A는 58mm 3귀(귀 두께 5.5mm), H10B는 51mm 3귀를 씁니다. H10A는 E61 2귀 핸들과 호환되지 않으므로 3귀 여부를 꼭 확인하세요."
+  },
+  {
+    "axis": "machines",
+    "lang": "en",
+    "slug": "hibrew-h10a-58mm-3-ear-vs-h10b-51mm-3-ear",
+    "machine_id": "hibrew_h10a",
+    "sample_key": "sample_breville_express",
+    "title": "HiBREW H10A (58mm 3-Ear) vs H10B (51mm 3-Ear): Portafilter & Tamper Specs",
+    "summary": "HiBREW H10A uses a 58mm 3-ear collar (incompatible with 2-ear E61 handles), while the compact H10B uses a 51mm 3-ear layout."
+  },
+  {
+    "axis": "fixes",
+    "lang": "ko",
+    "slug": "가찌아-클래식-포터필터-4시-멈춤-개스킷-원인",
+    "machine_id": "gaggia_classic_pro",
+    "sample_key": "sample_breville_express",
+    "title": "가찌아 클래식 포터필터가 4시에서 멈추는 4가지 원인과 해결법",
+    "summary": "새 실리콘 개스킷(8.5mm 과적용) 또는 E61 포터필터 오장착으로 가찌아 손잡이가 4시~5시에서 꽉 막힐 때의 점검 순서입니다."
+  },
+  {
+    "axis": "fixes",
+    "lang": "en",
+    "slug": "gaggia-classic-portafilter-stops-at-4-oclock-gasket",
+    "machine_id": "gaggia_classic_pro",
+    "sample_key": "sample_breville_express",
+    "title": "Gaggia Classic Portafilter Stops at 4 O'Clock: Causes & Gasket Fix",
+    "summary": "Why a Gaggia Classic portafilter binds early at 4-5 o'clock: 8.5mm gasket over-thickness, hardened rubber, or E61 ear mismatch."
+  },
+  {
+    "axis": "fixes",
+    "lang": "ko",
+    "slug": "포터필터-4시-멈춤-7시-누수-개스킷-두께-교체",
+    "machine_id": "gaggia_classic_pro",
+    "sample_key": "sample_gaggia_classic",
+    "title": "포터필터 손잡이가 7시 넘어 돌아가고 물이 샐 때: 8.5mm 실리콘 개스킷 처방",
+    "summary": "추출 중 포터필터 가장자리로 물이 뿜어져 나오고 핸들이 7시 이상 돌아갈 때 8.5mm 오버사이즈 실리콘 개스킷과 0.5mm 심 처방 기준을 안내합니다."
+  },
+  {
+    "axis": "fixes",
+    "lang": "en",
+    "slug": "portafilter-leaking-past-7-oclock-8-5mm-gasket",
+    "machine_id": "gaggia_classic_pro",
+    "sample_key": "sample_gaggia_classic",
+    "title": "Portafilter Turning Past 7 O'Clock & Leaking? Why You Need an 8.5mm Gasket",
+    "summary": "When your portafilter rotates past 7 o'clock and leaks around the collar, an 8.5mm silicone gasket or 0.5mm spacer shim restores a 6 o'clock seal."
+  },
+  {
+    "axis": "fixes",
+    "lang": "ko",
+    "slug": "실리콘-그룹개스킷-8mm-8-5mm-차이-심-보정법",
+    "machine_id": "rocket_appartamento",
+    "sample_key": "sample_gaggia_classic",
+    "title": "실리콘 그룹 개스킷 8.0mm vs 8.5mm 차이 & 0.5mm 보정 심(Shim) 사용법",
+    "summary": "단 0.5mm 두께 차이가 핸들 잠금 시계 각도를 4시에서 6시, 또는 7시에서 6시로 바꿉니다. 내 머신 잠금 위치별 두께 선택 기준입니다."
+  },
+  {
+    "axis": "fixes",
+    "lang": "en",
+    "slug": "silicone-gasket-8mm-vs-8-5mm-shim-guide",
+    "machine_id": "rocket_appartamento",
+    "sample_key": "sample_gaggia_classic",
+    "title": "Silicone Group Gasket 8.0mm vs 8.5mm & 0.5mm Spacer Shim Guide",
+    "summary": "How a 0.5mm difference between 8.0mm and 8.5mm silicone group gaskets shifts your locking angle back to a clean 6 o'clock."
+  },
+  {
+    "axis": "fixes",
+    "lang": "ko",
+    "slug": "브레빌-54mm-그룹헤드-누수-개스킷-교체-시기",
+    "machine_id": "breville_bes870",
+    "sample_key": "sample_gaggia_classic",
+    "title": "브레빌 54mm(BES870/밤비노) 그룹헤드 옆으로 커피가 샐 때 실리콘 링 교체법",
+    "summary": "브레빌 바리스타 익스프레스·밤비노에서 추출 중 물이 역류해 넘칠 때 54mm 실리콘 개스킷 경화 점검 및 6시 정위치 복원 방법입니다."
+  },
+  {
+    "axis": "fixes",
+    "lang": "en",
+    "slug": "breville-54mm-group-head-leak-gasket-replacement",
+    "machine_id": "breville_bes870",
+    "sample_key": "sample_gaggia_classic",
+    "title": "Breville 54mm Group Head Leaking Around Portafilter: Silicone Seal Fix",
+    "summary": "Troubleshooting side leaks on Breville 54mm machines caused by hardened group rings, coffee grounds on the rim, or over-tightened handles."
+  },
+  {
+    "axis": "fixes",
+    "lang": "ko",
+    "slug": "e61-포터필터-7시-과회전-마모-해결법",
+    "machine_id": "rocket_appartamento",
+    "sample_key": "sample_gaggia_classic",
+    "title": "E61 머신 포터필터가 7시까지 헛돌 때: 개스킷 8.5mm vs 바텀리스 귀 두께 점검",
+    "summary": "로켓·비앙카·프로피텍 E61 머신에서 새 바텀리스를 끼웠는데 7시까지 돌아간다면 귀 두께(5.7mm)와 8.5mm 실리콘 개스킷 조합을 확인하세요."
+  },
+  {
+    "axis": "fixes",
+    "lang": "en",
+    "slug": "e61-portafilter-over-rotating-past-7-oclock",
+    "machine_id": "rocket_appartamento",
+    "sample_key": "sample_gaggia_classic",
+    "title": "E61 Portafilter Locking Past 7 O'Clock: 8.5mm Gasket vs Thin Lugs",
+    "summary": "Why aftermarket E61 portafilters with 5.7mm ears over-rotate past 7 o'clock and how an 8.5mm silicone gasket or 0.5mm shim fixes it."
+  },
+  {
+    "axis": "fixes",
+    "lang": "ko",
+    "slug": "0-5mm-개스킷-심-종이-스틸-설치-위치",
+    "machine_id": "la_marzocco_linea_micra",
+    "sample_key": "sample_gaggia_classic",
+    "title": "8.5mm 개스킷으로도 7시로 넘어갈 때: 0.5mm 보정 심(Shim) 설치 위치와 순서",
+    "summary": "8.5mm 개스킷을 끼웠는데도 핸들이 6:30~7시로 넘어간다면 개스킷 위쪽(그룹헤드 천장 면)에 0.5mm 얇은 보정 링을 넣어야 합니다."
+  },
+  {
+    "axis": "fixes",
+    "lang": "en",
+    "slug": "how-to-install-0-5mm-gasket-shim-ring",
+    "machine_id": "la_marzocco_linea_micra",
+    "sample_key": "sample_gaggia_classic",
+    "title": "How to Install a 0.5mm Gasket Shim When 8.5mm Silicone Still Over-Rotates",
+    "summary": "Step-by-step placement for a 0.5mm paper or stainless shim above the group gasket to tighten a loose 7 o'clock lock back to 6 o'clock."
+  },
+  {
+    "axis": "fixes",
+    "lang": "ko",
+    "slug": "리네아-미크라-새-포터필터-4시-멈춤-조정법",
+    "machine_id": "la_marzocco_linea_micra",
+    "sample_key": "sample_breville_express",
+    "title": "라 마르조꼬 리네아 미크라 포터필터가 4시 반에서 안 돌아갈 때 대처법",
+    "summary": "미크라에 서드파티 E61 포터필터를 장착했을 때 4시에서 멈추는 이유와 원뿔형 개스킷 길들이기·LM 전용 러그 교체 기준을 설명합니다."
+  },
+  {
+    "axis": "fixes",
+    "lang": "en",
+    "slug": "linea-micra-portafilter-stops-at-4-oclock-fix",
+    "machine_id": "la_marzocco_linea_micra",
+    "sample_key": "sample_breville_express",
+    "title": "La Marzocco Linea Micra Portafilter Stopping at 4 O'Clock: What to Check",
+    "summary": "Why third-party E61 portafilters bind at 4 o'clock on the Linea Micra and how to check ear ramp angles and conical gasket seating."
+  },
+  {
+    "axis": "fixes",
+    "lang": "ko",
+    "slug": "새-실리콘-개스킷-교체-후-4시-길들이기-방법",
+    "machine_id": "profitec_go",
+    "sample_key": "sample_breville_express",
+    "title": "새 8.0mm 실리콘 개스킷 교체 직후 4~5시에서 뻑뻑할 때 안전한 길들이기",
+    "summary": "새 실리콘 개스킷 장착 후 5시까지밖에 안 돌아갈 때, 억지로 무리한 힘을 주지 않고 예열과 2주 사용으로 6시에 안착시키는 요령입니다."
+  },
+  {
+    "axis": "fixes",
+    "lang": "en",
+    "slug": "new-silicone-gasket-too-tight-4-oclock-break-in",
+    "machine_id": "profitec_go",
+    "sample_key": "sample_breville_express",
+    "title": "New Silicone Gasket Tight at 4-5 O'Clock? Safe Break-In & Seating Tips",
+    "summary": "Don't force a brand-new 8.0mm silicone gasket to 6 o'clock on day one: safe thermal break-in steps and when to inspect basket rim height."
+  },
+  {
+    "axis": "fixes",
+    "lang": "ko",
+    "slug": "란실리오-실비아-고무-개스킷-경화-실리콘-교체",
+    "machine_id": "rancilio_silvia",
+    "sample_key": "sample_breville_express",
+    "title": "란실리오 실비아 고무 개스킷 딱딱해짐 & 4시 멈춤: 8.0mm 실리콘 업그레이드",
+    "summary": "순정 검은 고무 패킹이 열에 굳어 4시에서 멈추고 물이 샐 때, 식혀서 분리한 뒤 8.0mm 또는 8.5mm 실리콘 패킹으로 교체하는 핵심 체크리스트입니다."
+  },
+  {
+    "axis": "fixes",
+    "lang": "en",
+    "slug": "rancilio-silvia-hard-rubber-gasket-to-silicone",
+    "machine_id": "rancilio_silvia",
+    "sample_key": "sample_breville_express",
+    "title": "Rancilio Silvia Hard Rubber Gasket & 4 O'Clock Bind: Silicone Upgrade",
+    "summary": "Replacing hardened stock rubber seals on Rancilio Silvia with flexible 8.0mm or 8.5mm silicone gaskets after cooling boiler pressure."
+  },
+  {
+    "axis": "fixes",
+    "lang": "ko",
+    "slug": "레릿-안나-57mm-포터필터-누수-개스킷-청소",
+    "machine_id": "lelit_anna",
+    "sample_key": "sample_gaggia_classic",
+    "title": "레릿 안나(57mm) 포터필터 6시 장착 후 물 샘: 개스킷 홈 찌꺼기 및 두께 점검",
+    "summary": "57mm 2귀 레릿 안나·그레이스에서 6시에 잠겼는데도 물이 새는 경우, 개스킷 홈의 커피 오일 찌꺼기 청소와 57mm 전용 링 교체 기준을 정리합니다."
+  },
+  {
+    "axis": "fixes",
+    "lang": "en",
+    "slug": "lelit-anna-57mm-portafilter-leak-gasket-fix",
+    "machine_id": "lelit_anna",
+    "sample_key": "sample_gaggia_classic",
+    "title": "Lelit Anna 57mm Portafilter Leaking Under Pressure: Gasket Groove Check",
+    "summary": "Diagnosing pressure leaks on 57mm Lelit Anna/Grace groups caused by trapped coffee grounds in the gasket groove or flattened seals."
+  },
+  {
+    "axis": "fixes",
+    "lang": "ko",
+    "slug": "드롱기-데디카-3귀-포터필터-체결-불량-해결",
+    "machine_id": "delonghi_dedica_ec685",
+    "sample_key": "sample_gaggia_classic",
+    "title": "드롱기 데디카 바텀리스 장착 후 7시 과회전·물 튐 해결하는 3가지 점검",
+    "summary": "데디카 EC685에 호환 바텀리스를 끼웠을 때 손잡이가 오른쪽 끝까지 넘어가며 물이 샐 때 바스켓 테두리 두께와 51mm 3귀 개스킷을 점검하는 법입니다."
+  },
+  {
+    "axis": "fixes",
+    "lang": "en",
+    "slug": "delonghi-dedica-3-ear-portafilter-leak-fix",
+    "machine_id": "delonghi_dedica_ec685",
+    "sample_key": "sample_gaggia_classic",
+    "title": "De'Longhi Dedica Bottomless Portafilter Over-Rotating & Leaking Fix",
+    "summary": "Fixing loose lock angles and collar drips on aftermarket 51mm 3-ear Dedica bottomless portafilters."
+  },
+  {
+    "axis": "fixes",
+    "lang": "ko",
+    "slug": "바스켓-테두리-때문에-포터필터가-안-잠길때",
+    "machine_id": "breville_bes870",
+    "sample_key": "sample_breville_express",
+    "title": "바스켓을 바꿨더니 포터필터가 4시에서 안 돌아갈 때: 리지리스 vs 리지드 림",
+    "summary": "IMS/VST 바스켓으로 바꾼 뒤 손잡이가 덜 잠긴다면 바스켓 상단 테두리(림) 두께와 릿지(돌출 링) 유무가 원인일 수 있습니다."
+  },
+  {
+    "axis": "fixes",
+    "lang": "en",
+    "slug": "basket-rim-preventing-portafilter-from-locking",
+    "machine_id": "breville_bes870",
+    "sample_key": "sample_breville_express",
+    "title": "Swapped Baskets and Portafilter Stops at 4 O'Clock? Rim Height Check",
+    "summary": "How thicker precision basket rims and ridged profiles raise seating height and push portafilter lock angles back toward 4 o'clock."
+  },
+  {
+    "axis": "fixes",
+    "lang": "ko",
+    "slug": "바텀리스-물줄기-사방-튐-물길터짐-원인-교정",
+    "machine_id": "breville_bes450",
+    "sample_key": "sample_breville_express",
+    "title": "바텀리스 포터필터 추출 시 물줄기가 사방으로 튈 때(물길 터짐) 5단계 교정",
+    "summary": "바텀리스를 처음 쓰고 커피가 사방으로 튀는 현상은 탬퍼 지름 유격(53.0mm vs 53.3mm), 과다 도징 헤드스페이스 충돌, 분쇄도 부족 때문인 경우가 많습니다."
+  },
+  {
+    "axis": "fixes",
+    "lang": "en",
+    "slug": "bottomless-portafilter-spurting-channeling-fix",
+    "machine_id": "breville_bes450",
+    "sample_key": "sample_breville_express",
+    "title": "Bottomless Portafilter Spurting? 5-Step Channeling & Tamper Fit Fix",
+    "summary": "Eliminate bottomless spray by matching tamper diameter (53.3mm or 58.55mm), verifying 2.0mm headroom, and dialing grind finer."
+  },
+  {
+    "axis": "fixes",
+    "lang": "ko",
+    "slug": "고무-개스킷-vs-실리콘-개스킷-수명-비교",
+    "machine_id": "ecm_synchronika",
+    "sample_key": "sample_breville_express",
+    "title": "검은 고무 개스킷 vs 실리콘 개스킷 수명·밀착력·교체 주기 비교",
+    "summary": "100°C 가까운 그룹헤드 열기에 딱딱하게 굳어 4시 멈춤과 칼날 분리를 요구하는 고무 패킹 대비 실리콘 개스킷(8.0/8.5mm)의 장단점을 비교합니다."
+  },
+  {
+    "axis": "fixes",
+    "lang": "en",
+    "slug": "rubber-vs-silicone-group-gasket-lifespan",
+    "machine_id": "ecm_synchronika",
+    "sample_key": "sample_breville_express",
+    "title": "Rubber vs Silicone Group Head Gaskets: Hardness, Lifespan & 6 O'Clock Fit",
+    "summary": "Why food-grade silicone group gaskets stay supple longer than stock Buna rubber and prevent brittle 4 o'clock binding."
+  },
+  {
+    "axis": "fixes",
+    "lang": "ko",
+    "slug": "개스킷-교체-전-그룹헤드-냉각-안전-체크리스트",
+    "machine_id": "profitec_pro_600",
+    "sample_key": "sample_breville_express",
+    "title": "그룹헤드 개스킷·샤워스크린 분리 전 보일러 감압 및 냉각 필수 안전 절차",
+    "summary": "고온 스팀·보일러 압력이 남은 상태에서 개스킷이나 샤워스크린을 건드리면 화상 위험이 큽니다. 전원 차단 후 완전 냉각 확인 절차를 정리합니다."
+  },
+  {
+    "axis": "fixes",
+    "lang": "en",
+    "slug": "espresso-machine-cooldown-safety-before-gasket-swap",
+    "machine_id": "profitec_pro_600",
+    "sample_key": "sample_breville_express",
+    "title": "Safe Cooldown & Depressurizing Checklist Before Swapping Group Gaskets",
+    "summary": "Always power off your machine, bleed steam pressure, and let the group head cool completely before prying out old gaskets."
+  },
+  {
+    "axis": "baskets",
+    "lang": "ko",
+    "slug": "ims-20g-바스켓-헤드스페이스-퍽스크린-간격-계산",
+    "machine_id": "breville_bes870",
+    "sample_key": "sample_breville_express",
+    "title": "IMS 20g 정밀 바스켓(26mm) + 1.7mm 퍽스크린: 샤워스크린 간격 계산법",
+    "summary": "정밀 20g 바스켓(26.0mm)에 원두 18~20g과 1.7mm 퍽스크린을 올렸을 때 2.0mm 권장 여유 공간이 남는지 배전도별로 계산합니다."
+  },
+  {
+    "axis": "baskets",
+    "lang": "en",
+    "slug": "ims-20g-basket-headspace-puck-screen-fit",
+    "machine_id": "breville_bes870",
+    "sample_key": "sample_breville_express",
+    "title": "IMS 20g Basket (26mm) + 1.7mm Puck Screen: Headspace & Coin Test Guide",
+    "summary": "Calculate exact upper clearance when combining a 26.0mm IMS 20g basket with 1.0mm or 1.7mm puck screens across light, medium, and dark roasts."
+  },
+  {
+    "axis": "baskets",
+    "lang": "ko",
+    "slug": "드롱기-데디카-3귀-스틸로사-2귀-바스켓-차이",
+    "machine_id": "delonghi_dedica_ec685",
+    "sample_key": "sample_breville_express",
+    "title": "드롱기 데디카(3귀) vs 스틸로사·ECP(2귀): 51mm 포터필터 & 바스켓 호환 차이",
+    "summary": "같은 드롱기 51mm 입문기라도 Dedica EC685는 3귀, Stilosa EC260과 ECP3420은 2귀입니다. 바스켓 높이와 51.0~51.3mm 탬퍼 호환 범위를 비교합니다."
+  },
+  {
+    "axis": "baskets",
+    "lang": "en",
+    "slug": "delonghi-dedica-3-ear-vs-stilosa-2-ear",
+    "machine_id": "delonghi_dedica_ec685",
+    "sample_key": "sample_breville_express",
+    "title": "De'Longhi Dedica (3-Ear) vs Stilosa (2-Ear): 51mm Fit & Basket Limits",
+    "summary": "Why De'Longhi 51mm models split into 3-ear (Dedica) and 2-ear (Stilosa/ECP) groups, plus basket height limits for unpressurized upgrades."
+  },
+  {
+    "axis": "baskets",
+    "lang": "ko",
+    "slug": "df64-니체제로-에스프레소-분쇄도-시작점-비교",
+    "machine_id": "la_marzocco_linea_micra",
+    "sample_key": "sample_linea_micra",
+    "title": "DF64(플랫버) vs 니체 제로(코니컬) 배전도별 에스프레소 시작 분쇄도 변환표",
+    "summary": "새 원두 봉투를 열었을 때 DF64(10~19)와 Niche Zero(12~21)에서 라이트·미디엄·다크 배전도별 첫 샷 시작 눈금을 빠르게 찾는 기준입니다."
+  },
+  {
+    "axis": "baskets",
+    "lang": "en",
+    "slug": "df64-vs-niche-zero-espresso-starting-dial",
+    "machine_id": "la_marzocco_linea_micra",
+    "sample_key": "sample_linea_micra",
+    "title": "DF64 vs Niche Zero Starting Espresso Dial Settings by Roast Level",
+    "summary": "Starting espresso dial benchmarks for DF64 (64mm flat) and Niche Zero (63mm conical) across light, medium, and dark roasts."
+  },
+  {
+    "axis": "baskets",
+    "lang": "ko",
+    "slug": "퍽스크린-1-7mm-헤드스페이스-바스켓-용량-계산",
+    "machine_id": "gaggia_classic_pro",
+    "sample_key": "sample_gaggia_classic",
+    "title": "1.7mm 퍽스크린 쓸 때 바스켓 용량과 원두 투입량(g)은 얼마나 줄여야 할까?",
+    "summary": "1.7mm 소결 퍽스크린은 약 1.4g의 커피 가루 높이와 맞먹습니다. 18g 바스켓(24mm)에서는 16.5~17g으로 낮추거나 20g(26mm) 바스켓이 안전합니다."
+  },
+  {
+    "axis": "baskets",
+    "lang": "en",
+    "slug": "puck-screen-1-7mm-headspace-basket-sizing",
+    "machine_id": "gaggia_classic_pro",
+    "sample_key": "sample_gaggia_classic",
+    "title": "How Much Dose to Drop for a 1.7mm Puck Screen? Basket Headspace Math",
+    "summary": "A 1.7mm sintered puck screen consumes roughly 1.4g worth of vertical basket depth. Learn when to drop dose or step up to a 26mm basket."
+  },
+  {
+    "axis": "baskets",
+    "lang": "ko",
+    "slug": "퍽스크린-1-0mm-얇은메쉬-vs-1-7mm-소결-비교",
+    "machine_id": "breville_bes450",
+    "sample_key": "sample_breville_express",
+    "title": "퍽스크린 1.0mm 얇은 메쉬 vs 1.7mm 표준 소결: 내 바스켓에 맞는 선택 기준",
+    "summary": "샤워스크린 중앙 나사가 튀어나온 머신(가찌아·실비아·BES870)이나 24mm 얕은 바스켓에서는 1.7mm 대신 1.0mm 메쉬가 간섭 없이 깔끔합니다."
+  },
+  {
+    "axis": "baskets",
+    "lang": "en",
+    "slug": "puck-screen-1-0mm-mesh-vs-1-7mm-sintered",
+    "machine_id": "breville_bes450",
+    "sample_key": "sample_breville_express",
+    "title": "1.0mm Thin Mesh vs 1.7mm Sintered Puck Screen: Which Fits Your Basket?",
+    "summary": "Why 1.0mm ultra-thin puck screens save critical headroom on 24mm baskets and machines with protruding shower screws."
+  },
+  {
+    "axis": "baskets",
+    "lang": "ko",
+    "slug": "1zpresso-j-ultra-에스프레소-클릭-시작점-가이드",
+    "machine_id": "breville_bes870",
+    "sample_key": "sample_breville_express",
+    "title": "1Zpresso J-Ultra 핸드그라인더 에스프레소 클릭 시작점(0.9.5 ~ 1.2.5) 정리",
+    "summary": "회전수·숫자·클릭 표기(1클릭 8마이크론)를 쓰는 J-Ultra에서 54mm 브레빌과 58mm E61 머신 각각의 배전도별 초기 시작 클릭을 안내합니다."
+  },
+  {
+    "axis": "baskets",
+    "lang": "en",
+    "slug": "1zpresso-j-ultra-espresso-click-starting-chart",
+    "machine_id": "breville_bes870",
+    "sample_key": "sample_breville_express",
+    "title": "1Zpresso J-Ultra Espresso Click Starting Chart (0.9.5 to 1.2.5)",
+    "summary": "Decoding 1Zpresso J-Ultra rotations.numbers.clicks for light, medium, and dark espresso roasts across 54mm and 58mm baskets."
+  },
+  {
+    "axis": "baskets",
+    "lang": "ko",
+    "slug": "baratza-encore-esp-1-20-에스프레소-세팅-가이드",
+    "machine_id": "gaggia_classic_pro",
+    "sample_key": "sample_gaggia_classic",
+    "title": "바라짜 엔코어 ESP 에스프레소 다이얼인 시작점(8~19) & 막힘 예방 팁",
+    "summary": "1~20 구간이 에스프레소 고해상도 스텝인 바라짜 Encore ESP에서 가찌아·브레빌·드롱기 비가압 바스켓별 초기 시작 눈금 안내입니다."
+  },
+  {
+    "axis": "baskets",
+    "lang": "en",
+    "slug": "baratza-encore-esp-espresso-dial-in-settings",
+    "machine_id": "gaggia_classic_pro",
+    "sample_key": "sample_gaggia_classic",
+    "title": "Baratza Encore ESP Espresso Dial-In Range (Settings 8-19)",
+    "summary": "Using the high-resolution 1-20 espresso range on the Baratza Encore ESP without choking your basket."
+  },
+  {
+    "axis": "baskets",
+    "lang": "ko",
+    "slug": "약배전-vs-강배전-원두-부피-차이-도징-원리",
+    "machine_id": "la_marzocco_linea_micra",
+    "sample_key": "sample_linea_micra",
+    "title": "같은 18g인데 왜 강배전은 넘치고 약배전은 남을까? 원두 밀도와 바스켓 깊이",
+    "summary": "배전도에 따라 원두 부피 밀도가 약 20% 차이 납니다. 약배전(0.92x)은 19~20g도 18g 바스켓에 들어가지만 강배전(1.12x)은 16.5~17g이 적합합니다."
+  },
+  {
+    "axis": "baskets",
+    "lang": "en",
+    "slug": "light-vs-dark-roast-puck-volume-headspace",
+    "machine_id": "la_marzocco_linea_micra",
+    "sample_key": "sample_linea_micra",
+    "title": "Why 18g Dark Roast Overfills While Light Roast Leaves Gap: Density Math",
+    "summary": "Bean density shifts puck height by ~20% between light (0.92x) and dark (1.12x) roasts, directly changing shower screen clearance."
+  },
+  {
+    "axis": "baskets",
+    "lang": "ko",
+    "slug": "순정-스파웃-포터필터-20g-22g-바스켓-바닥-걸림",
+    "machine_id": "breville_bes870",
+    "sample_key": "sample_breville_express",
+    "title": "20g·22g 정밀 바스켓을 샀는데 순정 스파웃 포터필터 바닥에 걸릴 때 해결법",
+    "summary": "브레빌 54mm(24.5mm 한계)와 레릿 57mm(24.5mm 한계), 가찌아(25.0mm) 순정 스파웃 포터필터에 26~28mm 바스켓이 안 들어가는 이유를 정리합니다."
+  },
+  {
+    "axis": "baskets",
+    "lang": "en",
+    "slug": "stock-spouted-portafilter-20g-22g-basket-depth",
+    "machine_id": "breville_bes870",
+    "sample_key": "sample_breville_express",
+    "title": "20g & 22g Basket Too Tall for Stock Spouted Portafilter? Depth Limits",
+    "summary": "Why 26mm-28mm high-dose baskets hit the internal floor of stock spouted portafilters and require a bottomless handle."
+  },
+  {
+    "axis": "baskets",
+    "lang": "ko",
+    "slug": "53-3mm-vs-53-4mm-브레빌-54mm-정밀-탬퍼-선택",
+    "machine_id": "breville_bes450",
+    "sample_key": "sample_breville_express",
+    "title": "브레빌 54mm 바스켓에 53.3mm vs 53.4mm 정밀 탬퍼: 테이퍼드 내벽 간섭 체크",
+    "summary": "순정 브레빌 바스켓은 하단이 좁아지는 테이퍼드형이고 IMS 바스켓은 직선형입니다. 53.3mm와 53.4mm 탬퍼 선택 기준을 비교합니다."
+  },
+  {
+    "axis": "baskets",
+    "lang": "en",
+    "slug": "53-3mm-vs-53-4mm-breville-54mm-precision-tamper",
+    "machine_id": "breville_bes450",
+    "sample_key": "sample_breville_express",
+    "title": "53.3mm vs 53.4mm Tamper for Breville 54mm: Straight vs Tapered Walls",
+    "summary": "Matching 53.3mm and 53.4mm precision tamper bases to stock tapered Breville baskets versus straight-walled IMS upgrades."
+  },
+  {
+    "axis": "baskets",
+    "lang": "ko",
+    "slug": "58-5mm-vs-58-55mm-vst-ims-탬퍼-지름-차이",
+    "machine_id": "ecm_synchronika",
+    "sample_key": "sample_linea_micra",
+    "title": "58.5mm vs 58.55mm 정밀 탬퍼 차이: IMS·VST 바스켓 진공 펌핑 없이 밀착하기",
+    "summary": "0.05mm 차이가 주는 탬핑 가장자리 밀착감과 진공 흡입(도넛 링 방지) 밸런스를 VST/IMS 58.5mm 내경 기준으로 정리합니다."
+  },
+  {
+    "axis": "baskets",
+    "lang": "en",
+    "slug": "58-5mm-vs-58-55mm-vst-ims-tamper-fit",
+    "machine_id": "ecm_synchronika",
+    "sample_key": "sample_linea_micra",
+    "title": "58.5mm vs 58.55mm Tamper Fit for VST & IMS Precision Baskets",
+    "summary": "Comparing 58.50mm and 58.55mm precision tampers inside straight-walled VST and IMS 58mm baskets without puck-lift suction."
+  },
+  {
+    "axis": "baskets",
+    "lang": "ko",
+    "slug": "추출-후-퍽이-질척일때-여유공간-과다-진단",
+    "machine_id": "la_marzocco_linea_micra",
+    "sample_key": "sample_linea_micra",
+    "title": "추출 후 퍽이 물렁하고 질척일 때: 3.5mm 초과 헤드스페이스 원인 진단",
+    "summary": "퍽이 젖어 부서진다고 무조건 고장은 아닙니다. 20g 바스켓에 16g만 담아 윗공간이 4mm 이상 남았을 때 1.7mm 퍽스크린 또는 +1g 증량으로 해결하는 법입니다."
+  },
+  {
+    "axis": "baskets",
+    "lang": "en",
+    "slug": "soupy-espresso-puck-too-much-headspace-fix",
+    "machine_id": "la_marzocco_linea_micra",
+    "sample_key": "sample_linea_micra",
+    "title": "Soupy Espresso Puck After Extraction? Diagnosing Excess >3.5mm Headspace",
+    "summary": "When >3.5mm of empty room above the coffee bed leaves wet, muddy pucks, adding a 1.7mm puck screen or +1g dose restores clean knock-out."
+  },
+  {
+    "axis": "baskets",
+    "lang": "ko",
+    "slug": "가찌아-란실리오-중앙-나사-자국-테스트-방법",
+    "machine_id": "rancilio_silvia",
+    "sample_key": "sample_gaggia_classic",
+    "title": "탬핑한 커피에 샤워스크린 나사 자국이 찍힐 때: 500원 동전 테스트와 헤드스페이스",
+    "summary": "건조 퍽 위에 1~1.5mm 두께 동전을 올려 잠갔다 뺐을 때 나사 자국이 선명하면 과다 도징 신호입니다. 머신별 중앙 나사 돌출(0.4~1.5mm) 기준입니다."
+  },
+  {
+    "axis": "baskets",
+    "lang": "en",
+    "slug": "coin-test-shower-screw-clearance-gaggia-rancilio",
+    "machine_id": "rancilio_silvia",
+    "sample_key": "sample_gaggia_classic",
+    "title": "Shower Screw Imprint on Dry Puck? Coin Test & Headspace Calibration",
+    "summary": "Using the dry-puck coin clearance check alongside machine-specific shower screw protrusion specs (0.4mm to 1.5mm)."
+  },
+  {
+    "axis": "baskets",
+    "lang": "ko",
+    "slug": "아침-원두-신맛-19초-빠른-추출-1줄-처방",
+    "machine_id": "breville_bes870",
+    "sample_key": "sample_breville_express",
+    "title": "아침 첫 샷이 19초 만에 쭉 빠지고 신맛이 강할 때 10초 다이얼인 교정표",
+    "summary": "23초 미만 빠른 추출과 시큼한 언더추출을 겪을 때 분쇄도 1~2클릭 조이기, 추출 비율 1:2.2 연장, 0.5g 도징 보정 우선순위를 정리합니다."
+  },
+  {
+    "axis": "baskets",
+    "lang": "en",
+    "slug": "sour-underextracted-19s-espresso-dial-in-fix",
+    "machine_id": "breville_bes870",
+    "sample_key": "sample_breville_express",
+    "title": "19-Second Sour Shot? Fast Morning Dial-In Adjustments (Grind vs Ratio)",
+    "summary": "Step-by-step morning dial-in rules when shots run under 23 seconds and taste sharp or sour."
+  },
+  {
+    "axis": "baskets",
+    "lang": "ko",
+    "slug": "과추출-쓴맛-36초-막힘-에스프레소-비율-조정",
+    "machine_id": "gaggia_classic_pro",
+    "sample_key": "sample_gaggia_classic",
+    "title": "36초 이상 천천히 나오며 쓰고 떫을 때: 분쇄도 풀기 vs 추출량 2~3g 줄이기",
+    "summary": "추출 시간이 34초를 넘기며 떫고 무거운 쓴맛이 날 때 분쇄 눈금을 1~2칸 풀거나 추출량을 2~3g 일찍 끊는 실전 다이얼북 기준입니다."
+  },
+  {
+    "axis": "baskets",
+    "lang": "en",
+    "slug": "bitter-overextracted-36s-choked-espresso-fix",
+    "machine_id": "gaggia_classic_pro",
+    "sample_key": "sample_gaggia_classic",
+    "title": "36+ Second Bitter or Astringent Shot? When to Coarsen Grind vs Cut Yield",
+    "summary": "How to tame bitter, astringent 35+ second shots by coarsening grind 1-2 clicks or pulling a tighter 1:1.8 ratio."
+  }
+]

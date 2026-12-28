@@ -1,0 +1,446 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LugFit &amp; DialBook Studio — 에스프레소 포터필터 호환 판독 · 아침 샷 기록북</title>
+  <meta name="description" content="브레빌 54mm·가찌아·라 마르조꼬·E61·드롱기 64종 에스프레소 머신의 포터필터 귀 규격, 정밀 탬퍼 mm, 4시~7시 개스킷 두께 처방, 퍽스크린 여유 공간 및 아침 원두 다이얼인 기록북.">
+  <meta name="theme-color" content="#B4532A">
+  <link rel="canonical" href="https://leonard1021-bot.github.io/lugfitdialbook/">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" type="image/png" sizes="192x192" href="./assets/icon-192.png">
+  <link rel="apple-touch-icon" href="./assets/icon-192.png">
+  <link rel="stylesheet" href="./assets/styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "LugFit & DialBook Studio",
+    "applicationCategory": "UtilitiesApplication",
+    "operatingSystem": "Web",
+    "inLanguage": ["ko", "en"],
+    "url": "https://leonard1021-bot.github.io/lugfitdialbook/",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    },
+    "description": "Zero-upload espresso machine portafilter ear fit checker, 4-7 o'clock gasket prescriber, basket room calculator, and morning dial-in logbook."
+  }
+  </script>
+</head>
+<body>
+  <div class="page-shell">
+    <header class="studio-header">
+      <div class="brand-lockup">
+        <a class="brand-title" href="./index.html">
+          <span class="brand-mark" aria-hidden="true">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="10" r="5"/>
+              <line x1="4" y1="10" x2="7" y2="10"/>
+              <line x1="17" y1="10" x2="20" y2="10"/>
+              <line x1="12" y1="15" x2="12" y2="21"/>
+            </svg>
+          </span>
+          <span>LugFit &amp; DialBook</span>
+        </a>
+        <span class="brand-sub" data-i18n="brand_sub">머신 규격 판독 · 아침 샷 기록북</span>
+      </div>
+
+      <div class="header-actions">
+        <div class="seg-track" role="group" aria-label="Language switch">
+          <button type="button" id="lang-ko-btn" class="seg-btn is-active">KO</button>
+          <button type="button" id="lang-en-btn" class="seg-btn">EN</button>
+        </div>
+        <button type="button" id="install-pwa-btn" class="btn btn-subtle hidden">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 4v10"/><path d="M8.5 10.5L12 14l3.5-3.5"/><path d="M5 17v2a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-2"/>
+          </svg>
+          <span data-i18n="install_app">홈화면 저장</span>
+        </button>
+        <button type="button" id="open-pass-modal-btn" class="btn btn-subtle">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M5 12.5l4.5 4.5L19 7.5"/>
+          </svg>
+          <span data-i18n="open_pass">이용권 / 백업</span>
+        </button>
+      </div>
+    </header>
+
+    <section id="studio-hero" class="card hero-card">
+      <h1 class="hero-h1" data-i18n="hero_h1">58mm라고 샀는데 안 잠기는 포터필터, 3초 만에 머신별 규격부터 확인하세요</h1>
+      <p class="hero-sub" data-i18n="hero_sub">브레빌 54mm·가찌아·라 마르조꼬·E61·드롱기 64종 머신의 걸쇠(귀) 규격, 정밀 탬퍼 mm, 4시~7시 누수 패킹 처방과 아침 원두 기록까지 로그인 없이 한 화면에서 끝냅니다.</p>
+      <div class="privacy-pill">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <rect x="5" y="11" width="14" height="10" rx="2.5"/><path d="M8 11V7.5a4 4 0 0 1 8 0V11"/><circle cx="12" cy="16" r="1"/>
+        </svg>
+        <span data-i18n="privacy_badge">모든 원두 기록은 이 기기에만 저장됩니다 (서버 전송 0%)</span>
+      </div>
+      <div id="sample-bar" class="sample-bar">
+        <button type="button" class="sample-btn" data-sample="sample_breville_express" data-automint-run>
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="7 5 19 12 7 19 7 5"/></svg>
+          <span data-i18n="sample_1">Breville Barista Express · 54mm 3귀</span>
+        </button>
+        <button type="button" class="sample-btn" data-sample="sample_gaggia_classic" data-automint-run>
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="7 5 19 12 7 19 7 5"/></svg>
+          <span data-i18n="sample_2">Gaggia Classic Pro · 58mm 2귀</span>
+        </button>
+        <button type="button" class="sample-btn" data-sample="sample_linea_micra" data-automint-run>
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="7 5 19 12 7 19 7 5"/></svg>
+          <span data-i18n="sample_3">La Marzocco Linea Micra · 58mm 2귀</span>
+        </button>
+      </div>
+    </section>
+
+    <section id="shared-recipe-banner" class="card shared-banner hidden">
+      <h2 class="section-title" data-i18n="shared_title">공유받은 아침 레시피 카드</h2>
+      <p id="shared-recipe-summary" class="hero-sub" style="margin:8px 0 12px;"></p>
+      <button type="button" id="shared-save-btn" class="btn btn-primary" data-i18n="shared_save">내 기록북에 1클릭 저장</button>
+    </section>
+
+    <main class="workbench-grid">
+      <section id="primary-inputs" class="card">
+        <div>
+          <h2 class="section-title" data-i18n="input1_title">1. 내 에스프레소 머신 선택</h2>
+          <p class="section-caption" data-i18n="input1_cap">자주 찾는 대표 머신을 누르거나 브랜드·모델명으로 64종 중 검색하세요.</p>
+
+          <div id="quick-chips-row" class="chip-row" aria-label="Quick machine chips"></div>
+
+          <div class="chip-row" role="group" aria-label="Brand filters">
+            <button type="button" class="chip-btn is-active" data-brand-filter="all" data-i18n="brand_all">전체</button>
+            <button type="button" class="chip-btn" data-brand-filter="breville" data-i18n="brand_breville">Breville</button>
+            <button type="button" class="chip-btn" data-brand-filter="e61" data-i18n="brand_e61">E61</button>
+            <button type="button" class="chip-btn" data-brand-filter="gaggia_lm" data-i18n="brand_gaggia_lm">Gaggia·LM</button>
+            <button type="button" class="chip-btn" data-brand-filter="lelit" data-i18n="brand_lelit">Lelit</button>
+            <button type="button" class="chip-btn" data-brand-filter="delonghi_other" data-i18n="brand_other">De'Longhi·기타</button>
+          </div>
+
+          <label class="sr-only" for="machine-search">Search machine</label>
+          <input id="machine-search" type="search" class="input-field" data-i18n-placeholder="search_placeholder" placeholder="머신 이름 검색 (예: Lelit Anna, Rancilio Silvia, Flair 58)">
+
+          <div id="machine-list" class="machine-list" role="listbox" aria-label="Espresso machine list"></div>
+        </div>
+
+        <div class="group-divider"></div>
+
+        <div>
+          <h2 class="section-title" data-i18n="input2_title">2. 확인하려는 부품 / 증상</h2>
+          <p class="section-caption" data-i18n="input2_cap">확인하고 싶은 항목을 누르면 오른쪽 판독 카드와 도면이 즉시 바뀝니다.</p>
+
+          <div class="tab-pills" role="tablist">
+            <button type="button" id="tab-btn-lug" class="tab-pill is-active" data-tab="lug" data-i18n="tab_lug">포터필터 · 러그 (걸쇠)</button>
+            <button type="button" id="tab-btn-tamper" class="tab-pill" data-tab="tamper" data-i18n="tab_tamper">정밀 탬퍼 · 바스켓</button>
+            <button type="button" id="tab-btn-gasket" class="tab-pill" data-tab="gasket" data-i18n="tab_gasket">핸들 잠금 각도 · 누수 개스킷</button>
+            <button type="button" id="tab-btn-dialbook" class="tab-pill" data-tab="dialbook" data-i18n="tab_dialbook">퍽스크린 · 그라인더 · 아침 샷 기록</button>
+          </div>
+
+          <div id="panel-lug" class="sub-panel">
+            <span class="field-label" data-i18n="compare_label">비교할 포터필터 규격 (반품 예방 체크)</span>
+            <div class="chip-row">
+              <button type="button" class="chip-btn is-active" data-compare="e61_58_2ear" data-i18n="cmp_e61">E61 58mm 2귀</button>
+              <button type="button" class="chip-btn" data-compare="gaggia_58_2ear" data-i18n="cmp_gaggia">Gaggia 58mm 2귀</button>
+              <button type="button" class="chip-btn" data-compare="breville_54_3ear" data-i18n="cmp_breville54">Breville 54mm 3귀</button>
+              <button type="button" class="chip-btn" data-compare="delonghi_51_3ear" data-i18n="cmp_dedica">De'Longhi 51mm 3귀</button>
+              <button type="button" class="chip-btn" data-compare="delonghi_51_2ear" data-i18n="cmp_stilosa">De'Longhi 51mm 2귀</button>
+            </div>
+          </div>
+
+          <div id="panel-tamper" class="sub-panel hidden">
+            <span class="field-label" data-i18n="basket_label">바스켓 규격 · 내부 높이 (mm)</span>
+            <div class="chip-row">
+              <button type="button" class="chip-btn is-active" data-basket-id="18g_24" data-i18n="basket_18">18g 표준 (24.0mm)</button>
+              <button type="button" class="chip-btn" data-basket-id="20g_26" data-i18n="basket_20">20g 정밀 (26.0mm)</button>
+              <button type="button" class="chip-btn" data-basket-id="22g_28" data-i18n="basket_22">22g 대용량 (28.0mm)</button>
+              <button type="button" class="chip-btn" data-basket-id="custom" data-i18n="basket_custom">직접 mm 조정</button>
+            </div>
+
+            <div id="custom-height-row" class="hidden" style="margin-bottom:12px;">
+              <span class="field-label" data-i18n="custom_height_label">바스켓 높이 직접 조정 (mm)</span>
+              <div class="stepper-row">
+                <button type="button" id="height-minus-btn" class="btn btn-sm">- 0.5mm</button>
+                <span id="custom-height-val" class="stepper-val tabular-nums">24.0 mm</span>
+                <button type="button" id="height-plus-btn" class="btn btn-sm">+ 0.5mm</button>
+              </div>
+            </div>
+
+            <span class="field-label" data-i18n="dose_label">원두 투입량 (g)</span>
+            <div class="stepper-row" style="margin-bottom:12px;">
+              <button type="button" id="dose-minus-btn" class="btn btn-sm">- 0.5g</button>
+              <span id="dose-val-display" class="stepper-val tabular-nums">18.0 g</span>
+              <button type="button" id="dose-plus-btn" class="btn btn-sm">+ 0.5g</button>
+            </div>
+
+            <span class="field-label" data-i18n="roast_label">원두 배전도 (부피 밀도)</span>
+            <div class="chip-row">
+              <button type="button" class="chip-btn" data-roast="light" data-i18n="roast_light">약배전 (라이트)</button>
+              <button type="button" class="chip-btn is-active" data-roast="medium" data-i18n="roast_medium">중배전 (미디엄)</button>
+              <button type="button" class="chip-btn" data-roast="dark" data-i18n="roast_dark">강배전 (다크)</button>
+            </div>
+
+            <span class="field-label" data-i18n="puck_label">퍽스크린 두께</span>
+            <div class="chip-row">
+              <button type="button" class="chip-btn" data-puck="0" data-i18n="puck_0">사용 안 함 (0mm)</button>
+              <button type="button" class="chip-btn is-active" data-puck="1.0" data-i18n="puck_10">얇은 메쉬 (1.0mm)</button>
+              <button type="button" class="chip-btn" data-puck="1.7" data-i18n="puck_17">표준 소결 (1.7mm)</button>
+            </div>
+          </div>
+
+          <div id="panel-gasket" class="sub-panel hidden">
+            <span class="field-label" data-i18n="clock_label">현재 핸들이 멈추는 시계 위치</span>
+            <div class="chip-row">
+              <button type="button" class="chip-btn" data-clock="4" data-i18n="clock_4">4시 ~ 5시 조기 멈춤</button>
+              <button type="button" class="chip-btn is-active" data-clock="6" data-i18n="clock_6">6시 정위치 (5:30~6:15)</button>
+              <button type="button" class="chip-btn" data-clock="7plus" data-i18n="clock_7plus">7시 이상 과회전 · 물 샘</button>
+            </div>
+          </div>
+
+          <div id="panel-dialbook" class="sub-panel hidden">
+            <button type="button" id="dial-jump-btn" class="btn btn-primary" style="width:100%;">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4 6h16"/><path d="M6 6l1.5 11a2 2 0 0 0 2 1.7h5a2 2 0 0 0 2-1.7L18 6"/><path d="M8 10h8"/>
+              </svg>
+              <span data-i18n="dial_jump_btn">아래 아침 샷 기록북 바로 열기</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section id="verdict-card" class="card">
+        <div class="verdict-header">
+          <div>
+            <span class="section-caption" data-i18n="verdict_title">실시간 머신 규격 판독 카드</span>
+            <h2 id="verdict-machine-title" class="section-title" style="font-size:21px;margin-top:2px;">Breville / Sage Barista Express (BES870)</h2>
+          </div>
+        </div>
+
+        <div class="diagram-and-specs">
+          <div id="verdict-svg-frame" class="svg-frame"></div>
+          <div class="spec-grid">
+            <div class="spec-row">
+              <span class="spec-k" data-i18n="spec_group">포터필터 지름 · 걸쇠(귀)</span>
+              <span id="spec-group-val" class="spec-v tabular-nums">54mm · 3귀</span>
+            </div>
+            <div class="spec-row">
+              <span class="spec-k" data-i18n="spec_tamper">정밀 탬퍼 권장 지름</span>
+              <span id="spec-tamper-val" class="spec-v tabular-nums">53.3 ~ 53.4mm</span>
+            </div>
+            <div class="spec-row">
+              <span class="spec-k" data-i18n="spec_gasket">권장 그룹 패킹(개스킷)</span>
+              <span id="spec-gasket-val" class="spec-v tabular-nums">8.0mm / 8.5mm</span>
+            </div>
+            <div class="spec-row">
+              <span class="spec-k" data-i18n="spec_spout">순정 스파웃 최대 바스켓 높이</span>
+              <span id="spec-spout-val" class="spec-v tabular-nums">24.5mm</span>
+            </div>
+          </div>
+        </div>
+
+        <div id="compatibility-alert" class="status-box status-pass"></div>
+        <div id="gasket-verdict-box" class="status-box status-pass"></div>
+
+        <div id="precision-unlock-gate" class="card-subtle" style="margin-bottom:14px;">
+          <h3 class="section-title" data-i18n="unlock_gate_title">정밀 여유 공간 &amp; 4대 그라인더 초기 시작점 잠금 해제</h3>
+          <p class="section-caption" style="margin-bottom:12px;" data-i18n="unlock_gate_desc">커스텀 바스켓·퍽스크린 조합과 DF64·Niche Zero·J-Ultra·Baratza ESP 시작 눈금은 아래 버튼으로 레시피 링크를 복사하면 24시간 무료로 바로 열립니다.</p>
+          <div class="action-row">
+            <button type="button" id="unlock-share-btn" class="btn btn-primary" data-automint-event="reward_unlock">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/>
+              </svg>
+              <span data-i18n="unlock_share_btn">레시피 공유 링크 복사로 24시간 무료 열기</span>
+            </button>
+            <button type="button" id="unlock-offerwall-btn" class="btn hidden" data-automint-event="reward_unlock" data-i18n="unlock_offerwall_btn">짧은 스폰서 안내 확인 후 24시간 무료 열기</button>
+            <button type="button" id="unlock-pass-btn" class="btn" data-i18n="unlock_pass_btn">패스 이용권으로 영구 열기 ($5 / $15)</button>
+          </div>
+        </div>
+
+        <div id="precision-results-panel" class="card-subtle hidden" style="margin-bottom:14px;">
+          <h3 class="section-title" style="margin-bottom:10px;" data-i18n="precision_panel_title">바스켓 여유 공간(샤워스크린 간격) &amp; 4대 그라인더 시작 눈금</h3>
+          <div id="headspace-verdict-box" class="status-box status-pass"></div>
+          <span class="field-label" data-i18n="grinder_table_title">주요 그라인더 4종 에스프레소 초기 시작점</span>
+          <div id="grinder-guides-grid" class="grinder-grid"></div>
+        </div>
+
+        <div class="action-row" style="margin-bottom:16px;">
+          <button type="button" id="print-cheatsheet-btn" class="btn">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M6 9V3h12v6"/><rect x="4" y="9" width="16" height="8" rx="2"/><rect x="7" y="14" width="10" height="7" rx="1"/>
+            </svg>
+            <span data-i18n="print_btn">내 머신 A4 치트시트 인쇄</span>
+          </button>
+          <button type="button" id="share-link-btn" class="btn" data-automint-event="share_click">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/>
+            </svg>
+            <span data-i18n="share_link_btn">공유 링크 복사</span>
+          </button>
+          <button type="button" id="share-text-btn" class="btn" data-automint-event="share_click">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+            </svg>
+            <span data-i18n="share_text_btn">커뮤니티 요약 복사</span>
+          </button>
+        </div>
+
+        <div id="contextual-gear-slot">
+          <h3 class="section-title" data-i18n="gear_title">내 머신 호환 확인된 추천 부품</h3>
+          <div id="contextual-gear-grid" class="gear-grid"></div>
+        </div>
+      </section>
+    </main>
+
+    <section id="dialbook-section" class="card">
+      <div class="verdict-header">
+        <div>
+          <h2 class="section-title" style="font-size:20px;" data-i18n="dialbook_title">매일 아침 원두 &amp; 샷 다이얼인 기록북</h2>
+          <p class="section-caption" data-i18n="dialbook_sub">회원가입 없이 이 기기 브라우저에 자동 저장되며, 1줄 다음 샷 처방과 공유 링크를 바로 만들어 줍니다.</p>
+        </div>
+        <span id="dialbook-count-badge" class="cat-chip tabular-nums">0 / 3</span>
+      </div>
+
+      <div id="dialbook-form-card" class="card-subtle" style="margin-bottom:16px;">
+        <div class="form-grid-2" style="margin-bottom:12px;">
+          <div>
+            <label class="field-label" for="dial-bean" data-i18n="bean_label">원두 이름</label>
+            <input id="dial-bean" type="text" class="input-field" data-i18n-placeholder="bean_placeholder" placeholder="예: 프릳츠 잘되어가시나">
+          </div>
+          <div>
+            <label class="field-label" for="dial-roaster" data-i18n="roaster_label">로스터리 (선택)</label>
+            <input id="dial-roaster" type="text" class="input-field" data-i18n-placeholder="roaster_placeholder" placeholder="예: 프릳츠 커피">
+          </div>
+          <div>
+            <label class="field-label" for="dial-grinder" data-i18n="grinder_label">사용 그라인더</label>
+            <input id="dial-grinder" type="text" class="input-field" list="grinder-options" value="DF64">
+            <datalist id="grinder-options">
+              <option value="DF64"></option>
+              <option value="Niche Zero"></option>
+              <option value="1Zpresso J-Ultra"></option>
+              <option value="Baratza Encore ESP"></option>
+            </datalist>
+          </div>
+          <div>
+            <label class="field-label" for="dial-setting" data-i18n="setting_label">분쇄 눈금 / 클릭</label>
+            <input id="dial-setting" type="text" class="input-field tabular-nums" data-i18n-placeholder="setting_placeholder" placeholder="예: DF64 14 또는 1.0.8" value="14">
+          </div>
+        </div>
+
+        <div class="form-grid-4" style="margin-bottom:12px;">
+          <div>
+            <label class="field-label" for="dial-dose" data-i18n="dose_form_label">투입량 (g)</label>
+            <input id="dial-dose" type="number" step="0.5" min="10" max="30" class="input-field tabular-nums" value="18.0">
+          </div>
+          <div>
+            <label class="field-label" for="dial-yield" data-i18n="yield_form_label">추출량 (g)</label>
+            <input id="dial-yield" type="number" step="1" min="15" max="80" class="input-field tabular-nums" value="36.0">
+          </div>
+          <div>
+            <label class="field-label" for="dial-time" data-i18n="time_form_label">추출 시간 (초)</label>
+            <input id="dial-time" type="number" step="1" min="10" max="70" class="input-field tabular-nums" value="28">
+          </div>
+          <div>
+            <label class="field-label" for="dial-temp" data-i18n="temp_form_label">물 온도 (°C)</label>
+            <input id="dial-temp" type="number" step="1" min="85" max="98" class="input-field tabular-nums" value="93">
+          </div>
+        </div>
+
+        <span class="field-label" data-i18n="taste_label">맛 방향</span>
+        <div class="chip-row" style="margin-bottom:14px;">
+          <button type="button" class="chip-btn" data-taste="sour" data-i18n="taste_sour">신맛 · 빠름</button>
+          <button type="button" class="chip-btn is-active" data-taste="balanced" data-i18n="taste_balanced">균형 · 스위트</button>
+          <button type="button" class="chip-btn" data-taste="bitter" data-i18n="taste_bitter">쓴맛 · 떫음</button>
+        </div>
+
+        <div id="dial-live-advice" class="status-box status-pass tabular-nums" style="margin-bottom:14px;"></div>
+
+        <div class="action-row">
+          <button type="button" id="save-shot-btn" class="btn btn-primary" data-automint-run data-i18n="save_shot_btn">이 원두 세팅 저장하기</button>
+          <button type="button" id="export-backup-btn" class="btn btn-sm" data-i18n="export_backup_btn">백업 파일 저장 (.dialbook)</button>
+          <label class="btn btn-sm" style="cursor:pointer;">
+            <span data-i18n="import_backup_btn">백업 불러오기</span>
+            <input id="import-backup-input" type="file" accept=".json,.dialbook" class="sr-only">
+          </label>
+          <button type="button" id="export-csv-btn" class="btn btn-sm" data-i18n="export_csv_btn">표로 내보내기 (.csv)</button>
+        </div>
+      </div>
+
+      <h3 class="section-title" data-i18n="saved_beans_title">저장된 내 원두 기록북</h3>
+      <div id="dialbook-list" class="log-list"></div>
+    </section>
+
+    <div id="pass-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="pass-modal-title">
+      <div class="modal-card">
+        <div class="verdict-header">
+          <h2 id="pass-modal-title" class="section-title" data-i18n="modal_title">LugFit &amp; DialBook 패스 · 백업 · 인증</h2>
+          <button type="button" id="close-pass-modal-btn" class="btn btn-sm" data-i18n="modal_close">닫기</button>
+        </div>
+
+        <div id="pass-status-banner" class="status-box status-warn"></div>
+
+        <div class="tier-grid">
+          <div class="tier-card">
+            <div>
+              <h3 class="section-title" data-i18n="starter_name">Home Barista Starter Pass</h3>
+              <div class="tier-price tabular-nums">$5</div>
+              <p class="section-caption" data-i18n="starter_desc">원두 20종 보관 + 스폰서 안내 영구 제거 + 내 머신 A4 치트시트 PDF 인쇄</p>
+            </div>
+            <a id="starter-checkout-link" class="btn btn-primary" href="https://polar.sh/" target="_blank" rel="noopener noreferrer" data-automint-event="checkout_click" data-i18n="starter_cta">Starter Pass 구매 ($5)</a>
+          </div>
+          <div class="tier-card">
+            <div>
+              <h3 class="section-title" data-i18n="pro_name">Espresso Vault Pro Pass</h3>
+              <div class="tier-price tabular-nums">$15</div>
+              <p class="section-caption" data-i18n="pro_desc">무제한 원두 보관 + 다중 머신 프로필 + .dialbook / .csv 백업·복원 + 일괄 인쇄</p>
+            </div>
+            <a id="pro-checkout-link" class="btn btn-primary" href="https://polar.sh/" target="_blank" rel="noopener noreferrer" data-automint-event="checkout_click" data-i18n="pro_cta">Vault Pro Pass 구매 ($15)</a>
+          </div>
+        </div>
+
+        <div class="card-subtle">
+          <label class="field-label" for="license-key-input" data-i18n="key_label">발급받은 라이선스 키 입력</label>
+          <div class="action-row">
+            <input id="license-key-input" type="text" class="input-field" style="flex:1;min-width:200px;" data-i18n-placeholder="key_placeholder" placeholder="라이선스 키 입력 (테스트 예시: LFD5-... 또는 LFDPRO-...)">
+            <button type="button" id="verify-license-btn" class="btn btn-primary" data-i18n="verify_key_btn">라이선스 키 인증 및 활성화</button>
+          </div>
+          <p id="license-verify-msg" class="section-caption" style="margin-top:8px;"></p>
+        </div>
+      </div>
+    </div>
+
+    <div id="print-sheet" class="print-only-sheet"></div>
+
+    <details id="technical-glossary-details" class="glossary-details">
+      <summary data-i18n="glossary_summary">공식 영문 규격 용어집 (전문 용어 투명 해설)</summary>
+      <ul class="press-checklist" style="margin-top:12px;">
+        <li><strong>포터필터 걸쇠(귀) 개수와 두께 (Bayonet Lug / Ear Thickness)</strong>: 그룹헤드 홈에 끼워 돌리는 날개 수(2귀 vs 3귀)와 금속 두께(mm), 경사각입니다.</li>
+        <li><strong>그룹헤드 고무/실리콘 패킹 (Group Head Gasket)</strong>: 포터필터 상단과 밀착해 고압 추출수가 새지 않도록 막는 링(주로 8.0mm / 8.5mm)입니다.</li>
+        <li><strong>커피 가루 위 남은 여유 공간 (Headspace)</strong>: 탬핑된 커피 퍽 윗면(또는 퍽스크린)과 머신 샤워스크린 사이의 빈 간격(권장 2.0~3.5mm)입니다.</li>
+        <li><strong>물길 터짐 (Channeling)</strong>: 커피 퍽 내부 밀도가 고르지 않거나 나사 자국이 생겨 물이 한쪽으로 쏠려 나오는 편류 현상입니다.</li>
+        <li><strong>이 기기 브라우저 저장 &amp; 공유 링크 (LocalStorage &amp; URL Hash)</strong>: 모든 원두 노트와 패스 상태는 외부 서버 DB 대신 브라우저 LocalStorage에 저장되며, 레시피 공유는 URL Hash(#recipe=)로 전달됩니다.</li>
+      </ul>
+    </details>
+
+    <footer class="global-footer">
+      <div class="disclaimer-box" data-i18n="footer_disclaimer">본 서비스의 포터필터·탬퍼·개스킷 호환 정보와 여유 공간 계산은 공개된 제조사 사양 및 바리스타 실측 데이터를 바탕으로 한 참고 가이드입니다. 에스프레소 머신 부품 교체 및 그룹헤드 개스킷 분리 시 반드시 전원을 끄고 보일러 압력과 온도가 완전히 식은 상태에서 작업하시기 바라며, 정식 제조사 보증 정책을 우선 확인하세요.</div>
+      <p style="margin:0;" data-i18n="footer_aff_note">일부 호환 부품 추천 링크에는 파트너 제휴 수수료가 포함될 수 있으며, 구매자에게 추가 비용은 발생하지 않습니다.</p>
+      <nav class="footer-links" aria-label="Site navigation and policies">
+        <a href="./machines/index.html" data-i18n="trust_machines">머신 호환 가이드 (40+)</a>
+        <a href="./fixes/index.html" data-i18n="trust_fixes">누수·잠금 처방 (30+)</a>
+        <a href="./baskets/index.html" data-i18n="trust_baskets">바스켓·그라인더 (30+)</a>
+        <a href="./about.html" data-i18n="trust_about">서비스 소개</a>
+        <a href="./privacy.html" data-i18n="trust_privacy">개인정보처리방침</a>
+        <a href="./terms.html" data-i18n="trust_terms">이용약관</a>
+        <a href="./contact.html" data-i18n="trust_contact">문의 및 제보</a>
+        <a href="./ads.txt">ads.txt</a>
+        <a href="./llms.txt">llms.txt</a>
+        <a href="https://leonard1021-bot.github.io/" target="_blank" rel="noopener noreferrer">AutoMint Storefront</a>
+      </nav>
+      <div>LugFit &amp; DialBook Studio · AutoMint Labs</div>
+    </footer>
+  </div>
+
+  <script defer src="./assets/config.js"></script>
+  <script defer src="./assets/catalog_bundle.js"></script>
+  <script defer src="./assets/lugfit_engine.js"></script>
+  <script defer src="./assets/app.js"></script>
+  <script defer src="/telemetry.js" data-pipeline="lugfitdialbook"></script>
+</body>
+</html>

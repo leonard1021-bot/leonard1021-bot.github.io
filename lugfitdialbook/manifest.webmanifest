@@ -1,0 +1,49 @@
+{
+  "id": "/lugfitdialbook/",
+  "name": "LugFit & DialBook Studio",
+  "short_name": "LugFit",
+  "description": "60+ espresso machine portafilter ear fit checker, 4-7 o'clock gasket prescriber, headspace calculator, and zero-login morning dial-in logbook.",
+  "start_url": "./index.html?source=pwa",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#F6F5F0",
+  "theme_color": "#B4532A",
+  "categories": ["food", "lifestyle", "utilities"],
+  "icons": [
+    {
+      "src": "./assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./assets/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "./assets/screenshot-mobile.png",
+      "sizes": "540x960",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "LugFit & DialBook Studio Mobile Fit Checker"
+    },
+    {
+      "src": "./assets/screenshot-desktop.png",
+      "sizes": "1280x800",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "LugFit & DialBook Studio Desktop Workbench"
+    }
+  ]
+}
