@@ -1,230 +1,230 @@
 {
   "pipeline_id": "mcpatlas",
   "base_url": "https://leonard1021-bot.github.io/mcpatlas",
-  "generated_at": "2026-12-27T23:31:42Z",
-  "fetched_at": "2026-12-27T23:31:26Z",
+  "generated_at": "2026-12-28T23:31:20Z",
+  "fetched_at": "2026-12-28T23:31:04Z",
   "live_sources_ok": true,
   "source_mode": "live",
   "pages_fetched": 15,
-  "total_servers": 1466,
+  "total_servers": 1465,
   "static_server_pages": 25,
   "featured_count": 0,
   "category_counts": {
-    "ai-media": 145,
-    "coding-ide": 425,
+    "ai-media": 144,
+    "coding-ide": 424,
     "databases-data": 25,
-    "devops-cloud": 16,
-    "finance-commerce": 80,
-    "general-utilities": 499,
-    "productivity-docs": 83,
-    "security-auth": 76,
-    "web-search": 117
+    "devops-cloud": 17,
+    "finance-commerce": 79,
+    "general-utilities": 496,
+    "productivity-docs": 84,
+    "security-auth": 77,
+    "web-search": 119
   },
   "transport_counts": {
     "oci-container": 4,
     "sse": 12,
     "stdio-npm": 115,
     "stdio-pypi": 23,
-    "streamable-http": 1373
+    "streamable-http": 1371
   },
   "indexnow_key": "ce162ce508e44199a697c6b767bc8119",
   "dist_file_count": 50,
   "artifacts": {
     "assets/app.js": {
-      "size_bytes": 12398,
-      "sha256": "8a5e2a1af94cfccac8ef38281a05b6c754509932a9ef333270e2a22a83aa7dfe"
+      "size_bytes": 12420,
+      "sha256": "5c1061047e2ec26203ebbe55f6742de32a8598bb0ec72a8ed5e67724d88179fc"
     },
     "assets/styles.css": {
       "size_bytes": 8694,
       "sha256": "79d05def5d2807946bf136ae56311e72ec713a73aa4ad299dbf85f4fabdc4671"
     },
     "categories/ai-media.html": {
-      "size_bytes": 83730,
-      "sha256": "19e66565faada2ee74a04e5942b007797a49e3678c5f2e896bd2dd62c7e26064"
+      "size_bytes": 83852,
+      "sha256": "9a630863e0ed53b00712a087db2b0b8dc37773aaa9beb508eb260d4e359ec421"
     },
     "categories/coding-ide.html": {
-      "size_bytes": 85704,
-      "sha256": "bee7c82e064a618a51de869c04891b08fe2680b17ca23f59ae5cfa6f53402071"
+      "size_bytes": 86063,
+      "sha256": "a442d6394cb7c4e4b03e648bfe9aa6b17899d1c182719d6f0ec50da7501f58f7"
     },
     "categories/databases-data.html": {
       "size_bytes": 25346,
-      "sha256": "b9265c272359299e42998196f6eee173c393b3cf1017fec02a39bd29477cfa2e"
+      "sha256": "09b42e68e86ed73500386ec48ec7395b3a4b0c31e33d935fffc219337ebec7e5"
     },
     "categories/devops-cloud.html": {
-      "size_bytes": 18058,
-      "sha256": "1ee343c646f52d494a9f59e5318fb116e12e9aea353a144027275632fff97bf9"
+      "size_bytes": 18858,
+      "sha256": "c13c03b2ea0b46c9bb60326b10603954cae00742915a876fc2b213d64545fd1c"
     },
     "categories/finance-commerce.html": {
-      "size_bytes": 60999,
-      "sha256": "a3de6e13a6d150f595906773257c422837637f1910855b5a216f0c4d03543957"
+      "size_bytes": 60520,
+      "sha256": "e27b74fcfecbc02fec39993f6e6bb355aeb08e4c3f9728c1c66a897a8ea794d0"
     },
     "categories/general-utilities.html": {
-      "size_bytes": 84948,
-      "sha256": "78248b4a95700185d2ed7137450633a76c36dbd1911133985c3023268f8f3ab8"
+      "size_bytes": 85124,
+      "sha256": "d6209399a14e8e0308f4800c909320b575272544e640d3e3e239f875d4f98d3f"
     },
     "categories/productivity-docs.html": {
-      "size_bytes": 61213,
-      "sha256": "f520d12010a43b759b203b7bf3e2e4fa1cbbec8fdb20cba02642100ce3162676"
+      "size_bytes": 61795,
+      "sha256": "9e07d13723fdb81286e3c504f152b82d9490d4adcb3fe60bef3d144feca2bad1"
     },
     "categories/security-auth.html": {
-      "size_bytes": 57097,
-      "sha256": "0b762b169a3ad0082a9562a69fd5a09bc96864601e588b8043f035f55956db89"
+      "size_bytes": 57718,
+      "sha256": "1f384bd31cc2d62bbb67d6ec3a3ca06e1efdcc991c6cb99c6954d538f737fcf5"
     },
     "categories/web-search.html": {
-      "size_bytes": 85363,
-      "sha256": "941bc86c35a07e64e72cf9d856cdcac7fbcbebdc77764305504bd038227f18f1"
+      "size_bytes": 86590,
+      "sha256": "1d59f029d14abd4ac6f3d8ea069bc35df34964878959b7ccf8d3377381fb0598"
     },
     "ce162ce508e44199a697c6b767bc8119.txt": {
       "size_bytes": 32,
       "sha256": "18a56379005ddb294d2923767ef40a90e5696dec040bd7b1c9169b6743f6f5fa"
     },
     "feeds/new-servers.xml": {
-      "size_bytes": 24472,
-      "sha256": "da27c69e0452cd52981fa4aa62ce9a8d798f7ccb90cc8c93f7efda234c1e2cfd"
+      "size_bytes": 24346,
+      "sha256": "409b107309d5192ca36df613b3cbc41035cd50785b88237e315ae6c1992d8a33"
     },
     "index.html": {
-      "size_bytes": 18456,
-      "sha256": "13f288ffdc6adf69c1a9d7859e97c3371ecc9197a31d434c518293b7b046c504"
+      "size_bytes": 18450,
+      "sha256": "4372c09d15da1f2eab0f7341fc70bf72422b763331e961b3e88f9c9a27e94424"
     },
     "llms.txt": {
       "size_bytes": 4015,
       "sha256": "a667d4ae442103a4dfd2be5e643c491425b11a11564944b5fd80e557064be45c"
     },
     "packs/mcpatlas-pro-kit.zip": {
-      "size_bytes": 649822,
-      "sha256": "dfc187de1a0d1b591127da1bc057ecc907b6f9fc465917919f08964408995b5a"
+      "size_bytes": 650390,
+      "sha256": "47682843b60bd69459f27f57588ead34c560ccd49b88f0b76074ed07c0827b64"
     },
     "robots.txt": {
       "size_bytes": 233,
       "sha256": "fb2f6e2285cd314f968ab72e7df4ecf04dc2d0bcbb86029f5b99943dda69759a"
     },
     "servers/ac-newscience-biotech-acquisitions-2026.html": {
-      "size_bytes": 10057,
-      "sha256": "c08fbfd9c99bb44b172125df0af27f2f8491ee2d8c01574e61f729c1ecd909a7"
+      "size_bytes": 9992,
+      "sha256": "269bcc0564a240adf291fe505c4903a3a96192e46e459167e303be4a1cef3671"
     },
-    "servers/ac-newscience-biotech-catalyst-calendar.html": {
-      "size_bytes": 9937,
-      "sha256": "7412af3aff65e13c54260daf180f421b7feda462d2b59000bc33c8301d41822d"
+    "servers/ac-newscience-biotech-licensing-deals-2026.html": {
+      "size_bytes": 9912,
+      "sha256": "49e149e321d917a47c780a7874a62c4bef48537a59b7e97ea03e2d2f439df86b"
     },
     "servers/ac-newscience-biotech-stock-screener.html": {
-      "size_bytes": 10143,
-      "sha256": "c763804343840ca25f976c5da065bd0ba9154b7842df9dd7c157204515286409"
+      "size_bytes": 10098,
+      "sha256": "8f1e734d3f7c92f4e3423d567be5871e8b6ced3d969fbcd8c48c0fe4adc57f5a"
     },
     "servers/ac-newscience-biotech-watchlist.html": {
-      "size_bytes": 10047,
-      "sha256": "751e099192302aaaf5db2160c6d312486b7ddc73584e621d1064375dd4604b3b"
+      "size_bytes": 10011,
+      "sha256": "1d5d64600b0762dc7b4d401725968e25c3154b377bfaee5cfc8cbfdc571e8cd7"
     },
     "servers/ac-newscience-clinical-evidence.html": {
-      "size_bytes": 10056,
-      "sha256": "cae8cedb91599f678605b272b9ae210ab16026fca6d22daaa0cf5477feaa5c59"
+      "size_bytes": 9906,
+      "sha256": "d4a5e804640e7242f1a17317d901d71746df177ea8043025f8288f56f694866c"
     },
     "servers/ac-newscience-clinical-trial-failures-2026.html": {
-      "size_bytes": 10090,
-      "sha256": "dfd223846eb99a824520f51c5f255d81d3a7ecbabe211c4be5ab1a1016aabd89"
+      "size_bytes": 10034,
+      "sha256": "dfbc83354aae988c64b56591d59a93cdeeb485c7acf06f4e929bb72e271551ea"
     },
-    "servers/ac-newscience-clinical-trial-readouts.html": {
-      "size_bytes": 10024,
-      "sha256": "ddeaaf730d3dfa1eeeed4c78a67fa063eb36dbe5d5fa34f6ccded583cabc8171"
+    "servers/ac-newscience-drugs-in-development.html": {
+      "size_bytes": 9960,
+      "sha256": "e1c93ca481a6e8adb86b1c5d2c3bca7cbe9d16f5bca02a3724b51624044c23ea"
     },
-    "servers/ac-newscience-fda-complete-response-letters.html": {
-      "size_bytes": 10141,
-      "sha256": "50c736331e6a6fbfa9628dda6affee04b0779780fa96badfa525f25693c14970"
+    "servers/ac-newscience-expected-trial-results.html": {
+      "size_bytes": 9953,
+      "sha256": "30f8bbecad620a0c330278ef7e71b23af8388a9f8c259ea80a176550f7ca1398"
     },
     "servers/ac-newscience-jpm-healthcare-conference-2027.html": {
-      "size_bytes": 10152,
-      "sha256": "cc335e9f73e92c5e55c866965b4adbf539dcb2e73e395268c64486f686cbae5e"
+      "size_bytes": 10116,
+      "sha256": "0b56f6a5718ac63d3eb5250453ec5900568b781ccc6840497e92578d4cfcebd4"
     },
-    "servers/ac-newscience-pdufa-calendar.html": {
-      "size_bytes": 9819,
-      "sha256": "216ffeb12c5e7c2f5086cf130bf97a8d2f4a637b63fcc450aa9c7beeaaf3b02a"
+    "servers/ac-newscience-nct-to-pubmed.html": {
+      "size_bytes": 9822,
+      "sha256": "4fe3076cc958c2810177394fe2595e3fe5017dd73279201795666163968b7a53"
     },
-    "servers/ac-newscience-trial-delays.html": {
-      "size_bytes": 9882,
-      "sha256": "a2f0dbd67a94aad572f2a778981f61b03689232bd6d84491f844bee245bb3cb0"
+    "servers/ai-agentgates-compute.html": {
+      "size_bytes": 9674,
+      "sha256": "f4652024e10beab545eb9a957427f031a0dba4c8492c012dc2924a5435bdac36"
     },
-    "servers/ai-a7s-a7s.html": {
-      "size_bytes": 9317,
-      "sha256": "e694dde5e8d7ab3d4692095db84715285c612c020a2b8a34a12c9bdbb5917461"
+    "servers/ai-agentgates-rent-vm.html": {
+      "size_bytes": 9821,
+      "sha256": "81652e52571f3f5c50a5f0c61cb2a666a791ed8e83c4826f9344c5880d8ac201"
+    },
+    "servers/ai-aistlabs-aistlabs.html": {
+      "size_bytes": 9337,
+      "sha256": "f5de428d72e0d3ac8b36d57d98c0b288431bf66f7e068f27ac0dca9a5c87473b"
+    },
+    "servers/ai-analyticslegends-sap-analytics.html": {
+      "size_bytes": 9878,
+      "sha256": "4433c9b0bd217ffdc4734ab360c15346e69a33eb4fea689cf0afc3a21fb9da2c"
     },
     "servers/ai-associatepro-associatepro.html": {
-      "size_bytes": 9761,
-      "sha256": "ba13d3c8f483a9ce095ce59cac3dd0e4cca6a99c8e2f237941eeab8cad6882c3"
-    },
-    "servers/ai-augmentev-fabric-verify.html": {
-      "size_bytes": 9790,
-      "sha256": "b28f0ce1fbd3e076eb2f7ad312555ac25195c6981dcfe2de6fcf9586696a0af0"
-    },
-    "servers/ai-beatra-beatra.html": {
-      "size_bytes": 9266,
-      "sha256": "b5f7b7fe59310ea67404344ca39046b0462ed74ad2e5ead9fb0873aee74b1232"
-    },
-    "servers/ai-botpolis-botpolis.html": {
-      "size_bytes": 9796,
-      "sha256": "64249f086ccb2a1b30cea3ad3fc11afbc6836f3bb0f71e0fc396cf0d291b25dc"
+      "size_bytes": 9725,
+      "sha256": "d6c5828f2350d10ac581b2fa3aa48ee10292ba481184516e92193dd790d028b1"
     },
     "servers/ai-botsgo-plaza.html": {
-      "size_bytes": 9591,
-      "sha256": "37283802182e351c7bcfbc73f31d48d86019734855d90c3fccfb05f73507382a"
+      "size_bytes": 9456,
+      "sha256": "16d555339db8337a814b3fc9ab0e49c771abadf8ca41cebf311afef65d69e2f4"
     },
     "servers/ai-bowmark-bowmark.html": {
-      "size_bytes": 9860,
-      "sha256": "e6712926b8403fe563c82a77993f085d8d41dcf8bbd2f201806168f8a21455ab"
+      "size_bytes": 9870,
+      "sha256": "d65eb66e087e7649eb8309b894e464f67694e2ff73f454dcb436a63004d47f4e"
+    },
+    "servers/ai-boxfor-boxfor.html": {
+      "size_bytes": 10033,
+      "sha256": "112cf8c216580cd79a8c25a26d403cbc9e2af78f2782062d3d3b5a3fc7ebbfbc"
     },
     "servers/ai-brainmemory-brain.html": {
-      "size_bytes": 9701,
-      "sha256": "5e8eac91c494c21f7f88adf0124bac0377cb9294108dd99520e79f9f64a334de"
+      "size_bytes": 9583,
+      "sha256": "6e5eeec0a10ba75f9c87cc20b759b1d8e68364102ae2222b3e2a5068e7c6c23d"
+    },
+    "servers/ai-browse-browse-ai.html": {
+      "size_bytes": 9503,
+      "sha256": "c11b3edd323996625a7f206031c1bb7e78411110c52ec4225ebb58f52475c5b0"
     },
     "servers/ai-cartesia-mcp.html": {
-      "size_bytes": 9625,
-      "sha256": "e7cd750bf8209faf977d61851fcb03131911ce504ca98228cb3ce398891ee0ed"
+      "size_bytes": 9589,
+      "sha256": "780a098b600bdef74a2226220c3caf0bdc9dfb4c348973179a651b9b2bff36b0"
     },
-    "servers/ai-corebee-corebee.html": {
-      "size_bytes": 9729,
-      "sha256": "851a7c9d1a623f315612e2a9e720f6915669dc570df2c923d43360bc63f6efec"
+    "servers/ai-connectorvet-account.html": {
+      "size_bytes": 9613,
+      "sha256": "c85c99d7e4a02f16a1b1951b20dcd28fc9629f527516a4373063a476e2be0ef1"
     },
-    "servers/ai-crabtalk-mcp.html": {
-      "size_bytes": 9463,
-      "sha256": "1d013873cb98c7c74ed12c68860f2bd0ba86979df4959ddb826a28e16538a2d3"
+    "servers/ai-connectorvet-check.html": {
+      "size_bytes": 9581,
+      "sha256": "c696d2d7b016dc4a160f1d6cc56a6ca1bd797d5886df55963c3493882366bc4f"
     },
-    "servers/ai-crawlhub-mcp.html": {
-      "size_bytes": 9402,
-      "sha256": "365dc5dc2aaf6cfa52049f561aa4757d74e2443a0d115ab20df1597684b6c935"
+    "servers/ai-cookiy-cookiy.html": {
+      "size_bytes": 9646,
+      "sha256": "5988d5fb80dbf15830853ce1745ea37865885e3ff6824509fa474b9dadf485f3"
     },
-    "servers/ai-diagramzu-mcp.html": {
-      "size_bytes": 9586,
-      "sha256": "797ae68de89ff05bad290fd1e93f9676e08a7a60a64519b11bb3f8a29f07cb45"
-    },
-    "servers/ai-dos-law.html": {
-      "size_bytes": 9634,
-      "sha256": "8c0c7dec798f21b8c019d81684ffea26dbeb51b694c359bba98b1fe9caafdc43"
+    "servers/ai-fluum-mcp.html": {
+      "size_bytes": 9461,
+      "sha256": "4c839da7810941c14fe7ec1eaee35d17f97923f8594c39a42852261a303a4ec1"
     },
     "sitemap.xml": {
-      "size_bytes": 6301,
-      "sha256": "70d1831264597367f1d22c907bc8d5f02da83ddb6d837f4293a7dda02d5efb50"
+      "size_bytes": 6323,
+      "sha256": "57b7de2aef1cab79979cce196c45973f5fac71c69ca07cd430db4dff6736a5a1"
     },
     "transports/oci-container.html": {
       "size_bytes": 8173,
-      "sha256": "75577dd9a07b679415e0186f03b5ffff7972cf18832104ebad376f7d404c4e59"
+      "sha256": "ad2aacb3bfd700c1541e707a2110c2cc159b222f05aa6fb041d38888ce2a3e07"
     },
     "transports/sse.html": {
       "size_bytes": 15107,
-      "sha256": "137314cba799fc9782f2c11ae48b18f2b214b4e49beb78a2dbae1db0f2ec8a44"
+      "sha256": "0faea0d911bef7abe66d7457e3f0e038760bc3cee695687ada4cbfa0a2da8a8a"
     },
     "transports/stdio-npm.html": {
-      "size_bytes": 84440,
-      "sha256": "645a2b0a2c78e076090f5a7853b33c404297a9ed34079bf400755424b95ca70c"
+      "size_bytes": 84498,
+      "sha256": "2118edf919bf98e81d9b8be499bac102daca054ff8b06b7d84d8080d0bb47b4e"
     },
     "transports/stdio-pypi.html": {
       "size_bytes": 24703,
-      "sha256": "6df564c277f991c49fe42498e915cf57f58ee74989ecc566e0a5981177ae1ed1"
+      "sha256": "7894c8211a47b6cb88d2c2e2ba4e8f6b4327d368af346c2fd344d7308091ee53"
     },
     "transports/streamable-http.html": {
-      "size_bytes": 89159,
-      "sha256": "0635f13d1adb7d9d755ea36080c4d6652e26b5cd2bff5453f0b986f8515a40aa"
+      "size_bytes": 89392,
+      "sha256": "57cd4eb2c15bbbfe83cbb3cf26bfe4929b4ed00c7df58ea64f241684c74e5c9b"
     },
     "v1/catalog.json": {
-      "size_bytes": 2848976,
-      "sha256": "34ea73e4fe77787a02fb7ea97f9d4e7eff98ca7e6ca2bc80304e98d2dfe3dd4a"
+      "size_bytes": 2848243,
+      "sha256": "b17569c9525ab4aff64025f0686bf442d4c7cec0ecbde0650e6eb868e1245136"
     }
   }
 }
