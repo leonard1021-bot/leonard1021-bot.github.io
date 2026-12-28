@@ -1,7 +1,7 @@
 {
   "pipeline_id": "ggufatlas",
   "base_url": "https://leonard1021-bot.github.io/ggufatlas",
-  "generated_at": "2026-12-27T23:35:20Z",
+  "generated_at": "2026-12-28T23:35:03Z",
   "source_status": {
     "mode": "live_hf_api",
     "pages_fetched": 2,
@@ -11,8 +11,8 @@
     "detail_blobs_fallback": 0
   },
   "total_repos": 140,
-  "total_variants": 2018,
-  "exact_size_variants": 2018,
+  "total_variants": 2031,
+  "exact_size_variants": 2031,
   "architecture_count": 35,
   "html_page_count": 87,
   "model_pages": 60,
@@ -27,99 +27,99 @@
     },
     "architectures/audiocpp.html": {
       "size_bytes": 9426,
-      "sha256": "abc36d51b04c93dc37f1079baa80c8e0029b7d517e528389b02681e69e4ee347"
+      "sha256": "0d5ad093cff521005c510c3dc848eb444a6fe4bcdd51862307c489176ab37bc0"
     },
     "architectures/bert.html": {
       "size_bytes": 9492,
-      "sha256": "a4c0ecebfd587b179f20fc8209f41c3b9d747db385ee308eec67ad886ee47aca"
+      "sha256": "5fca6b8e3500ecff255fd4b7d12cfc656d3de6464cee8dde50cc9707bc8bbebc"
     },
     "architectures/clip.html": {
       "size_bytes": 9509,
-      "sha256": "9302ac4cbf5cd9f8a67827f67a2de1788cbb3696ef0a9cea95a4161bf87ca244"
+      "sha256": "54b74638c153c5ab3153d54876379ee9c44c3c1afb84abd0474180e18201e7f7"
+    },
+    "architectures/cohere-v2.html": {
+      "size_bytes": 9611,
+      "sha256": "88bd17ccc432eff08201f66730dbf0a06cd092354f6edfeaf98f21cf2193a439"
+    },
+    "architectures/deepseek41.html": {
+      "size_bytes": 9742,
+      "sha256": "f32bc1135083e5affee648171ee1b38df71bc8c399bb2a3a7faac15c54cfc1e4"
     },
     "architectures/dflash.html": {
       "size_bytes": 9549,
-      "sha256": "6aeb068466e8c189e97ae1a0c9a74cd567092d7890a5ea6fcbc3b698078d5e01"
+      "sha256": "cb81e7a11b6c992c1c4ca65be30730c29c8eb8a39bfdbeaf33343eb158e0f03a"
     },
     "architectures/gemma4.html": {
-      "size_bytes": 13865,
-      "sha256": "22b4ae9e15fc00609f27489b241e57f292224a55b1afb020943e3a749e6e318c"
+      "size_bytes": 14404,
+      "sha256": "bf1c8b3d0177cbef17bce82e29b0e964ad33f49c041011b06de159cde05e4c3b"
     },
     "architectures/inkling2-loop.html": {
       "size_bytes": 9578,
-      "sha256": "3df1e13c8d49bbc14533574e5fc3efa7763cd3c962fdae1bc695228b8ade29e5"
+      "sha256": "d8251a9b471a73936087fee7aa01e6a93a1f4575d8812b20c6a1c9933e414ffe"
     },
     "architectures/lfm2moe.html": {
       "size_bytes": 9705,
-      "sha256": "d205fe67865f36c8d4edc115f5b26fe487c16a64214799813d8b4c73725d8471"
+      "sha256": "d9ac6c463d1b443960a4982cb5d4a639876324cef7c2c961e38052d7d9f84cf4"
     },
     "architectures/llama.html": {
-      "size_bytes": 12372,
-      "sha256": "b15db4eb87403c0c96932f1287ba42f681f516603d4bb94e50df86c0e5749c67"
+      "size_bytes": 11729,
+      "sha256": "350640bb013ba5106b6f588d4a92e62020ca162b519f0b6f3edc07370c107f75"
     },
     "architectures/muse-glimmer.html": {
       "size_bytes": 10855,
-      "sha256": "58c917cb18963e9dc3ca316b5a7492b389578fbc7716201d8b9e3fbc1cbf71a3"
+      "sha256": "1e8abbd14fec574289720472d5e46869a3d3ee89dd4f23d86452cc2ca9485cdc"
     },
     "architectures/nemochonk.html": {
       "size_bytes": 9706,
-      "sha256": "064fa3038fd3c4fd2cb87df53fc45effbac53f8b1358d0390036c602faa08d00"
+      "sha256": "a5f618e20f20251da8ea0914b647eea0ad0a7592fcb7aa8bed0cac19b08d8c7f"
     },
     "architectures/parakeet.html": {
       "size_bytes": 9557,
-      "sha256": "c332f730ce793cd99c248deac59a07a90a4db44fe5d5391dc83e92e296cd5919"
+      "sha256": "edf4ab3a900298e2bf121f42ba5b8e3c0e2cf6d4e822ec31ac5b4c343e4e05f5"
     },
     "architectures/qwen-image.html": {
       "size_bytes": 9548,
-      "sha256": "f968b71b05c7b9fb8873f7a968218ef0ba224192fd129713501dbf3bd6a30464"
+      "sha256": "e7f07e076040d0af538a7ee3a57dac28c14a8624970880e531410433e034d7ec"
     },
     "architectures/qwen3.html": {
       "size_bytes": 10590,
-      "sha256": "376e0104012dbd79e4e60c5c0f02456d1bf84bcc17aa470d18a7b7a78a0be962"
+      "sha256": "00ac68a4f93ffeb2cd0993f513bc1c9cae26db0c664f4db360c18b48afd8007c"
     },
     "architectures/qwen35.html": {
-      "size_bytes": 33409,
-      "sha256": "18f8f292b458e1e60992af9234a1618d256f773f26ff77dbe7c961f5987dfcb0"
+      "size_bytes": 32568,
+      "sha256": "bb156995afcea926b796d0ffe11ce49cd08a12acd076a652956b94dc67e66881"
     },
     "architectures/qwen35moe.html": {
-      "size_bytes": 13089,
-      "sha256": "274e4773d61da7cadaacb062c06ba6a51c33a8fefd60c0c1e1eed5aea2e634bd"
+      "size_bytes": 13139,
+      "sha256": "b46c0255c101259b649950ee74f439842734c34a51a0b6fa04fa13a67f174d78"
     },
     "architectures/qwen3vl.html": {
       "size_bytes": 9951,
-      "sha256": "c0ef4676d099c4463b11ae7aaaf99d3dbe353dad0b8075d2e3349a57a223099a"
+      "sha256": "e0da9df6b8246fd9691ab3d8c36e269635e9fe29efa0146da892341735354101"
     },
     "architectures/qwen4exp.html": {
       "size_bytes": 22297,
-      "sha256": "35c86808488ea86a31498c78ca02dde398342f10a494ba78d4ab0f942f417864"
-    },
-    "architectures/spark2-5.html": {
-      "size_bytes": 9572,
-      "sha256": "2d21ccb8d5775e609f1d57d8d1a295be3774407471239a97e1879eab07df6e10"
+      "sha256": "71f19b0bf303790963eec6f1419674495b9a9d9318183fef4da80a829ae3bc62"
     },
     "architectures/strata-ple.html": {
       "size_bytes": 9653,
-      "sha256": "e068ca60062d265962d80e485b579c23c6403d48cd61f8603bc602e2cd3b90d5"
-    },
-    "architectures/wan.html": {
-      "size_bytes": 9451,
-      "sha256": "bdeb09068034e27906f5824879645294d4278c09ba7c05ea03ab903965e5b6da"
+      "sha256": "bf4f356ee3d0380e2dad6db1b493128fd372447f246b50078cc1b204879f51a1"
     },
     "assets/app.js": {
-      "size_bytes": 27825,
-      "sha256": "ae4f61a18ef550d246e0749048c072d4aa1cdeb2cc7089836310ddab1390168a"
+      "size_bytes": 27834,
+      "sha256": "1bbb30989c34c6f174369251ce18536117ad492322d84a5d3ff2c77fc05e0408"
     },
     "assets/styles.css": {
       "size_bytes": 12910,
       "sha256": "8ecc1e89c7586048161d50cf76bbcd5c1cefb28eec836c748cb46fb0ed1bbe47"
     },
     "index.html": {
-      "size_bytes": 28925,
-      "sha256": "3256b35b324b9567f5569107656bca6e7385342d4953dfa135bbc55e8be2f25b"
+      "size_bytes": 28943,
+      "sha256": "9cb3f5c0d3fa34bfdf9cd5fc40b2f7363098371247151baa5ba5f0ac75e288ad"
     },
     "lite/ggufatlas_lite_pack.zip": {
       "size_bytes": 6857,
-      "sha256": "de23875ac1ad1d0814d6dadfb12da6ac6b9fb873f372b51f08b36db12709a1f5"
+      "sha256": "9466db8d4b6e0a14d28d3bcf87ba601c2074a2c6c39d5117ece82a1f9a66279f"
     },
     "llms.txt": {
       "size_bytes": 4857,
@@ -127,291 +127,291 @@
     },
     "models/0bserverx-qwen3-8-27b-heretic-abliterated-uncensored-gguf.html": {
       "size_bytes": 71105,
-      "sha256": "b02d3223078fed5867173fbd9fad7dd4110ca0f857f6f85aca6ae44855a9c7f6"
+      "sha256": "c6ca558b054c047c96c2420a0f2ff8b3ba9ee02895a7baa9dc1feeddda73422c"
     },
     "models/agentionai-qwen3-8-flash-next-gyro-gguf.html": {
       "size_bytes": 16856,
-      "sha256": "cb09d9c3281835e8e304e23863af912987f39c3810579a695b80374d6d26abb9"
+      "sha256": "11142569f3e08ca54ab18b20b915b67250f66da73668a0fbc6f2d8fa3c64bd7c"
     },
     "models/atomicchat-inkling-2-mini-uncensored-gguf.html": {
       "size_bytes": 21704,
-      "sha256": "e892d9726dc326ac20fa380b2da24409883a5cecd25908788c1d7befdfdf8cbe"
+      "sha256": "8c2b629ff52c3ca85c0f07fcb4ba3c55d9a74bbc3a64f455917cb9f5fb4bf708"
     },
     "models/atomicchat-muse-glimmer-1-5-30b-uncensored-gguf.html": {
       "size_bytes": 24613,
-      "sha256": "9d2d44afad23365536d5b45624e363c910dc8a51ba9ed4ea7638bf2c155964dd"
+      "sha256": "a7d1945f110eb929c7860f5f0bb3464055fa527020b943448bad38238b591de3"
     },
     "models/atomicchat-qwen4-35b-a3b-uncensored-gguf.html": {
       "size_bytes": 18459,
-      "sha256": "7d5cc87fde7bc57f096b238bb831b77d568ab174a0bf1ef00a17686432c95b20"
+      "sha256": "25a2afd44b8f13de8f05fcc295f7fc864e8603adca43180d15e17339c550aee8"
     },
     "models/audio-cpp-audio-cpp-gguf.html": {
       "size_bytes": 178601,
-      "sha256": "fa096e26577305c73d37d90829bf788001f7b4f65fe751bc542ecdba48668302"
+      "sha256": "919cbd234db309bdbd19a867c3b8728119d15edb259674478ded46eab049915e"
     },
     "models/bartowski-mimo-v2-6-distill-qwen-9b-gguf.html": {
       "size_bytes": 24694,
-      "sha256": "bd58b73ba4af2e2faafdf65e1f5480edacd665448a3e46c5d882b3e13ab259e9"
+      "sha256": "0c513454fcd752c5eb5927906ffdd79f3a8d0b8ad20a619842fbba3a61e07b91"
     },
     "models/bartowski-thedrummer-artemis-31b-v1-2-gguf.html": {
       "size_bytes": 26637,
-      "sha256": "7877c55b049a981b97df0a0117b98d64db841def8ef60a1065ac1a6ebfc14eb4"
+      "sha256": "dfb78d5ad6dd64b65084f3d6e3ac29d3fc23661a34ac321fb70f65393dee7403"
     },
     "models/byteshape-qwen3-8-27b-gguf.html": {
       "size_bytes": 15087,
-      "sha256": "d270a03bb847cb02c29176ec0630575e752887d3a566e7ae30012d8dc474aa68"
+      "sha256": "0b2d3c33fb2ddeef0b912203026117895130faacdd383bca06f4619912100c49"
     },
     "models/city96-umt5-xxl-encoder-gguf.html": {
       "size_bytes": 17612,
-      "sha256": "cbef0f7920ece2da19281ac350f55d0878a191dbf0fe89897c9f0d6343ef4d2b"
+      "sha256": "bfa647239f3044451c91bceff9b165987cd578d80fd491e40290ab352b222c85"
     },
     "models/davidau-qwen3-8-27b-turbo-fable-cold-fusion-735-882-heretic-uncensored-neo-coder-max-mtp-gguf.html": {
       "size_bytes": 31376,
-      "sha256": "759bf7a8ce12c59fa684e69ab44ffc5de32b9856589181f10d9081ff25e1bac9"
+      "sha256": "baace4153519262146bb2f91b6fb5cf8d289ca432ca245178acd1d90c4a18e72"
     },
     "models/dealignai-qwen4-35b-a3b-uncensored-gguf.html": {
       "size_bytes": 17130,
-      "sha256": "5276c5506b6ce2df014972cee90d59cc8b5c611592bc83b1077b9f6bab38989e"
+      "sha256": "bbe425c29cc8536d2908439178acceb825d6d02da32509946003acc821bea451"
     },
     "models/deepbeepmeep-minimax-h3.html": {
       "size_bytes": 13475,
-      "sha256": "d70fb49bec0867973d8240748c69672f8fdbb0c60077439a8e2d251c40d66085"
+      "sha256": "7b143f296014c2bddfa6c40e7a471e7c93930fac91434abe77489c33951a8102"
+    },
+    "models/ego-ai-gemma-4-31b-persona-voice-gguf.html": {
+      "size_bytes": 15505,
+      "sha256": "ac53d8fd7dc0489dfb0e0c44ab1e290dbbfec5109220d89fb8bfab8c4123144d"
     },
     "models/ggml-org-qwen4-35b-a3b-gguf.html": {
       "size_bytes": 14639,
-      "sha256": "10244e35352c1098fb205b29124351cfcb186c55cffee06b077c58498326ca3c"
+      "sha256": "18cc4a1c6e6f8f3c37bd74a2cc3e825b70699c7919e485fc9a78b3066130c4e2"
     },
     "models/handy-computer-cohere-transcribe-2-0-gguf.html": {
-      "size_bytes": 14791,
-      "sha256": "e1f5488f600d370eca73d6d4a45454082c17a04c9f4bc8b465ed12e1e3af255a"
+      "size_bytes": 14800,
+      "sha256": "d19883829804ca8c53275c2bd0311c578a6b46ff0a03ecf740e643d4fb217dff"
     },
     "models/handy-computer-parakeet-ultra-gguf.html": {
       "size_bytes": 14478,
-      "sha256": "5a52932fcdfa4ed57dde2b374bef8a742870b3de186d49a0269f6558c14d2299"
+      "sha256": "8ad74326007239c58880cdbf8703950f2af7112b530c085ed03910bdc6612427"
     },
     "models/handy-computer-qwen3-asr-1-7b-gguf.html": {
       "size_bytes": 14483,
-      "sha256": "f13d48c02773949d815598c975f516f00fba6d0a0fc191167419daaeb9982344"
+      "sha256": "93e4337f00cd81364e8dc2fb4fb993dde8b0600fec61b395e91852d5c815ce07"
     },
     "models/huihui-ai-huihui-qwen3-8-27b-abliterated-gguf.html": {
       "size_bytes": 40616,
-      "sha256": "5d7f35bf9085c25aa4c84a3dbf9821a420fcfd5f4d3fdf4b8924854db213a9ac"
+      "sha256": "95d6360d5dbccf7f81eca5b5d5160079846bf5f78dcff1ef4456f7ed8999847d"
     },
     "models/huihui-ai-huihui-qwen4-35b-a3b-abliterated-gguf.html": {
       "size_bytes": 30645,
-      "sha256": "b087e95a32586185929ee62d10fe05ea23a90378eab68939cd4ff9f1b1a8228f"
+      "sha256": "4cd2702ca7da09480995f105b8dfbcb15ec50fd2b7bcdf54d939fffb88b265aa"
     },
     "models/ista-daslab-deepseek-v4-1-flash-1214-gsq-rco-gguf.html": {
       "size_bytes": 15481,
-      "sha256": "b453bcdcca2be4901a7a2415c290174ea8395010df0aac52d0ca47dcf823b17b"
+      "sha256": "f644a3816ff3ceb0f3b9281865c642704490bcb922b6070ebded1bbeab865835"
     },
     "models/ista-daslab-qwen3-8-flash-next-gsq-rco-gguf.html": {
       "size_bytes": 15341,
-      "sha256": "86a6481a264d1634d34b2b8ba13107454cb758d5d666297ba8c935343822b0a8"
+      "sha256": "8f7210dbe5450b1fb839977655946c74d3873225ebf9d23a0968e83c4da4644b"
     },
     "models/ista-daslab-qwen4-35b-a3b-gsq-rco-gguf.html": {
       "size_bytes": 18187,
-      "sha256": "d965caf8f8840c6a8bf6bfcda4a0b8adab9f807c50196a81ed27619ecbe2b1ec"
+      "sha256": "8dbe550ac53688553b82abfd781d230a55cdd79f2f9c87f34711bb5d818c9da5"
     },
     "models/lmstudio-community-qwen4-35b-a3b-gguf.html": {
       "size_bytes": 14429,
-      "sha256": "5cd657d96f403d90530fc2c381fff1f765a6e180017747c2c659ac3c66dfccea"
+      "sha256": "d4f5763e9f6ef63a91481362b8017fa7622afa75ba7a8d8252143413b84f07f9"
     },
     "models/mradermacher-ornith-1-5-9b-uncensored-gguf.html": {
       "size_bytes": 19422,
-      "sha256": "e9cff44031f3048f9d4243d92a535924261a93993918196d0c0bb5e338d8e467"
+      "sha256": "cd16ef04ac4bfc2692706e48460693d88c22a5aa647bcf795b700d6f6119f3be"
     },
     "models/nokeepai-qwen4-35b-a3b-unbound-gguf.html": {
       "size_bytes": 23636,
-      "sha256": "81f2d60225f1ba46f188e0f0b25cd00ce15bcc96d41bef2cb6e92a188f8ecafa"
+      "sha256": "e35e9c4a083f846be6fa0f252cce59cb5aecf30264c18bd7855e2a5f647c29ab"
     },
     "models/openuncensored-qwen4-35b-a3b-uncensored-gguf.html": {
       "size_bytes": 14675,
-      "sha256": "72ea48a93f350c2cad7a8b6291c3e7e0ad7e4ccf92dab079ad4c066630062408"
+      "sha256": "63507e436be02017948d7dd65e8393f26d5eff799c21e0993d994dbcf1e39276"
     },
     "models/ornith-ai-ornith-1-5-35b-a3b-gguf.html": {
       "size_bytes": 15317,
-      "sha256": "8dfc60caa77ffc71af1e4605a747a954b3a10517639f7d13e7431b0d11d60341"
+      "sha256": "134e90cce57059994980fa3674f9b6f4c8f1de160a9e24b7b32b8a0bb58e38b6"
     },
     "models/ornith-ai-ornith-1-5-9b-gguf.html": {
       "size_bytes": 15079,
-      "sha256": "e724d8f51f965a5b3995c82c749aa12549843264f591ef3bf842f8cf8e950f32"
+      "sha256": "d5b12ded1fe56c495aacbf19996b233cf8f845021a93973f17ae0e61fafa30d4"
     },
     "models/os-software-qwen4-35b-a3b-uncensored-heretic-v3-gguf.html": {
       "size_bytes": 25893,
-      "sha256": "235a6a4ab04d8bb7dc58e4974b4f04cfc18eae191f1f51bd0be8d97091312c85"
+      "sha256": "5d168d8f4076a6e9660cce2dd917987e11cdc354a8cf9e75544cfa00f98cee69"
     },
     "models/peasantsmith-glm-5-3-flash-maya-gguf.html": {
       "size_bytes": 16686,
-      "sha256": "a0c91ab4bb4bb971e9e27bba73d474da95aa2942cd6a4aa44602776fc63760d7"
+      "sha256": "259322a5b508f5c32c398e1e26b147227453a8a13950a7549abe231d10ff83b7"
     },
     "models/peculiar-ragdoll-tiel-coder-35b-a3b-gguf-mtp.html": {
       "size_bytes": 19204,
-      "sha256": "4c6e2219e7ff939c0f95197c54d719f8dbae30c171ee6cd0736236454f7f7b23"
+      "sha256": "f2f188ab860b994a5d94e59514c122797eff09877b42529f002a22c6cc456ac5"
     },
     "models/pnnbao-ump-vieneu-tts-v3-turbo.html": {
       "size_bytes": 12309,
-      "sha256": "5f67e05dbde2c88d5e32c0d82430e7d66ed3d10f5eae3996865875315b1b55f1"
+      "sha256": "cb9688ff759eb3ab9c6ef8c0505e68285183f1894a8d36c0f49ce53a5bc2700b"
     },
     "models/prism-ml-ternary-bonsai-2-2b-gguf.html": {
       "size_bytes": 13099,
-      "sha256": "3114b40abb2125809fa0e9c904be1a958c8382c4ff48258f28ed3ee52e12b2aa"
+      "sha256": "40fe5c4c3a14d6e4ea2d22f503d87fd3fe485ac9b8c987e6b0afff58f10d9a02"
     },
     "models/prism-ml-ternary-bonsai-2-9b-gguf.html": {
       "size_bytes": 13618,
-      "sha256": "31050350773542401101e6f2ce2b88c78d451635ab7cd0863577093f9b622da9"
+      "sha256": "87336314e737b98c91e33ff2c47d5ea76dd90f8c3c672e454ed794589e1ea66e"
     },
     "models/qwen-qwen3-vl-8b-instruct-gguf.html": {
       "size_bytes": 14175,
-      "sha256": "71fe3c570b79fc68856ea90cc9ca85ebaec4f466feb1c978d3a22fb0191acd8c"
+      "sha256": "4ec70bbd17e0cd9dc2143fcf0a54c4acfca728b83642b56d39bf833b791f9d27"
     },
     "models/sc117-qwen3-8-flash-next-gsq-rco-abliterated-gguf.html": {
       "size_bytes": 15617,
-      "sha256": "43017009c5b9ebbd09e44cf1e4f36fddefdc42dac081695746232e3505619024"
+      "sha256": "5651a69e921483a1270c5babc8fd60b28e74a3e47cf614880816450c4e6b2fd1"
     },
     "models/sc117-qwen4-35b-a3b-abliterated-ud-gguf.html": {
-      "size_bytes": 18033,
-      "sha256": "a77b83cf076420116c7c56d5ea3181268f3b0f3b3108b2b055a20d6933ff99a2"
+      "size_bytes": 19721,
+      "sha256": "f44ac9a16775664a556f761d574d0a57180e669284410c0ddfb04cd6ac5c3eb3"
     },
     "models/sergiogmn-qwen4-35b-a3b-cyber-gguf.html": {
       "size_bytes": 17025,
-      "sha256": "d5e699a37afa73254374cdb89dbbe7786dddec04375258e08f703b2e5b0d4ab0"
+      "sha256": "6d7a358c1bf4211093c46c6108ee47adff3cdb18be744924e5ef98a5f0b65587"
     },
     "models/spellbreak-qwen4-35b-a3b-uncensored-gguf.html": {
       "size_bytes": 22722,
-      "sha256": "e8a69a7a74abc6fb59b230f94ed5ba51f452106b3bc5b9a8ff2a8de6866a490d"
+      "sha256": "c7102a17b07b958629f714cd14a37c3a20aaf36eb9c954e27d0b68101fafda7d"
     },
     "models/strata-engine-qwen4-35b-a3b-strata.html": {
       "size_bytes": 13871,
-      "sha256": "037e219000e4bd72c58b26801dd6f89c3ad46ea48d0c76700f9b9ae03c019718"
+      "sha256": "e7107062db8e8d9a36bb7efe357adf20b75166ee473eb7b0c91a22fd84ebc791"
     },
     "models/synthetic0x-qwen4-35b-a3b-heretic-gguf.html": {
       "size_bytes": 24209,
-      "sha256": "c69ff6aabc56ffdf3006b7e6cee1c62a9a0c6e95dd8cf49c422dbe3fd495b21e"
+      "sha256": "a83a75b00f03826fab7a35ac3d1fd7ec31cfc51ad43c032f625a8b2af6a4d236"
     },
     "models/turintech-gemma-4-e2b-it-artemis-gguf.html": {
       "size_bytes": 13610,
-      "sha256": "52d47ac5988ab41290963c1236b7408d42bd235f2b6788bdebd109d6822b9273"
+      "sha256": "f1f1ab96189073841dd25b746c2069e15634cec1127c4ea932f58ed35dd9f4da"
     },
     "models/turintech-gemma-4-e4b-it-artemis-gguf.html": {
       "size_bytes": 13050,
-      "sha256": "9e559c7b74149f41ec089c50783086c0be771ec72be1aa5f83338b16cb88c708"
+      "sha256": "4b8f3889655478ce4b582c122f1f3cdc666fcbdf2cb9eba707ccdc23bb0296f4"
     },
     "models/turintech-nemotron-3-5-bolt-e4b-artemis-gguf.html": {
       "size_bytes": 16650,
-      "sha256": "a5d0dad7cf754d1d47319d7cbdda0eec060c2ce26a0834229f9270a4c2a6f68d"
+      "sha256": "cd11f7977e35aeb01b2c67375a21edfb2cbb49748f13068983f4539bf56b708c"
     },
     "models/ukisai-swift-1-5-qwen3-8-flash-next-gsq-rco-gguf.html": {
       "size_bytes": 16124,
-      "sha256": "78a77540ed1d2dda99fc10ddb80dfd285a4f9c446e311533ac47a71630c932c4"
+      "sha256": "e5f67859fe1cd0afcca926ce5d50425bcb7a52848ce33a5b09aeb1c0ce50b9b6"
     },
     "models/unsloth-gemma-4-12b-it-gguf.html": {
       "size_bytes": 23212,
-      "sha256": "8851f3858ada2148b663523831a7b565726099c54e7c6252ff1b4d2579d54ba3"
+      "sha256": "1f7234ae8d581081f8c672a121c6e0bd643f248934127a2aafb34763eed7e8b5"
     },
     "models/unsloth-gemma-4-26b-a4b-it-gguf.html": {
       "size_bytes": 23843,
-      "sha256": "4ab6461acbb65f818b9a6c03c49d641f15efc8148f2486d3d7a4716edfd16cca"
+      "sha256": "a1fee0cd0dd0f6755c5a612afaf5d6fa263b1310597bfdb36b78fa33a4d181d5"
     },
     "models/unsloth-inkling-2-mini-gguf.html": {
       "size_bytes": 17860,
-      "sha256": "f28ee64dc54124b5620286ef64835ba1ee44fba1627b0b394cc25e1d0da135f2"
+      "sha256": "84b25d84ba0987d2ce18d6444eade066750e1c4c92e8997c86b00a97d6f2bc0f"
     },
     "models/unsloth-minimax-h3-gguf.html": {
       "size_bytes": 20488,
-      "sha256": "a217bbcb6684cafe1777758067808f599dabc31da8d46bc66db98bd20c71ed19"
+      "sha256": "50ead9ec8fbf2a69d768e9be2ff3d8c36cd6caffaa860297353812661175acf7"
     },
     "models/unsloth-muse-glimmer-1-5-30b-gguf.html": {
       "size_bytes": 21393,
-      "sha256": "05a1294ef14916af2a12e962cb46b83a3c6fc98ccb11610811ef003013d1495e"
+      "sha256": "498b81e87ffda43329c33691bd3621db0369f4d35f60ca35f2f417c1fd39b1cd"
     },
     "models/unsloth-nemochonk-nano-95b-a7b-preview-gguf.html": {
       "size_bytes": 16501,
-      "sha256": "922c9ed2f916b71357558eb0fc2d27ebf2f66322a4abaf62a88166c53d26ff2a"
+      "sha256": "bc90d8ef9a59c19e22dacc0fd9ddf736c291ac3da349bc2fd2a65692215dde4e"
     },
     "models/unsloth-qwen-image-2-1-turbo-gguf.html": {
       "size_bytes": 18954,
-      "sha256": "61c54d4670cd0b960a08a20ccfd5e3d38ec2eae752db7b3802341d1e721675b3"
+      "sha256": "5eabacbf7aa0dfa2ea5704f68ee38574a918e5c69c0085b79df00be952f98765"
     },
     "models/unsloth-qwen3-4b-instruct-2507-gguf.html": {
       "size_bytes": 25167,
-      "sha256": "980eda19be0839b6c3a73df5edb56d15c82c9e8e6d1ecf30140bc5b22ae54709"
+      "sha256": "30d192b30db9b6a3e29c50569b72286dda93691e2d1e18750e78d17670392c93"
     },
     "models/unsloth-qwen3-5-4b-gguf.html": {
       "size_bytes": 21972,
-      "sha256": "311026642395900dcabd6d9a66ae30fab21efda4bb7092062b77294c5e29ba8d"
+      "sha256": "92560a75f0ff560956d7a64b17359e4d4305db638a9239fac64f59618cbefd4f"
     },
     "models/unsloth-qwen3-5-9b-gguf.html": {
       "size_bytes": 23329,
-      "sha256": "2d26b8dd67c4089d3a915523d18b5a4f809583a4caad7de0ef71c2c72fea0d01"
-    },
-    "models/unsloth-qwen3-6-35b-a3b-gguf.html": {
-      "size_bytes": 25163,
-      "sha256": "1d64fbda9c79607222909f33eb36a26f5303807bf980308565ae56fcdc0d0157"
+      "sha256": "2169324736cecdc71b3ac885ad67a33d210f4fce8b2c9783f44cac8ebbb288a1"
     },
     "models/unsloth-qwen3-6-35b-a3b-mtp-gguf.html": {
       "size_bytes": 24401,
-      "sha256": "a109b4697e6f5ec68fcc74d64f3bfa458c5a25628fc73c4f2e86d5f78a0d8c13"
+      "sha256": "8d045d0643d3454ac057aefa37fd289a0a6882509fbb1740d9d1605edac50947"
     },
     "models/unsloth-qwen3-8-27b-gguf.html": {
       "size_bytes": 25681,
-      "sha256": "3333fd8d76e8bda490529e50ff2f859cd0c9cc79d88b804b287b159c02b0f28d"
+      "sha256": "e5852e32d123ed3347356471ebf2b61fee46e61deb8735a2a44a1a7afed3d268"
     },
     "models/unsloth-qwen3-8-flash-next-gguf.html": {
       "size_bytes": 19833,
-      "sha256": "ee5c4551dcccebbf9534bcb0a45bf12999749be0b828c8b1b2f5d7750ce80d24"
+      "sha256": "b1548b8110d66096841dcab61d496d1c1a18807be08a05c08ef5d4473b86b507"
     },
     "models/unsloth-qwen4-35b-a3b-gguf.html": {
       "size_bytes": 24678,
-      "sha256": "07906916a27fb4c0dc567d907464a92859aafe0fb879acdadabfc0a17bd8ec34"
+      "sha256": "c1ffe1b1659fcd29476504b3556eb38e9d376e3b40935addac1a4ec39cb19566"
     },
     "pro/ggufatlas_pro_pack.zip": {
-      "size_bytes": 312270,
-      "sha256": "acc6f202497efbe0ee78fdb97bbbb48bf5f342f91927122c8c04d93cb930dcf2"
+      "size_bytes": 316651,
+      "sha256": "ad3ce770fe9e4525ca2f2151b0e3d307f7818c45b93368a39e134fb25f49fd5b"
     },
     "robots.txt": {
       "size_bytes": 234,
       "sha256": "3ede695e4c49ae51f3d38c0c75ba305decc573044484592d0f3947f230ca2483"
     },
     "sitemap.xml": {
-      "size_bytes": 13702,
-      "sha256": "9e213527b57f26e22b92cc70e11eb61f22f31f0aa5c3272fee89ead954eb1c18"
+      "size_bytes": 13719,
+      "sha256": "8fee999a8b48f872c26ccd63274b12b0a841c588dbc93f9cb7a9ec211ea1bcb0"
     },
     "v1/meta.json": {
       "size_bytes": 491,
-      "sha256": "ac8fa71bce1c3d58bb694ea4fa4804316fa81cf594f6238df692827a3316f789"
+      "sha256": "d08a8ef793402d685223caa2c96a9d5899fa6461b172f3904443e3ee02a2ab66"
     },
     "v1/models.json": {
-      "size_bytes": 1323348,
-      "sha256": "7b2953525e3834f9757d48b92c1a45536b7d48a2f318f249364669bb8c1d47bb"
+      "size_bytes": 1331868,
+      "sha256": "ca7985bc283d99114a3735cd77d2e1df73d14ff8f7b04132cd7bf26c8bacf985"
     },
     "v1/search_index.json": {
-      "size_bytes": 277998,
-      "sha256": "6ea21af94d4957bdb80556fa39c521470b03c56d699a775afd684161f1eea710"
+      "size_bytes": 279383,
+      "sha256": "06392035929f7b3afa199cb16af1b2c67f7b834e507ce4d20903fec9020330dd"
     },
     "vram/12gb-vram.html": {
       "size_bytes": 47781,
-      "sha256": "0b2c9bc0f84dcc4b781a44dc4d9fcb98e16a3e5518da184492efbca0be203b68"
+      "sha256": "a5e6a2870bf2298463913055fc27567cad85a4ae638e03e7b2753b51b7d55660"
     },
     "vram/16gb-vram.html": {
-      "size_bytes": 47511,
-      "sha256": "14c5de1c9f4a765018acc229a93b2b76528ecf8d988b5a5b650f00baaa5a3d01"
+      "size_bytes": 47561,
+      "sha256": "303391359fcee80170805159acf73990ffb9fc50c9bed396d078cffa0667f2c9"
     },
     "vram/24gb-vram.html": {
-      "size_bytes": 47738,
-      "sha256": "7544e6dce629077c2b3978e7a4500cdb540dacbf8b8294ff5e0b2aec89b44c7a"
+      "size_bytes": 47712,
+      "sha256": "e044b06f5a625a779f258259b8ce524892242cd56c5db486c42783fefcbfe1bb"
     },
     "vram/48gb-vram.html": {
-      "size_bytes": 46732,
-      "sha256": "7fead00f3df3d0b52c77e78508be1520c0c0c2eeb01db3d315900a1fbd5b4c4c"
+      "size_bytes": 46746,
+      "sha256": "9d14c29283ea32b17c1652b3e8a01a215b3348a92217b31bd552fba37f73c9cf"
     },
     "vram/80gb-vram.html": {
-      "size_bytes": 46709,
-      "sha256": "adf9e84fcded875932c3cbe071c6a425fad58b1272ad9d99fd660b6d40fb7cee"
+      "size_bytes": 46729,
+      "sha256": "c6a6aab885703cc7c16d3968039b9a95a1c1e530a4b5f6ac4146543908d388bf"
     },
     "vram/8gb-vram.html": {
-      "size_bytes": 45791,
-      "sha256": "13f4a0ee5abcb79d6f2feff4bcb8717d51447e590e11e5f8e7e8296141555423"
+      "size_bytes": 46501,
+      "sha256": "2dcc8f4c7acf0ff1e2cd6b9bb3a836e23926abb59b7ec490b665cc97ee2c39d9"
     }
   }
 }
