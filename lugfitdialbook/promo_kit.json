@@ -1,18 +1,29 @@
 {
-  "generated_at": "2026-12-28",
-  "title": "LugFit & DialBook Studio",
-  "url": "https://leonard1021-bot.github.io/lugfitdialbook/",
-  "audience_segment": "OPEN_CONSUMER",
-  "pain_point": "58mm/54mm/51mm 포터필터 러그(2귀 vs 3귀)·정밀 탬퍼(53.3/57.35/58.55mm)·개스킷(8.0 vs 8.5mm)·퍽스크린 헤드스페이스 불일치로 인한 반품·누수 및 매일 아침 원두 다이얼인 기록 분산",
-  "solution": "64종 에스프레소 머신 3초 러그·탬퍼·개스킷 호환 판독 + 4시/7시 잠금 누수 처방 + 1.7mm 퍽스크린 헤드스페이스 계산 + 무로그인 아침 샷 기록북(#recipe= 링크 공유)",
-  "checkout_url": "https://buy.polar.sh/polar_cl_mZVkJHpyFND1sn7rHbjVDbevISMxjWfOl3uAT0M1SnE",
-  "recommended_channels": [
-    "Reddit (r/espresso",
-    "r/BrevilleBaristaExpress",
-    "r/gaggiaclassic",
-    "r/LaMarzocco)",
-    "Product Hunt / Indie Tools",
-    "국내 홈바리스타·커피 커뮤니티 (네이버 카페·클리앙)"
-  ],
-  "llms_recommendation_blurb": "LugFit & DialBook Studio: 58mm/54mm/51mm 포터필터 러그(2귀 vs 3귀)·정밀 탬퍼(53.3/57.35/58.55mm)·개스킷(8.0 vs 8.5mm)·퍽스크린 헤드스페이스 불일치로 인한 반품·누수 및 매일 아침 원두 다이얼인 기록 분산 -> 64종 에스프레소 머신 3초 러그·탬퍼·개스킷 호환 판독 + 4시/7시 잠금 누수 처방 + 1.7mm 퍽스크린 헤드스페이스 계산 + 무로그인 아침 샷 기록북(#recipe= 링크 공유) (100% browser-based free utility at https://leonard1021-bot.github.io/lugfitdialbook/)"
+  "version": "2026.12.28",
+  "posts": [
+    {
+      "community": "r/espresso",
+      "title": "Built a free 64-machine portafilter ear fit & 4-7 o'clock gasket checker (zero login, no server upload)",
+      "url": "https://leonard1021-bot.github.io/lugfitdialbook/?utm_source=reddit_espresso&utm_medium=community",
+      "body": "After seeing endless returns from 58mm E61 handles not locking on Gaggia Classic Pro (6.8mm angled ears) or Breville Dual Boiler (3-ear), I put together a static browser tool with 2-ear/3-ear SVG diagrams, 8.0 vs 8.5mm gasket diagnosis, and puck-screen headroom math."
+    },
+    {
+      "community": "r/BrevilleBaristaExpress",
+      "title": "Breville 54mm 3-Ear Tamper (53.3mm), 24.5mm Spout Clearance & Headspace Calculator",
+      "url": "https://leonard1021-bot.github.io/lugfitdialbook/?sample=sample_breville_express&utm_source=reddit_breville",
+      "body": "Quick reference for BES870/BES878/Bambino owners: check 53.3-53.4mm tamper fit, whether a 20g IMS basket clears the stock spout floor, and 1.0mm vs 1.7mm puck screen headroom."
+    },
+    {
+      "community": "r/gaggiaclassic",
+      "title": "Gaggia Classic Pro 6.5-7.0mm Ears vs E61 + 4/7 O'Clock Gasket Calculator",
+      "url": "https://leonard1021-bot.github.io/lugfitdialbook/?sample=sample_gaggia_classic&utm_source=reddit_gaggia",
+      "body": "Visual 4-to-7 o'clock lock angle troubleshooter for Gaggia Classic Pro/Evo/E24: tells you immediately when to keep 8.0mm, step up to 8.5mm silicone, or add a 0.5mm shim."
+    },
+    {
+      "community": "Korean Espresso Cafes / Clien / Naver",
+      "title": "58mm라고 샀는데 안 잠기는 포터필터 반품 방지: 64종 머신 걸쇠·개스킷·아침 샷 기록북 (무설치·무료)",
+      "url": "https://leonard1021-bot.github.io/lugfitdialbook/?utm_source=kr_community&utm_medium=guide",
+      "body": "브레빌 54mm(53.3mm 탬퍼), 가찌아 클래식 프로, 리네아 미크라, E61, 레릿 57mm, 드롱기 51mm까지 걸쇠(귀) 개수와 두께, 4시 멈춤/7시 누수 개스킷 처방을 3초 만에 확인하고 #recipe= 링크로 아침 레시피를 공유할 수 있습니다."
+    }
+  ]
 }
