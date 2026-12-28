@@ -3,41 +3,41 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Exa (ai.exa/exa) — 8-Client MCP Config &amp; TOML | MCPConfigBridge</title>
-  <meta name="description" content="Copy Exa MCP configs for Claude Desktop, Claude Code, Cursor, VS Code, Windsurf, Zed, OpenAI Codex TOML, and Cline.">
-  <link rel="canonical" href="https://leonard1021-bot.github.io/mcpconfigbridge/integrations/ai-exa-exa.html">
+  <title>FDA decision dates (PDUFA calendar) (ac.newscience/pdufa-calendar) — 8-Client MCP Config &amp; TOML | MCPConfigBridge</title>
+  <meta name="description" content="Copy FDA decision dates (PDUFA calendar) MCP configs for Claude Desktop, Claude Code, Cursor, VS Code, Windsurf, Zed, OpenAI Codex TOML, and Cline.">
+  <link rel="canonical" href="https://leonard1021-bot.github.io/mcpconfigbridge/integrations/ac-newscience-pdufa-calendar.html">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Exa (ai.exa/exa) — 8-Client MCP Config &amp; TOML | MCPConfigBridge">
-  <meta property="og:description" content="Copy Exa MCP configs for Claude Desktop, Claude Code, Cursor, VS Code, Windsurf, Zed, OpenAI Codex TOML, and Cline.">
-  <meta property="og:url" content="https://leonard1021-bot.github.io/mcpconfigbridge/integrations/ai-exa-exa.html">
+  <meta property="og:title" content="FDA decision dates (PDUFA calendar) (ac.newscience/pdufa-calendar) — 8-Client MCP Config &amp; TOML | MCPConfigBridge">
+  <meta property="og:description" content="Copy FDA decision dates (PDUFA calendar) MCP configs for Claude Desktop, Claude Code, Cursor, VS Code, Windsurf, Zed, OpenAI Codex TOML, and Cline.">
+  <meta property="og:url" content="https://leonard1021-bot.github.io/mcpconfigbridge/integrations/ac-newscience-pdufa-calendar.html">
   <link rel="stylesheet" href="../assets/styles.css">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "SoftwareApplication",
-  "name": "Exa",
-  "alternateName": "ai.exa/exa",
-  "softwareVersion": "3.7.0",
+  "name": "FDA decision dates (PDUFA calendar)",
+  "alternateName": "ac.newscience/pdufa-calendar",
+  "softwareVersion": "1.0.0",
   "applicationCategory": "DeveloperApplication",
-  "description": "Official Exa MCP for web search, content fetching, and multi-step research.",
-  "url": "https://leonard1021-bot.github.io/mcpconfigbridge/integrations/ai-exa-exa.html"
+  "description": "When the FDA decides on each drug (PDUFA dates), with the company's own sentence and source.",
+  "url": "https://leonard1021-bot.github.io/mcpconfigbridge/integrations/ac-newscience-pdufa-calendar.html"
 }
 </script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "HowTo",
-  "name": "How to configure Exa across Cursor, Claude Code, VS Code, Windsurf, Zed, and Codex",
+  "name": "How to configure FDA decision dates (PDUFA calendar) across Cursor, Claude Code, VS Code, Windsurf, Zed, and Codex",
   "step": [
     {
       "@type": "HowToStep",
       "name": "Select your target AI client format",
-      "text": "Pick your client tab to get the exact JSON or Codex TOML entry for https://mcp.exa.ai/mcp."
+      "text": "Pick your client tab to get the exact JSON or Codex TOML entry for https://newscience.ac/api/mcp/fda-dates."
     },
     {
       "@type": "HowToStep",
       "name": "Configure environment secrets safely",
-      "text": "Store EXA_BEARER_TOKEN in your local environment rather than hardcoding plaintext keys."
+      "text": "Store NEWSCIENCE_BEARER_TOKEN in your local environment rather than hardcoding plaintext keys."
     }
   ]
 }
@@ -49,10 +49,10 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How do I add Exa to OpenAI Codex CLI or Claude Code?",
+      "name": "How do I add FDA decision dates (PDUFA calendar) to OpenAI Codex CLI or Claude Code?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "For Claude Code run `claude mcp add --transport http ai-exa-exa https://mcp.exa.ai/mcp`. For OpenAI Codex CLI copy the `[mcp_servers.ai-exa-exa]` TOML block into `~/.codex/config.toml`."
+        "text": "For Claude Code run `claude mcp add --transport http ac-newscience-pdufa-calendar https://newscience.ac/api/mcp/fda-dates`. For OpenAI Codex CLI copy the `[mcp_servers.ac-newscience-pdufa-calendar]` TOML block into `~/.codex/config.toml`."
       }
     }
   ]
@@ -80,135 +80,135 @@
   <main class="container">
     
 <nav class="muted" style="margin:18px 0 6px;font-size:0.85rem;">
-  <a href="../index.html">MCPConfigBridge Studio</a> / <a href="../index.html#integrations-hub">8-Client Integrations</a> / <span>Exa</span>
+  <a href="../index.html">MCPConfigBridge Studio</a> / <a href="../index.html#integrations-hub">8-Client Integrations</a> / <span>FDA decision dates (PDUFA calendar)</span>
 </nav>
 <section class="hero" style="padding-top:14px;">
   <div class="controls-row" style="margin-bottom:8px;">
     <span class="badge">streamable-http</span>
-    <span class="badge badge-violet">web-search</span>
-    <span class="badge badge-muted">v3.7.0</span>
+    <span class="badge badge-violet">productivity-docs</span>
+    <span class="badge badge-muted">v1.0.0</span>
   </div>
-  <h1>Exa (<code>ai.exa/exa</code>) &mdash; 8-Client MCP Config</h1>
-  <p>Official Exa MCP for web search, content fetching, and multi-step research.</p>
+  <h1>FDA decision dates (PDUFA calendar) (<code>ac.newscience/pdufa-calendar</code>) &mdash; 8-Client MCP Config</h1>
+  <p>When the FDA decides on each drug (PDUFA dates), with the company&#x27;s own sentence and source.</p>
   <div class="controls-row">
-    <a class="btn btn-primary" href="../index.html?server=ai-exa-exa">Customize in 8-Client Studio</a>
-    <a class="btn btn-sm" href="https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-exa-exa" target="_blank" rel="noopener noreferrer">View on MCPAtlas Directory &nearr;</a><a class="btn btn-sm" href="https://leonard1021-bot.github.io/mcpatlas/categories/web-search.html" target="_blank" rel="noopener noreferrer">MCPAtlas web-search Hub &nearr;</a><a class="btn btn-sm" href="https://github.com/exa-labs/exa-mcp-server" target="_blank" rel="noopener noreferrer">Source Repo &nearr;</a>
+    <a class="btn btn-primary" href="../index.html?server=ac-newscience-pdufa-calendar">Customize in 8-Client Studio</a>
+    <a class="btn btn-sm" href="https://leonard1021-bot.github.io/mcpatlas/index.html?server=ac-newscience-pdufa-calendar" target="_blank" rel="noopener noreferrer">View on MCPAtlas Directory &nearr;</a><a class="btn btn-sm" href="https://leonard1021-bot.github.io/mcpatlas/categories/productivity-docs.html" target="_blank" rel="noopener noreferrer">MCPAtlas productivity-docs Hub &nearr;</a><a class="btn btn-sm" href="https://github.com/founden-bot/pdufa-calendar" target="_blank" rel="noopener noreferrer">Source Repo &nearr;</a>
   </div>
 </section>
 
 <section class="section-block panel">
   <div class="panel-head">
     <h2 class="panel-title">Ready-to-Copy Config Across All 8 AI Clients</h2>
-    <span class="muted" style="font-size:0.8rem;">Package / Endpoint: <code>https://mcp.exa.ai/mcp</code></span>
+    <span class="muted" style="font-size:0.8rem;">Package / Endpoint: <code>https://newscience.ac/api/mcp/fda-dates</code></span>
   </div>
-  <div class="tabs" data-tab-group="int-ai-exa-exa"><button type="button" class="static-tab-btn active" data-target="int-ai-exa-exa-panel-claude-desktop">Claude Desktop</button><button type="button" class="static-tab-btn " data-target="int-ai-exa-exa-panel-claude-code">Claude Code</button><button type="button" class="static-tab-btn " data-target="int-ai-exa-exa-panel-cursor">Cursor</button><button type="button" class="static-tab-btn " data-target="int-ai-exa-exa-panel-vscode">VS Code</button><button type="button" class="static-tab-btn " data-target="int-ai-exa-exa-panel-windsurf">Windsurf</button><button type="button" class="static-tab-btn " data-target="int-ai-exa-exa-panel-zed">Zed</button><button type="button" class="static-tab-btn " data-target="int-ai-exa-exa-panel-codex">Codex (TOML)</button><button type="button" class="static-tab-btn " data-target="int-ai-exa-exa-panel-cline">Cline</button></div>
-<div id="int-ai-exa-exa-panel-claude-desktop" data-tab-panel="int-ai-exa-exa" class="">
+  <div class="tabs" data-tab-group="int-ac-newscience-pdufa-calendar"><button type="button" class="static-tab-btn active" data-target="int-ac-newscience-pdufa-calendar-panel-claude-desktop">Claude Desktop</button><button type="button" class="static-tab-btn " data-target="int-ac-newscience-pdufa-calendar-panel-claude-code">Claude Code</button><button type="button" class="static-tab-btn " data-target="int-ac-newscience-pdufa-calendar-panel-cursor">Cursor</button><button type="button" class="static-tab-btn " data-target="int-ac-newscience-pdufa-calendar-panel-vscode">VS Code</button><button type="button" class="static-tab-btn " data-target="int-ac-newscience-pdufa-calendar-panel-windsurf">Windsurf</button><button type="button" class="static-tab-btn " data-target="int-ac-newscience-pdufa-calendar-panel-zed">Zed</button><button type="button" class="static-tab-btn " data-target="int-ac-newscience-pdufa-calendar-panel-codex">Codex (TOML)</button><button type="button" class="static-tab-btn " data-target="int-ac-newscience-pdufa-calendar-panel-cline">Cline</button></div>
+<div id="int-ac-newscience-pdufa-calendar-panel-claude-desktop" data-tab-panel="int-ac-newscience-pdufa-calendar" class="">
   <div class="path-hint">
     <strong>Claude Desktop</strong> (JSON &middot; root <code>mcpServers</code>) &mdash;
     macOS/Linux: <code>~/Library/Application Support/Claude/claude_desktop_config.json</code> | Windows: <code>%APPDATA%\Claude\claude_desktop_config.json</code>
   </div>
-  <pre class="code-box" id="int-ai-exa-exa-code-claude-desktop">{
+  <pre class="code-box" id="int-ac-newscience-pdufa-calendar-code-claude-desktop">{
   &quot;mcpServers&quot;: {
-    &quot;ai-exa-exa&quot;: {
+    &quot;ac-newscience-pdufa-calendar&quot;: {
       &quot;command&quot;: &quot;npx&quot;,
       &quot;args&quot;: [
         &quot;-y&quot;,
         &quot;mcp-remote&quot;,
-        &quot;https://mcp.exa.ai/mcp&quot;
+        &quot;https://newscience.ac/api/mcp/fda-dates&quot;
       ]
     }
   }
 }
 </pre>
   <div class="controls-row" style="margin-top:10px;margin-bottom:0;">
-    <button type="button" class="btn btn-primary" data-copy-target="#int-ai-exa-exa-code-claude-desktop">Copy Claude Desktop Config (Free)</button>
+    <button type="button" class="btn btn-primary" data-copy-target="#int-ac-newscience-pdufa-calendar-code-claude-desktop">Copy Claude Desktop Config (Free)</button>
     <button type="button" class="btn btn-pro" data-open-pro-modal="1">Export All 8 Clients + .env.example Bundle ($19 Pro)</button>
   </div>
-</div><div id="int-ai-exa-exa-panel-claude-code" data-tab-panel="int-ai-exa-exa" class="hidden">
+</div><div id="int-ac-newscience-pdufa-calendar-panel-claude-code" data-tab-panel="int-ac-newscience-pdufa-calendar" class="hidden">
   <div class="path-hint">
     <strong>Claude Code CLI</strong> (JSON &middot; root <code>mcpServers</code>) &mdash;
     macOS/Linux: <code>.mcp.json (project) or ~/.claude.json</code> | Windows: <code>.mcp.json (project) or %USERPROFILE%\.claude.json</code>
   </div>
-  <pre class="code-box" id="int-ai-exa-exa-code-claude-code">{
+  <pre class="code-box" id="int-ac-newscience-pdufa-calendar-code-claude-code">{
   &quot;mcpServers&quot;: {
-    &quot;ai-exa-exa&quot;: {
+    &quot;ac-newscience-pdufa-calendar&quot;: {
       &quot;type&quot;: &quot;http&quot;,
-      &quot;url&quot;: &quot;https://mcp.exa.ai/mcp&quot;
+      &quot;url&quot;: &quot;https://newscience.ac/api/mcp/fda-dates&quot;
     }
   }
 }
 </pre>
   <div class="controls-row" style="margin-top:10px;margin-bottom:0;">
-    <button type="button" class="btn btn-primary" data-copy-target="#int-ai-exa-exa-code-claude-code">Copy Claude Code Config (Free)</button>
+    <button type="button" class="btn btn-primary" data-copy-target="#int-ac-newscience-pdufa-calendar-code-claude-code">Copy Claude Code Config (Free)</button>
     <button type="button" class="btn btn-pro" data-open-pro-modal="1">Export All 8 Clients + .env.example Bundle ($19 Pro)</button>
   </div>
-</div><div id="int-ai-exa-exa-panel-cursor" data-tab-panel="int-ai-exa-exa" class="hidden">
+</div><div id="int-ac-newscience-pdufa-calendar-panel-cursor" data-tab-panel="int-ac-newscience-pdufa-calendar" class="hidden">
   <div class="path-hint">
     <strong>Cursor</strong> (JSON &middot; root <code>mcpServers</code>) &mdash;
     macOS/Linux: <code>.cursor/mcp.json or ~/.cursor/mcp.json</code> | Windows: <code>.cursor\mcp.json or %USERPROFILE%\.cursor\mcp.json</code>
   </div>
-  <pre class="code-box" id="int-ai-exa-exa-code-cursor">{
+  <pre class="code-box" id="int-ac-newscience-pdufa-calendar-code-cursor">{
   &quot;mcpServers&quot;: {
-    &quot;ai-exa-exa&quot;: {
-      &quot;url&quot;: &quot;https://mcp.exa.ai/mcp&quot;
+    &quot;ac-newscience-pdufa-calendar&quot;: {
+      &quot;url&quot;: &quot;https://newscience.ac/api/mcp/fda-dates&quot;
     }
   }
 }
 </pre>
   <div class="controls-row" style="margin-top:10px;margin-bottom:0;">
-    <button type="button" class="btn btn-primary" data-copy-target="#int-ai-exa-exa-code-cursor">Copy Cursor Config (Free)</button>
+    <button type="button" class="btn btn-primary" data-copy-target="#int-ac-newscience-pdufa-calendar-code-cursor">Copy Cursor Config (Free)</button>
     <button type="button" class="btn btn-pro" data-open-pro-modal="1">Export All 8 Clients + .env.example Bundle ($19 Pro)</button>
   </div>
-</div><div id="int-ai-exa-exa-panel-vscode" data-tab-panel="int-ai-exa-exa" class="hidden">
+</div><div id="int-ac-newscience-pdufa-calendar-panel-vscode" data-tab-panel="int-ac-newscience-pdufa-calendar" class="hidden">
   <div class="path-hint">
     <strong>VS Code / Copilot</strong> (JSON &middot; root <code>servers</code>) &mdash;
     macOS/Linux: <code>.vscode/mcp.json</code> | Windows: <code>.vscode\mcp.json</code>
   </div>
-  <pre class="code-box" id="int-ai-exa-exa-code-vscode">{
+  <pre class="code-box" id="int-ac-newscience-pdufa-calendar-code-vscode">{
   &quot;servers&quot;: {
-    &quot;ai-exa-exa&quot;: {
+    &quot;ac-newscience-pdufa-calendar&quot;: {
       &quot;type&quot;: &quot;http&quot;,
-      &quot;url&quot;: &quot;https://mcp.exa.ai/mcp&quot;
+      &quot;url&quot;: &quot;https://newscience.ac/api/mcp/fda-dates&quot;
     }
   }
 }
 </pre>
   <div class="controls-row" style="margin-top:10px;margin-bottom:0;">
-    <button type="button" class="btn btn-primary" data-copy-target="#int-ai-exa-exa-code-vscode">Copy VS Code Config (Free)</button>
+    <button type="button" class="btn btn-primary" data-copy-target="#int-ac-newscience-pdufa-calendar-code-vscode">Copy VS Code Config (Free)</button>
     <button type="button" class="btn btn-pro" data-open-pro-modal="1">Export All 8 Clients + .env.example Bundle ($19 Pro)</button>
   </div>
-</div><div id="int-ai-exa-exa-panel-windsurf" data-tab-panel="int-ai-exa-exa" class="hidden">
+</div><div id="int-ac-newscience-pdufa-calendar-panel-windsurf" data-tab-panel="int-ac-newscience-pdufa-calendar" class="hidden">
   <div class="path-hint">
     <strong>Windsurf</strong> (JSON &middot; root <code>mcpServers</code>) &mdash;
     macOS/Linux: <code>~/.codeium/windsurf/mcp_config.json</code> | Windows: <code>%USERPROFILE%\.codeium\windsurf\mcp_config.json</code>
   </div>
-  <pre class="code-box" id="int-ai-exa-exa-code-windsurf">{
+  <pre class="code-box" id="int-ac-newscience-pdufa-calendar-code-windsurf">{
   &quot;mcpServers&quot;: {
-    &quot;ai-exa-exa&quot;: {
-      &quot;serverUrl&quot;: &quot;https://mcp.exa.ai/mcp&quot;
+    &quot;ac-newscience-pdufa-calendar&quot;: {
+      &quot;serverUrl&quot;: &quot;https://newscience.ac/api/mcp/fda-dates&quot;
     }
   }
 }
 </pre>
   <div class="controls-row" style="margin-top:10px;margin-bottom:0;">
-    <button type="button" class="btn btn-primary" data-copy-target="#int-ai-exa-exa-code-windsurf">Copy Windsurf Config (Free)</button>
+    <button type="button" class="btn btn-primary" data-copy-target="#int-ac-newscience-pdufa-calendar-code-windsurf">Copy Windsurf Config (Free)</button>
     <button type="button" class="btn btn-pro" data-open-pro-modal="1">Export All 8 Clients + .env.example Bundle ($19 Pro)</button>
   </div>
-</div><div id="int-ai-exa-exa-panel-zed" data-tab-panel="int-ai-exa-exa" class="hidden">
+</div><div id="int-ac-newscience-pdufa-calendar-panel-zed" data-tab-panel="int-ac-newscience-pdufa-calendar" class="hidden">
   <div class="path-hint">
     <strong>Zed Editor</strong> (JSON &middot; root <code>context_servers</code>) &mdash;
     macOS/Linux: <code>~/.config/zed/settings.json</code> | Windows: <code>%APPDATA%\Zed\settings.json</code>
   </div>
-  <pre class="code-box" id="int-ai-exa-exa-code-zed">{
+  <pre class="code-box" id="int-ac-newscience-pdufa-calendar-code-zed">{
   &quot;context_servers&quot;: {
-    &quot;ai-exa-exa&quot;: {
+    &quot;ac-newscience-pdufa-calendar&quot;: {
       &quot;source&quot;: &quot;custom&quot;,
       &quot;command&quot;: {
         &quot;path&quot;: &quot;npx&quot;,
         &quot;args&quot;: [
           &quot;-y&quot;,
           &quot;mcp-remote&quot;,
-          &quot;https://mcp.exa.ai/mcp&quot;
+          &quot;https://newscience.ac/api/mcp/fda-dates&quot;
         ],
         &quot;env&quot;: {}
       }
@@ -217,31 +217,31 @@
 }
 </pre>
   <div class="controls-row" style="margin-top:10px;margin-bottom:0;">
-    <button type="button" class="btn btn-primary" data-copy-target="#int-ai-exa-exa-code-zed">Copy Zed Config (Free)</button>
+    <button type="button" class="btn btn-primary" data-copy-target="#int-ac-newscience-pdufa-calendar-code-zed">Copy Zed Config (Free)</button>
     <button type="button" class="btn btn-pro" data-open-pro-modal="1">Export All 8 Clients + .env.example Bundle ($19 Pro)</button>
   </div>
-</div><div id="int-ai-exa-exa-panel-codex" data-tab-panel="int-ai-exa-exa" class="hidden">
+</div><div id="int-ac-newscience-pdufa-calendar-panel-codex" data-tab-panel="int-ac-newscience-pdufa-calendar" class="hidden">
   <div class="path-hint">
     <strong>OpenAI Codex CLI</strong> (TOML &middot; root <code>mcp_servers</code>) &mdash;
     macOS/Linux: <code>~/.codex/config.toml</code> | Windows: <code>%USERPROFILE%\.codex\config.toml</code>
   </div>
-  <pre class="code-box" id="int-ai-exa-exa-code-codex">[mcp_servers.ai-exa-exa]
-url = &quot;https://mcp.exa.ai/mcp&quot;
+  <pre class="code-box" id="int-ac-newscience-pdufa-calendar-code-codex">[mcp_servers.ac-newscience-pdufa-calendar]
+url = &quot;https://newscience.ac/api/mcp/fda-dates&quot;
 </pre>
   <div class="controls-row" style="margin-top:10px;margin-bottom:0;">
-    <button type="button" class="btn btn-primary" data-copy-target="#int-ai-exa-exa-code-codex">Copy Codex (TOML) Config (Free)</button>
+    <button type="button" class="btn btn-primary" data-copy-target="#int-ac-newscience-pdufa-calendar-code-codex">Copy Codex (TOML) Config (Free)</button>
     <button type="button" class="btn btn-pro" data-open-pro-modal="1">Export All 8 Clients + .env.example Bundle ($19 Pro)</button>
   </div>
-</div><div id="int-ai-exa-exa-panel-cline" data-tab-panel="int-ai-exa-exa" class="hidden">
+</div><div id="int-ac-newscience-pdufa-calendar-panel-cline" data-tab-panel="int-ac-newscience-pdufa-calendar" class="hidden">
   <div class="path-hint">
     <strong>Cline / Roo Code</strong> (JSON &middot; root <code>mcpServers</code>) &mdash;
     macOS/Linux: <code>~/Library/Application Support/Code/User/globalStorage/saoudrizwan.claude-dev/settings/cline_mcp_settings.json</code> | Windows: <code>%APPDATA%\Code\User\globalStorage\saoudrizwan.claude-dev\settings\cline_mcp_settings.json</code>
   </div>
-  <pre class="code-box" id="int-ai-exa-exa-code-cline">{
+  <pre class="code-box" id="int-ac-newscience-pdufa-calendar-code-cline">{
   &quot;mcpServers&quot;: {
-    &quot;ai-exa-exa&quot;: {
+    &quot;ac-newscience-pdufa-calendar&quot;: {
       &quot;type&quot;: &quot;streamableHttp&quot;,
-      &quot;url&quot;: &quot;https://mcp.exa.ai/mcp&quot;,
+      &quot;url&quot;: &quot;https://newscience.ac/api/mcp/fda-dates&quot;,
       &quot;disabled&quot;: false,
       &quot;alwaysAllow&quot;: []
     }
@@ -249,7 +249,7 @@ url = &quot;https://mcp.exa.ai/mcp&quot;
 }
 </pre>
   <div class="controls-row" style="margin-top:10px;margin-bottom:0;">
-    <button type="button" class="btn btn-primary" data-copy-target="#int-ai-exa-exa-code-cline">Copy Cline Config (Free)</button>
+    <button type="button" class="btn btn-primary" data-copy-target="#int-ac-newscience-pdufa-calendar-code-cline">Copy Cline Config (Free)</button>
     <button type="button" class="btn btn-pro" data-open-pro-modal="1">Export All 8 Clients + .env.example Bundle ($19 Pro)</button>
   </div>
 </div>
@@ -259,14 +259,14 @@ url = &quot;https://mcp.exa.ai/mcp&quot;
   <div class="panel">
     <div class="panel-head">
       <h2 class="panel-title">Claude Code CLI &amp; Windows <code>cmd /c</code></h2>
-      <button type="button" class="btn btn-sm" data-copy-target="#int-cli-ai-exa-exa">Copy CLI</button>
+      <button type="button" class="btn btn-sm" data-copy-target="#int-cli-ac-newscience-pdufa-calendar">Copy CLI</button>
     </div>
-    <pre class="code-box" id="int-cli-ai-exa-exa" style="min-height:90px;">claude mcp add --transport http ai-exa-exa https://mcp.exa.ai/mcp</pre>
+    <pre class="code-box" id="int-cli-ac-newscience-pdufa-calendar" style="min-height:90px;">claude mcp add --transport http ac-newscience-pdufa-calendar https://newscience.ac/api/mcp/fda-dates</pre>
     <div class="muted" style="font-size:0.78rem;margin:10px 0 6px;">Windows <code>cmd /c</code> Cursor/Claude snippet:</div>
     <pre class="code-box" style="min-height:120px;">{
   &quot;mcpServers&quot;: {
-    &quot;ai-exa-exa&quot;: {
-      &quot;url&quot;: &quot;https://mcp.exa.ai/mcp&quot;
+    &quot;ac-newscience-pdufa-calendar&quot;: {
+      &quot;url&quot;: &quot;https://newscience.ac/api/mcp/fda-dates&quot;
     }
   }
 }
@@ -275,43 +275,43 @@ url = &quot;https://mcp.exa.ai/mcp&quot;
   <div class="panel">
     <div class="panel-head">
       <h2 class="panel-title">Secret Hygiene &amp; <code>.env.example</code> Checklist</h2>
-      <button type="button" class="btn btn-sm" data-copy-target="#int-env-ai-exa-exa">Copy .env.example</button>
+      <button type="button" class="btn btn-sm" data-copy-target="#int-env-ac-newscience-pdufa-calendar">Copy .env.example</button>
     </div>
     <p class="muted" style="font-size:0.83rem;margin-top:0;">
       Never hardcode plaintext tokens inside committed <code>.mcp.json</code> or <code>config.toml</code> files. Reference environment placeholders instead:
     </p>
-    <pre class="code-box" id="int-env-ai-exa-exa" style="min-height:120px;">EXA_BEARER_TOKEN=your_exa_bearer_token_here</pre>
+    <pre class="code-box" id="int-env-ac-newscience-pdufa-calendar" style="min-height:120px;">NEWSCIENCE_BEARER_TOKEN=your_newscience_bearer_token_here</pre>
   </div>
 </section>
 
-<section class="section-block"><div class="section-head"><h2>Related web-search 8-Client Guides</h2></div><div class="card-grid"><article class="card">
+<section class="section-block"><div class="section-head"><h2>Related productivity-docs 8-Client Guides</h2></div><div class="card-grid"><article class="card">
   <div>
     <span class="badge">streamable-http</span>
-    <h3 style="margin-top:8px;"><a href="ai-agentapigate-serp-api.html">AgentAPIGate — Real-Time Google SERP, News &amp; Web Search API</a></h3>
-    <p>Real-time Google SERP, News, Autocomplete, Scholar &amp; URL-to-Markdown MCP via AgentAPIGate.</p>
+    <h3 style="margin-top:8px;"><a href="ac-newscience-biotech-catalyst-calendar.html">Biotech Catalyst Calendar 2027 &amp; JPM Healthcare</a></h3>
+    <p>2027 biotech catalysts: JPM Healthcare talks, expected trial results and FDA decision dates.</p>
   </div>
-  <a href="ai-agentapigate-serp-api.html">8-Client Snippets &rarr;</a>
+  <a href="ac-newscience-biotech-catalyst-calendar.html">8-Client Snippets &rarr;</a>
 </article><article class="card">
   <div>
     <span class="badge">streamable-http</span>
-    <h3 style="margin-top:8px;"><a href="ai-airshelf-mcp-toolbox.html">toolbox</a></h3>
-    <p>Tools for coding agents on one balance: search, fetch, read, check, ask. Receipt on every answer.</p>
+    <h3 style="margin-top:8px;"><a href="ai-acquisity-mcp.html">Acquisity</a></h3>
+    <p>Run Acquisity cold email campaigns, the AI SDR inbox, lead search and CRM from any MCP client.</p>
   </div>
-  <a href="ai-airshelf-mcp-toolbox.html">8-Client Snippets &rarr;</a>
+  <a href="ai-acquisity-mcp.html">8-Client Snippets &rarr;</a>
+</article><article class="card">
+  <div>
+    <span class="badge">stdio-npm</span>
+    <h3 style="margin-top:8px;"><a href="ai-aetherwealth-mcp.html">Aether Wealth</a></h3>
+    <p>Aether Wealth MCP for AI assistants: trades, alerts, market data, macro calendar &amp; indicators.</p>
+  </div>
+  <a href="ai-aetherwealth-mcp.html">8-Client Snippets &rarr;</a>
 </article><article class="card">
   <div>
     <span class="badge">streamable-http</span>
-    <h3 style="margin-top:8px;"><a href="ai-alchemyagent-alchemyagent.html">AlchemyAgent</a></h3>
-    <p>Read-only SEO and AI search checks: AI crawler access, what AI sees, speed, schema, brand entity.</p>
+    <h3 style="margin-top:8px;"><a href="ai-artil-artil.html">Artil — Email, SMS &amp; Messaging for AI Agents</a></h3>
+    <p>Give AI agents own email inbox, SMS numbers, and workspace accounts to receive and send messages.</p>
   </div>
-  <a href="ai-alchemyagent-alchemyagent.html">8-Client Snippets &rarr;</a>
-</article><article class="card">
-  <div>
-    <span class="badge">streamable-http</span>
-    <h3 style="margin-top:8px;"><a href="ai-bithuman-docs.html">bitHuman docs</a></h3>
-    <p>The bitHuman docs over MCP: two read-only tools, search and fetch; it needs no account and no key.</p>
-  </div>
-  <a href="ai-bithuman-docs.html">8-Client Snippets &rarr;</a>
+  <a href="ai-artil-artil.html">8-Client Snippets &rarr;</a>
 </article></div></section>
 
   </main>
@@ -319,7 +319,7 @@ url = &quot;https://mcp.exa.ai/mcp&quot;
   <div class="container footer-inner">
     <div>
       <strong style="color:var(--text);">MCPConfigBridge</strong> &mdash; Deterministic 8-Client MCP Config Transpiler &amp; Secret Hygiene Guard.
-      <div>Synced official servers: <strong>1466</strong> &middot; Curated stacks: <strong>20</strong> &middot; Last build: <code>2026-12-27T23:32:16Z</code></div>
+      <div>Synced official servers: <strong>1465</strong> &middot; Curated stacks: <strong>20</strong> &middot; Last build: <code>2026-12-28T23:31:55Z</code></div>
     </div>
     <div class="footer-links">
       <a href="../index.html">Transpiler Studio</a>

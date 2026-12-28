@@ -46,14 +46,14 @@
     {
       "@type": "ListItem",
       "position": 5,
-      "name": "4A",
-      "url": "https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-foura-mcp"
+      "name": "A7s Analytics",
+      "url": "https://leonard1021-bot.github.io/mcpconfigbridge/integrations/ai-a7s-a7s.html"
     },
     {
       "@type": "ListItem",
       "position": 6,
-      "name": "A7s Analytics",
-      "url": "https://leonard1021-bot.github.io/mcpatlas/servers/ai-a7s-a7s.html"
+      "name": "AgentAPIGate — Real-Time Google SERP, News & Web Search API",
+      "url": "https://leonard1021-bot.github.io/mcpconfigbridge/integrations/ai-agentapigate-serp-api.html"
     }
   ]
 }
@@ -72,7 +72,7 @@
     {
       "@type": "HowToStep",
       "name": "Copy unified configuration and populate .env",
-      "text": "Copy the merged snippet and configure environment variables (MCP_BEARER_TOKEN, GITHUB_PERSONAL_ACCESS_TOKEN, AGENTAPIGATE_BEARER_TOKEN, CASAMA_BEARER_TOKEN, FOURA_BEARER_TOKEN, A7S_BEARER_TOKEN) locally."
+      "text": "Copy the merged snippet and configure environment variables (MCP_BEARER_TOKEN, GITHUB_PERSONAL_ACCESS_TOKEN, AGENTAPIGATE_BEARER_TOKEN, CASAMA_BEARER_TOKEN, A7S_BEARER_TOKEN) locally."
     }
   ]
 }
@@ -87,7 +87,7 @@
       "name": "Which MCP servers are bundled in Zero-Install Remote Streamable-HTTP MCP Stack?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "It bundles 6 verified servers: ai.agentapigate/github-huggingface-arxiv-papers-repos-search-api-mcp, AgentAPIGate — Real-Time Google News Headlines, Articles & Topics MCP, ai.agentapihub/github-huggingface-arxiv-papers-repos-search-api-mcp, Casama, 4A, A7s Analytics."
+        "text": "It bundles 6 verified servers: ai.agentapigate/github-huggingface-arxiv-papers-repos-search-api-mcp, AgentAPIGate — Real-Time Google News Headlines, Articles & Topics MCP, ai.agentapihub/github-huggingface-arxiv-papers-repos-search-api-mcp, Casama, A7s Analytics, AgentAPIGate — Real-Time Google SERP, News & Web Search API."
       }
     }
   ]
@@ -175,20 +175,20 @@
         &quot;https://api.casama.ai/mcp/docs&quot;
       ]
     },
-    &quot;ai-foura-mcp&quot;: {
-      &quot;command&quot;: &quot;npx&quot;,
-      &quot;args&quot;: [
-        &quot;-y&quot;,
-        &quot;mcp-remote&quot;,
-        &quot;https://mcp.foura.ai/mcp&quot;
-      ]
-    },
     &quot;ai-a7s-a7s&quot;: {
       &quot;command&quot;: &quot;npx&quot;,
       &quot;args&quot;: [
         &quot;-y&quot;,
         &quot;mcp-remote&quot;,
         &quot;https://a7s.ai/mcp&quot;
+      ]
+    },
+    &quot;ai-agentapigate-serp-api&quot;: {
+      &quot;command&quot;: &quot;npx&quot;,
+      &quot;args&quot;: [
+        &quot;-y&quot;,
+        &quot;mcp-remote&quot;,
+        &quot;https://mcp.agentapigate.ai/mcp&quot;
       ]
     }
   }
@@ -221,13 +221,13 @@
       &quot;type&quot;: &quot;http&quot;,
       &quot;url&quot;: &quot;https://api.casama.ai/mcp/docs&quot;
     },
-    &quot;ai-foura-mcp&quot;: {
-      &quot;type&quot;: &quot;http&quot;,
-      &quot;url&quot;: &quot;https://mcp.foura.ai/mcp&quot;
-    },
     &quot;ai-a7s-a7s&quot;: {
       &quot;type&quot;: &quot;http&quot;,
       &quot;url&quot;: &quot;https://a7s.ai/mcp&quot;
+    },
+    &quot;ai-agentapigate-serp-api&quot;: {
+      &quot;type&quot;: &quot;http&quot;,
+      &quot;url&quot;: &quot;https://mcp.agentapigate.ai/mcp&quot;
     }
   }
 }
@@ -255,11 +255,11 @@
     &quot;ai-casama-casama&quot;: {
       &quot;url&quot;: &quot;https://api.casama.ai/mcp/docs&quot;
     },
-    &quot;ai-foura-mcp&quot;: {
-      &quot;url&quot;: &quot;https://mcp.foura.ai/mcp&quot;
-    },
     &quot;ai-a7s-a7s&quot;: {
       &quot;url&quot;: &quot;https://a7s.ai/mcp&quot;
+    },
+    &quot;ai-agentapigate-serp-api&quot;: {
+      &quot;url&quot;: &quot;https://mcp.agentapigate.ai/mcp&quot;
     }
   }
 }
@@ -291,13 +291,13 @@
       &quot;type&quot;: &quot;http&quot;,
       &quot;url&quot;: &quot;https://api.casama.ai/mcp/docs&quot;
     },
-    &quot;ai-foura-mcp&quot;: {
-      &quot;type&quot;: &quot;http&quot;,
-      &quot;url&quot;: &quot;https://mcp.foura.ai/mcp&quot;
-    },
     &quot;ai-a7s-a7s&quot;: {
       &quot;type&quot;: &quot;http&quot;,
       &quot;url&quot;: &quot;https://a7s.ai/mcp&quot;
+    },
+    &quot;ai-agentapigate-serp-api&quot;: {
+      &quot;type&quot;: &quot;http&quot;,
+      &quot;url&quot;: &quot;https://mcp.agentapigate.ai/mcp&quot;
     }
   }
 }
@@ -325,11 +325,11 @@
     &quot;ai-casama-casama&quot;: {
       &quot;serverUrl&quot;: &quot;https://api.casama.ai/mcp/docs&quot;
     },
-    &quot;ai-foura-mcp&quot;: {
-      &quot;serverUrl&quot;: &quot;https://mcp.foura.ai/mcp&quot;
-    },
     &quot;ai-a7s-a7s&quot;: {
       &quot;serverUrl&quot;: &quot;https://a7s.ai/mcp&quot;
+    },
+    &quot;ai-agentapigate-serp-api&quot;: {
+      &quot;serverUrl&quot;: &quot;https://mcp.agentapigate.ai/mcp&quot;
     }
   }
 }
@@ -393,18 +393,6 @@
         &quot;env&quot;: {}
       }
     },
-    &quot;ai-foura-mcp&quot;: {
-      &quot;source&quot;: &quot;custom&quot;,
-      &quot;command&quot;: {
-        &quot;path&quot;: &quot;npx&quot;,
-        &quot;args&quot;: [
-          &quot;-y&quot;,
-          &quot;mcp-remote&quot;,
-          &quot;https://mcp.foura.ai/mcp&quot;
-        ],
-        &quot;env&quot;: {}
-      }
-    },
     &quot;ai-a7s-a7s&quot;: {
       &quot;source&quot;: &quot;custom&quot;,
       &quot;command&quot;: {
@@ -413,6 +401,18 @@
           &quot;-y&quot;,
           &quot;mcp-remote&quot;,
           &quot;https://a7s.ai/mcp&quot;
+        ],
+        &quot;env&quot;: {}
+      }
+    },
+    &quot;ai-agentapigate-serp-api&quot;: {
+      &quot;source&quot;: &quot;custom&quot;,
+      &quot;command&quot;: {
+        &quot;path&quot;: &quot;npx&quot;,
+        &quot;args&quot;: [
+          &quot;-y&quot;,
+          &quot;mcp-remote&quot;,
+          &quot;https://mcp.agentapigate.ai/mcp&quot;
         ],
         &quot;env&quot;: {}
       }
@@ -441,11 +441,11 @@ url = &quot;https://mcp.agentapigate.ai/mcp&quot;
 [mcp_servers.ai-casama-casama]
 url = &quot;https://api.casama.ai/mcp/docs&quot;
 
-[mcp_servers.ai-foura-mcp]
-url = &quot;https://mcp.foura.ai/mcp&quot;
-
 [mcp_servers.ai-a7s-a7s]
 url = &quot;https://a7s.ai/mcp&quot;
+
+[mcp_servers.ai-agentapigate-serp-api]
+url = &quot;https://mcp.agentapigate.ai/mcp&quot;
 </pre>
   <div class="controls-row" style="margin-top:10px;margin-bottom:0;">
     <button type="button" class="btn btn-primary" data-copy-target="#stack-remote-streamable-http-mcp-code-codex">Copy Codex (TOML) Config (Free)</button>
@@ -482,15 +482,15 @@ url = &quot;https://a7s.ai/mcp&quot;
       &quot;disabled&quot;: false,
       &quot;alwaysAllow&quot;: []
     },
-    &quot;ai-foura-mcp&quot;: {
-      &quot;type&quot;: &quot;streamableHttp&quot;,
-      &quot;url&quot;: &quot;https://mcp.foura.ai/mcp&quot;,
-      &quot;disabled&quot;: false,
-      &quot;alwaysAllow&quot;: []
-    },
     &quot;ai-a7s-a7s&quot;: {
       &quot;type&quot;: &quot;streamableHttp&quot;,
       &quot;url&quot;: &quot;https://a7s.ai/mcp&quot;,
+      &quot;disabled&quot;: false,
+      &quot;alwaysAllow&quot;: []
+    },
+    &quot;ai-agentapigate-serp-api&quot;: {
+      &quot;type&quot;: &quot;streamableHttp&quot;,
+      &quot;url&quot;: &quot;https://mcp.agentapigate.ai/mcp&quot;,
       &quot;disabled&quot;: false,
       &quot;alwaysAllow&quot;: []
     }
@@ -514,8 +514,8 @@ url = &quot;https://a7s.ai/mcp&quot;
 claude mcp add --transport http ai-agentapigate-google-news-articles-headlines-mcp https://mcp.agentapigate.ai/mcp
 claude mcp add --transport http ai-agentapihub-github-huggingface-arxiv-papers-repos-search-api-mcp https://mcp.agentapigate.ai/mcp
 claude mcp add --transport http ai-casama-casama https://api.casama.ai/mcp/docs
-claude mcp add --transport http ai-foura-mcp https://mcp.foura.ai/mcp
-claude mcp add --transport http ai-a7s-a7s https://a7s.ai/mcp</pre>
+claude mcp add --transport http ai-a7s-a7s https://a7s.ai/mcp
+claude mcp add --transport http ai-agentapigate-serp-api https://mcp.agentapigate.ai/mcp</pre>
   </div>
   <div class="panel">
     <div class="panel-head">
@@ -526,7 +526,6 @@ claude mcp add --transport http ai-a7s-a7s https://a7s.ai/mcp</pre>
 GITHUB_PERSONAL_ACCESS_TOKEN=your_github_personal_access_token_here
 AGENTAPIGATE_BEARER_TOKEN=your_agentapigate_bearer_token_here
 CASAMA_BEARER_TOKEN=your_casama_bearer_token_here
-FOURA_BEARER_TOKEN=your_foura_bearer_token_here
 A7S_BEARER_TOKEN=your_a7s_bearer_token_here</pre>
   </div>
 </section>
@@ -596,29 +595,29 @@ A7S_BEARER_TOKEN=your_a7s_bearer_token_here</pre>
   <div>
     <div class="controls-row" style="margin-bottom:6px;">
       <span class="badge">streamable-http</span>
-      <span class="badge badge-muted">v0.12.9</span>
-    </div>
-    <h3><a href="https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-foura-mcp">4A</a></h3>
-    <div class="muted" style="font-family:var(--mono);font-size:0.76rem;margin-bottom:6px;">ai.foura/mcp</div>
-    <p>Live web data for AI agents: read any public page, follow its API, search Google, and send data.</p>
-  </div>
-  <div class="controls-row" style="margin-bottom:0;">
-    <a class="btn btn-sm" href="../index.html?server=ai-foura-mcp">Customize in Studio</a>
-    <a class="btn btn-sm" href="https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-foura-mcp" target="_blank" rel="noopener noreferrer">MCPAtlas Specs &nearr;</a>
-  </div>
-</article><article class="card">
-  <div>
-    <div class="controls-row" style="margin-bottom:6px;">
-      <span class="badge">streamable-http</span>
       <span class="badge badge-muted">v1.0.2</span>
     </div>
-    <h3><a href="https://leonard1021-bot.github.io/mcpatlas/servers/ai-a7s-a7s.html">A7s Analytics</a></h3>
+    <h3><a href="../integrations/ai-a7s-a7s.html">A7s Analytics</a></h3>
     <div class="muted" style="font-family:var(--mono);font-size:0.76rem;margin-bottom:6px;">ai.a7s/a7s</div>
     <p>Remote MCP server for web analytics, AI crawler tracking, revenue attribution, and SEO.</p>
   </div>
   <div class="controls-row" style="margin-bottom:0;">
     <a class="btn btn-sm" href="../index.html?server=ai-a7s-a7s">Customize in Studio</a>
-    <a class="btn btn-sm" href="https://leonard1021-bot.github.io/mcpatlas/servers/ai-a7s-a7s.html" target="_blank" rel="noopener noreferrer">MCPAtlas Specs &nearr;</a>
+    <a class="btn btn-sm" href="https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-a7s-a7s" target="_blank" rel="noopener noreferrer">MCPAtlas Specs &nearr;</a>
+  </div>
+</article><article class="card">
+  <div>
+    <div class="controls-row" style="margin-bottom:6px;">
+      <span class="badge">streamable-http</span>
+      <span class="badge badge-muted">v1.0.0</span>
+    </div>
+    <h3><a href="../integrations/ai-agentapigate-serp-api.html">AgentAPIGate — Real-Time Google SERP, News &amp; Web Search API</a></h3>
+    <div class="muted" style="font-family:var(--mono);font-size:0.76rem;margin-bottom:6px;">ai.agentapigate/serp-api</div>
+    <p>Real-time Google SERP, News, Autocomplete, Scholar &amp; URL-to-Markdown MCP via AgentAPIGate.</p>
+  </div>
+  <div class="controls-row" style="margin-bottom:0;">
+    <a class="btn btn-sm" href="../index.html?server=ai-agentapigate-serp-api">Customize in Studio</a>
+    <a class="btn btn-sm" href="https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-agentapigate-serp-api" target="_blank" rel="noopener noreferrer">MCPAtlas Specs &nearr;</a>
   </div>
 </article></div>
 </section>
@@ -628,7 +627,7 @@ A7S_BEARER_TOKEN=your_a7s_bearer_token_here</pre>
   <div class="container footer-inner">
     <div>
       <strong style="color:var(--text);">MCPConfigBridge</strong> &mdash; Deterministic 8-Client MCP Config Transpiler &amp; Secret Hygiene Guard.
-      <div>Synced official servers: <strong>1466</strong> &middot; Curated stacks: <strong>20</strong> &middot; Last build: <code>2026-12-27T23:32:16Z</code></div>
+      <div>Synced official servers: <strong>1465</strong> &middot; Curated stacks: <strong>20</strong> &middot; Last build: <code>2026-12-28T23:31:55Z</code></div>
     </div>
     <div class="footer-links">
       <a href="../index.html">Transpiler Studio</a>
