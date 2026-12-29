@@ -17,9 +17,9 @@
   "@type": "SoftwareApplication",
   "name": "2kw.ai",
   "alternateName": "ai.2kw/mcp-server",
-  "softwareVersion": "8.5.3",
+  "softwareVersion": "8.11.0",
   "applicationCategory": "DeveloperApplication",
-  "description": "EU-hosted AI platform: OpenAI-compatible LLM gateway, document extraction, transcription, agents.",
+  "description": "AI platform for companies, operated in the EU: GPT and Claude, agents, approvals before sending.",
   "url": "https://leonard1021-bot.github.io/mcpconfigbridge/integrations/ai-2kw-mcp-server.html"
 }
 </script>
@@ -37,7 +37,7 @@
     {
       "@type": "HowToStep",
       "name": "Configure environment secrets safely",
-      "text": "Store OPENAI_API_KEY in your local environment rather than hardcoding plaintext keys."
+      "text": "Store ANTHROPIC_API_KEY in your local environment rather than hardcoding plaintext keys."
     }
   ]
 }
@@ -85,14 +85,14 @@
 <section class="hero" style="padding-top:14px;">
   <div class="controls-row" style="margin-bottom:8px;">
     <span class="badge">stdio-npm</span>
-    <span class="badge badge-violet">ai-media</span>
-    <span class="badge badge-muted">v8.5.3</span>
+    <span class="badge badge-violet">general-utilities</span>
+    <span class="badge badge-muted">v8.11.0</span>
   </div>
   <h1>2kw.ai (<code>ai.2kw/mcp-server</code>) &mdash; 8-Client MCP Config</h1>
-  <p>EU-hosted AI platform: OpenAI-compatible LLM gateway, document extraction, transcription, agents.</p>
+  <p>AI platform for companies, operated in the EU: GPT and Claude, agents, approvals before sending.</p>
   <div class="controls-row">
     <a class="btn btn-primary" href="../index.html?server=ai-2kw-mcp-server">Customize in 8-Client Studio</a>
-    <a class="btn btn-sm" href="https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-2kw-mcp-server" target="_blank" rel="noopener noreferrer">View on MCPAtlas Directory &nearr;</a><a class="btn btn-sm" href="https://leonard1021-bot.github.io/mcpatlas/categories/ai-media.html" target="_blank" rel="noopener noreferrer">MCPAtlas ai-media Hub &nearr;</a>
+    <a class="btn btn-sm" href="https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-2kw-mcp-server" target="_blank" rel="noopener noreferrer">View on MCPAtlas Directory &nearr;</a><a class="btn btn-sm" href="https://leonard1021-bot.github.io/mcpatlas/categories/general-utilities.html" target="_blank" rel="noopener noreferrer">MCPAtlas general-utilities Hub &nearr;</a>
   </div>
 </section>
 
@@ -304,38 +304,38 @@ args = [&quot;-y&quot;, &quot;@2kw/ai-mcp-server&quot;]
     <p class="muted" style="font-size:0.83rem;margin-top:0;">
       Never hardcode plaintext tokens inside committed <code>.mcp.json</code> or <code>config.toml</code> files. Reference environment placeholders instead:
     </p>
-    <pre class="code-box" id="int-env-ai-2kw-mcp-server" style="min-height:120px;">OPENAI_API_KEY=your_openai_api_key_here</pre>
+    <pre class="code-box" id="int-env-ai-2kw-mcp-server" style="min-height:120px;">ANTHROPIC_API_KEY=your_anthropic_api_key_here</pre>
   </div>
 </section>
 
-<section class="section-block"><div class="section-head"><h2>Related ai-media 8-Client Guides</h2></div><div class="card-grid"><article class="card">
+<section class="section-block"><div class="section-head"><h2>Related general-utilities 8-Client Guides</h2></div><div class="card-grid"><article class="card">
   <div>
-    <span class="badge">streamable-http</span>
-    <h3 style="margin-top:8px;"><a href="ai-aitopia-aitopia.html">AITOPIA</a></h3>
-    <p>Generate and edit images, video and audio: 300+ AI models, video tools, voice cloning, transcripts.</p>
+    <span class="badge">stdio-pypi</span>
+    <h3 style="margin-top:8px;"><a href="ai-candlefeed-candlefeed-mcp.html">CandleFeed</a></h3>
+    <p>Rebuild Binance USD-M order book days for spread and depth; candles, funding, OI and liquidations</p>
   </div>
-  <a href="ai-aitopia-aitopia.html">8-Client Snippets &rarr;</a>
+  <a href="ai-candlefeed-candlefeed-mcp.html">8-Client Snippets &rarr;</a>
+</article><article class="card">
+  <div>
+    <span class="badge">stdio-npm</span>
+    <h3 style="margin-top:8px;"><a href="ai-aquex-stage1.html">ai.aquex/stage1</a></h3>
+    <p>Stage1 Inspector — local website capture, evidence views and design comparison</p>
+  </div>
+  <a href="ai-aquex-stage1.html">8-Client Snippets &rarr;</a>
 </article><article class="card">
   <div>
     <span class="badge">streamable-http</span>
-    <h3 style="margin-top:8px;"><a href="ai-apipod-mcp.html">APIPod</a></h3>
-    <p>Generate images, videos and audio (dubbing, scoring, stems) with top models via APIPod.</p>
+    <h3 style="margin-top:8px;"><a href="ac-anticheat-ocean-anticheat.html">Ocean Anti-Cheat</a></h3>
+    <p>Look up scanned players, read risk scores, create and read Ocean PC scan pins, manage webhooks.</p>
   </div>
-  <a href="ai-apipod-mcp.html">8-Client Snippets &rarr;</a>
+  <a href="ac-anticheat-ocean-anticheat.html">8-Client Snippets &rarr;</a>
 </article><article class="card">
   <div>
     <span class="badge">streamable-http</span>
-    <h3 style="margin-top:8px;"><a href="ai-audo-audo.html">Audo</a></h3>
-    <p>Audio and video tools for your AI assistant: remove noise, enhance voices, transcribe, and more.</p>
+    <h3 style="margin-top:8px;"><a href="ac-compare-air-conditioners.html">compare.ac: HVAC Quote Check, 2027 Rebates, Central &amp; Diesel Heaters, AC Prices</a></h3>
+    <p>43 HVAC tools: quote check, 2027 rebates, match quiz, heat pumps, diesel heaters &amp; live AC prices.</p>
   </div>
-  <a href="ai-audo-audo.html">8-Client Snippets &rarr;</a>
-</article><article class="card">
-  <div>
-    <span class="badge">streamable-http</span>
-    <h3 style="margin-top:8px;"><a href="ai-beatra-beatra.html">Beatra</a></h3>
-    <p>AI voice cloning, TTS, music, image, video, and public social data for AI agents.</p>
-  </div>
-  <a href="ai-beatra-beatra.html">8-Client Snippets &rarr;</a>
+  <a href="ac-compare-air-conditioners.html">8-Client Snippets &rarr;</a>
 </article></div></section>
 
   </main>
@@ -343,7 +343,7 @@ args = [&quot;-y&quot;, &quot;@2kw/ai-mcp-server&quot;]
   <div class="container footer-inner">
     <div>
       <strong style="color:var(--text);">MCPConfigBridge</strong> &mdash; Deterministic 8-Client MCP Config Transpiler &amp; Secret Hygiene Guard.
-      <div>Synced official servers: <strong>1465</strong> &middot; Curated stacks: <strong>20</strong> &middot; Last build: <code>2026-12-28T23:31:55Z</code></div>
+      <div>Synced official servers: <strong>1465</strong> &middot; Curated stacks: <strong>20</strong> &middot; Last build: <code>2026-12-29T23:31:53Z</code></div>
     </div>
     <div class="footer-links">
       <a href="../index.html">Transpiler Studio</a>

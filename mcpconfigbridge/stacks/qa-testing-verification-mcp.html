@@ -22,38 +22,38 @@
     {
       "@type": "ListItem",
       "position": 1,
-      "name": "Errata",
-      "url": "https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-formachines-errata"
-    },
-    {
-      "@type": "ListItem",
-      "position": 2,
       "name": "Auralogs",
       "url": "https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-auralogs-auralogs"
     },
     {
       "@type": "ListItem",
-      "position": 3,
+      "position": 2,
       "name": "BotPatch",
       "url": "https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-botpatch-issues"
     },
     {
       "@type": "ListItem",
-      "position": 4,
+      "position": 3,
       "name": "ai.canaryusers/canaryusers",
       "url": "https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-canaryusers-canaryusers"
     },
     {
       "@type": "ListItem",
-      "position": 5,
+      "position": 4,
       "name": "Debugger.ai",
       "url": "https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-debugger-mcp"
     },
     {
       "@type": "ListItem",
-      "position": 6,
+      "position": 5,
       "name": "ai.adtest/adtest-mcp",
       "url": "https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-adtest-adtest-mcp"
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "AgentUtility Browser Workflow",
+      "url": "https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-agentutility-mcp-browser-workflow"
     }
   ]
 }
@@ -72,7 +72,7 @@
     {
       "@type": "HowToStep",
       "name": "Copy unified configuration and populate .env",
-      "text": "Copy the merged snippet and configure environment variables (QA_API_TOKEN, FORMACHINES_API_KEY, AURALOGS_BEARER_TOKEN, BOTPATCH_BEARER_TOKEN, CANARYUSERS_BEARER_TOKEN, DEBUGGER_BEARER_TOKEN, ANTHROPIC_API_KEY) locally."
+      "text": "Copy the merged snippet and configure environment variables (QA_API_TOKEN, AURALOGS_BEARER_TOKEN, BOTPATCH_BEARER_TOKEN, CANARYUSERS_BEARER_TOKEN, DEBUGGER_BEARER_TOKEN, ANTHROPIC_API_KEY, AGENTUTILITY_API_KEY) locally."
     }
   ]
 }
@@ -87,7 +87,7 @@
       "name": "Which MCP servers are bundled in Automated QA, Error Triage & Verification MCP Stack?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "It bundles 6 verified servers: Errata, Auralogs, BotPatch, ai.canaryusers/canaryusers, Debugger.ai, ai.adtest/adtest-mcp."
+        "text": "It bundles 6 verified servers: Auralogs, BotPatch, ai.canaryusers/canaryusers, Debugger.ai, ai.adtest/adtest-mcp, AgentUtility Browser Workflow."
       }
     }
   ]
@@ -143,13 +143,6 @@
   </div>
   <pre class="code-box" id="stack-qa-testing-verification-mcp-code-claude-desktop">{
   &quot;mcpServers&quot;: {
-    &quot;ai-formachines-errata&quot;: {
-      &quot;command&quot;: &quot;npx&quot;,
-      &quot;args&quot;: [
-        &quot;-y&quot;,
-        &quot;@formachines/errata-mcp&quot;
-      ]
-    },
     &quot;ai-auralogs-auralogs&quot;: {
       &quot;command&quot;: &quot;npx&quot;,
       &quot;args&quot;: [
@@ -188,6 +181,13 @@
         &quot;-y&quot;,
         &quot;adtest-mcp&quot;
       ]
+    },
+    &quot;ai-agentutility-mcp-browser-workflow&quot;: {
+      &quot;command&quot;: &quot;npx&quot;,
+      &quot;args&quot;: [
+        &quot;-y&quot;,
+        &quot;@agentutility/mcp-browser-workflow&quot;
+      ]
     }
   }
 }
@@ -203,14 +203,6 @@
   </div>
   <pre class="code-box" id="stack-qa-testing-verification-mcp-code-claude-code">{
   &quot;mcpServers&quot;: {
-    &quot;ai-formachines-errata&quot;: {
-      &quot;type&quot;: &quot;stdio&quot;,
-      &quot;command&quot;: &quot;npx&quot;,
-      &quot;args&quot;: [
-        &quot;-y&quot;,
-        &quot;@formachines/errata-mcp&quot;
-      ]
-    },
     &quot;ai-auralogs-auralogs&quot;: {
       &quot;type&quot;: &quot;http&quot;,
       &quot;url&quot;: &quot;https://mcp.auralogs.ai/mcp&quot;
@@ -233,6 +225,14 @@
       &quot;args&quot;: [
         &quot;-y&quot;,
         &quot;adtest-mcp&quot;
+      ]
+    },
+    &quot;ai-agentutility-mcp-browser-workflow&quot;: {
+      &quot;type&quot;: &quot;stdio&quot;,
+      &quot;command&quot;: &quot;npx&quot;,
+      &quot;args&quot;: [
+        &quot;-y&quot;,
+        &quot;@agentutility/mcp-browser-workflow&quot;
       ]
     }
   }
@@ -249,13 +249,6 @@
   </div>
   <pre class="code-box" id="stack-qa-testing-verification-mcp-code-cursor">{
   &quot;mcpServers&quot;: {
-    &quot;ai-formachines-errata&quot;: {
-      &quot;command&quot;: &quot;npx&quot;,
-      &quot;args&quot;: [
-        &quot;-y&quot;,
-        &quot;@formachines/errata-mcp&quot;
-      ]
-    },
     &quot;ai-auralogs-auralogs&quot;: {
       &quot;url&quot;: &quot;https://mcp.auralogs.ai/mcp&quot;
     },
@@ -273,6 +266,13 @@
       &quot;args&quot;: [
         &quot;-y&quot;,
         &quot;adtest-mcp&quot;
+      ]
+    },
+    &quot;ai-agentutility-mcp-browser-workflow&quot;: {
+      &quot;command&quot;: &quot;npx&quot;,
+      &quot;args&quot;: [
+        &quot;-y&quot;,
+        &quot;@agentutility/mcp-browser-workflow&quot;
       ]
     }
   }
@@ -289,14 +289,6 @@
   </div>
   <pre class="code-box" id="stack-qa-testing-verification-mcp-code-vscode">{
   &quot;servers&quot;: {
-    &quot;ai-formachines-errata&quot;: {
-      &quot;type&quot;: &quot;stdio&quot;,
-      &quot;command&quot;: &quot;npx&quot;,
-      &quot;args&quot;: [
-        &quot;-y&quot;,
-        &quot;@formachines/errata-mcp&quot;
-      ]
-    },
     &quot;ai-auralogs-auralogs&quot;: {
       &quot;type&quot;: &quot;http&quot;,
       &quot;url&quot;: &quot;https://mcp.auralogs.ai/mcp&quot;
@@ -320,6 +312,14 @@
         &quot;-y&quot;,
         &quot;adtest-mcp&quot;
       ]
+    },
+    &quot;ai-agentutility-mcp-browser-workflow&quot;: {
+      &quot;type&quot;: &quot;stdio&quot;,
+      &quot;command&quot;: &quot;npx&quot;,
+      &quot;args&quot;: [
+        &quot;-y&quot;,
+        &quot;@agentutility/mcp-browser-workflow&quot;
+      ]
     }
   }
 }
@@ -335,13 +335,6 @@
   </div>
   <pre class="code-box" id="stack-qa-testing-verification-mcp-code-windsurf">{
   &quot;mcpServers&quot;: {
-    &quot;ai-formachines-errata&quot;: {
-      &quot;command&quot;: &quot;npx&quot;,
-      &quot;args&quot;: [
-        &quot;-y&quot;,
-        &quot;@formachines/errata-mcp&quot;
-      ]
-    },
     &quot;ai-auralogs-auralogs&quot;: {
       &quot;serverUrl&quot;: &quot;https://mcp.auralogs.ai/mcp&quot;
     },
@@ -360,6 +353,13 @@
         &quot;-y&quot;,
         &quot;adtest-mcp&quot;
       ]
+    },
+    &quot;ai-agentutility-mcp-browser-workflow&quot;: {
+      &quot;command&quot;: &quot;npx&quot;,
+      &quot;args&quot;: [
+        &quot;-y&quot;,
+        &quot;@agentutility/mcp-browser-workflow&quot;
+      ]
     }
   }
 }
@@ -375,17 +375,6 @@
   </div>
   <pre class="code-box" id="stack-qa-testing-verification-mcp-code-zed">{
   &quot;context_servers&quot;: {
-    &quot;ai-formachines-errata&quot;: {
-      &quot;source&quot;: &quot;custom&quot;,
-      &quot;command&quot;: {
-        &quot;path&quot;: &quot;npx&quot;,
-        &quot;args&quot;: [
-          &quot;-y&quot;,
-          &quot;@formachines/errata-mcp&quot;
-        ],
-        &quot;env&quot;: {}
-      }
-    },
     &quot;ai-auralogs-auralogs&quot;: {
       &quot;source&quot;: &quot;custom&quot;,
       &quot;command&quot;: {
@@ -444,6 +433,17 @@
         ],
         &quot;env&quot;: {}
       }
+    },
+    &quot;ai-agentutility-mcp-browser-workflow&quot;: {
+      &quot;source&quot;: &quot;custom&quot;,
+      &quot;command&quot;: {
+        &quot;path&quot;: &quot;npx&quot;,
+        &quot;args&quot;: [
+          &quot;-y&quot;,
+          &quot;@agentutility/mcp-browser-workflow&quot;
+        ],
+        &quot;env&quot;: {}
+      }
     }
   }
 }
@@ -457,11 +457,7 @@
     <strong>OpenAI Codex CLI</strong> (TOML &middot; root <code>mcp_servers</code>) &mdash;
     macOS/Linux: <code>~/.codex/config.toml</code> | Windows: <code>%USERPROFILE%\.codex\config.toml</code>
   </div>
-  <pre class="code-box" id="stack-qa-testing-verification-mcp-code-codex">[mcp_servers.ai-formachines-errata]
-command = &quot;npx&quot;
-args = [&quot;-y&quot;, &quot;@formachines/errata-mcp&quot;]
-
-[mcp_servers.ai-auralogs-auralogs]
+  <pre class="code-box" id="stack-qa-testing-verification-mcp-code-codex">[mcp_servers.ai-auralogs-auralogs]
 url = &quot;https://mcp.auralogs.ai/mcp&quot;
 
 [mcp_servers.ai-botpatch-issues]
@@ -476,6 +472,10 @@ url = &quot;https://debugger.ai/mcp&quot;
 [mcp_servers.ai-adtest-adtest-mcp]
 command = &quot;npx&quot;
 args = [&quot;-y&quot;, &quot;adtest-mcp&quot;]
+
+[mcp_servers.ai-agentutility-mcp-browser-workflow]
+command = &quot;npx&quot;
+args = [&quot;-y&quot;, &quot;@agentutility/mcp-browser-workflow&quot;]
 </pre>
   <div class="controls-row" style="margin-top:10px;margin-bottom:0;">
     <button type="button" class="btn btn-primary" data-copy-target="#stack-qa-testing-verification-mcp-code-codex">Copy Codex (TOML) Config (Free)</button>
@@ -488,15 +488,6 @@ args = [&quot;-y&quot;, &quot;adtest-mcp&quot;]
   </div>
   <pre class="code-box" id="stack-qa-testing-verification-mcp-code-cline">{
   &quot;mcpServers&quot;: {
-    &quot;ai-formachines-errata&quot;: {
-      &quot;command&quot;: &quot;npx&quot;,
-      &quot;args&quot;: [
-        &quot;-y&quot;,
-        &quot;@formachines/errata-mcp&quot;
-      ],
-      &quot;disabled&quot;: false,
-      &quot;alwaysAllow&quot;: []
-    },
     &quot;ai-auralogs-auralogs&quot;: {
       &quot;type&quot;: &quot;streamableHttp&quot;,
       &quot;url&quot;: &quot;https://mcp.auralogs.ai/mcp&quot;,
@@ -529,6 +520,15 @@ args = [&quot;-y&quot;, &quot;adtest-mcp&quot;]
       ],
       &quot;disabled&quot;: false,
       &quot;alwaysAllow&quot;: []
+    },
+    &quot;ai-agentutility-mcp-browser-workflow&quot;: {
+      &quot;command&quot;: &quot;npx&quot;,
+      &quot;args&quot;: [
+        &quot;-y&quot;,
+        &quot;@agentutility/mcp-browser-workflow&quot;
+      ],
+      &quot;disabled&quot;: false,
+      &quot;alwaysAllow&quot;: []
     }
   }
 }
@@ -546,12 +546,12 @@ args = [&quot;-y&quot;, &quot;adtest-mcp&quot;]
       <h2 class="panel-title">Claude Code CLI Batch Install</h2>
       <button type="button" class="btn btn-sm" data-copy-target="#stack-cli-qa-testing-verification-mcp">Copy CLI Script</button>
     </div>
-    <pre class="code-box" id="stack-cli-qa-testing-verification-mcp" style="min-height:140px;">claude mcp add ai-formachines-errata -- npx -y @formachines/errata-mcp
-claude mcp add --transport http ai-auralogs-auralogs https://mcp.auralogs.ai/mcp
+    <pre class="code-box" id="stack-cli-qa-testing-verification-mcp" style="min-height:140px;">claude mcp add --transport http ai-auralogs-auralogs https://mcp.auralogs.ai/mcp
 claude mcp add --transport http ai-botpatch-issues https://botpatch.ai/mcp
 claude mcp add --transport http ai-canaryusers-canaryusers https://www.canaryusers.ai/api/mcp
 claude mcp add --transport http ai-debugger-mcp https://debugger.ai/mcp
-claude mcp add ai-adtest-adtest-mcp -- npx -y adtest-mcp</pre>
+claude mcp add ai-adtest-adtest-mcp -- npx -y adtest-mcp
+claude mcp add ai-agentutility-mcp-browser-workflow -- npx -y @agentutility/mcp-browser-workflow</pre>
   </div>
   <div class="panel">
     <div class="panel-head">
@@ -559,12 +559,12 @@ claude mcp add ai-adtest-adtest-mcp -- npx -y adtest-mcp</pre>
       <button type="button" class="btn btn-sm" data-copy-target="#stack-env-qa-testing-verification-mcp">Copy .env.example</button>
     </div>
     <pre class="code-box" id="stack-env-qa-testing-verification-mcp" style="min-height:140px;">QA_API_TOKEN=your_qa_api_token_here
-FORMACHINES_API_KEY=your_formachines_api_key_here
 AURALOGS_BEARER_TOKEN=your_auralogs_bearer_token_here
 BOTPATCH_BEARER_TOKEN=your_botpatch_bearer_token_here
 CANARYUSERS_BEARER_TOKEN=your_canaryusers_bearer_token_here
 DEBUGGER_BEARER_TOKEN=your_debugger_bearer_token_here
-ANTHROPIC_API_KEY=your_anthropic_api_key_here</pre>
+ANTHROPIC_API_KEY=your_anthropic_api_key_here
+AGENTUTILITY_API_KEY=your_agentutility_api_key_here</pre>
   </div>
 </section>
 
@@ -574,20 +574,6 @@ ANTHROPIC_API_KEY=your_anthropic_api_key_here</pre>
     <p>Synced from the official MCP Registry and cross-linked with <a href="https://leonard1021-bot.github.io/mcpatlas/">MCPAtlas</a>.</p>
   </div>
   <div class="card-grid"><article class="card">
-  <div>
-    <div class="controls-row" style="margin-bottom:6px;">
-      <span class="badge">stdio-npm</span>
-      <span class="badge badge-muted">v0.1.3</span>
-    </div>
-    <h3><a href="https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-formachines-errata">Errata</a></h3>
-    <div class="muted" style="font-family:var(--mono);font-size:0.76rem;margin-bottom:6px;">ai.formachines/errata</div>
-    <p>Sandbox-verified fixes where AI models write outdated code for PyPI and npm libraries</p>
-  </div>
-  <div class="controls-row" style="margin-bottom:0;">
-    <a class="btn btn-sm" href="../index.html?server=ai-formachines-errata">Customize in Studio</a>
-    <a class="btn btn-sm" href="https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-formachines-errata" target="_blank" rel="noopener noreferrer">MCPAtlas Specs &nearr;</a>
-  </div>
-</article><article class="card">
   <div>
     <div class="controls-row" style="margin-bottom:6px;">
       <span class="badge">streamable-http</span>
@@ -657,6 +643,20 @@ ANTHROPIC_API_KEY=your_anthropic_api_key_here</pre>
     <a class="btn btn-sm" href="../index.html?server=ai-adtest-adtest-mcp">Customize in Studio</a>
     <a class="btn btn-sm" href="https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-adtest-adtest-mcp" target="_blank" rel="noopener noreferrer">MCPAtlas Specs &nearr;</a>
   </div>
+</article><article class="card">
+  <div>
+    <div class="controls-row" style="margin-bottom:6px;">
+      <span class="badge">stdio-npm</span>
+      <span class="badge badge-muted">v0.1.1</span>
+    </div>
+    <h3><a href="https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-agentutility-mcp-browser-workflow">AgentUtility Browser Workflow</a></h3>
+    <div class="muted" style="font-family:var(--mono);font-size:0.76rem;margin-bottom:6px;">ai.agentutility/mcp-browser-workflow</div>
+    <p>MCP server for the @agentutility browser-workflow cluster — pay-per-call x402 tools, no API keys…</p>
+  </div>
+  <div class="controls-row" style="margin-bottom:0;">
+    <a class="btn btn-sm" href="../index.html?server=ai-agentutility-mcp-browser-workflow">Customize in Studio</a>
+    <a class="btn btn-sm" href="https://leonard1021-bot.github.io/mcpatlas/index.html?server=ai-agentutility-mcp-browser-workflow" target="_blank" rel="noopener noreferrer">MCPAtlas Specs &nearr;</a>
+  </div>
 </article></div>
 </section>
 
@@ -665,7 +665,7 @@ ANTHROPIC_API_KEY=your_anthropic_api_key_here</pre>
   <div class="container footer-inner">
     <div>
       <strong style="color:var(--text);">MCPConfigBridge</strong> &mdash; Deterministic 8-Client MCP Config Transpiler &amp; Secret Hygiene Guard.
-      <div>Synced official servers: <strong>1465</strong> &middot; Curated stacks: <strong>20</strong> &middot; Last build: <code>2026-12-28T23:31:55Z</code></div>
+      <div>Synced official servers: <strong>1465</strong> &middot; Curated stacks: <strong>20</strong> &middot; Last build: <code>2026-12-29T23:31:53Z</code></div>
     </div>
     <div class="footer-links">
       <a href="../index.html">Transpiler Studio</a>
