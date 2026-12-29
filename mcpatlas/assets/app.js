@@ -1,7 +1,7 @@
 (function () {
   "use strict";
 
-  const STATIC_SLUGS = new Set(["ac-newscience-biotech-acquisitions-2026", "ac-newscience-biotech-licensing-deals-2026", "ac-newscience-biotech-stock-screener", "ac-newscience-biotech-watchlist", "ac-newscience-clinical-evidence", "ac-newscience-clinical-trial-failures-2026", "ac-newscience-drugs-in-development", "ac-newscience-expected-trial-results", "ac-newscience-jpm-healthcare-conference-2027", "ac-newscience-nct-to-pubmed", "ai-agentgates-compute", "ai-agentgates-rent-vm", "ai-aistlabs-aistlabs", "ai-analyticslegends-sap-analytics", "ai-associatepro-associatepro", "ai-botsgo-plaza", "ai-bowmark-bowmark", "ai-boxfor-boxfor", "ai-brainmemory-brain", "ai-browse-browse-ai", "ai-cartesia-mcp", "ai-connectorvet-account", "ai-connectorvet-check", "ai-cookiy-cookiy", "ai-fluum-mcp"]);
+  const STATIC_SLUGS = new Set(["ac-newscience-biotech-licensing-deals-2026", "ac-newscience-clinical-evidence", "ac-newscience-expected-trial-results", "ac-newscience-jpm-healthcare-conference-2027", "ac-newscience-nct-to-pubmed", "ai-a1lane-a1lane", "ai-aistlabs-aistlabs", "ai-analyticslegends-sap-analytics", "ai-assetmonkey-game-assets", "ai-atveno-mcp", "ai-audo-audo", "ai-botpolis-botpolis", "ai-botsgo-plaza", "ai-bowmark-bowmark", "ai-boxfor-boxfor", "ai-browse-browse-ai", "ai-cartesia-mcp", "ai-clink-agent-pay-plugin", "ai-connectorvet-account", "ai-connectorvet-check", "ai-counterparts-memory", "ai-diagramzu-mcp", "ai-dinglebear-unraid", "ai-fluum-mcp", "ai-fontsona-fontsona"]);
   const PAGE_SIZE = 30;
 
   const state = {
