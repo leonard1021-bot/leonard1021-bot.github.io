@@ -17,7 +17,7 @@
 - [Tokyo (Shinjuku) (21 spots)](https://leonard1021-bot.github.io/noadbitesatlas/cities/tokyo-shinjuku-where-locals-eat-guide.html)
 - [Naples (24 spots)](https://leonard1021-bot.github.io/noadbitesatlas/cities/naples-authentic-local-food-no-tourist-traps.html)
 - [Bangkok (37 spots)](https://leonard1021-bot.github.io/noadbitesatlas/cities/bangkok-yaowarat-local-eats-guide.html)
-- [Hanoi (38 spots)](https://leonard1021-bot.github.io/noadbitesatlas/cities/hanoi-old-quarter-local-alley-food-guide.html)
+- [Hanoi (39 spots)](https://leonard1021-bot.github.io/noadbitesatlas/cities/hanoi-old-quarter-local-alley-food-guide.html)
 - [Paris (5th Arr.) (12 spots)](https://leonard1021-bot.github.io/noadbitesatlas/cities/paris-5th-non-touristy-bistros.html)
 - [Rome (Trastevere) (17 spots)](https://leonard1021-bot.github.io/noadbitesatlas/cities/rome-trastevere-local-trattoria-guide.html)
 - [Taipei (34 spots)](https://leonard1021-bot.github.io/noadbitesatlas/cities/taipei-zero-ad-neighborhood-food-guide.html)
