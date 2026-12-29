@@ -1,12 +1,6 @@
 # BidShield Vault
-
-> 100% browser-local EXIF/GPS strip + permanent opaque pixel blackout + regex PII scrubber + 3-bid equal-scope comparison + 10/30/40/20 milestone and lien-waiver audit.
-
-## Who It Helps & Pain Point Solved
-- Problem solved: Homeowners and car owners risk leaking addresses, phone numbers, and VINs when posting contractor/mechanic quotes online, and fall for lowball bids missing tear-off, permits, or hiding 45% deposits and lien traps.
-- Free Live Tool: https://leonard1021-bot.github.io/bidshield/
-- Starter Bid Pass ($5): https://buy.polar.sh/polar_cl_F33qjhPUEC1q3FZlgkSty960vabDfzlHyLKPu0hBdbA
-- Pro Binder Pass ($15): https://buy.polar.sh/polar_cl_WQOmyz23HuxKIzjdWfk8f9UgVMvxWt8dJcQ6O3vJm1n
+> Free zero-upload browser workbench for homeowners and vehicle owners to permanently redact street addresses, phone numbers, and VINs from contractor or mechanic quotes (stripping EXIF and flattening pixels), level up to 3 bids apples-to-apples for hidden omissions, and audit deposit caps and lien-waiver clauses without uploading documents to cloud servers.
+> Canonical App: https://leonard1021-bot.github.io/bidshield/
 
 ## Core Capabilities
 - Canvas 2D EXIF & GPS stripping + permanent opaque pixel blackout + safe PNG export

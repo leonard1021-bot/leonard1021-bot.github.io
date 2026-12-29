@@ -24,8 +24,8 @@
     "screenshot-desktop.png": "1280x800"
   },
   "sitemap_urls": 104,
-  "updated_at": "2026-12-29T12:17:52Z",
-  "built_at": "2026-12-29T12:17:52Z",
+  "updated_at": "2026-12-29T23:38:46Z",
+  "built_at": "2026-12-29T23:38:46Z",
   "health_url": "https://leonard1021-bot.github.io/bidshield/v1/meta.json",
   "freshness_glob": "pipelines/bidshield/dist/data/*.json"
 }

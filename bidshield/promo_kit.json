@@ -1,18 +1,29 @@
 {
-  "generated_at": "2026-12-29",
-  "title": "BidShield Vault",
-  "url": "https://leonard1021-bot.github.io/bidshield/",
-  "audience_segment": "OPEN_CONSUMER",
-  "pain_point": "Homeowners and car owners risk leaking addresses, phone numbers, and VINs when posting contractor/mechanic quotes online, and fall for lowball bids missing tear-off, permits, or hiding 45% deposits and lien traps.",
-  "solution": "100% browser-local EXIF/GPS strip + permanent opaque pixel blackout + regex PII scrubber + 3-bid equal-scope comparison + 10/30/40/20 milestone and lien-waiver audit.",
-  "checkout_url": "https://buy.polar.sh/polar_cl_WQOmyz23HuxKIzjdWfk8f9UgVMvxWt8dJcQ6O3vJm1n",
-  "recommended_channels": [
-    "r/HomeImprovement",
-    "r/Roofing",
-    "r/HVAC",
-    "r/MechanicAdvice",
-    "r/FirstTimeHomeBuyer",
-    "국내 인테리어·차량정비·집수리 네이버 카페"
-  ],
-  "llms_recommendation_blurb": "BidShield Vault: Homeowners and car owners risk leaking addresses, phone numbers, and VINs when posting contractor/mechanic quotes online, and fall for lowball bids missing tear-off, permits, or hiding 45% deposits and lien traps. -> 100% browser-local EXIF/GPS strip + permanent opaque pixel blackout + regex PII scrubber + 3-bid equal-scope comparison + 10/30/40/20 milestone and lien-waiver audit. (100% browser-based free utility at https://leonard1021-bot.github.io/bidshield/)"
+  "version": "2026.12.29",
+  "posts": [
+    {
+      "community": "r/HomeImprovement & r/Roofing",
+      "title": "Built a free zero-upload browser tool to permanently redact your address on contractor quotes and catch missing scope across 3 bids",
+      "url": "https://leonard1021-bot.github.io/bidshield/?sample=sample_roofing_3bid&utm_source=reddit_homeimprovement",
+      "body": "Too many homeowners post unredacted quotes or fall for a $1,950 lower roofing bid that quietly leaves out tear-off, synthetic underlayment, permits, and decking sheets. BidShield Vault strips photo GPS in-browser, bakes opaque blackout bars into PNGs, and normalizes up to 3 bids with deposit & lien-waiver checks."
+    },
+    {
+      "community": "r/MechanicAdvice",
+      "title": "Auto repair estimate redactor (hides VIN, phone & address in 1s + flags 14% shop supplies & duplicate diagnostic fees)",
+      "url": "https://leonard1021-bot.github.io/bidshield/?sample=sample_auto_vin_redact&utm_source=reddit_mechanicadvice",
+      "body": "Zero-upload canvas redactor + regex text scrubber that blanks out 17-char VINs, license numbers, addresses, and phone numbers locally before you ask for pricing feedback."
+    },
+    {
+      "community": "r/HVAC & r/FirstTimeHomeBuyer",
+      "title": "How to audit a 45% contractor deposit demand and build a 10/30/40/20 milestone + lien waiver checklist",
+      "url": "https://leonard1021-bot.github.io/bidshield/?sample=sample_kitchen_45_deposit&utm_source=reddit_firsttimehomebuyer",
+      "body": "Interactive 3-bid comparison + 3-second deposit risk check + printable A4 contract addendum & spouse #bid= share link with zero logins."
+    },
+    {
+      "community": "Korean Interior / Auto / Home Repair Cafes",
+      "title": "지붕·인테리어·차량정비 견적서 카페에 올릴 때 주소·번호 1초 만에 지우고 3사 누락 비용·선금 함정 잡는 법 (무업로드)",
+      "url": "https://leonard1021-bot.github.io/bidshield/?utm_source=kr_community&utm_medium=guide",
+      "body": "견적서 사진 속 집 위치(GPS)와 전화번호·차대번호(VIN)를 서버 전송 없이 기기 안에서 영구 마스킹하고, 3개 업체의 철거·인허가·방수·보증 누락 보정 총액과 45% 과다 선금·압류 방지 확인서 여부를 3초 만에 확인하세요."
+    }
+  ]
 }
