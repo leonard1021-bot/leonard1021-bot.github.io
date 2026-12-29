@@ -1,0 +1,866 @@
+[
+  {
+    "axis": "redflags",
+    "lang": "ko",
+    "slug": "지붕-견적서-썩은-합판-교체-누락-추가비용-주의",
+    "trade_id": "roofing",
+    "sample_key": "sample_roofing_3bid",
+    "title": "지붕 교체 견적서에 썩은 합판 교체 단가가 빠져 있을 때 생기는 추가 청구 함정",
+    "summary": "지붕재를 걷어낸 뒤 썩은 합판 장당 단가가 비어 있으면 현장에서 장당 2배를 청구당할 수 있습니다. 계약 전 확인 항목을 정리합니다."
+  },
+  {
+    "axis": "redflags",
+    "lang": "en",
+    "slug": "roofing-quote-missing-plywood-decking-cost",
+    "trade_id": "roofing",
+    "sample_key": "sample_roofing_3bid",
+    "title": "Roofing Quote Missing Plywood Decking Cost: How Lowball Bids Spike Mid-Tearoff",
+    "summary": "Why omitting per-sheet plywood decking rates lets a roofer charge inflated change orders once your old shingles are stripped off."
+  },
+  {
+    "axis": "redflags",
+    "lang": "ko",
+    "slug": "시공사-50퍼센트-과다-선금-요구-계약-위험-신호",
+    "trade_id": "kitchen_bath",
+    "sample_key": "sample_kitchen_45_deposit",
+    "title": "자재도 오기 전 선금 45~50%를 요구하는 시공사 견적서가 위험한 이유",
+    "summary": "자재 현장 반입 전 과도한 현금 선지급은 공사 중단 시 회수가 어렵습니다. 10% 착수금 기반 4단계 분할지급 기준을 확인하세요."
+  },
+  {
+    "axis": "redflags",
+    "lang": "en",
+    "slug": "contractor-asking-50-percent-deposit-red-flag",
+    "trade_id": "kitchen_bath",
+    "sample_key": "sample_kitchen_45_deposit",
+    "title": "Contractor Asking 50 Percent Deposit Before Materials Arrive: Risk & Safe Schedule",
+    "summary": "Why paying 40-50% upfront destroys your leverage and how a 10% / 30% / 40% / 20% milestone schedule protects homeowners."
+  },
+  {
+    "axis": "redflags",
+    "lang": "ko",
+    "slug": "하도급-미지급-압류-방지-대금완납확인서-체크법",
+    "trade_id": "kitchen_bath",
+    "sample_key": "sample_kitchen_45_deposit",
+    "title": "원청에 공사비 다 줬는데 내 집에 압류가? 대금 완납 확인서 필수 점검법",
+    "summary": "시공사가 하청이나 자재상에 대금을 밀리면 집주인이 이중으로 책임질 수 있습니다. 잔금 지급 전 받아야 할 서류를 쉽게 정리합니다."
+  },
+  {
+    "axis": "redflags",
+    "lang": "en",
+    "slug": "why-require-lien-waiver-before-final-contractor-payment",
+    "trade_id": "kitchen_bath",
+    "sample_key": "sample_kitchen_45_deposit",
+    "title": "Why Require a Lien Waiver Before Final Contractor Payment (Avoid Double Paying)",
+    "summary": "How unpaid suppliers can file claims against your home even after you paid your general contractor, and how lien release forms stop it."
+  },
+  {
+    "axis": "redflags",
+    "lang": "ko",
+    "slug": "차량정비-견적서-소모품비-중복-진단비-과다청구-확인",
+    "trade_id": "auto",
+    "sample_key": "sample_auto_vin_redact",
+    "title": "자동차 정비 견적서 소모품비 14%와 중복 진단비 과다 청구 잡아내는 법",
+    "summary": "차량정비 견적에서 슬쩍 붙는 소모품 비율(7% 초과)과 수리 시 차감되지 않는 진단비, 애프터마켓 부품 혼용 여부를 점검하세요."
+  },
+  {
+    "axis": "redflags",
+    "lang": "en",
+    "slug": "auto-repair-estimate-shop-supplies-diagnostic-fee-check",
+    "trade_id": "auto",
+    "sample_key": "sample_auto_vin_redact",
+    "title": "Auto Repair Estimate Shop Supplies & Duplicate Diagnostic Fee Audit",
+    "summary": "How to spot padded 12-15% shop supply surcharges, uncredited diagnostic fees, and vague non-OEM parts lines on mechanic quotes."
+  },
+  {
+    "axis": "redflags",
+    "lang": "ko",
+    "slug": "인테리어-견적서-선금-비율-추가비용-체크리스트",
+    "trade_id": "kitchen_bath",
+    "sample_key": "sample_kitchen_45_deposit",
+    "title": "주방·욕실 인테리어 견적서 선금 비율과 현장 추가비용 상한 체크리스트",
+    "summary": "인테리어 공사 중 '현장 상황상 추가'로 수백만 원이 불어나는 일을 막기 위한 사전 서면 승인 특약과 선금 기준을 정리합니다."
+  },
+  {
+    "axis": "redflags",
+    "lang": "en",
+    "slug": "remodel-quote-deposit-cap-and-change-order-checklist",
+    "trade_id": "kitchen_bath",
+    "sample_key": "sample_kitchen_45_deposit",
+    "title": "Kitchen & Bath Remodel Deposit Cap and Change-Order Checklist",
+    "summary": "Stop mid-remodel price creep by capping upfront deposits and requiring written homeowner sign-off before any extra work begins."
+  },
+  {
+    "axis": "redflags",
+    "lang": "ko",
+    "slug": "지붕-견적-결빙방지-합성방수지-누락-함정",
+    "trade_id": "roofing",
+    "sample_key": "sample_roofing_3bid",
+    "title": "저가 지붕 견적에서 흔히 빠지는 결빙방지 시트와 합성 방수지 비용 확인법",
+    "summary": "구식 펠트지나 방수 시트 생략으로 초기 견적만 낮춘 사례를 구분하고 지역 건축 기준에 맞는지 체크하는 방법을 안내합니다."
+  },
+  {
+    "axis": "redflags",
+    "lang": "en",
+    "slug": "roofing-estimate-missing-ice-water-shield-synthetic-underlayment",
+    "trade_id": "roofing",
+    "sample_key": "sample_roofing_3bid",
+    "title": "Roofing Estimate Missing Ice & Water Shield and Synthetic Underlayment",
+    "summary": "Spot quotes that cut upfront totals by substituting thin felt paper or omitting valley and eave ice-barrier membranes."
+  },
+  {
+    "axis": "redflags",
+    "lang": "ko",
+    "slug": "지붕-기존재-철거-폐기물-반출-별도청구-주의",
+    "trade_id": "roofing",
+    "sample_key": "sample_roofing_3bid",
+    "title": "기존 지붕재 철거 및 폐기물 컨테이너 반출비가 빠진 견적의 실제 부담액",
+    "summary": "기존 지붕 위에 덧씌우기를 하거나 폐기물 처리비를 사후 청구하는 조건을 걸러내고 보정 총액으로 비교하는 법을 설명합니다."
+  },
+  {
+    "axis": "redflags",
+    "lang": "en",
+    "slug": "roofing-quote-excluding-tear-off-and-dumpster-haul-away",
+    "trade_id": "roofing",
+    "sample_key": "sample_roofing_3bid",
+    "title": "Roofing Quote Excluding Tear-Off and Dumpster Haul-Away Costs",
+    "summary": "Why overlay shortcuts and omitted dumpster disposal fees inflate low bids by $1,200 to $1,800 after work starts."
+  },
+  {
+    "axis": "redflags",
+    "lang": "ko",
+    "slug": "지자체-건축-인허가비-누락-시공-책임-리스크",
+    "trade_id": "roofing",
+    "sample_key": "sample_roofing_3bid",
+    "title": "견적서에 지자체 인허가비가 빠져 있을 때 집주인이 떠안는 위험과 벌금",
+    "summary": "인허가 절차 없이 시공하면 추후 주택 매도 시 감가나 보험 보상 거절 사유가 될 수 있습니다. 인허가 포함 확인 기준을 정리합니다."
+  },
+  {
+    "axis": "redflags",
+    "lang": "en",
+    "slug": "contractor-quote-no-building-permit-homeowner-liability",
+    "trade_id": "roofing",
+    "sample_key": "sample_roofing_3bid",
+    "title": "Contractor Quote Without Building Permits: Resale & Insurance Risks",
+    "summary": "What happens when a low bidder skips municipal permits—and why permit inclusion belongs in every equal-terms check."
+  },
+  {
+    "axis": "redflags",
+    "lang": "ko",
+    "slug": "인테리어-대충잡은-자재예산-초과청구-방지법",
+    "trade_id": "kitchen_bath",
+    "sample_key": "sample_kitchen_45_deposit",
+    "title": "타일·수전·상판을 뭉뚱그린 자재 예산으로 잡아둔 견적서가 15% 넘게 뛰는 이유",
+    "summary": "현실성 없는 낮은 자재비 예산으로 총액을 낮춰 보이게 만든 뒤 실제 선택 단계에서 차액을 전부 청구하는 구조를 막는 법을 안내합니다."
+  },
+  {
+    "axis": "redflags",
+    "lang": "en",
+    "slug": "vague-material-allowance-trap-in-remodeling-quotes",
+    "trade_id": "kitchen_bath",
+    "sample_key": "sample_kitchen_45_deposit",
+    "title": "Vague Material Allowance Traps in Remodeling Quotes (How Budgets Spike 15%)",
+    "summary": "How unrealistically low fixture and tile allowances make a remodel look affordable before ballooning at the showroom."
+  },
+  {
+    "axis": "redflags",
+    "lang": "ko",
+    "slug": "현장-추가비-무제한-청구-조항-상한-특약-쓰는법",
+    "trade_id": "kitchen_bath",
+    "sample_key": "sample_kitchen_45_deposit",
+    "title": "현장 실비에 마진을 무제한으로 붙이는 추가비 조항을 막는 계약 특약 3줄",
+    "summary": "실비 정산에 마진율 상한이 없거나 구두 합의로 추가비를 청구하는 조항을 발견했을 때 수정 요청하는 문구를 정리합니다."
+  },
+  {
+    "axis": "redflags",
+    "lang": "en",
+    "slug": "open-ended-time-and-materials-markup-clause-warning",
+    "trade_id": "kitchen_bath",
+    "sample_key": "sample_kitchen_45_deposit",
+    "title": "Open-Ended Extra Labor & Markup Clauses: 3 Lines to Add Before Signing",
+    "summary": "Identify open-ended labor and material markup language in contractor agreements and replace it with a hard written approval cap."
+  },
+  {
+    "axis": "redflags",
+    "lang": "ko",
+    "slug": "냉난방-교체-견적-덕트-밀폐-풍량테스트-누락",
+    "trade_id": "hvac",
+    "sample_key": "sample_roofing_3bid",
+    "title": "에어컨·히트펌프 교체 견적에 덕트 밀폐와 풍량 테스트가 빠지면 생기는 문제",
+    "summary": "비싼 고효율 실외기를 달아도 기존 배관·덕트 점검과 풍량 조정이 빠지면 전기요금이 줄지 않고 장비 수명이 짧아집니다."
+  },
+  {
+    "axis": "redflags",
+    "lang": "en",
+    "slug": "hvac-replacement-quote-missing-duct-sealing-airflow-test",
+    "trade_id": "hvac",
+    "sample_key": "sample_roofing_3bid",
+    "title": "HVAC Replacement Quote Missing Duct Sealing and Static Pressure Test",
+    "summary": "Why installing a high-SEER HVAC unit without checking static pressure, duct leaks, and line-set sizing hurts comfort and warranty life."
+  },
+  {
+    "axis": "redflags",
+    "lang": "ko",
+    "slug": "냉난방-장비-부품10년-공임보증-구분-확인법",
+    "trade_id": "hvac",
+    "sample_key": "sample_roofing_3bid",
+    "title": "HVAC 견적서 '10년 보증'이 부품만 해당되고 출장 공임은 제외되는 함정",
+    "summary": "제조사 부품 보증과 시공사의 설치 공임 보증은 완전히 다릅니다. 수리비 폭탄을 피하기 위한 견적서 확인 포인트를 짚어봅니다."
+  },
+  {
+    "axis": "redflags",
+    "lang": "en",
+    "slug": "hvac-quote-parts-only-vs-labor-warranty-difference",
+    "trade_id": "hvac",
+    "sample_key": "sample_roofing_3bid",
+    "title": "HVAC 10-Year Warranty Trap: Parts-Only vs Labor Coverage Explained",
+    "summary": "Manufacturer parts warranties do not pay technician labor; learn how to compare 1-year vs 5-to-10-year labor coverage across bids."
+  },
+  {
+    "axis": "redflags",
+    "lang": "ko",
+    "slug": "자동차정비-순정부품-비품-등급-미표기-견적-주의",
+    "trade_id": "auto",
+    "sample_key": "sample_auto_vin_redact",
+    "title": "자동차 정비 견적서에 순정(OEM)과 비품 부품 등급이 안 적혀 있을 때의 위험",
+    "summary": "같은 부품명이라도 비품·재생품과 순정 부품은 내구성과 가격 차이가 큽니다. 부품 번호와 보증 기간 확인법을 정리합니다."
+  },
+  {
+    "axis": "redflags",
+    "lang": "en",
+    "slug": "mechanic-estimate-hiding-oem-vs-aftermarket-parts-grade",
+    "trade_id": "auto",
+    "sample_key": "sample_auto_vin_redact",
+    "title": "Mechanic Estimate Hiding OEM vs Aftermarket Parts Grade",
+    "summary": "Why vague part descriptions let a shop quote economy aftermarket parts at near-OEM pricing—and what part numbers to ask for."
+  },
+  {
+    "axis": "redflags",
+    "lang": "ko",
+    "slug": "차량-하체-정비-후-얼라인먼트-센서재보정-누락",
+    "trade_id": "auto",
+    "sample_key": "sample_auto_vin_redact",
+    "title": "하체·조향 부품 교체 견적에 휠 얼라인먼트와 센서 재보정이 빠진 경우",
+    "summary": "쇼바·로어암·타이로드 교체 후 얼라인먼트와 주행보조 센서 보정이 별도 청구되면 총 정비비가 크게 달라집니다."
+  },
+  {
+    "axis": "redflags",
+    "lang": "en",
+    "slug": "auto-suspension-repair-quote-missing-alignment-adas-calibration",
+    "trade_id": "auto",
+    "sample_key": "sample_auto_vin_redact",
+    "title": "Suspension Repair Quote Missing Alignment & ADAS Calibration",
+    "summary": "Catch hidden post-repair alignment and camera/radar calibration charges before approving suspension or windshield estimates."
+  },
+  {
+    "axis": "redflags",
+    "lang": "ko",
+    "slug": "지붕-작업-후-마당-못-수거-보장-미포함-문제",
+    "trade_id": "roofing",
+    "sample_key": "sample_roofing_3bid",
+    "title": "지붕 교체 견적에 마당 자석 못 수거와 조경 보호가 빠졌을 때 생기는 피해",
+    "summary": "철거 과정에서 떨어진 수천 개의 못이 차도 타이어 펑크나 가족 발 부상으로 이어지지 않도록 마감 청소 기준을 확인하세요."
+  },
+  {
+    "axis": "redflags",
+    "lang": "en",
+    "slug": "roofing-contract-missing-magnet-nail-sweep-cleanup",
+    "trade_id": "roofing",
+    "sample_key": "sample_roofing_3bid",
+    "title": "Roofing Contract Missing Yard Magnet Nail Sweep & Landscape Protection",
+    "summary": "Prevent flat tires and yard hazards by requiring daily tarp coverage and multi-pass magnetic nail sweeps in your roofing contract."
+  },
+  {
+    "axis": "redflags",
+    "lang": "ko",
+    "slug": "욕실-방수-시방서-누락-저가-인테리어-위험",
+    "trade_id": "kitchen_bath",
+    "sample_key": "sample_kitchen_45_deposit",
+    "title": "욕실 리모델링 견적서에 방수 공법과 담수 테스트가 빠졌을 때의 누수 위험",
+    "summary": "타일 뒷면 방수 시트나 액체 방수 도포 횟수가 명시되지 않으면 아래층 누수 분쟁으로 공사비보다 큰 수리비가 듭니다."
+  },
+  {
+    "axis": "redflags",
+    "lang": "en",
+    "slug": "bathroom-remodel-bid-missing-waterproofing-membrane-spec",
+    "trade_id": "kitchen_bath",
+    "sample_key": "sample_kitchen_45_deposit",
+    "title": "Bathroom Remodel Bid Missing Waterproofing Membrane & Flood Test",
+    "summary": "How omitting named waterproofing membranes and flood tests turns a budget bathroom remodel into a multi-story water-damage claim."
+  },
+  {
+    "axis": "redflags",
+    "lang": "ko",
+    "slug": "구형-냉매-장비-철거-회수-비용-별도-청구-주의",
+    "trade_id": "hvac",
+    "sample_key": "sample_roofing_3bid",
+    "title": "냉난방 교체 견적서에서 구형 장비 철거·냉매 회수비가 별도 항목일 때 체크할 점",
+    "summary": "폐냉매 회수 및 기존 실외기·에어핸들러 반출비가 빠진 저가 견적을 동일 조건으로 보정해 비교하는 방법을 정리합니다."
+  },
+  {
+    "axis": "redflags",
+    "lang": "en",
+    "slug": "hvac-quote-hiding-refrigerant-recovery-and-old-unit-disposal",
+    "trade_id": "hvac",
+    "sample_key": "sample_roofing_3bid",
+    "title": "HVAC Quote Hiding Refrigerant Recovery and Old Equipment Haul-Away",
+    "summary": "Spot HVAC estimates that leave out EPA-compliant refrigerant recovery, pad leveling, and old unit disposal fees."
+  },
+  {
+    "axis": "redact",
+    "lang": "ko",
+    "slug": "레딧-카페-올리기전-견적서-집주소-전화번호-가리기",
+    "trade_id": "roofing",
+    "sample_key": "sample_auto_vin_redact",
+    "title": "인테리어·지붕 견적서를 카페나 레딧에 올리기 전 집 주소·전화번호 안전하게 가리는 법",
+    "summary": "단순 모자이크나 반투명 펜 대신 서버 업로드 없이 브라우저 안에서 영구 불투명 픽셀로 개인정보를 지우는 방법을 정리합니다."
+  },
+  {
+    "axis": "redact",
+    "lang": "en",
+    "slug": "how-to-redact-address-on-contractor-quote-for-reddit",
+    "trade_id": "roofing",
+    "sample_key": "sample_auto_vin_redact",
+    "title": "How to Redact Street Address & Phone on a Contractor Quote Before Posting to Reddit",
+    "summary": "Remove homeowner street addresses, phone numbers, and contractor info directly in your browser without uploading private PDFs or photos."
+  },
+  {
+    "axis": "redact",
+    "lang": "ko",
+    "slug": "검은-네모-가리기-텍스트-복사-유출-원천차단",
+    "trade_id": "kitchen_bath",
+    "sample_key": "sample_auto_vin_redact",
+    "title": "PDF·문서 뷰어의 검은 네모 가리기가 위험한 이유와 글자 복구 불가능하게 굽는 법",
+    "summary": "일반 PDF 편집기에서 검은 사각형만 덮어 저장하면 드래그 복사로 원문이 그대로 노출됩니다. 캔버스 픽셀 평탄화 원리를 쉽게 설명합니다."
+  },
+  {
+    "axis": "redact",
+    "lang": "en",
+    "slug": "prevent-black-box-text-copy-leak-on-estimate-pdf",
+    "trade_id": "kitchen_bath",
+    "sample_key": "sample_auto_vin_redact",
+    "title": "Prevent Black Box Text-Copy Leaks on Estimate Documents: True Pixel Flattening",
+    "summary": "Why drawing dark rectangles in standard editors leaves underlying text selectable, and how canvas pixel flattening erases it permanently."
+  },
+  {
+    "axis": "redact",
+    "lang": "ko",
+    "slug": "자동차-정비-견적서-차대번호-번호판-가리기",
+    "trade_id": "auto",
+    "sample_key": "sample_auto_vin_redact",
+    "title": "자동차 정비 견적서 공유 전 차대번호(VIN)와 번호판·차주 연락처 1초 만에 지우기",
+    "summary": "17자리 차대번호(VIN)와 차주 연락처가 노출되면 차량 이력 조회와 개인정보 역추적이 가능합니다. 사진과 복붙 텍스트 동시 마스킹법을 안내합니다."
+  },
+  {
+    "axis": "redact",
+    "lang": "en",
+    "slug": "hide-vin-license-plate-mechanic-quote-before-posting",
+    "trade_id": "auto",
+    "sample_key": "sample_auto_vin_redact",
+    "title": "Hide VIN, License Plate & Phone on a Mechanic Quote Before Posting Online",
+    "summary": "Keep your 17-character VIN, license plate, and contact details off mechanic forums while still getting accurate pricing feedback."
+  },
+  {
+    "axis": "redact",
+    "lang": "ko",
+    "slug": "인테리어-자동차정비-견적서-주소-전화번호-가리기-무업로드",
+    "trade_id": "auto",
+    "sample_key": "sample_auto_vin_redact",
+    "title": "외부 서버 전송 0%! 인테리어·자동차정비 견적서 주소·전화번호·면허번호 가리기",
+    "summary": "내 견적 파일이 외부 클라우드 서버에 저장되는 것이 걱정된다면 비행기 모드에서도 동작하는 기기 내 마스킹 도구를 사용하세요."
+  },
+  {
+    "axis": "redact",
+    "lang": "en",
+    "slug": "zero-upload-estimate-redactor-for-homeowners-and-drivers",
+    "trade_id": "auto",
+    "sample_key": "sample_auto_vin_redact",
+    "title": "Zero-Upload Estimate Redactor for Contractor and Auto Repair Quotes",
+    "summary": "Keep sensitive homeowner and vehicle repair documents in browser memory with zero server uploads, accounts, or cloud retention."
+  },
+  {
+    "axis": "redact",
+    "lang": "ko",
+    "slug": "견적서-사진속-집위치-gps-촬영정보-자동삭제",
+    "trade_id": "roofing",
+    "sample_key": "sample_auto_vin_redact",
+    "title": "스마트폰으로 찍은 견적서 사진 속 숨은 집 위치(GPS)와 기기 정보 완전히 지우기",
+    "summary": "종이 견적서를 찍은 사진 파일 안에는 집 위도·경도 좌표가 숨어 있을 수 있습니다. 캔버스 재렌더링으로 숨은 정보를 0바이트로 지우는 법을 알아봅니다."
+  },
+  {
+    "axis": "redact",
+    "lang": "en",
+    "slug": "strip-exif-gps-location-from-contractor-quote-photos",
+    "trade_id": "roofing",
+    "sample_key": "sample_auto_vin_redact",
+    "title": "Erase Hidden Photo GPS & Camera Info From Contractor Quote Screenshots",
+    "summary": "Photos of paper quotes often embed exact home GPS coordinates; re-encoding on a browser canvas strips hidden metadata automatically."
+  },
+  {
+    "axis": "redact",
+    "lang": "ko",
+    "slug": "경쟁업체-견적-보여줄때-업체명-면허번호-가리는법",
+    "trade_id": "kitchen_bath",
+    "sample_key": "sample_auto_vin_redact",
+    "title": "다른 업체에 가격 비교 요청할 때 기존 견적서의 업체명·로고·면허번호 가리는 법",
+    "summary": "공종과 사양은 그대로 보여주면서 기존 업체 상호와 담당자 연락처만 깔끔하게 가려 공정한 재견적을 받는 요령을 안내합니다."
+  },
+  {
+    "axis": "redact",
+    "lang": "en",
+    "slug": "redact-competitor-company-name-before-price-matching",
+    "trade_id": "kitchen_bath",
+    "sample_key": "sample_auto_vin_redact",
+    "title": "How to Hide Competitor Name & License Number Before Asking for a Price Match",
+    "summary": "Share line-item specs with competing bidders without leaking the original contractor's identity or license credentials."
+  },
+  {
+    "axis": "redact",
+    "lang": "ko",
+    "slug": "이메일-문자-견적-텍스트-개인정보-원클릭-치환",
+    "trade_id": "hvac",
+    "sample_key": "sample_auto_vin_redact",
+    "title": "문자나 이메일로 받은 견적 텍스트에서 집 주소·전화·이메일 1클릭으로 가리기",
+    "summary": "사진이 아니라 텍스트로 받은 견적 내용을 그대로 복사·붙여넣기해 개인정보만 [가려짐]으로 바꿔 질문글을 작성하는 방법을 소개합니다."
+  },
+  {
+    "axis": "redact",
+    "lang": "en",
+    "slug": "auto-scrub-address-phone-email-from-pasted-quote-text",
+    "trade_id": "hvac",
+    "sample_key": "sample_auto_vin_redact",
+    "title": "Auto-Hide Address, Phone, Email & License Numbers From Pasted Quote Text",
+    "summary": "Paste raw email or SMS estimates to automatically replace phone numbers, street addresses, emails, and VINs with clean redaction tags."
+  },
+  {
+    "axis": "redact",
+    "lang": "ko",
+    "slug": "모바일-터치-드래그로-견적서-민감정보-빠르게-지우기",
+    "trade_id": "roofing",
+    "sample_key": "sample_auto_vin_redact",
+    "title": "아이폰·안드로이드 스마트폰에서 손가락 드래그로 견적서 개인정보 바로 가리기",
+    "summary": "PC 없이 현장이나 카페에서 바로 스마트폰 화면을 손가락으로 문질러 주소를 가리고 커뮤니티용 안전 PNG를 저장하는 방법을 안내합니다."
+  },
+  {
+    "axis": "redact",
+    "lang": "en",
+    "slug": "mobile-touch-drag-redaction-for-quote-screenshots",
+    "trade_id": "roofing",
+    "sample_key": "sample_auto_vin_redact",
+    "title": "Mobile Touch-Drag Redaction for Contractor Quote Screenshots on iOS & Android",
+    "summary": "Paint solid blackout bars over sensitive lines with smooth finger drag controls, undo steps, and instant safe PNG download on mobile."
+  },
+  {
+    "axis": "redact",
+    "lang": "ko",
+    "slug": "반투명-펜-모자이크-복원-위험성과-불투명-블록",
+    "trade_id": "kitchen_bath",
+    "sample_key": "sample_auto_vin_redact",
+    "title": "아이폰 형광펜이나 흐림 모자이크로 견적서를 가리면 안 되는 이유",
+    "summary": "검은 형광펜 덧칠이나 가우시안 블러는 밝기·대비 조절이나 복원 알고리즘에 취약합니다. 완전 불투명 단색 블록을 써야 하는 이유를 설명합니다."
+  },
+  {
+    "axis": "redact",
+    "lang": "en",
+    "slug": "why-blur-and-semi-transparent-highlighter-redaction-fails",
+    "trade_id": "kitchen_bath",
+    "sample_key": "sample_auto_vin_redact",
+    "title": "Why Semi-Transparent Marker & Blur Redaction Fails on Contractor Quotes",
+    "summary": "Semi-transparent dark markup pens and simple blurs can be reversed via contrast adjustments; solid opaque pixel fills cannot."
+  },
+  {
+    "axis": "redact",
+    "lang": "ko",
+    "slug": "hvac-견적서-모델명-남기고-고객정보-가리는-기준",
+    "trade_id": "hvac",
+    "sample_key": "sample_auto_vin_redact",
+    "title": "냉난방(HVAC) 견적 검토를 받을 때 가려야 할 정보 vs 반드시 남겨야 할 사양",
+    "summary": "무작정 다 가리면 조언을 못 받습니다. 집 주소·연락처는 지우고 장비 모델명(톤수·SEER)·보증·항목별 금액을 남기는 가이드를 제공합니다."
+  },
+  {
+    "axis": "redact",
+    "lang": "en",
+    "slug": "what-to-keep-visible-vs-redact-on-hvac-quote-review",
+    "trade_id": "hvac",
+    "sample_key": "sample_auto_vin_redact",
+    "title": "What to Hide vs Keep Visible When Asking About an HVAC Quote Online",
+    "summary": "Redact your street address and rep name, but keep tonnage, efficiency ratings, model numbers, and warranty line items visible."
+  },
+  {
+    "axis": "redact",
+    "lang": "ko",
+    "slug": "지붕-견적서-위성측정-리포트-주소-마스킹-방법",
+    "trade_id": "roofing",
+    "sample_key": "sample_auto_vin_redact",
+    "title": "위성 지붕 실측 리포트(EagleView 등) 공유 시 집 지붕 사진과 주소 가리기",
+    "summary": "지붕 면적(Squares), 경사도(Pitch), 처마 길이는 그대로 살리면서 상단 주소와 위도·경도 좌표를 가리는 요령을 정리합니다."
+  },
+  {
+    "axis": "redact",
+    "lang": "en",
+    "slug": "redact-aerial-roof-measurement-report-address-before-sharing",
+    "trade_id": "roofing",
+    "sample_key": "sample_auto_vin_redact",
+    "title": "How to Redact Aerial Roof Measurement Reports Without Hiding Square Footage",
+    "summary": "Keep pitch, waste factor, and square footage intact while blacking out property addresses and GPS coordinates on aerial reports."
+  },
+  {
+    "axis": "redact",
+    "lang": "ko",
+    "slug": "인테리어-도면-견적서-아파트-동호수-개인정보-보호",
+    "trade_id": "kitchen_bath",
+    "sample_key": "sample_auto_vin_redact",
+    "title": "아파트·주택 인테리어 견적서 공유 시 동·호수·계약자 성명 안전하게 지우기",
+    "summary": "네이버 카페나 단톡방에 인테리어 견적을 올릴 때 단지명·동·호수·전화번호를 깔끔하게 가리는 체크포인트를 안내합니다."
+  },
+  {
+    "axis": "redact",
+    "lang": "en",
+    "slug": "hide-unit-number-and-homeowner-name-on-interior-estimates",
+    "trade_id": "kitchen_bath",
+    "sample_key": "sample_auto_vin_redact",
+    "title": "Hide Unit Numbers, Floorplans & Homeowner Names on Interior Estimates",
+    "summary": "Mask apartment unit numbers, homeowner signatures, and contractor bank details before sharing renovation quotes in community threads."
+  },
+  {
+    "axis": "redact",
+    "lang": "ko",
+    "slug": "보험수리-자차견적서-개인정보-삭제-커뮤니티-질문",
+    "trade_id": "auto",
+    "sample_key": "sample_auto_vin_redact",
+    "title": "사고 보험 수리·판금 도색 견적서 질문글 올리기 전 증권번호·주소 가리기",
+    "summary": "보험 접수번호, 증권번호, 차량번호, 차주 주소가 담긴 판금·도색 견적서를 안전하게 정리해 질문하는 방법을 설명합니다."
+  },
+  {
+    "axis": "redact",
+    "lang": "en",
+    "slug": "redact-insurance-collision-estimate-before-asking-advice",
+    "trade_id": "auto",
+    "sample_key": "sample_auto_vin_redact",
+    "title": "Redact Policy Numbers & Contact Info on Collision Repair Estimates",
+    "summary": "Strip claim numbers, policy IDs, VINs, and shop tax IDs from body shop quotes while keeping labor rates and paint hours clear."
+  },
+  {
+    "axis": "redact",
+    "lang": "ko",
+    "slug": "계약서-사본-인쇄전-민감정보-평탄화-출력",
+    "trade_id": "kitchen_bath",
+    "sample_key": "sample_auto_vin_redact",
+    "title": "가린 견적서를 클라우드 PDF 변환기 없이 깔끔한 인쇄용 파일로 저장하는 법",
+    "summary": "무료 온라인 PDF 사이트에 민감한 계약서를 올리지 않고 브라우저 내 안전 PNG 저장 및 평탄화 인쇄를 활용하는 방법을 안내합니다."
+  },
+  {
+    "axis": "redact",
+    "lang": "en",
+    "slug": "print-flattened-redacted-quote-pdf-without-cloud-tools",
+    "trade_id": "kitchen_bath",
+    "sample_key": "sample_auto_vin_redact",
+    "title": "Print Flattened Redacted Quotes Locally Without Online PDF Converters",
+    "summary": "Avoid uploading private bids to random online PDF editors by exporting flattened images and A4 printouts locally."
+  },
+  {
+    "axis": "redact",
+    "lang": "ko",
+    "slug": "시공사-사업자등록번호-기술자-면허번호-마스킹",
+    "trade_id": "roofing",
+    "sample_key": "sample_auto_vin_redact",
+    "title": "견적서 속 업체 사업자등록번호·기술자 면허번호까지 한 번에 탐지해 가리는 기준",
+    "summary": "CSLB·CCB·ROC 면허번호나 한국 사업자등록번호를 정규식으로 자동 감지해 분쟁 위험 없이 견적 내용만 공유하는 법을 설명합니다."
+  },
+  {
+    "axis": "redact",
+    "lang": "en",
+    "slug": "redact-contractor-license-and-tax-id-on-public-quotes",
+    "trade_id": "roofing",
+    "sample_key": "sample_auto_vin_redact",
+    "title": "Auto-Detect and Redact Contractor License Numbers on Shared Quotes",
+    "summary": "Why hiding contractor license numbers (CSLB, CCB, ROC) keeps online price discussions focused on scope instead of defamation."
+  },
+  {
+    "axis": "redact",
+    "lang": "ko",
+    "slug": "여러장-견적서-한번에-가리고-비교질문-올리는-순서",
+    "trade_id": "hvac",
+    "sample_key": "sample_auto_vin_redact",
+    "title": "2~3장짜리 긴 견적서를 빠짐없이 가리고 깔끔하게 커뮤니티에 공유하는 3단계",
+    "summary": "표지, 항목별 명세표, 특약 서명 페이지까지 빠진 개인정보 없이 순차적으로 가리고 안전 PNG로 내보내는 실전 순서를 정리합니다."
+  },
+  {
+    "axis": "redact",
+    "lang": "en",
+    "slug": "multi-page-contractor-quote-redaction-workflow",
+    "trade_id": "hvac",
+    "sample_key": "sample_auto_vin_redact",
+    "title": "3-Step Workflow to Redact Multi-Page Contractor Quotes Cleanly",
+    "summary": "Step through quote cover sheets, itemized pages, and signature blocks systematically so no footer phone number slips through."
+  },
+  {
+    "axis": "compare",
+    "lang": "ko",
+    "slug": "지붕-냉난방-3사-견적서-진짜총액-비교표",
+    "trade_id": "roofing",
+    "sample_key": "sample_roofing_3bid",
+    "title": "지붕·냉난방 3사 견적서 누락 항목 포함 진짜 예상 총액 동일조건 비교표",
+    "summary": "표면 총액만 보면 가장 비싼 업체가 실제로는 가장 합리적일 수 있습니다. 누락 공종 단가를 더해 3곳을 동일 조건으로 정렬하는 방법을 안내합니다."
+  },
+  {
+    "axis": "compare",
+    "lang": "en",
+    "slug": "apples-to-apples-roofing-hvac-3-bid-comparison-template",
+    "trade_id": "roofing",
+    "sample_key": "sample_roofing_3bid",
+    "title": "Equal-Scope Roofing & HVAC 3-Bid Comparison Template (True Adjusted Total)",
+    "summary": "Level 3 contractor quotes on equal terms by adding estimated costs for missing tear-off, permits, decking, and warranty coverage."
+  },
+  {
+    "axis": "compare",
+    "lang": "ko",
+    "slug": "클라우드-견적비교-사이트-대신-무업로드-비교툴",
+    "trade_id": "roofing",
+    "sample_key": "sample_roofing_3bid",
+    "title": "외부 서버 업로드형 견적 비교 사이트 대신 집 주소 유출 없는 무업로드 비교 대안",
+    "summary": "견적 PDF를 외부 서버에 올려 며칠간 보관하는 클라우드 비교 서비스와 달리, 브라우저 내에서 즉시 가리고 3사 비교·선금 감사까지 끝내는 방식을 비교합니다."
+  },
+  {
+    "axis": "compare",
+    "lang": "en",
+    "slug": "azai-presuo-alternative-zero-upload-quote-comparison",
+    "trade_id": "roofing",
+    "sample_key": "sample_roofing_3bid",
+    "title": "Azai & Presuo Alternative: Zero-Upload Browser Quote Comparison & Deposit Audit",
+    "summary": "Compare cloud quote analyzers that store your files remotely against a zero-upload browser workbench with built-in PII redaction."
+  },
+  {
+    "axis": "compare",
+    "lang": "ko",
+    "slug": "인테리어-업체-3곳-견적-누락항목-동일조건-비교법",
+    "trade_id": "kitchen_bath",
+    "sample_key": "sample_kitchen_45_deposit",
+    "title": "인테리어 업체 3곳 견적서 누락 항목 맞춰 동일조건으로 비교하는 실전 기준",
+    "summary": "철거비, 폐기물 반출, 배관·전기 인허가, 방수, 현장 보양 청소 6가지 핵심 기준으로 3곳의 인테리어 견적을 나란히 정규화합니다."
+  },
+  {
+    "axis": "compare",
+    "lang": "en",
+    "slug": "compare-3-kitchen-remodel-bids-missing-scope-items",
+    "trade_id": "kitchen_bath",
+    "sample_key": "sample_kitchen_45_deposit",
+    "title": "How to Compare 3 Kitchen Remodel Bids When Scope Items Don't Match",
+    "summary": "Normalize 3 kitchen or bathroom bids across demolition, MEP permits, fixed material specs, waterproofing, cleanup, and warranty."
+  },
+  {
+    "axis": "compare",
+    "lang": "ko",
+    "slug": "표면-최저가-견적이-완공후-제일-비싸지는-구조",
+    "trade_id": "roofing",
+    "sample_key": "sample_roofing_3bid",
+    "title": "처음엔 200만 원 싸 보였던 최저가 견적이 완공 후 제일 비싸지는 수학적 이유",
+    "summary": "초기 견적에서 필수 공종을 슬쩍 빼고 현장에서 추가비로 회수하는 저가 함정 패턴을 실제 숫자 비교로 확인합니다."
+  },
+  {
+    "axis": "compare",
+    "lang": "en",
+    "slug": "why-lowest-contractor-bid-becomes-most-expensive-after-add-ons",
+    "trade_id": "roofing",
+    "sample_key": "sample_roofing_3bid",
+    "title": "Why the Lowest Contractor Quote Often Becomes the Most Expensive",
+    "summary": "See how missing underlayment, permits, and decking change orders turn an apparent $1,950 savings into a higher final bill."
+  },
+  {
+    "axis": "compare",
+    "lang": "ko",
+    "slug": "배우자-공동소유자와-로그인없이-견적비교-공유하기",
+    "trade_id": "kitchen_bath",
+    "sample_key": "sample_kitchen_45_deposit",
+    "title": "회원가입 없이 배우자·가족에게 3사 견적 비교표와 선금 진단 링크 바로 보내기",
+    "summary": "복잡한 엑셀 파일이나 로그인 초대 없이 브라우저 전용 공유 링크 하나로 배우자와 동일한 비교 차트와 분할지급표를 열어보는 법을 안내합니다."
+  },
+  {
+    "axis": "compare",
+    "lang": "en",
+    "slug": "share-3-bid-comparison-with-spouse-without-login",
+    "trade_id": "kitchen_bath",
+    "sample_key": "sample_kitchen_45_deposit",
+    "title": "Share Your 3-Bid Comparison With a Spouse or Co-Owner Without Accounts",
+    "summary": "Send a private browser share link so your partner opens the exact normalized comparison chart and milestone table in one tap."
+  },
+  {
+    "axis": "compare",
+    "lang": "ko",
+    "slug": "hvac-3사-견적-장비등급-배관-보증-비교가이드",
+    "trade_id": "hvac",
+    "sample_key": "sample_roofing_3bid",
+    "title": "냉난방(HVAC) 3사 견적 비교 시 꼭 맞춰봐야 할 6가지(철거·배관·인허가·덕트·보증)",
+    "summary": "동일 브랜드 장비라도 배관 교체, 냉매 회수, 덕트 풍량 점검, 배수 안전 스위치 포함 여부에 따라 가치가 크게 달라집니다."
+  },
+  {
+    "axis": "compare",
+    "lang": "en",
+    "slug": "compare-3-hvac-quotes-equipment-lineset-warranty",
+    "trade_id": "hvac",
+    "sample_key": "sample_roofing_3bid",
+    "title": "Compare 3 HVAC Quotes on Equal Terms: Line Sets, Permits, Ducts & Warranty",
+    "summary": "How to weigh competing HVAC proposals by checking refrigerant recovery, line sets, permits, airflow balancing, and labor terms."
+  },
+  {
+    "axis": "compare",
+    "lang": "ko",
+    "slug": "차량정비-동네공업사-공식센터-견적-동일조건-비교",
+    "trade_id": "auto",
+    "sample_key": "sample_auto_vin_redact",
+    "title": "공식 서비스센터 vs 인증 공업사 vs 일반 정비소 3곳 견적 동일조건 비교법",
+    "summary": "순정 부품 여부, 진단비 차감, 소모품 7% 상한, 폐유 처리비, 얼라인먼트 포함 여부로 차량 정비 견적 3곳을 객관적으로 비교합니다."
+  },
+  {
+    "axis": "compare",
+    "lang": "en",
+    "slug": "compare-dealer-vs-independent-mechanic-estimates-fairly",
+    "trade_id": "auto",
+    "sample_key": "sample_auto_vin_redact",
+    "title": "Compare Dealership vs Independent Mechanic Estimates on Equal Terms",
+    "summary": "Compare dealer and independent shop quotes fairly across OEM parts, diagnostic credits, 7% supply caps, and post-work alignment."
+  },
+  {
+    "axis": "compare",
+    "lang": "ko",
+    "slug": "시공사-분할지급-마일스톤-4단계-계약표-만들기",
+    "trade_id": "kitchen_bath",
+    "sample_key": "sample_kitchen_45_deposit",
+    "title": "공사 규모별 4단계 분할지급표(10%/30%/40%/20%) 작성 및 협상 기준",
+    "summary": "계약금, 자재 반입, 중간 검사, 최종 검수 및 대금 완납 확인서 수취로 이어지는 안전 지급 일정표를 A4로 출력하는 방법을 소개합니다."
+  },
+  {
+    "axis": "compare",
+    "lang": "en",
+    "slug": "contractor-4-stage-milestone-payment-schedule-template",
+    "trade_id": "kitchen_bath",
+    "sample_key": "sample_kitchen_45_deposit",
+    "title": "How to Build a Safe 10% / 30% / 40% / 20% Contractor Payment Schedule",
+    "summary": "Tie every contractor installment to physical progress and signed lien waivers instead of arbitrary calendar dates."
+  },
+  {
+    "axis": "compare",
+    "lang": "ko",
+    "slug": "시공사에-보내는-견적확인-질문서-복붙-템플릿",
+    "trade_id": "roofing",
+    "sample_key": "sample_roofing_3bid",
+    "title": "견적 3곳을 받은 뒤 시공사에 그대로 문자·이메일로 보낼 확인 질문서 모음",
+    "summary": "누락된 공종과 선금 비율 조정을 정중하면서도 명확하게 서면 회신받기 위한 질문 문구를 정리합니다."
+  },
+  {
+    "axis": "compare",
+    "lang": "en",
+    "slug": "questions-to-ask-contractors-when-comparing-3-bids",
+    "trade_id": "roofing",
+    "sample_key": "sample_roofing_3bid",
+    "title": "Copy-Paste Questions to Send Contractors Before Picking Between 3 Bids",
+    "summary": "Polite, specific email and SMS questions to get missing permit, decking, warranty, and lien-waiver answers in writing."
+  },
+  {
+    "axis": "compare",
+    "lang": "ko",
+    "slug": "계약-직전-a4-특약-압류방지-체크-바인더-인쇄",
+    "trade_id": "kitchen_bath",
+    "sample_key": "sample_kitchen_45_deposit",
+    "title": "계약 도장 찍기 직전 출력해 들고 가는 A4 특약·분할지급·압류 방지 체크 바인더",
+    "summary": "현장 미팅이나 계약 자리에서 바로 펼쳐 체크할 수 있도록 인쇄용 A4 레이아웃으로 비교표와 특약 체크리스트를 뽑는 방법을 설명합니다."
+  },
+  {
+    "axis": "compare",
+    "lang": "en",
+    "slug": "printable-a4-contractor-addendum-and-lien-waiver-binder",
+    "trade_id": "kitchen_bath",
+    "sample_key": "sample_kitchen_45_deposit",
+    "title": "Printable A4 Contractor Addendum, Milestone & Lien-Waiver Check Binder",
+    "summary": "Print a clean A4 contract binder summarizing all 3 adjusted bids, milestone payment caps, and lien release checkpoints."
+  },
+  {
+    "axis": "compare",
+    "lang": "ko",
+    "slug": "지붕-견적서-5년-시공보증-자재보증-차이-비교",
+    "trade_id": "roofing",
+    "sample_key": "sample_roofing_3bid",
+    "title": "지붕 견적 비교 시 '자재 제조사 보증 30년'과 '시공 하자 보증 5년' 구분하기",
+    "summary": "누수 원인의 대부분은 자재 불량이 아니라 시공 불량입니다. 3개 업체의 실제 시공 공임 보증 기간을 비교하는 법을 정리합니다."
+  },
+  {
+    "axis": "compare",
+    "lang": "en",
+    "slug": "compare-roofing-workmanship-warranty-vs-shingle-warranty",
+    "trade_id": "roofing",
+    "sample_key": "sample_roofing_3bid",
+    "title": "Compare Roofing Bids: Manufacturer Material Warranty vs Contractor Workmanship",
+    "summary": "Why 30-year shingle brochures don't cover installation mistakes—and how to weigh 1-year vs 5-year+ workmanship warranties."
+  },
+  {
+    "axis": "compare",
+    "lang": "ko",
+    "slug": "다중-집수리-프로젝트-로컬-금고-백업-복원",
+    "trade_id": "kitchen_bath",
+    "sample_key": "sample_kitchen_45_deposit",
+    "title": "지붕·냉난방·주방 공사를 동시에 진행할 때 견적 비교 기록을 내 기기에 안전 보관하기",
+    "summary": "여러 공종을 연달아 계약할 때 프로젝트별로 비교 내역을 브라우저와 .bidshield.json 백업 파일로 보관하는 방법을 안내합니다."
+  },
+  {
+    "axis": "compare",
+    "lang": "en",
+    "slug": "manage-multiple-home-renovation-quotes-offline-local-vault",
+    "trade_id": "kitchen_bath",
+    "sample_key": "sample_kitchen_45_deposit",
+    "title": "Organize Roofing, HVAC & Kitchen Bids Together in a Local-Only Vault",
+    "summary": "Save separate roofing, HVAC, kitchen, and auto repair quote comparisons in local browser memory and portable .bidshield.json backups."
+  },
+  {
+    "axis": "compare",
+    "lang": "ko",
+    "slug": "히트펌프-교체-견적-보조금-인허가-포함-비교",
+    "trade_id": "hvac",
+    "sample_key": "sample_roofing_3bid",
+    "title": "히트펌프·에어컨 교체 견적 3곳 비교 시 전기 차단기·인허가 누락 잡는 법",
+    "summary": "고효율 히트펌프 설치 시 전기 차단기·배선 작업과 지자체 인허가가 빠져 있으면 추가 비용이 크게 늘어납니다."
+  },
+  {
+    "axis": "compare",
+    "lang": "en",
+    "slug": "compare-heat-pump-quotes-permits-electrical-upgrades",
+    "trade_id": "hvac",
+    "sample_key": "sample_roofing_3bid",
+    "title": "Compare Heat Pump Quotes: Permits, Electrical Disconnects & Drain Safety",
+    "summary": "Make sure competing heat pump estimates match on electrical permits, whip/disconnect replacements, and drain pan float switches."
+  },
+  {
+    "axis": "compare",
+    "lang": "ko",
+    "slug": "자동차-타이밍벨트-브레이크-3곳-정비견적-비교",
+    "trade_id": "auto",
+    "sample_key": "sample_auto_vin_redact",
+    "title": "자동차 타이밍벨트·브레이크 등 고액 정비 견적 3곳 받아 헛돈 안 쓰는 비교법",
+    "summary": "부품 등급, 연관 부품 동시 교체 여부, 소모품 비율, 보증 기간을 나란히 놓고 고액 정비 견적을 비교하는 기준을 제시합니다."
+  },
+  {
+    "axis": "compare",
+    "lang": "en",
+    "slug": "compare-3-mechanic-quotes-for-timing-belt-or-brake-repair",
+    "trade_id": "auto",
+    "sample_key": "sample_auto_vin_redact",
+    "title": "Compare 3 Mechanic Quotes for Timing Belt, Brake or Suspension Work",
+    "summary": "Evaluate three mechanic quotes line by line for OEM parts, water pump bundling, shop supplies caps, and nationwide warranty."
+  },
+  {
+    "axis": "compare",
+    "lang": "ko",
+    "slug": "가장-싼-견적보다-2번째-견적을-선택해-협상하는-전략",
+    "trade_id": "kitchen_bath",
+    "sample_key": "sample_kitchen_45_deposit",
+    "title": "3사 비교 후 무조건 최저가 대신 2순위 투명 견적 업체와 현명하게 협상하는 법",
+    "summary": "누락 공종을 모두 채워 넣은 보정 비교표를 근거로, 믿을 만한 B사에게 불필요한 옵션을 조정하거나 선금 조건을 낮추는 실전 팁을 공유합니다."
+  },
+  {
+    "axis": "compare",
+    "lang": "en",
+    "slug": "how-to-negotiate-with-middle-bid-using-normalized-comparison",
+    "trade_id": "kitchen_bath",
+    "sample_key": "sample_kitchen_45_deposit",
+    "title": "How to Negotiate With the Middle Bidder Using a Normalized Scope Sheet",
+    "summary": "Use your equal-scope comparison sheet to bring a transparent middle bidder's price down or improve deposit terms safely."
+  }
+]

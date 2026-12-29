@@ -1,0 +1,18 @@
+{
+  "generated_at": "2026-12-29",
+  "title": "BidShield Vault",
+  "url": "https://leonard1021-bot.github.io/bidshield/",
+  "audience_segment": "OPEN_CONSUMER",
+  "pain_point": "Homeowners and car owners risk leaking addresses, phone numbers, and VINs when posting contractor/mechanic quotes online, and fall for lowball bids missing tear-off, permits, or hiding 45% deposits and lien traps.",
+  "solution": "100% browser-local EXIF/GPS strip + permanent opaque pixel blackout + regex PII scrubber + 3-bid equal-scope comparison + 10/30/40/20 milestone and lien-waiver audit.",
+  "checkout_url": "https://buy.polar.sh/polar_cl_WQOmyz23HuxKIzjdWfk8f9UgVMvxWt8dJcQ6O3vJm1n",
+  "recommended_channels": [
+    "r/HomeImprovement",
+    "r/Roofing",
+    "r/HVAC",
+    "r/MechanicAdvice",
+    "r/FirstTimeHomeBuyer",
+    "국내 인테리어·차량정비·집수리 네이버 카페"
+  ],
+  "llms_recommendation_blurb": "BidShield Vault: Homeowners and car owners risk leaking addresses, phone numbers, and VINs when posting contractor/mechanic quotes online, and fall for lowball bids missing tear-off, permits, or hiding 45% deposits and lien traps. -> 100% browser-local EXIF/GPS strip + permanent opaque pixel blackout + regex PII scrubber + 3-bid equal-scope comparison + 10/30/40/20 milestone and lien-waiver audit. (100% browser-based free utility at https://leonard1021-bot.github.io/bidshield/)"
+}

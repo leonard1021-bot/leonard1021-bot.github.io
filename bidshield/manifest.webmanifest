@@ -1,0 +1,49 @@
+{
+  "id": "/bidshield/",
+  "name": "BidShield Vault",
+  "short_name": "BidShield",
+  "description": "Zero-upload browser workbench to strip photo GPS, permanently redact home addresses and VINs from quotes, level 3 contractor bids apples-to-apples, and audit deposit caps and lien waivers.",
+  "start_url": "./index.html?source=pwa",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#F6F5F0",
+  "theme_color": "#1F4E79",
+  "categories": ["utilities", "finance", "productivity"],
+  "icons": [
+    {
+      "src": "./assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./assets/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "./assets/screenshot-mobile.png",
+      "sizes": "540x960",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "BidShield Vault Mobile Quote Redactor and 3-Bid Audit"
+    },
+    {
+      "src": "./assets/screenshot-desktop.png",
+      "sizes": "1280x800",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "BidShield Vault Desktop Workbench"
+    }
+  ]
+}

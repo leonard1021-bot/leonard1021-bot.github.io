@@ -1,0 +1,473 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BidShield Vault — 무업로드 견적 가리기 · 3사 비교·선금 감사</title>
+  <meta name="description" content="집 주소·전화번호·VIN이 적힌 시공·인테리어·지붕·차량정비 견적서를 서버 업로드 없이 영구 마스킹하고, 3사 누락 공종·과다 선금·압류 방지 서류를 비교하는 무료 브라우저 도구.">
+  <meta name="theme-color" content="#1F4E79">
+  <link rel="canonical" href="https://leonard1021-bot.github.io/bidshield/">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" type="image/png" sizes="192x192" href="./assets/icon-192.png">
+  <link rel="apple-touch-icon" href="./assets/icon-192.png">
+  <link rel="stylesheet" href="./assets/styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "BidShield Vault",
+    "applicationCategory": "UtilitiesApplication",
+    "operatingSystem": "Web",
+    "inLanguage": ["ko", "en"],
+    "url": "https://leonard1021-bot.github.io/bidshield/",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    },
+    "description": "Free zero-upload browser workbench for homeowners and vehicle owners to permanently redact street addresses, phone numbers, and VINs from quotes, level up to 3 bids for hidden omissions, and audit upfront deposits and payment release forms."
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "견적서 사진이나 텍스트가 외부 서버로 전송되나요?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "전혀 전송되지 않습니다. 이미지 마스킹과 텍스트 개인정보 가리기는 100% 기기 브라우저 메모리 안에서만 처리되며 사진 속 숨은 위치(GPS)와 기기 정보도 자동 소거됩니다."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Why is an opaque pixel blackout safer than drawing a dark box in a PDF viewer?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Standard viewer boxes often leave underlying text selectable and copyable. BidShield Vault bakes redactions directly into flattened PNG pixels so hidden addresses and phone numbers cannot be recovered."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "공사 선금 비율이 몇 퍼센트를 넘으면 위험한가요?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "자재 반입 전 착수금은 10~15% 이내가 권장되며, 30% 초과 선금 요구는 시공 중단 시 회수 위험이 높으므로 자재 반입과 중간 검사에 맞춘 4단계 분할지급이 안전합니다."
+        }
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <div class="page-shell">
+    <div class="print-only-header">
+      <strong style="font-size:15pt;">BidShield Vault — A4 Contract, Milestone &amp; Payment Release Binder</strong>
+      <div class="top-disclaimer" data-i18n="top_disclaimer">안내: 본 도구는 일반 소비자의 견적 정리와 개인정보 가리기를 돕는 참고용 도우미이며, 변호사의 법률 자문이나 공인 건축·정비 감정을 대신하지 않습니다.</div>
+    </div>
+
+    <header class="studio-header">
+      <div class="brand-lockup">
+        <a class="brand-title" href="./index.html">
+          <span class="brand-mark" aria-hidden="true">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 3l7 3v5c0 4.8-3 8.8-7 10-4-1.2-7-5.2-7-10V6l7-3z"/>
+              <line x1="8" y1="12" x2="16" y2="12"/>
+            </svg>
+          </span>
+          <span>BidShield Vault</span>
+        </a>
+        <span class="brand-sub" data-i18n="brand_sub">무업로드 견적 가리기 · 3사 비교·선금 감사</span>
+      </div>
+
+      <div class="header-actions">
+        <div class="seg-track" role="group" aria-label="Language switch">
+          <button type="button" id="lang-ko-btn" class="seg-btn is-active">KO</button>
+          <button type="button" id="lang-en-btn" class="seg-btn">EN</button>
+        </div>
+        <button type="button" id="install-pwa-btn" class="btn btn-subtle hidden">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="6" y="3" width="12" height="18" rx="2.5"/><path d="M12 8v6"/><path d="M9.5 11.5L12 14l2.5-2.5"/>
+          </svg>
+          <span data-i18n="install_app">홈화면 저장</span>
+        </button>
+        <button type="button" id="open-pass-modal-btn" class="btn btn-subtle">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M5 12.5l4.5 4.5L19 7.5"/>
+          </svg>
+          <span data-i18n="open_pass">이용권 / 백업</span>
+        </button>
+      </div>
+    </header>
+
+    <section id="studio-hero" class="card hero-card">
+      <h1 class="hero-h1" data-i18n="hero_h1">견적서 집 주소·전화번호 1초 만에 지우고, 3사 누락 비용과 선금 함정까지 바로 잡아내세요</h1>
+      <p class="hero-sub" data-i18n="hero_sub">지붕·냉난방·인테리어·차량정비 견적서를 외부 서버 전송 없이 브라우저에서 영구 마스킹하고, 3개 업체의 빠진 공종과 과다 선금 위험을 한눈에 비교합니다.</p>
+      <div class="privacy-pill">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M12 3l7 3v5c0 4.8-3 8.8-7 10-4-1.2-7-5.2-7-10V6l7-3z"/>
+          <rect x="9.5" y="11" width="5" height="4.5" rx="1"/>
+          <path d="M10.5 11V9.5a1.5 1.5 0 0 1 3 0V11"/>
+        </svg>
+        <span data-i18n="privacy_badge">사진과 견적서는 기기 메모리에서만 처리되며 서버로 전송되지 않습니다</span>
+      </div>
+      <p class="top-disclaimer" data-i18n="top_disclaimer">안내: 본 도구는 일반 소비자의 견적 정리와 개인정보 가리기를 돕는 참고용 도우미이며, 변호사의 법률 자문이나 공인 건축·정비 감정을 대신하지 않습니다.</p>
+    </section>
+
+    <section id="shared-bid-banner" class="card shared-banner hidden">
+      <h2 class="section-title" data-i18n="shared_title">공유받은 견적 비교표 복원됨</h2>
+      <p id="shared-bid-summary" class="hero-sub" style="margin:8px 0 12px;"></p>
+      <button type="button" id="shared-save-btn" class="btn btn-primary" data-i18n="shared_save">내 보관함에 1클릭 저장</button>
+    </section>
+
+    <main id="first-fold-blocks" class="workbench-grid">
+      <section id="input-workbench" class="card">
+        <!-- Block 1: Mode Segmented Switch -->
+        <div>
+          <h2 class="section-title" data-i18n="block1_title">1. 무엇을 하실 건가요?</h2>
+          <p class="section-caption" data-i18n="block1_cap">사진·텍스트 개인정보 가리기는 바로 무료이며, 3사 비교·선금 감사로 언제든 전환됩니다.</p>
+          <div class="seg-track" role="tablist" aria-label="Workbench mode">
+            <button type="button" class="seg-btn is-active" data-tab="redact" role="tab" aria-selected="true">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M3 3l18 18"/><path d="M10.6 10.6a2 2 0 0 0 2.8 2.8"/><path d="M9.4 5.1A10.4 10.4 0 0 1 12 5c6 0 9.5 7 9.5 7a16.8 16.8 0 0 1-3.2 4.3"/><path d="M6.6 6.6A16.5 16.5 0 0 0 2.5 12s3.5 7 9.5 7a9.9 9.9 0 0 0 4.5-1.1"/>
+              </svg>
+              <span data-i18n="tab_redact">견적 가리기 (사진 · 텍스트)</span>
+            </button>
+            <button type="button" class="seg-btn" data-tab="compare" role="tab" aria-selected="false">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="4" width="5.5" height="16" rx="1.5"/><rect x="9.25" y="4" width="5.5" height="16" rx="1.5"/><rect x="15.5" y="4" width="5.5" height="16" rx="1.5"/>
+              </svg>
+              <span data-i18n="tab_compare">3사 비교 · 선금·압류 감사</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="block-divider"></div>
+
+        <!-- Block 2: Upload / Paste OR 3-Bid Editor -->
+        <div>
+          <h2 class="section-title" data-i18n="block2_title">2. 견적서 올리기 또는 붙여넣기</h2>
+
+          <div id="panel-redact-input">
+            <p class="section-caption" data-i18n="redact_input_cap">사진 속 숨은 위치(GPS)·기기 정보를 자동 소거한 뒤 드래그로 가릴 수 있습니다.</p>
+            <input id="image-file-input" type="file" accept="image/png,image/jpeg,image/webp" multiple class="sr-only">
+            <div id="image-dropzone" class="dropzone" tabindex="0" role="button" aria-label="Upload quote images">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="width:22px;height:22px;">
+                <rect x="3" y="4" width="18" height="16" rx="2.5"/><circle cx="8.5" cy="9.5" r="1.5"/><path d="M21 15l-4.5-4.5L7 20"/>
+              </svg>
+              <strong data-i18n="dropzone_title">견적 사진·스크린샷을 끌어다 놓거나 눌러서 선택</strong>
+              <span class="dropzone-sub" data-i18n="dropzone_sub">최대 3장 무료 · 서버 전송 0% · PNG/JPG/WebP</span>
+            </div>
+
+            <div style="margin-top:12px;">
+              <label class="field-label" for="quote-text-input" data-i18n="text_input_label">복붙 견적 텍스트 (주소 · 전화 · 이메일 · VIN · 면허번호 자동 가리기)</label>
+              <textarea id="quote-text-input" class="textarea-field" rows="3" data-i18n-placeholder="text_input_placeholder" placeholder="문자·이메일로 받은 견적 내용을 붙여넣으면 주소·전화번호·차대번호·면허번호를 한 번에 가립니다"></textarea>
+              <div class="action-row">
+                <button type="button" id="scrub-text-btn" class="btn btn-primary" data-automint-run>
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M4 6h16"/><path d="M4 12h9"/><rect x="15" y="10.5" width="5" height="3" rx="1"/><path d="M4 18h12"/>
+                  </svg>
+                  <span data-i18n="scrub_btn">개인정보 1클릭 자동 가리기</span>
+                </button>
+                <button type="button" id="copy-redacted-text-btn" class="btn">
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+                  </svg>
+                  <span data-i18n="copy_text_btn">가린 텍스트 복사</span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div id="panel-compare-input" class="hidden">
+            <p class="section-caption" data-i18n="compare_input_cap">업종을 고르고 견적서별 총액·선금·포함 항목 6가지만 체크하세요.</p>
+            <div class="chip-row" role="group" aria-label="Trade selection">
+              <button type="button" class="chip-btn is-active" data-trade="roofing" data-i18n="trade_roofing">지붕 교체</button>
+              <button type="button" class="chip-btn" data-trade="kitchen_bath" data-i18n="trade_kitchen">주방·욕실 인테리어</button>
+              <button type="button" class="chip-btn" data-trade="hvac" data-i18n="trade_hvac">냉난방 (HVAC)</button>
+              <button type="button" class="chip-btn" data-trade="auto" data-i18n="trade_auto">차량정비</button>
+            </div>
+
+            <div class="seg-track" role="group" aria-label="Select quote editor">
+              <button type="button" class="seg-btn is-active" data-bid-idx="0" data-i18n="bid_tab_0">A사 견적</button>
+              <button type="button" class="seg-btn" data-bid-idx="1" data-i18n="bid_tab_1">B사 견적</button>
+              <button type="button" class="seg-btn" data-bid-idx="2" data-i18n="bid_tab_2">C사 견적</button>
+            </div>
+
+            <div class="field-grid field-grid-2" style="margin-top:12px;">
+              <div>
+                <label class="field-label" for="bid-name-input" data-i18n="bid_name_label">업체명 (별칭 권장)</label>
+                <input id="bid-name-input" type="text" class="input-field" value="A사">
+              </div>
+              <div>
+                <label class="field-label" for="bid-amount-input" data-i18n="bid_amount_label">표면 견적 총액 ($)</label>
+                <input id="bid-amount-input" type="number" min="0" step="50" class="input-field tabular-nums" value="11800">
+              </div>
+              <div>
+                <label class="field-label" for="bid-deposit-input" data-i18n="bid_deposit_label">요구 선금 비율 (%)</label>
+                <input id="bid-deposit-input" type="number" min="0" max="100" step="1" class="input-field tabular-nums" value="25">
+              </div>
+              <div>
+                <span class="field-label" data-i18n="bid_contract_flags">계약 조건 체크</span>
+                <div class="chip-row" style="margin-bottom:0;">
+                  <button type="button" id="toggle-tm-btn" class="chip-btn" data-i18n="flag_tm_btn">현장 추가비 무제한 조항 있음</button>
+                  <button type="button" id="toggle-lien-btn" class="chip-btn" data-i18n="flag_lien_btn">대금 완납 확인서 포함</button>
+                </div>
+              </div>
+            </div>
+
+            <div style="margin-top:12px;">
+              <span class="field-label" data-i18n="scope_check_label">필수 6대 공종 포함 여부 (미체크 시 빠진 항목 예상 비용이 자동 가산됩니다)</span>
+              <div id="scope-checklist" class="check-list"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="block-divider"></div>
+
+        <!-- Block 3: 1-Second Real-World Samples -->
+        <div>
+          <h2 class="section-title" data-i18n="block3_title">3. 입력 없이 1초 만에 바로 체험하기</h2>
+          <div id="sample-bar" class="sample-bar">
+            <button type="button" class="sample-btn" data-sample="sample_roofing_3bid" data-automint-run>
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="7 5 19 12 7 19 7 5"/></svg>
+              <span data-i18n="sample_1">지붕 교체 3사 비교 저가 함정 데모</span>
+            </button>
+            <button type="button" class="sample-btn" data-sample="sample_kitchen_45_deposit" data-automint-run>
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="7 5 19 12 7 19 7 5"/></svg>
+              <span data-i18n="sample_2">주방·욕실 45% 선금·압류 위험 데모</span>
+            </button>
+            <button type="button" class="sample-btn" data-sample="sample_auto_vin_redact" data-automint-run>
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="7 5 19 12 7 19 7 5"/></svg>
+              <span data-i18n="sample_3">차량정비 VIN 마스킹·소모품 과다 데모</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Right Result Workbench -->
+      <section id="result-workbench" class="card">
+        <!-- Redaction Output Panel -->
+        <div id="panel-redact-output">
+          <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;margin-bottom:10px;">
+            <h2 class="section-title" data-i18n="redact_out_title">영구 마스킹 캔버스 &amp; 안전 내보내기</h2>
+            <span id="exif-status-badge" class="status-badge status-pass">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>
+              <span id="exif-status-text" data-i18n="exif_ready">숨은 위치(GPS)·기기 정보 0바이트 제거 준비됨</span>
+            </span>
+          </div>
+
+          <div class="canvas-stage">
+            <canvas id="redact-canvas" width="760" height="440"></canvas>
+          </div>
+          <div id="image-thumb-strip" class="thumb-strip"></div>
+
+          <div class="action-row">
+            <div class="seg-track" role="group" aria-label="Mask ink color">
+              <button type="button" class="seg-btn is-active" data-mask-color="#1D1D1F" data-i18n="ink_charcoal">차콜 블랙 가리기</button>
+              <button type="button" class="seg-btn" data-mask-color="#1F4E79" data-i18n="ink_blueprint">블루프린트 가리기</button>
+            </div>
+            <button type="button" id="undo-mask-btn" class="btn">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13l-6.5 6.5a2 2 0 0 1-2.8 0L4.5 15.3a2 2 0 0 1 0-2.8L12 5a2 2 0 0 1 2.8 0l4.2 4.2a2 2 0 0 1 0 2.8z"/><path d="M11 20h9"/></svg>
+              <span data-i18n="undo_btn">직전 가리기 되돌리기</span>
+            </button>
+            <button type="button" id="reset-mask-btn" class="btn" data-i18n="reset_btn">원본 이미지 복원</button>
+          </div>
+
+          <div class="action-row">
+            <button type="button" id="save-safe-png-btn" class="btn btn-primary" data-automint-run>
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="M8 11l4 4 4-4"/><path d="M4 17v2a1.5 1.5 0 0 0 1.5 1.5h13A1.5 1.5 0 0 0 20 19v-2"/></svg>
+              <span data-i18n="save_png_btn">안전 마스킹 PNG 저장</span>
+            </button>
+            <button type="button" id="print-redacted-btn" class="btn">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9V3h12v6"/><rect x="4" y="9" width="16" height="8" rx="2"/><rect x="7" y="14" width="10" height="7" rx="1"/></svg>
+              <span data-i18n="print_flat_btn">평탄화 문서 인쇄</span>
+            </button>
+          </div>
+
+          <div id="pii-summary-box" class="verdict-alert">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;">
+              <strong data-i18n="pii_result_title">텍스트 개인정보 자동 가리기 결과</strong>
+              <span id="pii-count-badge" class="status-badge tabular-nums">0</span>
+            </div>
+            <pre id="redacted-text-preview" class="wrap-anywhere" style="margin:10px 0 0;white-space:pre-wrap;font-family:inherit;font-size:14px;color:var(--text-primary);"></pre>
+          </div>
+          <div id="auto-fee-alert" class="verdict-alert status-warn hidden"></div>
+        </div>
+
+        <!-- 3-Bid Comparison & Contract Audit Panel -->
+        <div id="panel-compare-output" class="hidden">
+          <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;">
+            <h2 class="section-title" data-i18n="compare_out_title">표면 금액 vs 누락 포함 진짜 예상 총액</h2>
+            <span id="lowball-trap-badge" class="status-badge status-pass tabular-nums"></span>
+          </div>
+
+          <div id="compare-cards-grid" class="compare-cards-grid"></div>
+
+          <div class="chart-box">
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+              <strong style="font-size:13px;" data-i18n="chart_title">누락 항목 보정 비교 막대 (파랑: 표면 총액 / 주황: 빠진 공종 추정액)</strong>
+            </div>
+            <div id="bid-bar-chart"></div>
+          </div>
+
+          <!-- Layer 2 Rewarded Gate -->
+          <div id="compare-unlock-gate" class="unlock-gate">
+            <strong data-i18n="unlock_gate_title">3사 전체(C사 포함) 비교표 &amp; A4 계약 특약 바인더 무료 열기</strong>
+            <p class="section-caption" style="margin:6px 0 12px;" data-i18n="unlock_gate_desc">배우자·가족에게 비교 링크를 공유하거나 안전 PNG를 저장(또는 짧은 안내 확인)하면 3사 전체 비교표와 A4 인쇄 바인더가 24시간 열립니다.</p>
+            <div class="action-row" style="margin-top:0;">
+              <button type="button" id="unlock-share-btn" class="btn btn-primary" data-automint-run>
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
+                <span data-i18n="unlock_share_btn">비교 링크 공유로 24시간 무료 열기</span>
+              </button>
+              <button type="button" id="unlock-offerwall-btn" class="btn">
+                <span data-i18n="unlock_offerwall_btn">짧은 안내 확인 후 24시간 열기</span>
+              </button>
+              <button type="button" id="unlock-pass-btn" class="btn btn-subtle">
+                <span data-i18n="unlock_pass_btn">패스 이용권 ($5 / $15)</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- 3-Second Deposit & Lien Waiver Audit Panel -->
+          <div id="audit-panel" style="margin-top:16px;">
+            <h2 class="section-title" data-i18n="audit_title">선택 업체 3초 선금 · 추가비 · 압류 위험 진단</h2>
+            <div id="audit-alerts-list"></div>
+
+            <h3 class="section-title" style="margin-top:16px;font-size:15px;" data-i18n="milestone_title">권장 4단계 분할지급 일정표 (10% / 30% / 40% / 20%)</h3>
+            <div id="milestone-list" class="milestone-list"></div>
+
+            <div id="questions-box" class="verdict-alert" style="margin-top:14px;">
+              <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;">
+                <strong data-i18n="questions_title">업체에 그대로 보낼 확인 질문서</strong>
+                <button type="button" id="copy-questions-btn" class="btn btn-sm">
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+                  <span data-i18n="copy_questions_btn">질문서 복사</span>
+                </button>
+              </div>
+              <pre id="questions-preview" class="wrap-anywhere" style="margin:8px 0 0;white-space:pre-wrap;font-family:inherit;font-size:13px;"></pre>
+            </div>
+
+            <div class="action-row">
+              <button type="button" id="share-bid-link-btn" class="btn btn-primary">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
+                <span data-i18n="share_link_btn">배우자·공동소유자 링크 복사</span>
+              </button>
+              <button type="button" id="print-binder-btn" class="btn">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9V3h12v6"/><rect x="4" y="9" width="16" height="8" rx="2"/><rect x="7" y="14" width="10" height="7" rx="1"/></svg>
+                <span data-i18n="print_binder_btn">A4 특약·압류방지 바인더 인쇄</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="block-divider"></div>
+
+        <!-- Contextual Affiliates (Layer 4) -->
+        <div>
+          <h2 class="section-title" data-i18n="aff_section_title">추가 견적 비교 &amp; 완공 검수 안내</h2>
+          <p class="section-caption" data-i18n="aff_section_cap">세 곳 모두 조건이 불투명하다면 지역 추가 견적을 받아보거나 완공 검수 도구를 확인하세요.</p>
+          <div id="affiliate-cards-grid" class="aff-grid"></div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Local Project Vault (.bidshield.json) -->
+    <section id="vault-section" class="card vault-section no-print">
+      <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;">
+        <div>
+          <h2 class="section-title" data-i18n="vault_title">내 기기 공사·정비 견적 보관함 (서버 미전송)</h2>
+          <p class="section-caption" style="margin-bottom:0;" data-i18n="vault_sub">지붕·인테리어·냉난방·차량정비 비교 결과를 기기 브라우저에 저장하고 백업 파일(.bidshield.json)로 내보냅니다.</p>
+        </div>
+        <span id="pass-status-badge" class="status-badge">Free Core</span>
+      </div>
+
+      <div class="action-row">
+        <button type="button" id="save-project-btn" class="btn btn-primary" data-i18n="save_proj_btn">현재 비교 프로젝트 저장</button>
+        <button type="button" id="export-vault-btn" class="btn" data-i18n="export_vault_btn">백업 저장 (.bidshield.json)</button>
+        <label class="btn" for="import-vault-input" style="cursor:pointer;">
+          <span data-i18n="import_vault_btn">백업 불러오기</span>
+          <input id="import-vault-input" type="file" accept=".json,.bidshield.json,application/json" class="sr-only">
+        </label>
+      </div>
+      <div id="vault-projects-list" class="vault-list"></div>
+    </section>
+
+    <!-- Progressive Disclosure Official Technical Glossary -->
+    <details id="technical-glossary-details" class="glossary-details no-print">
+      <summary data-i18n="glossary_summary">공식 건축·법률·보안 용어 참고집 (일상어 ↔ 공식 영문 용어 해설)</summary>
+      <ul class="glossary-list">
+        <li><strong>조건 똑같이 맞춰 3사 견적 비교</strong> (Apples-to-Apples Bid Leveling): 누락된 철거·폐기물·인허가·보증 항목의 추정 비용을 보정해 동일 조건 총액으로 정렬하는 기법입니다.</li>
+        <li><strong>하도급 미지급 압류 방지 확인서 / 대금 완납 확인서</strong> (Conditional / Unconditional Lien Waiver, Mechanic's Lien Protection): 원청 시공사가 하도급이나 자재상에 대금을 지급하지 못해 집·차량에 유치권이 설정되는 것을 막기 위해 잔금 전 수취하는 포기각서입니다.</li>
+        <li><strong>글자 복구 안 되게 이미지로 완전히 굽기</strong> (Client-Side Canvas Raster Flattening) &amp; <strong>숨은 위치·기기 정보 지우기</strong> (EXIF &amp; Metadata Stripping): HTML5 Canvas 재렌더링을 통해 JPEG 메타데이터를 소거하고 불투명 픽셀로 평탄화하는 기법입니다.</li>
+        <li><strong>현장 추가비 무제한 청구 조항</strong> (Time &amp; Materials / T&amp;M Open Markup) &amp; <strong>대충 잡은 자재비</strong> (Vague Material Allowance): 실비 정산 마진 상한이나 확정 모델 스펙 없이 후청구 여지를 남긴 계약 문구입니다.</li>
+        <li><strong>무서버 비교 링크 &amp; 기기 보관</strong> (#bid= URL Hash &amp; Browser Local Storage): 별도 서버 DB 없이 브라우저 저장소와 URL 해시로 데이터를 보존·전달합니다.</li>
+      </ul>
+    </details>
+
+    <!-- Global Footer -->
+    <footer class="global-footer">
+      <div class="disclaimer-box" data-i18n="footer_disclaimer">BidShield Vault는 일반 소비자의 견적서 정리·개인정보 가리기·체크리스트 작성을 돕는 무료 참고 도우미이며, 변호사의 법률 자문, 공인 건축감정, 자동차 정비 감별 또는 각 국가·주별 건설·소비자 강행법규에 대한 유권해석을 제공하지 않습니다. 고액 공사·정비 계약 체결 및 분쟁 발생 시 반드시 해당 지역 관할 규정과 전문가의 공식 확인을 거치시기 바랍니다.</div>
+      <p style="margin:0;" data-i18n="footer_aff_note">일부 추가 견적 및 검수 도구 추천 링크에는 파트너 제휴 수수료가 포함될 수 있으며, 소비자에게 추가 비용은 발생하지 않습니다.</p>
+      <nav class="footer-links" aria-label="Site navigation and policies">
+        <a href="./redflags/index.html" data-i18n="nav_redflags">함정·선금·압류 가이드 (34+)</a>
+        <a href="./redact/index.html" data-i18n="nav_redact">견적 가리기 가이드 (32+)</a>
+        <a href="./compare/index.html" data-i18n="nav_compare">3사 비교·특약 가이드 (30+)</a>
+        <a href="./about.html" data-i18n="nav_about">서비스 소개</a>
+        <a href="./privacy.html" data-i18n="nav_privacy">개인정보처리방침</a>
+        <a href="./terms.html" data-i18n="nav_terms">이용약관</a>
+        <a href="./contact.html" data-i18n="nav_contact">문의 (leonard1021@gmail.com)</a>
+        <a href="./ads.txt">ads.txt</a>
+        <a href="./llms.txt">llms.txt</a>
+        <a href="https://leonard1021-bot.github.io/" target="_blank" rel="noopener noreferrer">AutoMint Storefront</a>
+      </nav>
+      <div>BidShield Vault · AutoMint Labs · leonard1021@gmail.com</div>
+    </footer>
+  </div>
+
+  <!-- Polar Pass & Backup Modal -->
+  <div id="pass-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="pass-modal-title">
+    <div class="modal-card">
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;">
+        <h2 id="pass-modal-title" class="section-title" data-i18n="modal_title">BidShield Vault 패스 · 라이선스 인증</h2>
+        <button type="button" id="close-pass-modal-btn" class="btn btn-sm" data-i18n="modal_close">닫기</button>
+      </div>
+      <div id="pass-status-banner" class="verdict-alert" style="margin-top:10px;"></div>
+
+      <div class="pass-tier-grid">
+        <div class="tier-box">
+          <div>
+            <strong data-i18n="starter_name">Starter Homeowner Bid Pass ($5)</strong>
+            <p class="section-caption" style="margin:6px 0 0;" data-i18n="starter_desc">안내 배너 영구 제거 + 무제한 견적 이미지 가리기·평탄화 인쇄 + 3사 이상 전체 비교 + 업체 확인 질문서 전체 복사</p>
+          </div>
+          <a id="starter-checkout-link" href="https://polar.sh/" target="_blank" rel="noopener noreferrer" class="btn btn-primary" data-i18n="starter_cta">Starter Pass 구매 ($5)</a>
+        </div>
+        <div class="tier-box">
+          <div>
+            <strong data-i18n="pro_name">Renovation &amp; Settlement Pro Binder ($15)</strong>
+            <p class="section-caption" style="margin:6px 0 0;" data-i18n="pro_desc">다중 공사 프로젝트 보관함(지붕+인테리어+HVAC+차량) + 분할지급·압류방지·추가비 상한 A4 바인더 + .bidshield.json 백업</p>
+          </div>
+          <a id="pro-checkout-link" href="https://polar.sh/" target="_blank" rel="noopener noreferrer" class="btn btn-primary" data-i18n="pro_cta">Pro Binder Pass 구매 ($15)</a>
+        </div>
+      </div>
+
+      <div>
+        <label class="field-label" for="license-key-input" data-i18n="key_label">Polar.sh 발급 라이선스 키 입력</label>
+        <input id="license-key-input" type="text" class="input-field" data-i18n-placeholder="key_placeholder" placeholder="발급받은 Polar 라이선스 키를 입력하세요">
+        <div class="action-row">
+          <button type="button" id="verify-license-btn" class="btn btn-primary" data-i18n="verify_key_btn">라이선스 키 인증 및 활성화</button>
+        </div>
+        <p id="license-msg" class="section-caption" style="margin:8px 0 0;"></p>
+      </div>
+    </div>
+  </div>
+
+  <script src="./assets/config.js"></script>
+  <script src="./assets/catalog_bundle.js"></script>
+  <script src="./assets/bidshield_engine.js"></script>
+  <script src="./assets/app.js"></script>
+  <script defer src="/telemetry.js" data-pipeline="bidshield"></script>
+</body>
+</html>

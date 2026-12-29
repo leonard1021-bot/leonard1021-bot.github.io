@@ -1,0 +1,2 @@
+# BidShield Vault ads.txt — set ADSENSE_PUBLISHER_ID env var to inject live publisher ID
+google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
