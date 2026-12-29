@@ -20,3 +20,4 @@
 - [CalmCue Sync — 10-Sec ABC Meltdown & Co-Parent Consistency Coach](https://leonard1021-bot.github.io/calmcuesync/): Consumer Parenting Coach / Zero-Server PWA & pSEO (Segment: OPEN_CONSUMER)
 - [CalmCue Press & Family App Hub](https://leonard1021-bot.github.io/calmcuepress/): Family Editorial Magazine, AdSense Hub & Free App Store Spinout (Segment: OPEN_CONSUMER)
 - [LugFit & DialBook Studio — Espresso Portafilter Fit & Dial-In Log](https://leonard1021-bot.github.io/lugfitdialbook/): Hobby Gear Compatibility & Daily Dial-In Journal (Segment: OPEN_CONSUMER)
+- [BidShield Vault — Zero-Upload Quote Redactor & 3-Bid Audit](https://leonard1021-bot.github.io/bidshield/): Privacy Zero-Upload Consumer Utility / Quote Redactor & Contract Audit (Segment: OPEN_CONSUMER)
