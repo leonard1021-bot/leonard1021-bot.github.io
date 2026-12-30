@@ -477,5 +477,37 @@
     }
 
     applySample("fire_girl");
+
+    try {
+      var params = new URLSearchParams(window.location.search);
+      if (params.get("tab") === "match" || params.get("utm_source") === "yt_shorts") {
+        switchTab("tab-match");
+      }
+    } catch (_) {}
+
+    (function mountDualAdSlot() {
+      var cfg = window.AUTOMINT_AD_CONFIG || {};
+      var slot = $("automint-ad-slot");
+      if (!slot) return;
+      if (cfg.kakaoUnitId) {
+        slot.classList.remove("hidden");
+        slot.innerHTML =
+          '<div style="font-size:0.75rem;color:#5c6575;margin-bottom:6px;">AD · 추천 육아 정보</div>' +
+          '<ins class="kakao_ad_area" style="display:none;" data-ad-unit="' + cfg.kakaoUnitId + '" data-ad-width="320" data-ad-height="100"></ins>';
+        var ks = document.createElement("script");
+        ks.async = true;
+        ks.src = "https://t1.daumcdn.net/kas/static/ba.min.js";
+        document.body.appendChild(ks);
+      } else if (cfg.adsensePubId && /^ca-pub-\d+$/.test(cfg.adsensePubId)) {
+        slot.classList.remove("hidden");
+        slot.innerHTML =
+          '<ins class="adsbygoogle" style="display:block" data-ad-client="' + cfg.adsensePubId + '" data-ad-format="auto" data-full-width-responsive="true"></ins>';
+        var gs = document.createElement("script");
+        gs.async = true;
+        gs.crossOrigin = "anonymous";
+        gs.src = "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=" + cfg.adsensePubId;
+        document.body.appendChild(gs);
+      }
+    })();
   });
 })();
