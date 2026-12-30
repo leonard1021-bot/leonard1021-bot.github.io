@@ -29,8 +29,15 @@
 
   var state = {
     activeVol: "vol0",
+    currentBook: null,
     booksCache: {},
     watermark: null,
+    pdfSecurity: null,
+    chapterIdx: 0,
+    viewMode: "paged",
+    paperTheme: "theme-paper",
+    visitedChapters: {},
+    fullscreen: false,
     toastTimer: null,
     deviceId: getOrCreateDeviceId(),
   };
@@ -91,64 +98,245 @@
     }
   }
 
-  function renderBook(book, wm) {
+  function triggerBookUnfoldMotion(book) {
+    var stage = $("book-unfold-stage");
+    var titleEl = $("unfold-book-title");
+    if (!stage) return;
+    if (titleEl && book) titleEl.textContent = String(book.title || "MELT & CORE");
+    stage.classList.remove("hidden", "is-animating");
+    void stage.offsetWidth;
+    stage.classList.add("is-animating");
+    setTimeout(function () {
+      stage.classList.add("hidden");
+      stage.classList.remove("is-animating");
+    }, 900);
+  }
+
+  function updatePdfPassportBar() {
+    var bar = $("reader-pdf-bar");
+    if (!bar) return;
+    if (!state.pdfSecurity || !state.pdfSecurity.open_password) {
+      bar.classList.add("hidden");
+      return;
+    }
+    bar.classList.remove("hidden");
+    if ($("pdf-open-pw-display")) $("pdf-open-pw-display").textContent = state.pdfSecurity.open_password;
+    if ($("pdf-forensic-badge")) {
+      $("pdf-forensic-badge").textContent = "유출 감식 등록번호: " + state.pdfSecurity.forensic_id;
+    }
+  }
+
+  function buildAndDispatchPdf(downloadLocally) {
+    if (!state.currentBook || !state.pdfSecurity || !window.MncPdfVault) return;
+    var st = $("pdf-dispatch-status");
+    if (st) st.textContent = "이중 암호화 PDF 조판 및 감식 코드 삽입 중...";
+
+    setTimeout(function () {
+      try {
+        var resPdf = window.MncPdfVault.buildEncryptedBookPdf(
+          state.currentBook,
+          state.watermark,
+          state.pdfSecurity
+        );
+        if (downloadLocally) {
+          var blob = new Blob([resPdf.pdfBytes], { type: "application/pdf" });
+          var url = URL.createObjectURL(blob);
+          var a = document.createElement("a");
+          a.href = url;
+          a.download = resPdf.filename;
+          document.body.appendChild(a);
+          a.click();
+          document.body.removeChild(a);
+          setTimeout(function () { URL.revokeObjectURL(url); }, 3000);
+        }
+        var email = (state.watermark && state.watermark.reader_email) || "";
+        fetch(API_BASE + "/v1/mnc/send-pdf", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            email: email,
+            volume: state.currentBook.id || "vol0",
+            forensic_id: state.pdfSecurity.forensic_id,
+            hmac_sig: state.pdfSecurity.hmac_sig,
+            pdf_base64: resPdf.base64,
+          }),
+        })
+          .then(function (r) { return r.json(); })
+          .then(function (d) {
+            if (!st) return;
+            if (d && d.mail_dispatched) {
+              st.textContent = email + " 주소로 암호화 PDF 및 열람 비밀번호 메일 발송 완료";
+            } else if (d && d.status === "PENDING_MAILER_SETUP") {
+              st.textContent = downloadLocally
+                ? "암호화 PDF 다운로드 완료 (자동 메일 발송기는 1회 연결 대기 중)"
+                : "암호화 PDF 발급 준비 완료 — 위 버튼으로 즉시 소장 다운로드하세요";
+            } else {
+              st.textContent = downloadLocally ? "암호화 PDF 다운로드 완료" : "";
+            }
+          })
+          .catch(function () {
+            if (st && downloadLocally) st.textContent = "암호화 PDF 다운로드 완료";
+          });
+      } catch (_) {
+        if (st) st.textContent = "PDF 생성 중 브라우저 제약이 발생했습니다. 다시 시도해 주세요.";
+      }
+    }, 60);
+  }
+
+  function renderChapterMarkup(ch, fidHex, bookId) {
+    var html = [];
+    html.push('<article class="chapter-block">');
+    html.push('<div class="chapter-no">CHAPTER ' + esc(ch.no) + "</div>");
+    html.push("<h3>" + esc(ch.title) + "</h3>");
+    (ch.paragraphs || []).forEach(function (p, pIdx) {
+      var bodyTxt = pIdx === 0 && fidHex && window.MncPdfVault
+        ? window.MncPdfVault.embedZeroWidth(p, fidHex)
+        : p;
+      html.push("<p>" + esc(bodyTxt) + "</p>");
+    });
+    if (ch.checklist && ch.checklist.length) {
+      html.push('<div class="chapter-check"><strong>실전 점검 체크리스트</strong><div style="margin-top:8px;">');
+      ch.checklist.forEach(function (item, cIdx) {
+        var cKey = "mnc.chk." + bookId + "." + ch.no + "." + cIdx;
+        var checked = "";
+        try {
+          if (localStorage.getItem(cKey) === "1") checked = " checked";
+        } catch (_) {}
+        html.push(
+          '<label class="reader-check-item"><input type="checkbox" data-chk-key="' + esc(cKey) + '"' + checked + " />" +
+          "<span>" + esc(item) + "</span></label>"
+        );
+      });
+      html.push("</div></div>");
+    }
+    html.push("</article>");
+    return html.join("");
+  }
+
+  function renderUpsellBridgeHtml() {
+    var masterUrl = (CFG.checkout_urls && CFG.checkout_urls.master) || "#";
+    var vol1Url = (CFG.checkout_urls && CFG.checkout_urls.vol1) || "#";
+    return (
+      '<div class="upsell-bridge">' +
+      '<span class="eyebrow">NEXT STEP · FREE TO MASTER TRILOGY</span>' +
+      '<h3 style="font-size:1.25rem;margin-bottom:8px;">무료 미니북 완독자 전용 — 이제 내 사업에 직접 적용할 차례입니다</h3>' +
+      "<p>원인을 알았다면 이제 내 사업의 3초 한 줄 정의(Vol.1), Apple·Braun급 절제된 감각(Vol.2), 할인 없는 가격 결정권(Vol.3)을 실제로 손에 쥘 차례입니다. 디자인 외주 한 번 잘못 맡기면 300만 원이 사라지지만, 3권 합본 마스터 패스($35 · 약 48,500원)는 평생 남는 대표님의 브랜드 헌법이 됩니다.</p>" +
+      '<div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:16px;">' +
+      '<a class="btn btn-primary" data-checkout="master" href="' + esc(masterUrl) + '" target="_blank" rel="noopener noreferrer">3권 합본 마스터 패스 열기 ($35 · $10 할인)</a>' +
+      '<a class="btn" style="background:#1C1C1E;color:#FFFFFF;border-color:#3A3834;" data-checkout="vol1" href="' + esc(vol1Url) + '" target="_blank" rel="noopener noreferrer">Vol.1 초급편부터 시작 ($15)</a>' +
+      "</div></div>"
+    );
+  }
+
+  function renderBookSpread(turnDir) {
+    var book = state.currentBook;
+    if (!book) return;
+    var emptyEl = $("reader-empty-state");
+    var layoutEl = $("reader-book-layout");
+    if (emptyEl) emptyEl.classList.add("hidden");
+    if (layoutEl) layoutEl.classList.remove("hidden");
+
+    var chapters = book.chapters || [];
+    if (state.chapterIdx < 0) state.chapterIdx = 0;
+    if (state.chapterIdx >= chapters.length) state.chapterIdx = Math.max(0, chapters.length - 1);
+
+    state.visitedChapters[book.id + ":" + state.chapterIdx] = true;
+    var visitedCount = chapters.filter(function (_c, idx) {
+      return Boolean(state.visitedChapters[book.id + ":" + idx]);
+    }).length;
+    var pct = chapters.length ? Math.round((visitedCount / chapters.length) * 100) : 100;
+
+    if ($("toc-book-badge")) $("toc-book-badge").textContent = String(book.badge || "");
+    if ($("toc-book-title")) $("toc-book-title").textContent = String(book.title || "");
+    if ($("reader-progress-pct")) $("reader-progress-pct").textContent = pct + "%";
+    if ($("reader-progress-fill")) $("reader-progress-fill").style.width = pct + "%";
+
+    if ($("toc-forensic-stamp") && state.watermark) {
+      $("toc-forensic-stamp").textContent =
+        "열람자: " + state.watermark.reader_email +
+        (state.pdfSecurity ? " / 등록번호: " + state.pdfSecurity.forensic_id : "");
+    }
+
+    var tocList = $("reader-toc-list");
+    if (tocList) {
+      tocList.innerHTML = chapters
+        .map(function (ch, idx) {
+          var cls = idx === state.chapterIdx && state.viewMode === "paged" ? "toc-item-btn is-active" : "toc-item-btn";
+          return '<button type="button" class="' + cls + '" data-ch-idx="' + idx + '">' + esc(ch.no + ". " + ch.title) + "</button>";
+        })
+        .join("");
+    }
+
+    var fidHex = state.pdfSecurity && state.pdfSecurity.fid_hex;
     var box = $("reader-content");
-    if (!box || !book) return;
+    var spread = $("reader-spread-page");
+    var navBar = $("reader-page-nav");
+
+    if (spread) {
+      spread.classList.remove("turn-next", "turn-prev");
+      if (turnDir === "next" || turnDir === "prev") {
+        void spread.offsetWidth;
+        spread.classList.add(turnDir === "next" ? "turn-next" : "turn-prev");
+      }
+    }
+
+    if (state.viewMode === "scroll") {
+      if ($("spread-head-left")) $("spread-head-left").textContent = String(book.title || "MELT & CORE");
+      if ($("spread-head-right")) $("spread-head-right").textContent = "FULL EDITION";
+      var fullHtml = chapters.map(function (ch) { return renderChapterMarkup(ch, fidHex, book.id); }).join("");
+      if (book.id === "vol0") fullHtml += renderUpsellBridgeHtml();
+      if (box) box.innerHTML = fullHtml;
+      if (navBar) navBar.classList.add("hidden");
+    } else {
+      var curCh = chapters[state.chapterIdx];
+      if ($("spread-head-left")) $("spread-head-left").textContent = String(book.title || "MELT & CORE");
+      if ($("spread-head-right") && curCh) $("spread-head-right").textContent = "CHAPTER " + curCh.no;
+      var pageHtml = curCh ? renderChapterMarkup(curCh, fidHex, book.id) : "";
+      if (book.id === "vol0" && state.chapterIdx === chapters.length - 1) {
+        pageHtml += renderUpsellBridgeHtml();
+      }
+      if (box) box.innerHTML = pageHtml;
+      if (navBar) {
+        navBar.classList.remove("hidden");
+        if ($("btn-prev-chapter")) $("btn-prev-chapter").disabled = state.chapterIdx <= 0;
+        if ($("btn-next-chapter")) $("btn-next-chapter").disabled = state.chapterIdx >= chapters.length - 1;
+        if ($("reader-page-indicator")) {
+          $("reader-page-indicator").textContent =
+            "PAGE " + String(state.chapterIdx + 1).padStart(2, "0") + " / " + String(chapters.length).padStart(2, "0");
+        }
+      }
+    }
+  }
+
+  function renderBook(book, wm, pdfSec, shouldUnfold) {
+    if (!book) return;
+    state.currentBook = book;
     state.watermark = wm || state.watermark;
+    if (pdfSec) state.pdfSecurity = pdfSec;
+    state.chapterIdx = 0;
+
     applyWatermark(state.watermark);
+    updatePdfPassportBar();
 
     var badge = $("reader-auth-badge");
     if (badge && state.watermark) {
       badge.textContent = "열람 인증: " + state.watermark.reader_email + " (" + state.watermark.key_tail + ")";
     }
 
-    var html = [];
-    html.push('<div style="margin-bottom:24px;">');
-    html.push('<span class="eyebrow">' + esc(book.badge) + "</span>");
-    html.push("<h2>" + esc(book.title) + "</h2>");
-    html.push('<p class="muted-text">' + esc(book.subtitle) + " · " + esc(book.author || "MELT & CORE LAB") + "</p>");
-    html.push("</div>");
-
-    (book.chapters || []).forEach(function (ch) {
-      html.push('<article class="chapter-block">');
-      html.push('<div class="chapter-no">CHAPTER ' + esc(ch.no) + "</div>");
-      html.push("<h3>" + esc(ch.title) + "</h3>");
-      (ch.paragraphs || []).forEach(function (p) {
-        html.push("<p>" + esc(p) + "</p>");
-      });
-      if (ch.checklist && ch.checklist.length) {
-        html.push('<div class="chapter-check"><strong>실전 점검 체크리스트</strong><ul style="margin:6px 0 0;padding-left:18px;">');
-        ch.checklist.forEach(function (item) {
-          html.push("<li>" + esc(item) + "</li>");
-        });
-        html.push("</ul></div>");
-      }
-      html.push("</article>");
-    });
-
-    if (book.id === "vol0") {
-      var masterUrl = (CFG.checkout_urls && CFG.checkout_urls.master) || "#";
-      var vol1Url = (CFG.checkout_urls && CFG.checkout_urls.vol1) || "#";
-      html.push('<div class="upsell-bridge">');
-      html.push('<span class="eyebrow">NEXT STEP · FREE TO MASTER TRILOGY</span>');
-      html.push('<h3 style="font-size:1.25rem;margin-bottom:8px;">무료 미니북 완독자 전용 — 이제 내 사업에 직접 적용할 차례입니다</h3>');
-      html.push("<p>원인을 알았다면 이제 내 사업의 3초 한 줄 정의(Vol.1), Apple·Braun급 절제된 감각(Vol.2), 할인 없는 가격 결정권(Vol.3)을 실제로 손에 쥘 차례입니다. 디자인 외주 한 번 잘못 맡기면 300만 원이 사라지지만, 3권 합본 마스터 패스($35 · 약 48,500원)는 평생 남는 대표님의 브랜드 헌법이 됩니다.</p>");
-      html.push('<div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:16px;">');
-      html.push('<a class="btn btn-primary" data-checkout="master" href="' + esc(masterUrl) + '" target="_blank" rel="noopener noreferrer">3권 합본 마스터 패스 열기 ($35 · $10 할인)</a>');
-      html.push('<a class="btn" style="background:#1C1C1E;color:#FFFFFF;border-color:#3A3834;" data-checkout="vol1" href="' + esc(vol1Url) + '" target="_blank" rel="noopener noreferrer">Vol.1 초급편부터 시작 ($15)</a>');
-      html.push("</div></div>");
-    }
-
-    box.innerHTML = html.join("");
+    if (shouldUnfold) triggerBookUnfoldMotion(book);
+    renderBookSpread(null);
   }
 
   function renderLockedNotice(vol) {
-    var box = $("reader-content");
-    if (!box) return;
+    var emptyEl = $("reader-empty-state");
+    var layoutEl = $("reader-book-layout");
+    if (layoutEl) layoutEl.classList.add("hidden");
+    if (!emptyEl) return;
+    emptyEl.classList.remove("hidden");
     var info = TEASERS[vol] || TEASERS.vol1;
     var buyUrl = (CFG.checkout_urls && CFG.checkout_urls[vol]) || "#";
     var masterUrl = (CFG.checkout_urls && CFG.checkout_urls.master) || "#";
-    box.innerHTML =
+    emptyEl.innerHTML =
       '<div style="padding:16px 4px;">' +
       '<div class="teaser-fade-box">' +
       '<span class="eyebrow">' + esc(info.badge) + "</span>" +
@@ -197,10 +385,13 @@
         state.booksCache.vol0 = res.data.book;
         if ($("unlock-email") && !$("unlock-email").value) $("unlock-email").value = email;
         setActiveVolButton("vol0");
-        renderBook(res.data.book, res.data.watermark);
-        if (statusEl) statusEl.textContent = "인증 완료. 아래 보안 웹 리더에서 무료 미니북(Vol.0)이 열렸습니다.";
+        renderBook(res.data.book, res.data.watermark, res.data.pdf_security, true);
+        if (statusEl) statusEl.textContent = "인증 완료. 전용 북 리더가 펼쳐지며 무료 미니북(Vol.0)이 열렸습니다.";
         track("tool_run");
         $("secure-book-reader").scrollIntoView({ behavior: "smooth", block: "start" });
+        if (res.data.pdf_security && res.data.pdf_security.mailer_ready) {
+          buildAndDispatchPdf(false);
+        }
       })
       .catch(function () {
         if (statusEl) statusEl.textContent = "일시적인 네트워크 지연이 발생했습니다. 잠시 후 다시 시도해 주세요.";
@@ -231,8 +422,11 @@
         } catch (_) {}
         state.booksCache[targetVol] = res.data.book;
         setActiveVolButton(targetVol);
-        renderBook(res.data.book, res.data.watermark);
-        showToast("정품 인증 완료. 보안 웹 리더가 열렸습니다.");
+        renderBook(res.data.book, res.data.watermark, res.data.pdf_security, true);
+        showToast("정품 인증 완료. 전용 북 리더가 열렸습니다.");
+        if (res.data.pdf_security && res.data.pdf_security.mailer_ready) {
+          buildAndDispatchPdf(false);
+        }
       })
       .catch(function () {
         showToast("인증 서버 연결에 실패했습니다. 잠시 후 다시 시도해 주세요.");
@@ -494,7 +688,7 @@
         var vol = btn.getAttribute("data-vol");
         setActiveVolButton(vol);
         if (state.booksCache[vol]) {
-          renderBook(state.booksCache[vol], state.watermark);
+          renderBook(state.booksCache[vol], state.watermark, state.pdfSecurity, true);
           return;
         }
         if (vol === "vol0") {
@@ -522,6 +716,115 @@
           b.classList.toggle("is-active", b.getAttribute("data-font") === cls);
         });
       });
+    });
+
+    document.querySelectorAll("[data-view-mode]").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        state.viewMode = btn.getAttribute("data-view-mode") || "paged";
+        document.querySelectorAll("[data-view-mode]").forEach(function (b) {
+          b.classList.toggle("is-active", b.getAttribute("data-view-mode") === state.viewMode);
+        });
+        renderBookSpread(null);
+      });
+    });
+
+    document.querySelectorAll("[data-paper-theme]").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var th = btn.getAttribute("data-paper-theme") || "theme-paper";
+        var shell = $("reader-shell");
+        if (!shell) return;
+        shell.classList.remove("theme-paper", "theme-white", "theme-night");
+        shell.classList.add(th);
+        state.paperTheme = th;
+        document.querySelectorAll("[data-paper-theme]").forEach(function (b) {
+          b.classList.toggle("is-active", b.getAttribute("data-paper-theme") === th);
+        });
+      });
+    });
+
+    if ($("btn-toggle-fullscreen")) {
+      $("btn-toggle-fullscreen").addEventListener("click", function () {
+        state.fullscreen = !state.fullscreen;
+        document.body.classList.toggle("reader-fullscreen", state.fullscreen);
+        $("btn-toggle-fullscreen").textContent = state.fullscreen ? "집중 모드 닫기" : "집중 독서 모드";
+      });
+    }
+
+    if ($("btn-prev-chapter")) {
+      $("btn-prev-chapter").addEventListener("click", function () {
+        if (state.chapterIdx > 0) {
+          state.chapterIdx -= 1;
+          renderBookSpread("prev");
+        }
+      });
+    }
+    if ($("btn-next-chapter")) {
+      $("btn-next-chapter").addEventListener("click", function () {
+        if (state.currentBook && state.chapterIdx < (state.currentBook.chapters || []).length - 1) {
+          state.chapterIdx += 1;
+          renderBookSpread("next");
+        }
+      });
+    }
+
+    if ($("reader-toc-list")) {
+      $("reader-toc-list").addEventListener("click", function (e) {
+        var btn = e.target && e.target.closest ? e.target.closest("[data-ch-idx]") : null;
+        if (!btn) return;
+        var nextIdx = parseInt(btn.getAttribute("data-ch-idx"), 10);
+        if (!isNaN(nextIdx)) {
+          var dir = nextIdx > state.chapterIdx ? "next" : "prev";
+          state.chapterIdx = nextIdx;
+          if (state.viewMode === "scroll") state.viewMode = "paged";
+          document.querySelectorAll("[data-view-mode]").forEach(function (b) {
+            b.classList.toggle("is-active", b.getAttribute("data-view-mode") === state.viewMode);
+          });
+          renderBookSpread(dir);
+        }
+      });
+    }
+
+    if ($("reader-content")) {
+      $("reader-content").addEventListener("change", function (e) {
+        var inp = e.target && e.target.matches && e.target.matches("[data-chk-key]") ? e.target : null;
+        if (!inp) return;
+        try {
+          localStorage.setItem(inp.getAttribute("data-chk-key"), inp.checked ? "1" : "0");
+        } catch (_) {}
+      });
+    }
+
+    if ($("btn-copy-pdf-pw")) {
+      $("btn-copy-pdf-pw").addEventListener("click", function () {
+        if (!state.pdfSecurity || !state.pdfSecurity.open_password) return;
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(state.pdfSecurity.open_password).then(function () {
+            showToast("PDF 열람 비밀번호가 클립보드에 복사되었습니다.");
+          });
+        }
+      });
+    }
+
+    if ($("btn-download-send-pdf")) {
+      $("btn-download-send-pdf").addEventListener("click", function () {
+        buildAndDispatchPdf(true);
+      });
+    }
+
+    document.addEventListener("keydown", function (e) {
+      if (!state.currentBook || state.viewMode !== "paged") return;
+      if (e.target && /^(INPUT|TEXTAREA|SELECT)$/i.test(e.target.tagName)) return;
+      if (e.key === "ArrowRight" && state.chapterIdx < (state.currentBook.chapters || []).length - 1) {
+        state.chapterIdx += 1;
+        renderBookSpread("next");
+      } else if (e.key === "ArrowLeft" && state.chapterIdx > 0) {
+        state.chapterIdx -= 1;
+        renderBookSpread("prev");
+      } else if (e.key === "Escape" && state.fullscreen) {
+        state.fullscreen = false;
+        document.body.classList.remove("reader-fullscreen");
+        if ($("btn-toggle-fullscreen")) $("btn-toggle-fullscreen").textContent = "집중 독서 모드";
+      }
     });
   });
 })();

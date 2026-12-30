@@ -134,7 +134,7 @@
       <div class="band-inner" data-reveal>
         <span class="eyebrow">STEP 01 · FREE MINI BOOK (VOL.0)</span>
         <h2 class="section-display">왜 내 사업은 브랜딩이 막막한가?</h2>
-        <p class="lead-copy">지금 이메일만 입력하시면, 멜트앤코어 보안 웹 리더에서 무료 미니북(Vol.0 · 5개 챕터) 전문을 0원으로 즉시 펼쳐보실 수 있습니다.</p>
+        <p class="lead-copy">지금 이메일만 입력하시면 전용 북 리더에서 책이 펼쳐지듯 0원으로 즉시 열람되며, 개인 열람 비밀번호가 걸린 암호화 소장용 PDF 발급 및 이메일 전송까지 한 번에 연결됩니다.</p>
 
         <form id="lead-form" class="lead-form" novalidate>
           <input id="lead-email-input" class="field-input" type="email" required placeholder="무료 미니북을 열람할 이메일 주소 입력" aria-label="이메일 주소" />
@@ -166,11 +166,11 @@
           <strong>결제가 정상 완료되었습니다.</strong> 결제 시 입력하신 이메일로 즉시 발송된 Polar 영수증 안의 라이선스 키(<code>MNC1-...</code> 또는 <code>MNCALL-...</code>)를 아래 리더에 입력하시면 즉시 열람됩니다.
         </div>
 
-        <span class="eyebrow">STEP 02 · SECURE WEB READER</span>
-        <h2>전용 보안 웹 리더</h2>
-        <p class="lead-copy">무료 미니북은 이메일 입력만으로 즉시 열람되며, 유료 3부작 원문은 정품 라이선스 인증 시에만 암호화된 서버에서 실시간 스트리밍됩니다.</p>
+        <span class="eyebrow">STEP 02 · DEDICATED BOOK STUDIO READER</span>
+        <h2>전용 보안 북 리더 &amp; 암호화 PDF 소장 패스</h2>
+        <p class="lead-copy">좌측 목차와 종이 질감 테마, 책장 넘김 모드로 편안하게 완독하세요. 열람 즉시 개인 열람 비밀번호와 3중 유출 감식 코드가 심긴 소장용 PDF를 내려받거나 이메일로 받아보실 수 있습니다.</p>
 
-        <div class="reader-shell">
+        <div id="reader-shell" class="reader-shell theme-paper">
           <div class="reader-toolbar">
             <div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap;">
               <svg width="18" height="24" viewBox="46 28 108 144" fill="none" aria-hidden="true">
@@ -180,18 +180,28 @@
               <strong style="font-size:0.95rem;letter-spacing:0.04em;">MELT &amp; CORE SECURE READER</strong>
               <span id="reader-auth-badge" style="font-size:0.8rem;color:#A1A1A6;">무료 미니북 또는 라이선스 키로 열람</span>
             </div>
-            <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap;">
+            <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
               <div class="seg-group" role="group" aria-label="권 선택">
                 <button type="button" class="seg-btn is-active" data-vol="vol0">Vol.0 무료</button>
                 <button type="button" class="seg-btn" data-vol="vol1">Vol.1 초급</button>
                 <button type="button" class="seg-btn" data-vol="vol2">Vol.2 중급</button>
                 <button type="button" class="seg-btn" data-vol="vol3">Vol.3 심화</button>
               </div>
+              <div class="seg-group" role="group" aria-label="보기 방식">
+                <button type="button" class="seg-btn is-active" data-view-mode="paged">책장 넘김</button>
+                <button type="button" class="seg-btn" data-view-mode="scroll">연속 스크롤</button>
+              </div>
+              <div class="seg-group" role="group" aria-label="종이 테마">
+                <button type="button" class="seg-btn is-active" data-paper-theme="theme-paper">미색 종이</button>
+                <button type="button" class="seg-btn" data-paper-theme="theme-white">순백</button>
+                <button type="button" class="seg-btn" data-paper-theme="theme-night">야간</button>
+              </div>
               <div class="seg-group" role="group" aria-label="글자 크기">
                 <button type="button" class="seg-btn" data-font="font-sm">작게</button>
                 <button type="button" class="seg-btn is-active" data-font="font-md">표준</button>
                 <button type="button" class="seg-btn" data-font="font-lg">크게</button>
               </div>
+              <button type="button" id="btn-toggle-fullscreen" class="seg-btn" style="border:1px solid rgba(255,255,255,0.18);">집중 독서 모드</button>
             </div>
           </div>
 
@@ -199,6 +209,21 @@
             <input id="unlock-email" class="field-input" type="email" placeholder="구매 시 사용한 이메일 주소" aria-label="구매 이메일" />
             <input id="unlock-key" class="field-input" type="text" placeholder="라이선스 키 입력 (MNC1-... / MNCALL-...)" aria-label="라이선스 키" />
             <button id="btn-unlock-paid" type="button" class="btn btn-dark btn-sm">정품 인증 및 열람</button>
+          </div>
+
+          <div id="reader-pdf-bar" class="reader-pdf-bar hidden">
+            <div class="pdf-bar-meta">
+              <div>
+                <span class="pdf-meta-label">소장용 암호화 PDF 열람 비밀번호</span>
+                <strong id="pdf-open-pw-display" class="pdf-pw-code">MNC--------</strong>
+                <button type="button" id="btn-copy-pdf-pw" class="btn btn-sm" style="min-height:30px;padding:0 10px;font-size:0.78rem;">비밀번호 복사</button>
+              </div>
+              <div id="pdf-forensic-badge" class="pdf-forensic-tag">감식 등록번호: 대기 중</div>
+            </div>
+            <div class="pdf-bar-actions">
+              <button type="button" id="btn-download-send-pdf" class="btn btn-primary btn-sm">암호화 PDF 다운로드 + 이메일 발송</button>
+              <span id="pdf-dispatch-status" class="muted-text" style="font-size:0.82rem;"></span>
+            </div>
           </div>
 
           <div id="reader-viewport" class="reader-viewport font-md">
@@ -209,12 +234,66 @@
               <button id="btn-resume-reader" type="button" class="btn btn-primary btn-sm" style="margin-top:14px;">이어서 읽기</button>
             </div>
 
-            <div id="reader-content" class="reader-content">
+            <!-- 3D Book Unfolding Choreography Stage -->
+            <div id="book-unfold-stage" class="book-unfold-stage hidden" aria-hidden="true">
+              <div class="book-unfold-frame">
+                <div class="book-unfold-back">
+                  <div class="unfold-eyebrow">MELT &amp; CORE LAB · EDITION</div>
+                  <div id="unfold-book-title" class="unfold-title">WHY BRANDING FEELS HARD</div>
+                </div>
+                <div class="book-leaf fan-leaf-3"></div>
+                <div class="book-leaf fan-leaf-2"></div>
+                <div class="book-leaf fan-leaf-1"></div>
+                <div class="book-cover-leaf">
+                  <svg width="42" height="56" viewBox="46 28 108 144" fill="none" aria-hidden="true">
+                    <path d="M46 82 A54 54 0 0 1 154 82 V98 C142 98 136 79 124 79 C112 79 109 101 100 101 C91 101 88 79 76 79 C64 79 58 98 46 98 V82 Z" fill="#FFFFFF"/>
+                    <path d="M46 114 C58 114 64 95 76 95 C88 95 91 117 100 117 C109 117 112 95 124 95 C136 95 142 114 154 114 V118 A54 54 0 0 1 46 118 V114 Z" fill="#9E6B43"/>
+                  </svg>
+                  <div style="margin-top:14px;font-size:0.75rem;letter-spacing:0.16em;color:#D4A378;font-weight:700;">MELT &amp; CORE</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Dedicated Open-Book Spread Layout -->
+            <div id="reader-book-layout" class="reader-book-layout hidden">
+              <aside id="reader-toc-rail" class="reader-toc-rail">
+                <div id="toc-book-badge" class="eyebrow" style="margin-bottom:6px;">VOL.0</div>
+                <div id="toc-book-title" class="toc-book-title"></div>
+                <div class="reader-progress-wrap">
+                  <div class="reader-progress-meta">
+                    <span>완독 진도</span>
+                    <span id="reader-progress-pct">0%</span>
+                  </div>
+                  <div class="reader-progress-track">
+                    <div id="reader-progress-fill" class="reader-progress-fill" style="width:0%;"></div>
+                  </div>
+                </div>
+                <div id="reader-toc-list" class="reader-toc-list"></div>
+                <div id="toc-forensic-stamp" class="toc-forensic-stamp"></div>
+              </aside>
+
+              <div id="reader-spread-page" class="reader-spread-page">
+                <div class="spine-shadow" aria-hidden="true"></div>
+                <div class="spread-running-head">
+                  <span id="spread-head-left">MELT &amp; CORE LAB</span>
+                  <span id="spread-head-right">CHAPTER 01</span>
+                </div>
+                <div id="reader-content" class="reader-content"></div>
+                <div id="reader-page-nav" class="reader-page-nav">
+                  <button type="button" id="btn-prev-chapter" class="btn btn-sm">‹ 이전 챕터</button>
+                  <span id="reader-page-indicator" class="page-indicator">PAGE 01 / 05</span>
+                  <button type="button" id="btn-next-chapter" class="btn btn-primary btn-sm">다음 챕터 ›</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Initial Ready Empty State -->
+            <div id="reader-empty-state" class="reader-content">
               <div style="text-align:center;padding:44px 16px;">
                 <span class="eyebrow">SECURE READER READY</span>
-                <h3>위에서 이메일을 입력하시면 무료 미니북이 즉시 열립니다</h3>
+                <h3>위에서 이메일을 입력하시면 책이 펼쳐지며 무료 미니북이 즉시 열립니다</h3>
                 <p class="muted-text" style="max-width:520px;margin:0 auto 20px;">유료 Vol.1~3 원문은 보안 정책상 웹페이지 파일에 저장되지 않으며, 정품 라이선스 인증 시에만 서버에서 실시간 스트리밍됩니다.</p>
-                <a class="btn btn-primary btn-sm" href="#free-minibook">이메일 입력하고 Vol.0 바로 읽기</a>
+                <a class="btn btn-primary btn-sm" href="#free-minibook">이메일 입력하고 Vol.0 바로 펼치기</a>
               </div>
             </div>
           </div>
@@ -426,6 +505,7 @@
   <div id="security-toast" class="security-toast hidden" role="status"></div>
 
   <script src="./assets/config.js"></script>
+  <script defer src="./assets/pdf_vault.js"></script>
   <script src="./assets/app.js"></script>
   <script defer src="/telemetry.js" data-pipeline="mncbranding"></script>
 </body>

@@ -1,6 +1,30 @@
-# MELT & CORE — 브랜딩 북 스튜디오
+# MELT & CORE LAB — 공식 브랜딩 북 스튜디오
 
-> 단단한 본질(Core) 위에 감각(Melt)을 입히는 멜트앤코어 공식 브랜딩 북 스튜디오
+> 흔들리지 않는 비즈니스의 핵(Core) 위에 감각(Melt)을 입히는 멜트앤코어 공식 브랜딩 북 스튜디오.
 
 ## Key Pages
 - [https://leonard1021-bot.github.io/mncbranding/](https://leonard1021-bot.github.io/mncbranding/)
+- [https://leonard1021-bot.github.io/mncbranding/about.html](https://leonard1021-bot.github.io/mncbranding/about.html)
+- [https://leonard1021-bot.github.io/mncbranding/privacy.html](https://leonard1021-bot.github.io/mncbranding/privacy.html)
+- [https://leonard1021-bot.github.io/mncbranding/terms.html](https://leonard1021-bot.github.io/mncbranding/terms.html)
+- [https://leonard1021-bot.github.io/mncbranding/articles/why-logo-first-fails.html](https://leonard1021-bot.github.io/mncbranding/articles/why-logo-first-fails.html)
+- [https://leonard1021-bot.github.io/mncbranding/articles/stop-targeting-everyone.html](https://leonard1021-bot.github.io/mncbranding/articles/stop-targeting-everyone.html)
+- [https://leonard1021-bot.github.io/mncbranding/articles/ferrero-rocher-brand-formula.html](https://leonard1021-bot.github.io/mncbranding/articles/ferrero-rocher-brand-formula.html)
+- [https://leonard1021-bot.github.io/mncbranding/articles/copycat-discount-trap.html](https://leonard1021-bot.github.io/mncbranding/articles/copycat-discount-trap.html)
+- [https://leonard1021-bot.github.io/mncbranding/articles/three-second-one-line-core.html](https://leonard1021-bot.github.io/mncbranding/articles/three-second-one-line-core.html)
+- [https://leonard1021-bot.github.io/mncbranding/articles/apple-braun-85-12-3-palette.html](https://leonard1021-bot.github.io/mncbranding/articles/apple-braun-85-12-3-palette.html)
+- [https://leonard1021-bot.github.io/mncbranding/articles/ban-empty-adjectives.html](https://leonard1021-bot.github.io/mncbranding/articles/ban-empty-adjectives.html)
+- [https://leonard1021-bot.github.io/mncbranding/articles/zero-login-melt-trigger.html](https://leonard1021-bot.github.io/mncbranding/articles/zero-login-melt-trigger.html)
+- [https://leonard1021-bot.github.io/mncbranding/articles/pricing-power-without-coupons.html](https://leonard1021-bot.github.io/mncbranding/articles/pricing-power-without-coupons.html)
+- [https://leonard1021-bot.github.io/mncbranding/articles/one-time-pass-vs-subscription.html](https://leonard1021-bot.github.io/mncbranding/articles/one-time-pass-vs-subscription.html)
+- [https://leonard1021-bot.github.io/mncbranding/articles/mobile-360px-landing-rules.html](https://leonard1021-bot.github.io/mncbranding/articles/mobile-360px-landing-rules.html)
+- [https://leonard1021-bot.github.io/mncbranding/articles/category-redefinition-strategy.html](https://leonard1021-bot.github.io/mncbranding/articles/category-redefinition-strategy.html)
+- [https://leonard1021-bot.github.io/mncbranding/articles/founder-story-as-moat.html](https://leonard1021-bot.github.io/mncbranding/articles/founder-story-as-moat.html)
+- [https://leonard1021-bot.github.io/mncbranding/articles/four-step-revenue-ladder.html](https://leonard1021-bot.github.io/mncbranding/articles/four-step-revenue-ladder.html)
+- [https://leonard1021-bot.github.io/mncbranding/articles/zero-ad-shorts-flywheel.html](https://leonard1021-bot.github.io/mncbranding/articles/zero-ad-shorts-flywheel.html)
+- [https://leonard1021-bot.github.io/mncbranding/articles/brand-anti-goals-constitution.html](https://leonard1021-bot.github.io/mncbranding/articles/brand-anti-goals-constitution.html)
+- [https://leonard1021-bot.github.io/mncbranding/articles/hook-core-proof-three-lines.html](https://leonard1021-bot.github.io/mncbranding/articles/hook-core-proof-three-lines.html)
+- [https://leonard1021-bot.github.io/mncbranding/articles/small-shop-branding-order.html](https://leonard1021-bot.github.io/mncbranding/articles/small-shop-branding-order.html)
+- [https://leonard1021-bot.github.io/mncbranding/articles/naming-contrast-structure.html](https://leonard1021-bot.github.io/mncbranding/articles/naming-contrast-structure.html)
+- [https://leonard1021-bot.github.io/mncbranding/articles/ninety-day-brand-scaleup.html](https://leonard1021-bot.github.io/mncbranding/articles/ninety-day-brand-scaleup.html)
+- [https://leonard1021-bot.github.io/mncbranding/articles/index.html](https://leonard1021-bot.github.io/mncbranding/articles/index.html)
