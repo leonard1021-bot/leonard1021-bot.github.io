@@ -8,6 +8,10 @@
     checkout_click: true,
     affiliate_click: true,
     share_click: true,
+    inquiry_open: true,
+    inquiry_submit: true,
+    revisit_return: true,
+    core_draft_built: true,
   };
 
   function resolvePipelineId() {
