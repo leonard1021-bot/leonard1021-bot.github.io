@@ -778,6 +778,22 @@
       navigator.serviceWorker.register("./sw.js").catch(function () {});
     }
 
+    (function mountAdSlot() {
+      var slot = $("calmcue-ad-slot");
+      if (!slot) return;
+      var kakaoId = String(CONFIG.kakao_adfit_unit_id || "").trim();
+      if (kakaoId) {
+        slot.classList.remove("hidden");
+        slot.innerHTML =
+          '<div class="brand-sub" style="margin-bottom:6px;">AD · Sponsored</div>' +
+          '<ins class="kakao_ad_area" style="display:none;" data-ad-unit="' + kakaoId + '" data-ad-width="320" data-ad-height="100"></ins>';
+        var ks = document.createElement("script");
+        ks.async = true;
+        ks.src = "https://t1.daumcdn.net/kas/static/ba.min.js";
+        document.body.appendChild(ks);
+      }
+    })();
+
     Promise.all([
       fetch("./data/coaching_rules.json").then(function (r) { return r.json(); }),
       fetch("./data/press_catalog.json").then(function (r) { return r.json(); })
