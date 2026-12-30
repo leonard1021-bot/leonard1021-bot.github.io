@@ -9,8 +9,8 @@
   --border-hairline: rgba(29, 29, 31, 0.07);
   --border-strong: rgba(29, 29, 31, 0.14);
   --separator: #E5E5EA;
-  --shadow-card: 0 4px 24px rgba(0, 0, 0, 0.035);
-  --shadow-pill-active: 0 1px 4px rgba(29, 29, 31, 0.10);
+  --shadow-card: none;
+  --shadow-pill-active: none;
 
   /* 12% Typography Hierarchy */
   --text-primary: #1D1D1F;
@@ -31,9 +31,9 @@
   --status-danger-bg: #FEF2F2;
 
   /* Soft Concentric Geometry */
-  --radius-outer: 20px;
-  --radius-inner: 12px;
-  --radius-tag: 8px;
+  --radius-outer: 0px;
+  --radius-inner: 0px;
+  --radius-tag: 0px;
 
   /* Layout Scale */
   --studio-max-width: 1120px;
@@ -175,7 +175,7 @@ textarea {
   justify-content: center;
   width: 30px;
   height: 30px;
-  border-radius: 8px;
+  border-radius: 0px;
   background-color: var(--accent-blueprint);
   color: #FFFFFF;
 }
@@ -201,7 +201,7 @@ textarea {
   padding: 4px;
   background-color: var(--bg-control);
   border: 1px solid var(--border-hairline);
-  border-radius: var(--radius-inner);
+  border-radius: 0px;
   max-width: 100%;
 }
 
@@ -213,7 +213,7 @@ textarea {
   min-height: 44px;
   padding: 0 14px;
   border: 1px solid transparent;
-  border-radius: 9px;
+  border-radius: 0px;
   background: transparent;
   color: var(--text-secondary);
   font-size: 14px;
@@ -240,7 +240,7 @@ textarea {
   gap: 8px;
   min-height: 44px;
   padding: 0 16px;
-  border-radius: var(--radius-inner);
+  border-radius: 0px;
   border: 1px solid var(--border-strong);
   background-color: var(--bg-card);
   color: var(--text-primary);
@@ -286,7 +286,7 @@ textarea {
 .card {
   background-color: var(--bg-card);
   border: 1px solid var(--border-hairline);
-  border-radius: var(--radius-outer);
+  border-radius: 0px;
   box-shadow: var(--shadow-card);
   padding: 20px;
   min-width: 0;
@@ -321,7 +321,7 @@ textarea {
   align-items: center;
   gap: 8px;
   padding: 8px 12px;
-  border-radius: var(--radius-inner);
+  border-radius: 0px;
   background-color: var(--bg-subtle);
   border: 1px solid var(--border-hairline);
   color: var(--text-primary);
@@ -350,7 +350,7 @@ textarea {
   gap: 8px;
   min-height: 44px;
   padding: 8px 14px;
-  border-radius: var(--radius-inner);
+  border-radius: 0px;
   border: 1px solid var(--border-strong);
   background-color: var(--bg-subtle);
   color: var(--text-primary);
@@ -415,7 +415,7 @@ textarea {
   gap: 8px;
   min-height: 112px;
   padding: 16px;
-  border-radius: var(--radius-inner);
+  border-radius: 0px;
   border: 1px solid var(--border-strong);
   background-color: var(--bg-subtle);
   color: var(--text-primary);
@@ -440,7 +440,7 @@ textarea {
   width: 100%;
   min-height: 44px;
   padding: 10px 12px;
-  border-radius: var(--radius-inner);
+  border-radius: 0px;
   border: 1px solid var(--border-strong);
   background-color: var(--bg-subtle);
   font-size: 15px;
@@ -474,7 +474,7 @@ textarea {
   justify-content: center;
   min-height: 44px;
   padding: 6px 12px;
-  border-radius: var(--radius-inner);
+  border-radius: 0px;
   border: 1px solid var(--border-strong);
   background-color: var(--bg-subtle);
   font-size: 14px;
@@ -494,7 +494,7 @@ textarea {
   width: 100%;
   background-color: var(--bg-subtle);
   border: 1px solid var(--border-strong);
-  border-radius: var(--radius-inner);
+  border-radius: 0px;
   overflow: hidden;
   min-height: 220px;
   display: flex;
@@ -527,7 +527,7 @@ textarea {
 .thumb-btn {
   min-height: 44px;
   padding: 6px 12px;
-  border-radius: var(--radius-inner);
+  border-radius: 0px;
   border: 1px solid var(--border-strong);
   background-color: var(--bg-subtle);
   font-size: 13px;
@@ -547,7 +547,7 @@ textarea {
   align-items: center;
   gap: 6px;
   padding: 4px 10px;
-  border-radius: var(--radius-tag);
+  border-radius: 0px;
   border: 1px solid var(--border-strong);
   font-size: 12px;
   font-weight: 700;
@@ -573,7 +573,7 @@ textarea {
 
 .verdict-alert {
   padding: 14px;
-  border-radius: var(--radius-inner);
+  border-radius: 0px;
   border: 1px solid var(--border-strong);
   background-color: var(--bg-subtle);
   margin-top: 12px;
@@ -629,7 +629,7 @@ textarea {
   gap: 10px;
   min-height: 44px;
   padding: 8px 12px;
-  border-radius: var(--radius-inner);
+  border-radius: 0px;
   border: 1px solid var(--border-hairline);
   background-color: var(--bg-subtle);
   cursor: pointer;
@@ -666,7 +666,7 @@ textarea {
 
 .bid-summary-card {
   padding: 14px;
-  border-radius: var(--radius-inner);
+  border-radius: 0px;
   border: 1px solid var(--border-strong);
   background-color: var(--bg-subtle);
   display: flex;
@@ -702,7 +702,7 @@ textarea {
 .chart-box {
   margin-top: 12px;
   padding: 14px;
-  border-radius: var(--radius-inner);
+  border-radius: 0px;
   border: 1px solid var(--border-hairline);
   background-color: var(--bg-subtle);
 }
@@ -728,7 +728,7 @@ textarea {
   align-items: center;
   gap: 8px;
   padding: 10px 12px;
-  border-radius: var(--radius-inner);
+  border-radius: 0px;
   border: 1px solid var(--border-hairline);
   background-color: var(--bg-subtle);
 }
@@ -744,7 +744,7 @@ textarea {
 .unlock-gate {
   margin-top: 14px;
   padding: 16px;
-  border-radius: var(--radius-inner);
+  border-radius: 0px;
   border: 1px solid var(--accent-blueprint);
   background-color: var(--bg-subtle);
 }
@@ -765,7 +765,7 @@ textarea {
 
 .aff-card {
   padding: 14px;
-  border-radius: var(--radius-inner);
+  border-radius: 0px;
   border: 1px solid var(--border-hairline);
   background-color: var(--bg-subtle);
   display: flex;
@@ -794,7 +794,7 @@ textarea {
 
 .vault-item {
   padding: 14px;
-  border-radius: var(--radius-inner);
+  border-radius: 0px;
   border: 1px solid var(--border-hairline);
   background-color: var(--bg-subtle);
   display: flex;
@@ -821,7 +821,7 @@ textarea {
   overflow-y: auto;
   background-color: var(--bg-card);
   border: 1px solid var(--border-hairline);
-  border-radius: var(--radius-outer);
+  border-radius: 0px;
   box-shadow: var(--shadow-card);
   padding: 20px;
 }
@@ -841,7 +841,7 @@ textarea {
 
 .tier-box {
   padding: 14px;
-  border-radius: var(--radius-inner);
+  border-radius: 0px;
   border: 1px solid var(--border-strong);
   background-color: var(--bg-subtle);
   display: flex;
@@ -854,7 +854,7 @@ textarea {
 .glossary-details {
   margin-top: 18px;
   padding: 14px 18px;
-  border-radius: var(--radius-outer);
+  border-radius: 0px;
   border: 1px solid var(--border-hairline);
   background-color: var(--bg-card);
 }
@@ -894,7 +894,7 @@ textarea {
   display: inline-flex;
   align-items: center;
   padding: 3px 10px;
-  border-radius: var(--radius-tag);
+  border-radius: 0px;
   background-color: var(--accent-blueprint-tint);
   color: var(--accent-blueprint);
   font-weight: 700;
@@ -933,7 +933,7 @@ textarea {
   align-items: center;
   gap: 8px;
   padding: 10px 12px;
-  border-radius: var(--radius-inner);
+  border-radius: 0px;
   background-color: var(--bg-subtle);
   border: 1px solid var(--border-hairline);
 }
@@ -960,7 +960,7 @@ textarea {
   align-items: center;
   min-height: 44px;
   padding: 6px 12px;
-  border-radius: var(--radius-inner);
+  border-radius: 0px;
   background-color: var(--bg-card);
   border: 1px solid var(--border-hairline);
   font-size: 13px;
@@ -996,7 +996,7 @@ textarea {
 .ad-slot-container {
   margin: 22px 0;
   padding: 16px;
-  border-radius: var(--radius-inner);
+  border-radius: 0px;
   border: 1px solid var(--border-hairline);
   background-color: var(--bg-card);
   display: flex;
@@ -1014,7 +1014,7 @@ textarea {
 
 .faq-item {
   padding: 14px 16px;
-  border-radius: var(--radius-inner);
+  border-radius: 0px;
   border: 1px solid var(--border-hairline);
   background-color: var(--bg-card);
 }
@@ -1045,7 +1045,7 @@ textarea {
 
 .article-card {
   padding: 18px;
-  border-radius: var(--radius-outer);
+  border-radius: 0px;
   border: 1px solid var(--border-hairline);
   background-color: var(--bg-card);
   display: flex;
@@ -1081,7 +1081,7 @@ textarea {
 
 .disclaimer-box {
   padding: 12px 14px;
-  border-radius: var(--radius-inner);
+  border-radius: 0px;
   border: 1px solid var(--border-hairline);
   background-color: var(--bg-subtle);
   line-height: 1.55;
@@ -1140,4 +1140,15 @@ textarea {
   .workbench-grid {
     grid-template-columns: 1fr !important;
   }
+}
+
+/* AutoMint v5.0 Apple.com/kr Architectural Flagship Polish */
+*, *::before, *::after { border-radius: 0 !important; }
+header, .topbar, .site-header {
+  backdrop-filter: saturate(180%) blur(20px);
+  -webkit-backdrop-filter: saturate(180%) blur(20px);
+}
+.card, .panel, .tier-card, .article-card, .guide-card {
+  box-shadow: none !important;
+  transition: border-color 0.25s cubic-bezier(0.16, 1, 0.3, 1), background-color 0.25s cubic-bezier(0.16, 1, 0.3, 1);
 }
