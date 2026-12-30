@@ -9,8 +9,8 @@
   --border-hairline: rgba(29, 29, 31, 0.07);
   --border-strong: rgba(29, 29, 31, 0.16);
   --separator: #E5E5EA;
-  --shadow-card: 0 4px 24px rgba(0, 0, 0, 0.035);
-  --shadow-pill-active: 0 1px 4px rgba(29, 29, 31, 0.10);
+  --shadow-card: none;
+  --shadow-pill-active: none;
 
   /* 12% Typography Hierarchy */
   --text-primary: #1D1D1F;
@@ -31,9 +31,9 @@
   --status-danger-bg: #FEF2F2;
 
   /* Soft Concentric Geometry */
-  --radius-outer: 20px;
-  --radius-inner: 12px;
-  --radius-tag: 8px;
+  --radius-outer: 0px;
+  --radius-inner: 0px;
+  --radius-tag: 0px;
 
   /* Layout Scale */
   --studio-max-width: 1120px;
@@ -168,7 +168,7 @@ textarea {
 .brand-mark {
   width: 30px;
   height: 30px;
-  border-radius: var(--radius-tag);
+  border-radius: 0px;
   background-color: var(--accent-copper);
   color: #FFFFFF;
   display: inline-flex;
@@ -198,7 +198,7 @@ textarea {
   gap: 4px;
   background-color: var(--bg-control);
   padding: 4px;
-  border-radius: var(--radius-inner);
+  border-radius: 0px;
   border: 1px solid var(--border-hairline);
   max-width: 100%;
 }
@@ -207,7 +207,7 @@ textarea {
   min-height: 44px;
   padding: 0 14px;
   border: 0;
-  border-radius: 9px;
+  border-radius: 0px;
   background: transparent;
   color: var(--text-secondary);
   font-size: 14px;
@@ -238,7 +238,7 @@ textarea {
 .btn {
   min-height: 44px;
   padding: 0 16px;
-  border-radius: var(--radius-inner);
+  border-radius: 0px;
   border: 1px solid var(--border-strong);
   background-color: var(--bg-card);
   color: var(--text-primary);
@@ -285,7 +285,7 @@ textarea {
 .card {
   background-color: var(--bg-card);
   border: 1px solid var(--border-hairline);
-  border-radius: var(--radius-outer);
+  border-radius: 0px;
   box-shadow: var(--shadow-card);
   padding: 20px;
   min-width: 0;
@@ -294,7 +294,7 @@ textarea {
 .card-subtle {
   background-color: var(--bg-subtle);
   border: 1px solid var(--border-hairline);
-  border-radius: var(--radius-inner);
+  border-radius: 0px;
   padding: 16px;
   min-width: 0;
 }
@@ -331,7 +331,7 @@ textarea {
   gap: 8px;
   min-height: 44px;
   padding: 8px 14px;
-  border-radius: var(--radius-inner);
+  border-radius: 0px;
   background-color: var(--bg-subtle);
   border: 1px solid var(--border-hairline);
   font-size: 13px;
@@ -349,7 +349,7 @@ textarea {
 .sample-btn {
   min-height: 44px;
   padding: 8px 14px;
-  border-radius: var(--radius-inner);
+  border-radius: 0px;
   border: 1px solid var(--border-hairline);
   background-color: var(--bg-control);
   color: var(--text-primary);
@@ -434,7 +434,7 @@ textarea {
 .chip-btn {
   min-height: 44px;
   padding: 6px 12px;
-  border-radius: var(--radius-inner);
+  border-radius: 0px;
   border: 1px solid var(--border-hairline);
   background-color: var(--bg-subtle);
   color: var(--text-primary);
@@ -456,7 +456,7 @@ textarea {
   width: 100%;
   min-height: 44px;
   padding: 10px 14px;
-  border-radius: var(--radius-inner);
+  border-radius: 0px;
   border: 1px solid var(--border-strong);
   background-color: var(--bg-card);
   font-size: 15px;
@@ -477,7 +477,7 @@ textarea {
   min-height: 44px;
   width: 100%;
   padding: 8px 12px;
-  border-radius: var(--radius-inner);
+  border-radius: 0px;
   border: 1px solid var(--border-hairline);
   background-color: var(--bg-subtle);
   cursor: pointer;
@@ -518,7 +518,7 @@ textarea {
 .tab-pill {
   min-height: 44px;
   padding: 8px 14px;
-  border-radius: var(--radius-inner);
+  border-radius: 0px;
   border: 1px solid var(--border-hairline);
   background-color: var(--bg-control);
   color: var(--text-secondary);
@@ -539,7 +539,7 @@ textarea {
 .sub-panel {
   margin-top: 16px;
   padding: 16px;
-  border-radius: var(--radius-inner);
+  border-radius: 0px;
   background-color: var(--bg-subtle);
   border: 1px solid var(--border-hairline);
 }
@@ -593,7 +593,7 @@ textarea {
 .svg-frame {
   width: 136px;
   height: 136px;
-  border-radius: var(--radius-inner);
+  border-radius: 0px;
   background-color: var(--bg-subtle);
   border: 1px solid var(--border-hairline);
   display: flex;
@@ -610,7 +610,7 @@ textarea {
 
 .spec-row {
   padding: 10px 12px;
-  border-radius: var(--radius-inner);
+  border-radius: 0px;
   background-color: var(--bg-subtle);
   border: 1px solid var(--border-hairline);
   display: flex;
@@ -637,7 +637,7 @@ textarea {
 /* Status Badges */
 .status-box {
   padding: 14px 16px;
-  border-radius: var(--radius-inner);
+  border-radius: 0px;
   border: 1px solid var(--border-hairline);
   margin-bottom: 12px;
 }
@@ -660,7 +660,7 @@ textarea {
 .status-tag {
   display: inline-block;
   padding: 3px 9px;
-  border-radius: var(--radius-tag);
+  border-radius: 0px;
   font-size: 12px;
   font-weight: 700;
   margin-bottom: 6px;
@@ -710,7 +710,7 @@ textarea {
 
 .grinder-card {
   padding: 12px;
-  border-radius: var(--radius-inner);
+  border-radius: 0px;
   background-color: var(--bg-card);
   border: 1px solid var(--border-hairline);
 }
@@ -731,7 +731,7 @@ textarea {
 
 .gear-card {
   padding: 14px;
-  border-radius: var(--radius-inner);
+  border-radius: 0px;
   background-color: var(--bg-subtle);
   border: 1px solid var(--border-hairline);
   display: flex;
@@ -781,7 +781,7 @@ textarea {
 
 .log-item {
   padding: 14px 16px;
-  border-radius: var(--radius-inner);
+  border-radius: 0px;
   background-color: var(--bg-subtle);
   border: 1px solid var(--border-hairline);
   display: flex;
@@ -807,7 +807,7 @@ textarea {
   max-height: 90vh;
   overflow-y: auto;
   background-color: var(--bg-card);
-  border-radius: var(--radius-outer);
+  border-radius: 0px;
   border: 1px solid var(--border-hairline);
   box-shadow: var(--shadow-card);
   padding: 22px;
@@ -828,7 +828,7 @@ textarea {
 
 .tier-card {
   padding: 16px;
-  border-radius: var(--radius-inner);
+  border-radius: 0px;
   background-color: var(--bg-subtle);
   border: 1px solid var(--border-hairline);
   display: flex;
@@ -867,7 +867,7 @@ textarea {
 
 .cat-chip {
   padding: 4px 10px;
-  border-radius: var(--radius-tag);
+  border-radius: 0px;
   background-color: var(--accent-copper-tint);
   color: var(--accent-copper);
   font-weight: 600;
@@ -904,7 +904,7 @@ textarea {
 .toc-pill {
   min-height: 44px;
   padding: 8px 12px;
-  border-radius: var(--radius-inner);
+  border-radius: 0px;
   background-color: var(--bg-card);
   border: 1px solid var(--border-hairline);
   font-size: 13px;
@@ -948,7 +948,7 @@ textarea {
 .ad-slot-placeholder {
   margin: 22px 0;
   padding: 16px;
-  border-radius: var(--radius-inner);
+  border-radius: 0px;
   background-color: var(--bg-card);
   border: 1px solid var(--border-hairline);
   display: flex;
@@ -966,7 +966,7 @@ textarea {
 
 .faq-item {
   padding: 14px 16px;
-  border-radius: var(--radius-inner);
+  border-radius: 0px;
   background-color: var(--bg-card);
   border: 1px solid var(--border-hairline);
 }
@@ -997,7 +997,7 @@ textarea {
 
 .article-card {
   padding: 18px;
-  border-radius: var(--radius-outer);
+  border-radius: 0px;
   background-color: var(--bg-card);
   border: 1px solid var(--border-hairline);
   box-shadow: var(--shadow-card);
@@ -1025,7 +1025,7 @@ textarea {
   margin-top: 20px;
   background-color: var(--bg-card);
   border: 1px solid var(--border-hairline);
-  border-radius: var(--radius-outer);
+  border-radius: 0px;
   padding: 16px 20px;
 }
 
@@ -1051,7 +1051,7 @@ textarea {
 
 .disclaimer-box {
   padding: 14px 16px;
-  border-radius: var(--radius-inner);
+  border-radius: 0px;
   background-color: var(--bg-subtle);
   border: 1px solid var(--border-hairline);
   line-height: 1.6;
@@ -1112,7 +1112,7 @@ textarea {
 
   .print-box {
     border: 1px solid #1D1D1F;
-    border-radius: 8px;
+    border-radius: 0px;
     padding: 12px;
     margin-bottom: 12px;
   }
@@ -1130,4 +1130,15 @@ textarea {
     text-align: left;
     font-size: 9.5pt;
   }
+}
+
+/* AutoMint v5.0 Apple.com/kr Architectural Flagship Polish */
+*, *::before, *::after { border-radius: 0 !important; }
+header, .topbar, .site-header {
+  backdrop-filter: saturate(180%) blur(20px);
+  -webkit-backdrop-filter: saturate(180%) blur(20px);
+}
+.card, .panel, .tier-card, .article-card, .guide-card {
+  box-shadow: none !important;
+  transition: border-color 0.25s cubic-bezier(0.16, 1, 0.3, 1), background-color 0.25s cubic-bezier(0.16, 1, 0.3, 1);
 }
