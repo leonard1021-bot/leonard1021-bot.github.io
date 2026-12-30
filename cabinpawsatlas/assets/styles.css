@@ -28,11 +28,11 @@
   --status-danger-bg: #FEF2F2;
   --status-danger-border: #FECACA;
 
-  --radius-sm: 10px;
-  --radius-md: 14px;
-  --radius-lg: 18px;
-  --shadow-card: 0 1px 3px rgba(30, 58, 95, 0.06), 0 1px 2px rgba(15, 23, 42, 0.04);
-  --shadow-elevated: 0 12px 28px -6px rgba(30, 58, 95, 0.14);
+  --radius-sm: 0px;
+  --radius-md: 0px;
+  --radius-lg: 0px;
+  --shadow-card: none;
+  --shadow-elevated: none;
 
   --font-sans: "Pretendard Variable", "Plus Jakarta Sans", "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans KR", sans-serif;
 }
@@ -116,7 +116,7 @@ a:hover {
   justify-content: center;
   width: 38px;
   height: 38px;
-  border-radius: 10px;
+  border-radius: 0px;
   background: var(--brand-navy);
   color: #FFFFFF;
   font-weight: 800;
@@ -172,7 +172,7 @@ a:hover {
 .lang-toggle {
   min-height: 44px;
   padding: 0 12px;
-  border-radius: 999px;
+  border-radius: 0px;
   border: 1px solid var(--border-strong);
   background: var(--bg-passport-mist);
   color: var(--brand-navy);
@@ -186,7 +186,7 @@ a:hover {
   align-items: center;
   min-height: 36px;
   padding: 4px 10px;
-  border-radius: 999px;
+  border-radius: 0px;
   background: var(--bg-subtle);
   border: 1px solid var(--border-default);
   color: var(--text-secondary);
@@ -208,7 +208,7 @@ a:hover {
   gap: 6px;
   min-height: 44px;
   padding: 10px 16px;
-  border-radius: var(--radius-sm);
+  border-radius: 0px;
   font-family: inherit;
   font-size: 14.5px;
   font-weight: 700;
@@ -289,7 +289,7 @@ a:hover {
 .hero-card {
   background: var(--bg-card);
   border: 1px solid var(--border-default);
-  border-radius: var(--radius-lg);
+  border-radius: 0px;
   box-shadow: var(--shadow-card);
   overflow: hidden;
 }
@@ -344,7 +344,7 @@ a:hover {
   background: var(--bg-passport-mist);
   border: 1px solid var(--border-passport);
   color: var(--brand-navy);
-  border-radius: var(--radius-md);
+  border-radius: 0px;
   padding: 12px 14px;
   font-size: 13.5px;
   line-height: 1.5;
@@ -355,7 +355,7 @@ a:hover {
 .sample-bar {
   background: var(--bg-card);
   border: 1px solid var(--border-default);
-  border-radius: var(--radius-md);
+  border-radius: 0px;
   padding: 14px 16px;
   box-shadow: var(--shadow-card);
 }
@@ -382,7 +382,7 @@ a:hover {
 .sample-btn {
   min-height: 46px;
   padding: 10px 12px;
-  border-radius: var(--radius-sm);
+  border-radius: 0px;
   border: 1px solid var(--border-passport);
   background: var(--bg-passport-mist);
   color: var(--brand-navy);
@@ -403,7 +403,7 @@ a:hover {
 .sample-toast {
   margin-top: 10px;
   padding: 10px 12px;
-  border-radius: var(--radius-sm);
+  border-radius: 0px;
   background: var(--status-pass-bg);
   border: 1px solid var(--status-pass-border);
   color: var(--status-pass);
@@ -418,14 +418,14 @@ a:hover {
   gap: 6px;
   background: var(--bg-subtle);
   padding: 6px;
-  border-radius: var(--radius-md);
+  border-radius: 0px;
   border: 1px solid var(--border-default);
 }
 
 .tab-btn {
   min-height: 46px;
   padding: 8px 6px;
-  border-radius: var(--radius-sm);
+  border-radius: 0px;
   border: 1px solid transparent;
   background: transparent;
   color: var(--text-secondary);
@@ -470,7 +470,7 @@ a:hover {
 .card {
   background: var(--bg-card);
   border: 1px solid var(--border-default);
-  border-radius: var(--radius-lg);
+  border-radius: 0px;
   box-shadow: var(--shadow-card);
   padding: 16px;
   min-width: 0;
@@ -485,7 +485,7 @@ a:hover {
 .boarding-card {
   background: var(--bg-card);
   border: 1px solid var(--border-default);
-  border-radius: var(--radius-lg);
+  border-radius: 0px;
   box-shadow: var(--shadow-card);
   overflow: hidden;
   min-width: 0;
@@ -574,7 +574,7 @@ a:hover {
   min-width: 0;
   min-height: 44px;
   padding: 9px 12px;
-  border-radius: var(--radius-sm);
+  border-radius: 0px;
   border: 1px solid var(--border-strong);
   background: var(--bg-card);
   color: var(--text-primary);
@@ -594,7 +594,7 @@ a:hover {
   gap: 10px;
   min-height: 44px;
   padding: 8px 12px;
-  border-radius: var(--radius-sm);
+  border-radius: 0px;
   background: var(--bg-subtle);
   border: 1px solid var(--border-default);
   cursor: pointer;
@@ -615,7 +615,7 @@ a:hover {
   align-items: center;
   gap: 6px;
   padding: 6px 14px;
-  border-radius: 999px;
+  border-radius: 0px;
   font-size: 14px;
   font-weight: 800;
   border: 2px solid currentColor;
@@ -642,7 +642,7 @@ a:hover {
 
 .alert-box {
   padding: 12px 14px;
-  border-radius: var(--radius-sm);
+  border-radius: 0px;
   border: 1px solid var(--border-default);
   font-size: 14px;
   line-height: 1.5;
@@ -685,7 +685,7 @@ a:hover {
 .metric-box {
   background: var(--bg-subtle);
   border: 1px solid var(--border-default);
-  border-radius: var(--radius-sm);
+  border-radius: 0px;
   padding: 10px;
   min-width: 0;
 }
@@ -715,7 +715,7 @@ a:hover {
   padding: 12px;
   background: var(--bg-page);
   border: 1px solid var(--border-default);
-  border-radius: var(--radius-md);
+  border-radius: 0px;
 }
 
 .svg-wrap svg {
@@ -739,7 +739,7 @@ a:hover {
   justify-content: space-between;
   gap: 8px;
   padding: 10px 12px;
-  border-radius: var(--radius-sm);
+  border-radius: 0px;
   border: 1px solid var(--border-default);
   background: var(--bg-card);
   font-size: 13.5px;
@@ -763,7 +763,7 @@ a:hover {
   grid-template-columns: 108px minmax(0, 1fr);
   gap: 10px;
   padding: 12px;
-  border-radius: var(--radius-sm);
+  border-radius: 0px;
   border: 1px solid var(--border-default);
   background: var(--bg-card);
   align-items: start;
@@ -796,7 +796,7 @@ a:hover {
 .official-terms-accordion {
   margin-top: 14px;
   border: 1px solid var(--border-default);
-  border-radius: var(--radius-sm);
+  border-radius: 0px;
   background: var(--bg-subtle);
   padding: 8px 12px;
 }
@@ -829,7 +829,7 @@ a:hover {
 .pet-pill {
   min-height: 44px;
   padding: 8px 14px;
-  border-radius: 999px;
+  border-radius: 0px;
   border: 1px solid var(--border-strong);
   background: var(--bg-card);
   color: var(--text-primary);
@@ -857,7 +857,7 @@ a:hover {
 .reward-box {
   background: var(--bg-passport-mist);
   border: 1px solid var(--border-passport);
-  border-radius: var(--radius-md);
+  border-radius: 0px;
   padding: 14px;
   margin-top: 14px;
 }
@@ -879,7 +879,7 @@ a:hover {
 .affiliate-card {
   background: var(--bg-card);
   border: 1px solid var(--border-default);
-  border-radius: var(--radius-md);
+  border-radius: 0px;
   padding: 14px;
   display: flex;
   flex-direction: column;
@@ -922,7 +922,7 @@ a:hover {
   width: 100%;
   max-width: 300px;
   height: auto;
-  border-radius: var(--radius-md);
+  border-radius: 0px;
   border: 1px solid var(--border-default);
   box-shadow: var(--shadow-card);
 }
@@ -949,7 +949,7 @@ a:hover {
   max-height: 90vh;
   overflow-y: auto;
   background: var(--bg-card);
-  border-radius: var(--radius-lg);
+  border-radius: 0px;
   box-shadow: var(--shadow-elevated);
   padding: 20px;
 }
@@ -969,7 +969,7 @@ a:hover {
 
 .tier-card {
   border: 1px solid var(--border-default);
-  border-radius: var(--radius-md);
+  border-radius: 0px;
   padding: 14px;
   background: var(--bg-page);
   display: flex;
@@ -986,7 +986,7 @@ a:hover {
 .pass-feedback {
   margin-top: 10px;
   padding: 10px 12px;
-  border-radius: var(--radius-sm);
+  border-radius: 0px;
   font-size: 13.5px;
   font-weight: 700;
 }
@@ -1054,7 +1054,7 @@ a:hover {
   align-items: center;
   min-height: 44px;
   padding: 8px 12px;
-  border-radius: var(--radius-sm);
+  border-radius: 0px;
   border: 1px solid var(--border-passport);
   background: var(--bg-passport-mist);
   color: var(--brand-navy);
@@ -1090,7 +1090,7 @@ a:hover {
 
 .tag-preview-card {
   border: 2px solid var(--brand-navy);
-  border-radius: var(--radius-md);
+  border-radius: 0px;
   padding: 14px;
   background: #FFFFFF;
 }
@@ -1099,7 +1099,7 @@ a:hover {
   background: var(--brand-navy);
   color: #FFFFFF;
   padding: 10px 12px;
-  border-radius: 8px;
+  border-radius: 0px;
   font-weight: 800;
   font-size: 14px;
   text-align: center;
@@ -1127,7 +1127,7 @@ a:hover {
   }
   .print-tag-box {
     border: 2px solid #1E3A5F;
-    border-radius: 8px;
+    border-radius: 0px;
     padding: 12px;
     margin-bottom: 12px;
     page-break-inside: avoid;
@@ -1144,4 +1144,15 @@ a:hover {
     grid-template-columns: 1fr 1fr;
     gap: 10px;
   }
+}
+
+/* AutoMint v5.0 Apple.com/kr Architectural Flagship Polish */
+*, *::before, *::after { border-radius: 0 !important; }
+header, .topbar, .site-header {
+  backdrop-filter: saturate(180%) blur(20px);
+  -webkit-backdrop-filter: saturate(180%) blur(20px);
+}
+.card, .panel, .tier-card, .article-card, .guide-card {
+  box-shadow: none !important;
+  transition: border-color 0.25s cubic-bezier(0.16, 1, 0.3, 1), background-color 0.25s cubic-bezier(0.16, 1, 0.3, 1);
 }
