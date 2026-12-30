@@ -266,7 +266,7 @@
       var recUrl = (CFG.checkout_urls && CFG.checkout_urls[recTier]) || "#branding-trilogy";
       var masterUrl = (CFG.checkout_urls && CFG.checkout_urls.master) || "#branding-trilogy";
       out.innerHTML =
-        '<div class="diag-cta-card">' +
+        '<div class="diag-cta-bar">' +
         '<div><strong style="display:block;">진단 결과 (' + total + "개 항목 해당) — 우선 추천: " + esc(recLabel) + "</strong>" +
         '<span class="muted-text">해당 단계의 실전 프레임워크와 워크시트부터 바로 채우시면 매출 누수를 가장 빨리 막을 수 있습니다.</span></div>' +
         '<div style="display:flex;gap:8px;flex-wrap:wrap;">' +
@@ -334,6 +334,109 @@
       .join("");
   }
 
+  function setupRevealChoreography() {
+    var els = document.querySelectorAll("[data-reveal]");
+    if (!els.length) return;
+    if (!("IntersectionObserver" in window)) {
+      els.forEach(function (el) { el.classList.add("is-visible"); });
+      return;
+    }
+    var obs = new IntersectionObserver(
+      function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("is-visible");
+            obs.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.08, rootMargin: "0px 0px -30px 0px" }
+    );
+    els.forEach(function (el) { obs.observe(el); });
+  }
+
+  function setupInquiryDrawer() {
+    var backdrop = $("inquiry-backdrop");
+    var closeBtn = $("btn-close-inquiry");
+    var form = $("inquiry-form");
+    var statusEl = $("inquiry-status");
+    if (!backdrop || !form) return;
+
+    function openDrawer() {
+      backdrop.classList.add("is-open");
+      backdrop.setAttribute("aria-hidden", "false");
+      if ($("inq-name")) $("inq-name").focus();
+    }
+
+    function closeDrawer() {
+      backdrop.classList.remove("is-open");
+      backdrop.setAttribute("aria-hidden", "true");
+    }
+
+    document.addEventListener("click", function (e) {
+      var trigger = e.target && e.target.closest ? e.target.closest("[data-open-inquiry]") : null;
+      if (trigger) {
+        e.preventDefault();
+        openDrawer();
+      }
+    });
+
+    if (closeBtn) closeBtn.addEventListener("click", closeDrawer);
+    backdrop.addEventListener("click", function (e) {
+      if (e.target === backdrop) closeDrawer();
+    });
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape" && backdrop.classList.contains("is-open")) closeDrawer();
+    });
+
+    form.addEventListener("submit", function (e) {
+      e.preventDefault();
+      var submitBtn = $("btn-submit-inquiry");
+      var name = ($("inq-name") && $("inq-name").value || "").trim();
+      var contact = ($("inq-contact") && $("inq-contact").value || "").trim();
+      var inquiryType = ($("inq-type") && $("inq-type").value || "프로젝트 및 협업 문의").trim();
+      var budget = ($("inq-budget") && $("inq-budget").value || "").trim();
+      var message = ($("inq-message") && $("inq-message").value || "").trim();
+      var hp = ($("inq-hp") && $("inq-hp").value || "").trim();
+
+      if (statusEl) statusEl.textContent = "총괄 디렉터 텔레그램으로 문의를 실시간 전송 중입니다...";
+      if (submitBtn) submitBtn.disabled = true;
+
+      fetch(API_BASE + "/v1/inquiry", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          pipeline_id: "mncbranding",
+          name: name,
+          contact: contact,
+          inquiry_type: inquiryType,
+          budget_timeline: budget,
+          message: message,
+          website_hp: hp,
+        }),
+      })
+        .then(function (r) { return r.json().then(function (d) { return { ok: r.ok, data: d }; }); })
+        .then(function (res) {
+          if (submitBtn) submitBtn.disabled = false;
+          if (!res.ok || !res.data.ok) {
+            if (statusEl) statusEl.textContent = res.data.message || "입력 항목을 다시 확인해 주세요.";
+            return;
+          }
+          if (statusEl) {
+            statusEl.textContent =
+              "접수 완료 (접수번호: " +
+              res.data.inquiry_code +
+              "). 총괄 담당자 텔레그램으로 실시간 전달되었습니다. 빠르게 회신드리겠습니다.";
+          }
+          form.reset();
+        })
+        .catch(function () {
+          if (submitBtn) submitBtn.disabled = false;
+          if (statusEl) statusEl.textContent = "네트워크가 잠시 불안정합니다. 잠시 후 다시 시도해 주세요.";
+        });
+    });
+  }
+
   document.addEventListener("DOMContentLoaded", function () {
     if (CFG.checkout_urls) {
       if ($("buy-vol1")) $("buy-vol1").href = CFG.checkout_urls.vol1;
@@ -350,6 +453,8 @@
     setupDiagnosis();
     setupSecurityGuards();
     renderArticlesPreview();
+    setupRevealChoreography();
+    setupInquiryDrawer();
 
     try {
       var saved = JSON.parse(localStorage.getItem(AUTH_KEY) || "null");
