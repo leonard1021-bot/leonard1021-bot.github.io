@@ -15,7 +15,7 @@
         <span>아이기질 명리연구소</span>
         <span class="brand-pill" id="tier-badge">무료 체험판</span>
       </div>
-      <div style="display:flex;gap:8px;">
+      <div class="topbar-actions">
         <button type="button" class="btn btn-sm" data-open-inquiry="childmyungri-top">협업·제휴 문의</button>
         <button type="button" class="btn btn-sm" id="btn-share-top">공유</button>
         <button type="button" class="btn btn-sm no-print" id="btn-print">PDF 인쇄</button>
@@ -92,6 +92,11 @@
     </section>
 
     <div id="results-area" class="hidden">
+      <div class="results-status-bar no-print" id="results-status-bar">
+        <span class="results-status-text" id="results-status-text">현재 열람 가능: 3 / 15문항 · 남은 무료 코칭: 2회</span>
+        <button type="button" class="btn btn-primary btn-sm" id="btn-jump-unlock">15문항 전체 열기 ($5~)</button>
+      </div>
+
       <div id="tab-classics">
         <section class="card">
           <h2 id="child-summary-title">아이 명리 원국</h2>
@@ -109,13 +114,20 @@
         <section class="card">
           <h2>부모-자녀 기질 궁합 &amp; 충돌 처방</h2>
           <div id="match-result"></div>
+          <div class="match-bridge no-print" id="match-bridge">
+            <p class="match-bridge-title">다음 단계로 아이 맞춤 답안을 이어서 확인하세요</p>
+            <div class="match-bridge-actions">
+              <button type="button" class="btn btn-primary" id="btn-bridge-questions">이 충돌을 막는 15가지 인생 답안(Q2~Q15) 미리보기</button>
+              <button type="button" class="btn" id="btn-bridge-diary">오늘 밤 화내지 않는 일기 코치 바로 쓰기</button>
+            </div>
+          </div>
         </section>
       </div>
 
       <div id="tab-questions" class="hidden">
         <section class="card">
           <h2>15대 심층 양육·인생 바이블 (Q1 ~ Q15)</h2>
-          <p style="font-size:0.86rem;color:var(--muted);">Q1·Q11(2026~2027)·Q12(용신)는 무료이며, 나머지 문항은 무료 열람권 또는 소액 패스로 바로 열 수 있습니다.</p>
+          <p style="font-size:0.86rem;color:var(--muted);">Q1·Q11(2026~2027)·Q12(용신)는 무료이며, Q3·Q4는 하루 1문항 무료 체험, 전체 문항은 1회 결제 패스로 바로 열 수 있습니다.</p>
           <div id="questions-list"></div>
         </section>
       </div>
@@ -127,7 +139,7 @@
             <span class="brand-pill" id="cloud-sync-badge">미연동 (현재 기기만 저장)</span>
           </div>
           <p style="font-size:0.84rem;color:var(--muted);margin:8px 0 12px;">이메일과 4~8자리 숫자 PIN을 입력하면 유튜브 앱·스마트폰·PC 어디서든 아이 프로필과 육아일기 코칭 기록이 그대로 이어집니다.</p>
-          <div class="form-grid" style="grid-template-columns:1fr 180px;">
+          <div class="form-grid cloud-auth-grid">
             <label>이메일<input id="cloud-email" type="email" placeholder="parent@example.com" /></label>
             <label>PIN (숫자 4~8자리)<input id="cloud-pin" type="password" inputmode="numeric" maxlength="8" placeholder="예: 1234" /></label>
           </div>
@@ -166,24 +178,41 @@
       </div>
 
       <section class="card no-print" id="unlock-panel">
-        <h2>무료 열람권 &amp; 패밀리 패스 잠금해제</h2>
+        <h2>15문항 바이블 &amp; 일기장 열람권</h2>
+        <div class="trust-strip">
+          <div class="trust-item">1. 월 자동결제(구독) 없음 — 한 번 결제로 끝</div>
+          <div class="trust-item">2. 결제 즉시 영수증·이메일로 구매 확인 코드 발급</div>
+          <div class="trust-item">3. 클라우드 이메일·비밀번호에 영구 연동</div>
+        </div>
         <div class="pricing-grid">
           <div class="price-card">
             <h3>15문항 바이블 &amp; PDF 패스</h3>
-            <p style="font-size:1.3rem;font-weight:700;margin:6px 0;">$5 <span style="font-size:0.8rem;font-weight:500;color:var(--muted);">(약 6,900원 · 정기구독 없는 1회 평생 소장)</span></p>
-            <p style="font-size:0.84rem;color:var(--muted);">90세 대운·나락 주의점·개운 리추얼 포함 Q1~Q15 전체 + PDF 인쇄</p>
-            <a id="polar-5-link" class="btn btn-primary" href="#" target="_blank" rel="noopener">$5 패스 즉시 구매</a>
+            <p style="font-size:1.25rem;font-weight:700;margin:6px 0;">$5 <span style="font-size:0.8rem;font-weight:500;color:var(--muted);">(약 6,900원 · 1회 결제)</span></p>
+            <ul class="price-checklist">
+              <li><svg class="check-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="3 8.5 6.5 12 13 4.5"/></svg><span>Q1~Q15 15문항 전체 즉시 열람</span></li>
+              <li><svg class="check-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="3 8.5 6.5 12 13 4.5"/></svg><span>90세 대운·주의 시기·가정 개운 루틴 포함</span></li>
+              <li><svg class="check-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="3 8.5 6.5 12 13 4.5"/></svg><span>A4 PDF 인쇄 평생 소장</span></li>
+            </ul>
+            <a id="polar-5-link" class="btn btn-primary" href="https://buy.polar.sh/polar_cl_c4fDBEx31AtY1bqlcyMFTB9kZ1IpvyFJLo3Ey1vcl0Q" target="_blank" rel="noopener" data-checkout-tier="CM5" data-checkout-source="unlock_panel">$5 바이블 패스 구매</a>
           </div>
           <div class="price-card featured">
+            <span class="featured-badge">가장 많이 선택 · 매일 육아일기 무제한</span>
             <h3>패밀리 무제한 일기장 Pro</h3>
-            <p style="font-size:1.3rem;font-weight:700;margin:6px 0;">$15 <span style="font-size:0.8rem;font-weight:500;color:var(--muted);">(약 20,900원 · 다자녀 + 일기 코칭 1회 결제)</span></p>
-            <p style="font-size:0.84rem;color:var(--muted);">Q1~Q15 전체 + 매일 쓰는 육아일기 객관 코칭 무제한</p>
-            <a id="polar-15-link" class="btn btn-primary" href="#" target="_blank" rel="noopener">$15 패밀리 Pro 구매</a>
+            <p style="font-size:1.25rem;font-weight:700;margin:6px 0;">$15 <span style="font-size:0.8rem;font-weight:500;color:var(--muted);">(약 20,900원 · 1회 결제 · 일기 무제한)</span></p>
+            <ul class="price-checklist">
+              <li><svg class="check-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="3 8.5 6.5 12 13 4.5"/></svg><span>Q1~Q15 전 문항 &amp; A4 PDF 인쇄 포함</span></li>
+              <li><svg class="check-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="3 8.5 6.5 12 13 4.5"/></svg><span>매일 쓰는 육아일기 객관 코칭 무제한</span></li>
+              <li><svg class="check-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="3 8.5 6.5 12 13 4.5"/></svg><span>다자녀 등록 &amp; 스마트폰·PC 클라우드 자동 동기화</span></li>
+            </ul>
+            <a id="polar-15-link" class="btn btn-primary" href="https://buy.polar.sh/polar_cl_1Xmkoq5nEodSJWkUm3Rt003pAUHZtCeECRZX71uq7yA" target="_blank" rel="noopener" data-checkout-tier="CMPRO" data-checkout-source="unlock_panel">$15 패밀리 Pro 구매</a>
           </div>
         </div>
-        <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:14px;">
-          <input id="license-input" type="text" placeholder="구매 후 받은 라이선스 키 (CM5-... 또는 CMPRO-...)" style="flex:1;min-width:220px;" />
-          <button type="button" class="btn" id="btn-license-apply">라이선스 키 적용</button>
+        <div id="checkout-return-banner" class="checkout-return-banner hidden">
+          방금 결제를 마치셨나요? 영수증이나 이메일의 CM5-... / CMPRO-... 확인 코드를 아래에 붙여넣으면 1초 만에 열립니다.
+        </div>
+        <div class="license-row">
+          <input id="license-input" type="text" placeholder="구매 후 받은 확인 코드 (CM5-... 또는 CMPRO-...)" style="flex:1;min-width:220px;" />
+          <button type="button" class="btn" id="btn-license-apply">구매 확인 코드 적용하기</button>
         </div>
       </section>
     </div>
@@ -209,12 +238,31 @@
 
   <div id="reward-modal" class="modal-backdrop hidden no-print">
     <div class="modal-box">
-      <h3 style="margin-top:0;">무료 보상형 열람권 (0원)</h3>
-      <p style="font-size:0.88rem;color:var(--muted);">결제 없이도 지인에게 공유하거나 추천 육아 팁 프리뷰를 확인하시면 해당 문항 및 일기 코칭 +3회를 무료로 열어드립니다.</p>
+      <h3 style="margin-top:0;">오늘의 무료 체험 열람권 (0원)</h3>
+      <p id="reward-modal-desc" style="font-size:0.88rem;color:var(--muted);">지인에게 공유하거나 오늘의 기질 맞춤 육아 팁을 3초 확인하면 선택한 1문항(Q3·Q4) 또는 일기 코칭 +1회를 무료로 열어드립니다.</p>
       <div style="display:flex;flex-direction:column;gap:8px;margin-top:14px;">
         <button type="button" class="btn btn-primary" id="btn-reward-share">지인에게 공유하고 무료 열람권 받기</button>
         <button type="button" class="btn" id="btn-reward-sponsor">추천 기질 육아 팁 프리뷰 보고 무료 해제</button>
+        <div id="reward-sponsor-preview" class="reward-sponsor-preview hidden">
+          <p id="reward-sponsor-title" class="reward-sponsor-title"></p>
+          <p id="reward-sponsor-body" class="reward-sponsor-body"></p>
+          <button type="button" class="btn btn-primary btn-sm" id="btn-reward-sponsor-confirm" disabled>팁 내용을 확인해 주세요 (3초 남음)</button>
+        </div>
         <button type="button" class="btn" id="btn-reward-close">닫기</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="diary-upsell-modal" class="modal-backdrop hidden no-print">
+    <div class="modal-box">
+      <h3 style="margin-top:0;">무료 육아일기 코칭 횟수를 모두 사용했습니다</h3>
+      <p style="font-size:0.88rem;color:var(--muted);">방금 적으신 아이와의 상황 기록은 그대로 보존되어 있습니다. 아래 열람권을 적용하면 즉시 객관적 코칭 결과를 확인할 수 있습니다.</p>
+      <div class="diary-upsell-actions">
+        <a id="btn-upsell-pro" class="btn btn-primary" href="https://buy.polar.sh/polar_cl_1Xmkoq5nEodSJWkUm3Rt003pAUHZtCeECRZX71uq7yA" target="_blank" rel="noopener" data-checkout-tier="CMPRO" data-checkout-source="diary_modal">$15 패밀리 무제한 Pro 즉시 열기 (구독 없음 · 1회 결제)</a>
+        <button type="button" class="btn" id="btn-upsell-share">지인에게 공유하고 오늘 +1회 체험 받기 (최초 1회)</button>
+        <p id="diary-upsell-bonus-used" class="hidden" style="margin:0;font-size:0.82rem;color:var(--muted);">무료 보너스 체험(+1회)을 이미 사용하셨습니다.</p>
+        <button type="button" class="btn btn-sm" id="btn-upsell-have-code">이미 받은 구매 확인 코드 입력하기</button>
+        <button type="button" class="btn btn-sm" id="btn-upsell-close">닫기</button>
       </div>
     </div>
   </div>

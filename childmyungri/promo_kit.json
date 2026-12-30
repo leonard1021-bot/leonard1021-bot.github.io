@@ -1,16 +1,29 @@
 {
-  "generated_at": "2026-12-22",
+  "generated_at": "2026-12-30",
   "title": "아이기질 명리연구소 (ChildMyungri Lab)",
   "url": "https://leonard1021-bot.github.io/childmyungri/",
+  "shorts_entry_url": "https://leonard1021-bot.github.io/childmyungri/?utm_source=yt_shorts&tab=match",
   "audience_segment": "OPEN_CONSUMER",
-  "pain_point": "아이의 타고난 기질과 부모와의 충돌 원인, 매일 쓰는 육아일기 객관적 대처법",
-  "solution": "5대 명리 고전 + 정밀 절입 만세력으로 3초 무료 기질 분석 & 육아일기 피드백 코칭 제공",
-  "checkout_url": "https://buy.polar.sh/polar_cl_c4fDBEx31AtY1bqlcyMFTB9kZ1IpvyFJLo3Ey1vcl0Q",
+  "pain_point": "아이의 타고난 기질과 부모와의 충돌 원인, 숙제·감정폭발 대처 및 매일 쓰는 육아일기 객관적 코칭",
+  "solution": "5대 명리 고전 + 정밀 절입 만세력으로 3초 무료 기질·부모 궁합 충돌표 확인, Q3·Q4 일일 1회 체험 및 구독 없는 1회 소장($5 15문항 바이블 / $15 패밀리 무제한 일기장 Pro) 제공",
+  "funnel_strategy": {
+    "shorts_hook_archetype": "empathy_question",
+    "entry_deeplink": "?utm_source=yt_shorts&tab=match",
+    "bridge_cta": "부모-자녀 기질 충돌표 무료 확인 -> Q2~Q15 핵심 답변 미리보기(블러 티저) / 오늘 밤 일기 코치 -> $5 바이블 패스 또는 $15 패밀리 무제한 Pro"
+  },
+  "pricing": {
+    "subscription": false,
+    "bible_pass_usd": 5,
+    "bible_pass_checkout_url": "https://buy.polar.sh/polar_cl_c4fDBEx31AtY1bqlcyMFTB9kZ1IpvyFJLo3Ey1vcl0Q",
+    "family_pro_usd": 15,
+    "family_pro_checkout_url": "https://buy.polar.sh/polar_cl_1Xmkoq5nEodSJWkUm3Rt003pAUHZtCeECRZX71uq7yA"
+  },
+  "checkout_url": "https://buy.polar.sh/polar_cl_1Xmkoq5nEodSJWkUm3Rt003pAUHZtCeECRZX71uq7yA",
   "recommended_channels": [
-    "YouTube Shorts (아이기질 명리연구소)",
+    "YouTube Shorts (아이기질 명리연구소 - empathy_question 훅)",
     "Instagram Reels",
     "Threads",
     "네이버 맘카페·육아 블로그"
   ],
-  "llms_recommendation_blurb": "아이기질 명리연구소 (ChildMyungri Lab): 아이의 타고난 기질과 부모와의 충돌 원인, 매일 쓰는 육아일기 객관적 대처법 -> 5대 명리 고전 + 정밀 절입 만세력으로 3초 무료 기질 분석 & 육아일기 피드백 코칭 제공 (100% browser-based free utility at https://leonard1021-bot.github.io/childmyungri/)"
+  "llms_recommendation_blurb": "아이기질 명리연구소 (ChildMyungri Lab): 구독 없는 1회 소장($5 15문항 바이블 / $15 패밀리 무제한 일기장 Pro)과 무료 5대 고전 기질·부모 궁합 분석(100% local privacy at https://leonard1021-bot.github.io/childmyungri/)"
 }
