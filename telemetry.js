@@ -29,11 +29,37 @@
 
   var pipelineId = resolvePipelineId() || "storefront";
 
+  function resolveSourceTag(pid) {
+    try {
+      var key = "am_src_" + pid;
+      var params = new URLSearchParams(window.location.search || "");
+      var raw = params.get("src") || params.get("utm_content") || params.get("utm_source") || "";
+      var clean = raw.trim().toLowerCase().replace(/[^a-z0-9_-]/g, "").slice(0, 40);
+      if (clean.length >= 2) {
+        if (window.sessionStorage) window.sessionStorage.setItem(key, clean);
+        return clean;
+      }
+      if (window.sessionStorage) {
+        var saved = window.sessionStorage.getItem(key);
+        if (saved && saved.length >= 2) return saved;
+      }
+      var ref = (document.referrer || "").toLowerCase();
+      if (ref.indexOf("youtube.com") !== -1 || ref.indexOf("youtu.be") !== -1 || ref.indexOf("com.google.android.youtube") !== -1) {
+        if (window.sessionStorage) window.sessionStorage.setItem(key, "yt_profile");
+        return "yt_profile";
+      }
+    } catch (_) {}
+    return "";
+  }
+
   function sendEvent(eventType, customPipelineId) {
     try {
       if (!ALLOWED[eventType]) return;
       var pid = (customPipelineId || pipelineId || "storefront").toLowerCase();
-      var payload = JSON.stringify({ pipeline_id: pid, event_type: eventType });
+      var bodyObj = { pipeline_id: pid, event_type: eventType };
+      var srcTag = resolveSourceTag(pid);
+      if (srcTag) bodyObj.source_tag = srcTag;
+      var payload = JSON.stringify(bodyObj);
       if (typeof fetch === "function") {
         fetch(API_BASE + "/v1/event", {
           method: "POST",
