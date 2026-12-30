@@ -6,6 +6,27 @@
   var DEVICE_KEY = "mncbranding.device_id.v1";
   var AUTH_KEY = "mncbranding.auth.v1";
 
+  var TEASERS = {
+    vol1: {
+      badge: "VOL.1 · BEGINNER (CORE) PREVIEW",
+      title: "Vol.1 초급편: 흔들리지 않는 본질과 한 줄 정의",
+      teaser: "대부분의 대표가 우리 제품을 설명할 때 재료와 스펙부터 말합니다. 하지만 고객은 스펙이 아니라 자신의 오늘 짜증이 사라지는지에만 지갑을 엽니다. 2장에서는 3초 안에 고객을 멈추게 하는 One-Line Core 공식을 업종별 비포·애프터로 바로 적용합니다.",
+      outcome: "완독 후 손에 남는 결과물: 3초 한 줄 정의 문장 + 무경쟁 카테고리 이름표 + A4 1페이지 Core 헌법 워크시트",
+    },
+    vol2: {
+      badge: "VOL.2 · INTERMEDIATE (MELT) PREVIEW",
+      title: "Vol.2 중급편: 고정관념을 녹이는 시각·언어 감각",
+      teaser: "똑같은 기능인데 어떤 브랜드는 3배 비싸게 팔리고 어떤 곳은 싸 보입니다. 비밀은 화려한 장식이 아니라 85:12:3 컬러 황금비와 유치한 형용사 제거에 있습니다. 4장에서는 첫 방문자의 경계심을 10초 만에 녹이는 선체험 구조를 설계합니다.",
+      outcome: "완독 후 손에 남는 결과물: 우리 브랜드 3색 규격 + 금지어/권장어 사전 + 모바일 360px 전환 레이아웃 명세서",
+    },
+    vol3: {
+      badge: "VOL.3 · ADVANCED (MONOLITH) PREVIEW",
+      title: "Vol.3 심화편: 가격 결정권과 팬덤 세계관 시스템",
+      teaser: "할인을 해야만 팔리는 사업은 브랜드가 아니라 유통입니다. 1장에서는 구독 피로 시대에 단 1회 결제로 전환율을 끌어올리는 가격 계단을 설계하고, 4장에서는 광고비 0원으로 쇼츠와 칼럼이 고객을 데려오는 무인 플라이휠을 완성합니다.",
+      outcome: "완독 후 손에 남는 결과물: 할인 없는 가격 결정표 + 4단 수익 계단 설계도 + 90일 브랜드 스케일업 로드맵",
+    },
+  };
+
   var state = {
     activeVol: "vol0",
     booksCache: {},
@@ -105,25 +126,43 @@
       html.push("</article>");
     });
 
+    if (book.id === "vol0") {
+      var masterUrl = (CFG.checkout_urls && CFG.checkout_urls.master) || "#";
+      var vol1Url = (CFG.checkout_urls && CFG.checkout_urls.vol1) || "#";
+      html.push('<div class="upsell-bridge">');
+      html.push('<span class="eyebrow">NEXT STEP · FREE TO MASTER TRILOGY</span>');
+      html.push('<h3 style="font-size:1.25rem;margin-bottom:8px;">무료 미니북 완독자 전용 — 이제 내 사업에 직접 적용할 차례입니다</h3>');
+      html.push("<p>원인을 알았다면 이제 내 사업의 3초 한 줄 정의(Vol.1), Apple·Braun급 절제된 감각(Vol.2), 할인 없는 가격 결정권(Vol.3)을 실제로 손에 쥘 차례입니다. 디자인 외주 한 번 잘못 맡기면 300만 원이 사라지지만, 3권 합본 마스터 패스($35 · 약 48,500원)는 평생 남는 대표님의 브랜드 헌법이 됩니다.</p>");
+      html.push('<div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:16px;">');
+      html.push('<a class="btn btn-primary" data-checkout="master" href="' + esc(masterUrl) + '" target="_blank" rel="noopener noreferrer">3권 합본 마스터 패스 열기 ($35 · $10 할인)</a>');
+      html.push('<a class="btn" style="background:#1C1C1E;color:#FFFFFF;border-color:#3A3834;" data-checkout="vol1" href="' + esc(vol1Url) + '" target="_blank" rel="noopener noreferrer">Vol.1 초급편부터 시작 ($15)</a>');
+      html.push("</div></div>");
+    }
+
     box.innerHTML = html.join("");
   }
 
   function renderLockedNotice(vol) {
     var box = $("reader-content");
     if (!box) return;
-    var labels = { vol1: "Vol.1 초급편 (CORE)", vol2: "Vol.2 중급편 (MELT)", vol3: "Vol.3 심화편 (MONOLITH)" };
-    var label = labels[vol] || vol;
+    var info = TEASERS[vol] || TEASERS.vol1;
     var buyUrl = (CFG.checkout_urls && CFG.checkout_urls[vol]) || "#";
     var masterUrl = (CFG.checkout_urls && CFG.checkout_urls.master) || "#";
     box.innerHTML =
-      '<div style="text-align:center;padding:40px 16px;">' +
-      '<span class="eyebrow">LOCKED EDITION</span>' +
-      "<h2>" + esc(label) + "은 정품 라이선스 인증 후 열람됩니다</h2>" +
-      '<p class="muted-text" style="max-width:500px;margin:0 auto 20px;">유출 방지를 위해 유료 권 본문은 서버에만 보관됩니다. 위 라이선스 입력창에 구매 이메일과 키를 입력하시거나, 아래에서 패스를 열어주세요.</p>' +
+      '<div style="padding:16px 4px;">' +
+      '<div class="teaser-fade-box">' +
+      '<span class="eyebrow">' + esc(info.badge) + "</span>" +
+      "<h2>" + esc(info.title) + "</h2>" +
+      '<p style="margin:10px 0;">' + esc(info.teaser) + "</p>" +
+      '<p style="font-size:0.9rem;font-weight:700;color:#9E6B43;margin:0;">' + esc(info.outcome) + "</p>" +
+      '<div class="teaser-fade-mask"></div>' +
+      "</div>" +
+      '<div style="text-align:center;padding:8px 12px 24px;">' +
+      '<p class="muted-text" style="max-width:540px;margin:0 auto 18px;">유료 권 전체 본문과 실전 워크시트는 보안 정책상 서버에만 보관됩니다. 결제 완료 후 이메일로 발송되는 라이선스 키를 위 입력창에 넣으시면 1초 만에 열람됩니다.</p>' +
       '<div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap;">' +
-      '<a class="btn btn-dark" href="' + esc(buyUrl) + '" target="_blank" rel="noopener noreferrer">단권 패스 구매 ($15)</a>' +
-      '<a class="btn btn-primary" href="' + esc(masterUrl) + '" target="_blank" rel="noopener noreferrer">3권 합본 마스터 패스 ($35)</a>' +
-      "</div></div>";
+      '<a class="btn btn-dark" data-checkout="' + esc(vol) + '" href="' + esc(buyUrl) + '" target="_blank" rel="noopener noreferrer">이 권 정품 패스 구매하고 전문 읽기 ($15)</a>' +
+      '<a class="btn btn-primary" data-checkout="master" href="' + esc(masterUrl) + '" target="_blank" rel="noopener noreferrer">초·중·심화 3권 합본으로 전권 열기 ($35)</a>' +
+      "</div></div></div>";
   }
 
   function esc(str) {
@@ -136,7 +175,7 @@
 
   function setActiveVolButton(vol) {
     state.activeVol = vol;
-    document.querySelectorAll('[data-vol]').forEach(function (b) {
+    document.querySelectorAll("[data-vol]").forEach(function (b) {
       b.classList.toggle("is-active", b.getAttribute("data-vol") === vol);
     });
   }
@@ -212,13 +251,28 @@
       });
       var total = counts.vol1 + counts.vol2 + counts.vol3;
       if (total === 0) {
-        out.textContent = "";
+        out.innerHTML = "";
         return;
       }
-      var rec = "Vol.1 초급편(CORE)";
-      if (counts.vol3 >= counts.vol1 && counts.vol3 >= counts.vol2) rec = "Vol.3 심화편(MONOLITH)";
-      else if (counts.vol2 >= counts.vol1) rec = "Vol.2 중급편(MELT)";
-      out.textContent = "진단 결과(" + total + "개 해당): 가장 시급하게 보완할 단계는 [" + rec + "] 입니다.";
+      var recTier = "vol1";
+      var recLabel = "Vol.1 초급편 (CORE)";
+      if (counts.vol3 >= counts.vol1 && counts.vol3 >= counts.vol2) {
+        recTier = "vol3";
+        recLabel = "Vol.3 심화편 (MONOLITH)";
+      } else if (counts.vol2 >= counts.vol1) {
+        recTier = "vol2";
+        recLabel = "Vol.2 중급편 (MELT)";
+      }
+      var recUrl = (CFG.checkout_urls && CFG.checkout_urls[recTier]) || "#branding-trilogy";
+      var masterUrl = (CFG.checkout_urls && CFG.checkout_urls.master) || "#branding-trilogy";
+      out.innerHTML =
+        '<div class="diag-cta-card">' +
+        '<div><strong style="display:block;">진단 결과 (' + total + "개 항목 해당) — 우선 추천: " + esc(recLabel) + "</strong>" +
+        '<span class="muted-text">해당 단계의 실전 프레임워크와 워크시트부터 바로 채우시면 매출 누수를 가장 빨리 막을 수 있습니다.</span></div>' +
+        '<div style="display:flex;gap:8px;flex-wrap:wrap;">' +
+        '<a class="btn btn-dark btn-sm" data-checkout="' + esc(recTier) + '" href="' + esc(recUrl) + '" target="_blank" rel="noopener noreferrer">' + esc(recLabel) + " ($15)</a>" +
+        '<a class="btn btn-primary btn-sm" data-checkout="master" href="' + esc(masterUrl) + '" target="_blank" rel="noopener noreferrer">3권 합본 ($35)</a>' +
+        "</div></div>";
     });
   }
 
@@ -288,6 +342,11 @@
       if ($("buy-master")) $("buy-master").href = CFG.checkout_urls.master;
     }
 
+    document.addEventListener("click", function (e) {
+      var target = e.target && e.target.closest ? e.target.closest("[data-checkout]") : null;
+      if (target) track("checkout_click");
+    });
+
     setupDiagnosis();
     setupSecurityGuards();
     renderArticlesPreview();
@@ -300,12 +359,19 @@
       }
     } catch (_) {}
 
+    var q = new URLSearchParams(window.location.search);
+    if (q.get("checkout") === "success") {
+      if ($("checkout-success-banner")) $("checkout-success-banner").classList.remove("hidden");
+      if ($("secure-book-reader")) $("secure-book-reader").scrollIntoView({ behavior: "smooth" });
+      if ($("unlock-key")) $("unlock-key").focus();
+    }
+
     var leadForm = $("lead-form");
     if (leadForm) {
       leadForm.addEventListener("submit", function (e) {
         e.preventDefault();
         var em = ($("lead-email-input").value || "").trim();
-        var src = new URLSearchParams(window.location.search).get("utm_source") || "direct";
+        var src = q.get("utm_source") || "direct";
         openFreeMiniBook(em, src);
       });
     }
