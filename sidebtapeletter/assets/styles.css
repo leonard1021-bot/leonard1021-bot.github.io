@@ -36,11 +36,11 @@
   --shell-neon90: #FCE7F3;
 
   /* Elevation & Shape */
-  --radius-sm: 10px;
-  --radius-md: 14px;
-  --radius-lg: 20px;
-  --shadow-paper: 0 2px 10px rgba(30, 41, 59, 0.05), 0 1px 2px rgba(30, 41, 59, 0.04);
-  --shadow-deck: 0 14px 32px -10px rgba(30, 41, 59, 0.14);
+  --radius-sm: 0px;
+  --radius-md: 0px;
+  --radius-lg: 0px;
+  --shadow-paper: none;
+  --shadow-deck: none;
 
   /* Fonts */
   --font-sans: "Pretendard Variable", "Plus Jakarta Sans", "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans KR", sans-serif;
@@ -135,7 +135,7 @@ a:hover {
   justify-content: center;
   width: 38px;
   height: 38px;
-  border-radius: 10px;
+  border-radius: 0px;
   background: var(--cta-ink);
   color: #FFFFFF;
   font-weight: 800;
@@ -201,7 +201,7 @@ a:hover {
 .btn, button, .pill-btn, .pill-lang {
   font-family: var(--font-sans);
   cursor: pointer;
-  border-radius: var(--radius-sm);
+  border-radius: 0px;
   transition: background-color 0.16s ease, border-color 0.16s ease, transform 0.12s ease;
 }
 
@@ -297,7 +297,7 @@ a:hover {
   align-items: center;
   min-height: 36px;
   padding: 4px 10px;
-  border-radius: 999px;
+  border-radius: 0px;
   font-size: 0.82rem;
   font-weight: 700;
   background: var(--bg-cassette-tray);
@@ -323,7 +323,7 @@ a:hover {
 .hero-section {
   background: linear-gradient(180deg, #FFFFFF 0%, var(--bg-paper-tint) 100%);
   border: 1px solid var(--border-paper);
-  border-radius: var(--radius-lg);
+  border-radius: 0px;
   padding: 20px 16px;
   box-shadow: var(--shadow-paper);
 }
@@ -363,7 +363,7 @@ a:hover {
 .sample-bar {
   background: var(--bg-cassette-tray);
   border: 1px solid var(--border-paper);
-  border-radius: var(--radius-md);
+  border-radius: 0px;
   padding: 14px;
 }
 
@@ -409,7 +409,7 @@ a:hover {
 .card {
   background: var(--bg-card);
   border: 1px solid var(--border-paper);
-  border-radius: var(--radius-lg);
+  border-radius: 0px;
   padding: 16px;
   box-shadow: var(--shadow-paper);
   min-width: 0;
@@ -504,7 +504,7 @@ a:hover {
   min-height: 44px;
   padding: 10px 12px;
   border: 1px solid var(--border-strong);
-  border-radius: var(--radius-sm);
+  border-radius: 0px;
   background: var(--bg-paper-tint);
   color: var(--text-ink);
   font-family: var(--font-sans);
@@ -560,7 +560,7 @@ a:hover {
   min-height: 44px;
   padding: 7px 10px;
   border: 1px solid var(--border-strong);
-  border-radius: var(--radius-sm);
+  border-radius: 0px;
   background: var(--bg-card);
   color: var(--text-ink);
   font-size: 0.8rem;
@@ -580,7 +580,7 @@ a:hover {
 .swatch-dot {
   width: 20px;
   height: 20px;
-  border-radius: 999px;
+  border-radius: 0px;
   border: 1px solid rgba(30, 41, 59, 0.25);
   flex-shrink: 0;
 }
@@ -589,7 +589,7 @@ a:hover {
 .deck-tray {
   background: var(--bg-cassette-tray);
   border: 1px solid var(--border-paper);
-  border-radius: var(--radius-lg);
+  border-radius: 0px;
   padding: 16px;
   box-shadow: var(--shadow-deck);
 }
@@ -600,7 +600,7 @@ a:hover {
 
 .cassette-shell {
   position: relative;
-  border-radius: 16px;
+  border-radius: 0px;
   padding: 14px 14px 16px 14px;
   background: var(--shell-cream);
   border: 2px solid rgba(30, 41, 59, 0.22);
@@ -631,14 +631,14 @@ a:hover {
 .screw {
   width: 10px;
   height: 10px;
-  border-radius: 999px;
+  border-radius: 0px;
   background: rgba(30, 41, 59, 0.22);
   box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.5);
 }
 
 .cassette-label-card {
   background: #FFFFFF;
-  border-radius: 10px;
+  border-radius: 0px;
   border: 1px solid rgba(30, 41, 59, 0.15);
   overflow: hidden;
 }
@@ -660,7 +660,7 @@ a:hover {
   display: inline-flex;
   align-items: center;
   padding: 3px 9px;
-  border-radius: 999px;
+  border-radius: 0px;
   font-size: 0.78rem;
   font-weight: 800;
   letter-spacing: 0.04em;
@@ -676,7 +676,7 @@ a:hover {
   font-size: 0.78rem;
   font-weight: 800;
   padding: 3px 8px;
-  border-radius: 6px;
+  border-radius: 0px;
   background: var(--bg-cassette-tray);
   color: var(--text-ink);
   border: 1px solid var(--border-paper);
@@ -703,7 +703,7 @@ a:hover {
   margin: 10px 8px 6px 8px;
   padding: 12px 14px;
   background: #292524;
-  border-radius: 12px;
+  border-radius: 0px;
   border: 2px solid rgba(255, 255, 255, 0.25);
   display: flex;
   align-items: center;
@@ -725,7 +725,7 @@ a:hover {
     #292524 8px,
     #292524 14px
   );
-  border-radius: 4px;
+  border-radius: 0px;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -738,7 +738,7 @@ a:hover {
 .reel-housing {
   width: 66px;
   height: 66px;
-  border-radius: 999px;
+  border-radius: 0px;
   background: #1C1917;
   display: flex;
   align-items: center;
@@ -750,7 +750,7 @@ a:hover {
 .tape-spool {
   width: 58px;
   height: 58px;
-  border-radius: 999px;
+  border-radius: 0px;
   background: radial-gradient(circle, #1C1917 42%, #451A03 44%, #292524 100%);
   display: flex;
   align-items: center;
@@ -761,7 +761,7 @@ a:hover {
 .reel-sprocket {
   width: 34px;
   height: 34px;
-  border-radius: 999px;
+  border-radius: 0px;
   border: 3px dashed #FAF7F2;
   background: #44403C;
   box-shadow: inset 0 0 0 5px #1C1917;
@@ -802,7 +802,7 @@ a:hover {
 .deck-progress-bar {
   width: 100%;
   height: 6px;
-  border-radius: 999px;
+  border-radius: 0px;
   background: rgba(30, 41, 59, 0.14);
   overflow: hidden;
   margin-top: 6px;
@@ -850,7 +850,7 @@ a:hover {
 .liner-focus-card {
   background: #FFFFFF;
   border: 1px solid var(--border-paper);
-  border-radius: var(--radius-md);
+  border-radius: 0px;
   padding: 16px;
   box-shadow: var(--shadow-paper);
 }
@@ -865,7 +865,7 @@ a:hover {
 .track-artwork {
   width: 64px;
   height: 64px;
-  border-radius: 10px;
+  border-radius: 0px;
   object-fit: cover;
   background: var(--bg-cassette-tray);
   border: 1px solid var(--border-paper);
@@ -904,7 +904,7 @@ a:hover {
 .liner-ruled-paper {
   margin-top: 12px;
   padding: 12px 14px;
-  border-radius: 10px;
+  border-radius: 0px;
   background: repeating-linear-gradient(
     180deg,
     #FBF9F4 0px,
@@ -924,14 +924,14 @@ a:hover {
 .gauge-box {
   background: var(--bg-paper-tint);
   border: 1px solid var(--border-paper);
-  border-radius: var(--radius-md);
+  border-radius: 0px;
   padding: 14px;
 }
 
 .gauge-bar-track {
   width: 100%;
   height: 14px;
-  border-radius: 999px;
+  border-radius: 0px;
   background: var(--bg-cassette-tray);
   border: 1px solid var(--border-paper);
   overflow: hidden;
@@ -976,7 +976,7 @@ a:hover {
 
 .gauge-side-pill {
   padding: 5px 10px;
-  border-radius: 999px;
+  border-radius: 0px;
   font-size: 0.8rem;
   font-weight: 700;
   background: var(--bg-card);
@@ -1008,7 +1008,7 @@ a:hover {
   justify-content: space-between;
   gap: 10px;
   padding: 10px 12px;
-  border-radius: var(--radius-sm);
+  border-radius: 0px;
   border: 1px solid var(--border-paper);
   background: var(--bg-paper-tint);
   min-width: 0;
@@ -1046,7 +1046,7 @@ a:hover {
 
 .composer-track-item {
   border: 1px solid var(--border-paper);
-  border-radius: var(--radius-md);
+  border-radius: 0px;
   padding: 12px;
   background: var(--bg-paper-tint);
   display: flex;
@@ -1087,7 +1087,7 @@ a:hover {
   align-items: flex-start;
   gap: 10px;
   padding: 12px 14px;
-  border-radius: var(--radius-md);
+  border-radius: 0px;
   background: var(--safe-sage-bg);
   border: 1px solid var(--safe-sage-border);
   color: var(--safe-sage);
@@ -1100,7 +1100,7 @@ a:hover {
 .share-tray, .unlock-gate-box, .reward-card {
   margin-top: 12px;
   padding: 14px;
-  border-radius: var(--radius-md);
+  border-radius: 0px;
   border: 1px solid var(--border-strong);
   background: var(--bg-paper-tint);
 }
@@ -1112,7 +1112,7 @@ a:hover {
 
 .listening-banner {
   padding: 14px 16px;
-  border-radius: var(--radius-md);
+  border-radius: 0px;
   background: var(--accent-amber-bg);
   border: 1px solid #F59E0B;
   color: var(--text-ink);
@@ -1135,7 +1135,7 @@ a:hover {
   gap: 8px;
   padding: 10px 12px;
   border: 1px solid var(--border-paper);
-  border-radius: var(--radius-sm);
+  border-radius: 0px;
   background: var(--bg-paper-tint);
   min-width: 0;
 }
@@ -1162,7 +1162,7 @@ a:hover {
   width: 100%;
   max-width: 300px;
   aspect-ratio: 9 / 16;
-  border-radius: 14px;
+  border-radius: 0px;
   border: 1px solid var(--border-strong);
   box-shadow: var(--shadow-deck);
   display: block;
@@ -1174,7 +1174,7 @@ a:hover {
 .affiliate-disclosure {
   display: inline-block;
   padding: 6px 12px;
-  border-radius: 999px;
+  border-radius: 0px;
   background: var(--bg-cassette-tray);
   border: 1px solid var(--border-paper);
   font-size: 0.82rem;
@@ -1203,7 +1203,7 @@ a:hover {
 
 .affiliate-card {
   border: 1px solid var(--border-paper);
-  border-radius: var(--radius-md);
+  border-radius: 0px;
   padding: 14px;
   background: var(--bg-paper-tint);
   display: flex;
@@ -1242,7 +1242,7 @@ a:hover {
   overflow-y: auto;
   background: var(--bg-card);
   border: 1px solid var(--border-paper);
-  border-radius: var(--radius-lg);
+  border-radius: 0px;
   padding: 20px;
   box-shadow: var(--shadow-deck);
 }
@@ -1289,7 +1289,7 @@ a:hover {
 
 .pass-feedback {
   padding: 10px 12px;
-  border-radius: var(--radius-sm);
+  border-radius: 0px;
   font-size: 0.88rem;
   font-weight: 700;
   margin-top: 8px;
@@ -1317,7 +1317,7 @@ a:hover {
   background: var(--cta-ink);
   color: #FFFFFF;
   padding: 11px 18px;
-  border-radius: 999px;
+  border-radius: 0px;
   font-size: 0.88rem;
   font-weight: 700;
   max-width: calc(100vw - 28px);
@@ -1340,7 +1340,7 @@ a:hover {
 
 .pseo-card {
   border: 1px solid var(--border-paper);
-  border-radius: var(--radius-md);
+  border-radius: 0px;
   padding: 14px;
   background: var(--bg-paper-tint);
 }
@@ -1369,7 +1369,7 @@ a:hover {
   min-height: 44px;
   max-width: 100%;
   padding: 8px 14px;
-  border-radius: 999px;
+  border-radius: 0px;
   border: 1px solid var(--border-strong);
   background: var(--bg-paper-tint);
   color: var(--text-ink);
@@ -1515,7 +1515,7 @@ a:hover {
 .jcard-front-stripe {
   height: 2.5mm;
   width: 100%;
-  border-radius: 1mm;
+  border-radius: 0px;
   margin-bottom: 2mm;
 }
 
@@ -1603,4 +1603,15 @@ a:hover {
     color: #1E293B;
     padding: 4mm;
   }
+}
+
+/* AutoMint v5.0 Apple.com/kr Architectural Flagship Polish */
+*, *::before, *::after { border-radius: 0 !important; }
+header, .topbar, .site-header {
+  backdrop-filter: saturate(180%) blur(20px);
+  -webkit-backdrop-filter: saturate(180%) blur(20px);
+}
+.card, .panel, .tier-card, .article-card, .guide-card {
+  box-shadow: none !important;
+  transition: border-color 0.25s cubic-bezier(0.16, 1, 0.3, 1), background-color 0.25s cubic-bezier(0.16, 1, 0.3, 1);
 }
