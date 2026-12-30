@@ -7,9 +7,9 @@
   --muted: #6e6e73;
   --accent: #b84a27;
   --accent-soft: rgba(184, 74, 39, 0.09);
-  --radius-lg: 20px;
-  --radius-md: 12px;
-  --shadow: 0 4px 24px rgba(0, 0, 0, 0.035);
+  --radius-lg: 0px;
+  --radius-md: 0px;
+  --shadow: none;
 }
 
 * { box-sizing: border-box; }
@@ -65,7 +65,7 @@ body {
   background: var(--accent-soft);
   color: var(--accent);
   padding: 3px 9px;
-  border-radius: 999px;
+  border-radius: 0px;
   font-weight: 600;
 }
 
@@ -95,7 +95,7 @@ body {
   border: 1px solid var(--border);
   color: var(--muted);
   padding: 10px 14px;
-  border-radius: var(--radius-md);
+  border-radius: 0px;
   font-size: 0.82rem;
   font-weight: 500;
   margin-bottom: 18px;
@@ -118,7 +118,7 @@ body {
   background: var(--surface);
   color: var(--text);
   padding: 10px 16px;
-  border-radius: var(--radius-md);
+  border-radius: 0px;
   font-size: 0.88rem;
   font-weight: 600;
   cursor: pointer;
@@ -150,7 +150,7 @@ body {
 .card {
   background: var(--surface);
   border: 1px solid var(--border);
-  border-radius: var(--radius-lg);
+  border-radius: 0px;
   padding: 22px;
   margin-bottom: 16px;
   box-shadow: var(--shadow);
@@ -183,7 +183,7 @@ input, select, textarea {
   min-height: 44px;
   padding: 10px 12px;
   border: 1px solid var(--border);
-  border-radius: var(--radius-md);
+  border-radius: 0px;
   font-size: 0.94rem;
   font-family: inherit;
   background: var(--bg);
@@ -202,13 +202,13 @@ input:focus, select:focus, textarea:focus {
   gap: 4px;
   background: var(--bg);
   padding: 4px;
-  border-radius: var(--radius-md);
+  border-radius: 0px;
   border: 1px solid var(--border);
 }
 .seg-btn {
   min-height: 36px;
   border: none;
-  border-radius: 9px;
+  border-radius: 0px;
   background: transparent;
   color: var(--muted);
   font-size: 0.88rem;
@@ -256,7 +256,7 @@ input:focus, select:focus, textarea:focus {
 .pillar-box {
   background: var(--bg);
   border: 1px solid var(--border);
-  border-radius: var(--radius-md);
+  border-radius: 0px;
   padding: 14px 8px;
   text-align: center;
 }
@@ -274,7 +274,7 @@ input:focus, select:focus, textarea:focus {
 }
 .el-pill {
   background: var(--bg);
-  border-radius: 10px;
+  border-radius: 0px;
   padding: 9px 4px;
   text-align: center;
   font-size: 0.78rem;
@@ -287,7 +287,7 @@ input:focus, select:focus, textarea:focus {
   border-left: 3px solid var(--accent);
   padding: 12px 16px;
   background: var(--bg);
-  border-radius: 0 var(--radius-md) var(--radius-md) 0;
+  border-radius: 0px;
   margin-bottom: 12px;
 }
 .classic-title { font-weight: 700; font-size: 0.94rem; margin-bottom: 6px; }
@@ -296,7 +296,7 @@ input:focus, select:focus, textarea:focus {
 
 .q-item {
   border: 1px solid var(--border);
-  border-radius: var(--radius-md);
+  border-radius: 0px;
   padding: 16px;
   margin-bottom: 10px;
   background: var(--surface);
@@ -320,7 +320,7 @@ input:focus, select:focus, textarea:focus {
 .lock-box {
   background: var(--bg);
   border: 1px solid var(--border);
-  border-radius: var(--radius-md);
+  border-radius: 0px;
   padding: 14px;
   margin-top: 10px;
 }
@@ -334,7 +334,7 @@ input:focus, select:focus, textarea:focus {
 
 .price-card {
   border: 1px solid var(--border);
-  border-radius: var(--radius-md);
+  border-radius: 0px;
   padding: 18px;
   background: var(--bg);
 }
@@ -345,7 +345,7 @@ input:focus, select:focus, textarea:focus {
 
 .diary-entry {
   border: 1px solid var(--border);
-  border-radius: var(--radius-md);
+  border-radius: 0px;
   padding: 14px;
   margin-top: 12px;
   background: var(--bg);
@@ -361,7 +361,7 @@ input:focus, select:focus, textarea:focus {
   backdrop-filter: blur(20px);
   -webkit-backdrop-filter: blur(20px);
   border: 1px solid var(--border);
-  border-radius: 18px;
+  border-radius: 0px;
   padding: 5px;
   box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
   display: grid;
@@ -374,7 +374,7 @@ input:focus, select:focus, textarea:focus {
   border: none;
   background: transparent;
   padding: 10px 4px;
-  border-radius: 13px;
+  border-radius: 0px;
   font-size: 0.78rem;
   font-weight: 600;
   color: var(--muted);
@@ -400,7 +400,7 @@ input:focus, select:focus, textarea:focus {
 }
 .modal-box {
   background: var(--surface);
-  border-radius: var(--radius-lg);
+  border-radius: 0px;
   max-width: 440px;
   width: 100%;
   padding: 22px;
@@ -417,4 +417,15 @@ input:focus, select:focus, textarea:focus {
   .topbar, .sample-bar, .bottom-nav, .no-print, #unlock-panel { display: none !important; }
   body { background: #fff; padding: 0; }
   .card { box-shadow: none; break-inside: avoid; }
+}
+
+/* AutoMint v5.0 Apple.com/kr Architectural Flagship Polish */
+*, *::before, *::after { border-radius: 0 !important; }
+header, .topbar, .site-header {
+  backdrop-filter: saturate(180%) blur(20px);
+  -webkit-backdrop-filter: saturate(180%) blur(20px);
+}
+.card, .panel, .tier-card, .article-card, .guide-card {
+  box-shadow: none !important;
+  transition: border-color 0.25s cubic-bezier(0.16, 1, 0.3, 1), background-color 0.25s cubic-bezier(0.16, 1, 0.3, 1);
 }
