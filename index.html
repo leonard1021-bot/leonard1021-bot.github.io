@@ -1,693 +1,179 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ko">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="google-site-verification" content="KpExZCAawXp6e88yQQB6t8pQXmwaTnQGbBmN7aY-kHg" />
-  <title>AutoMint Labs — Web Utilities, Seller Tools &amp; Developer CLI Packs</title>
-  <meta name="description" content="Independent software studio by Leonard (Republic of Korea). Privacy-first browser utilities for online sellers, creators, and software teams.">
+  <title>AutoMint Labs — MELT &amp; CORE Consumer Venture Studio</title>
+  <meta name="description" content="Independent consumer utility &amp; branding venture studio by MELT &amp; CORE LAB. Privacy-first web applications and digital publications." />
   <style>
     :root {
-      --bg: #0b0e14;
-      --surface: #131823;
-      --surface-alt: #19202e;
-      --border: #252f42;
-      --text: #eef2f8;
-      --muted: #9aa7bd;
-      --accent: #38bdf8;
-      --accent-soft: rgba(56, 189, 248, 0.12);
-      --ok: #34d399;
+      --obsidian: #0A0A0A;
+      --white: #FFFFFF;
+      --stone: #F5F5F7;
+      --ink: #1D1D1F;
+      --muted: #6E6E73;
+      --bronze: #9E6B43;
+      --bronze-light: #D4A378;
+      --line-light: rgba(29, 29, 31, 0.12);
+      --line-dark: rgba(255, 255, 255, 0.14);
+      --ease: cubic-bezier(0.16, 1, 0.3, 1);
     }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
+    *, *::before, *::after { box-sizing: border-box; border-radius: 0; }
     html { scroll-behavior: smooth; }
     body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
-      background: var(--bg);
-      color: var(--text);
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Pretendard", "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+      background: var(--white);
+      color: var(--ink);
       line-height: 1.65;
+      word-break: keep-all;
+      -webkit-font-smoothing: antialiased;
     }
-    a { color: var(--accent); text-decoration: none; }
-    a:hover { text-decoration: underline; }
-    .container { max-width: 1020px; margin: 0 auto; padding: 0 24px; }
-
-    header {
-      border-bottom: 1px solid var(--border);
-      background: rgba(11, 14, 20, 0.9);
-      position: sticky;
-      top: 0;
-      backdrop-filter: blur(8px);
-      z-index: 10;
+    a { color: var(--bronze); text-decoration: none; }
+    .topbar {
+      position: sticky; top: 0; z-index: 100; min-height: 48px;
+      background: rgba(10, 10, 10, 0.84);
+      backdrop-filter: saturate(180%) blur(20px);
+      -webkit-backdrop-filter: saturate(180%) blur(20px);
+      border-bottom: 1px solid var(--line-dark);
     }
-    .nav {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      height: 64px;
-      gap: 16px;
+    .topbar-inner {
+      max-width: 1120px; margin: 0 auto; padding: 0 24px; min-height: 48px;
+      display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap;
     }
-    .brand {
-      font-weight: 700;
-      font-size: 1.08rem;
-      letter-spacing: -0.01em;
-      color: var(--text);
-      display: flex;
-      align-items: center;
-      gap: 10px;
+    .brand { color: #FFF; font-size: 0.82rem; font-weight: 800; letter-spacing: 0.16em; }
+    .nav-links { display: flex; gap: 22px; align-items: center; font-size: 0.78rem; flex-wrap: wrap; }
+    .nav-links a, .nav-links button {
+      color: rgba(245, 245, 247, 0.8); background: transparent; border: none; padding: 6px 0; cursor: pointer; font-size: 0.78rem;
     }
-    .brand-badge {
-      font-size: 0.72rem;
-      font-weight: 600;
-      padding: 2px 8px;
-      border-radius: 999px;
-      background: var(--accent-soft);
-      color: var(--accent);
-      border: 1px solid rgba(56, 189, 248, 0.3);
+    .nav-links a:hover, .nav-links button:hover { color: #FFF; }
+    .band { width: 100%; padding: 96px 0; }
+    .band-obsidian { background: var(--obsidian); color: #F5F5F7; }
+    .band-white { background: var(--white); color: var(--ink); }
+    .band-stone { background: var(--stone); color: var(--ink); }
+    .band-inner { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
+    .eyebrow { display: inline-block; font-size: 0.74rem; font-weight: 700; letter-spacing: 0.14em; color: var(--bronze); margin-bottom: 12px; }
+    .band-obsidian .eyebrow { color: var(--bronze-light); }
+    .hero-display { margin: 0 0 18px; font-size: clamp(2.1rem, 4.6vw, 3.6rem); font-weight: 800; line-height: 1.14; letter-spacing: -0.036em; }
+    .section-display { margin: 0 0 14px; font-size: clamp(1.7rem, 3vw, 2.4rem); font-weight: 800; line-height: 1.2; letter-spacing: -0.03em; }
+    .lead { margin: 0 0 28px; color: var(--muted); font-size: 1.05rem; max-width: 680px; }
+    .band-obsidian .lead { color: #A1A1A6; }
+    .hairline-grid {
+      display: grid; grid-template-columns: repeat(2, 1fr); gap: 1px;
+      background: var(--line-light); border-top: 1px solid var(--line-light); border-bottom: 1px solid var(--line-light);
+      margin-top: 28px;
     }
-    .nav-links {
-      display: flex;
-      gap: 20px;
-      font-size: 0.9rem;
-      flex-wrap: wrap;
+    @media (max-width: 760px) { .hairline-grid { grid-template-columns: 1fr; } .band { padding: 64px 0; } }
+    .cell {
+      background: var(--white); padding: 32px 28px; display: flex; flex-direction: column; justify-content: space-between; gap: 16px;
+      transition: background 0.25s var(--ease), box-shadow 0.25s var(--ease);
     }
-    .nav-links a { color: var(--muted); }
-    .nav-links a:hover { color: var(--text); text-decoration: none; }
-
-    .hero {
-      padding: 72px 0 56px;
-      border-bottom: 1px solid var(--border);
+    .cell:hover { background: var(--stone); box-shadow: inset 0 2px 0 var(--bronze); }
+    .cell h3 { margin: 0 0 8px; font-size: 1.14rem; font-weight: 700; }
+    .cell p { margin: 0; color: var(--muted); font-size: 0.9rem; }
+    .tag { font-size: 0.72rem; font-weight: 700; letter-spacing: 0.08em; color: var(--bronze); }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; min-height: 46px; padding: 0 22px;
+      border: 1px solid var(--line-light); font-size: 0.9rem; font-weight: 600; cursor: pointer; background: transparent; color: inherit;
     }
-    .eyebrow {
-      display: inline-block;
-      font-size: 0.8rem;
-      font-weight: 600;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      color: var(--accent);
-      margin-bottom: 14px;
-    }
-    h1 {
-      font-size: clamp(2rem, 4vw, 2.8rem);
-      line-height: 1.2;
-      letter-spacing: -0.02em;
-      margin-bottom: 18px;
-      max-width: 780px;
-    }
-    .hero p {
-      color: var(--muted);
-      font-size: 1.06rem;
-      max-width: 680px;
-      margin-bottom: 24px;
-    }
-    .hero-meta {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px;
-      font-size: 0.88rem;
-      color: var(--muted);
-    }
-    .pill {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      padding: 6px 12px;
-      border-radius: 8px;
-    }
-
-    section { padding: 56px 0; border-bottom: 1px solid var(--border); }
-    h2 {
-      font-size: 1.55rem;
-      letter-spacing: -0.015em;
-      margin-bottom: 10px;
-    }
-    .section-sub {
-      color: var(--muted);
-      margin-bottom: 28px;
-      font-size: 0.96rem;
-    }
-
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-      gap: 20px;
-    }
-    .card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 26px;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      gap: 18px;
-    }
-    .card-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; }
-    .tag {
-      font-size: 0.75rem;
-      font-weight: 600;
-      padding: 3px 9px;
-      border-radius: 6px;
-      background: var(--surface-alt);
-      border: 1px solid var(--border);
-      color: var(--muted);
-      white-space: nowrap;
-    }
-    .card h3 { font-size: 1.18rem; line-height: 1.35; }
-    .card p { color: var(--muted); font-size: 0.94rem; }
-    .features {
-      list-style: none;
-      display: flex;
-      flex-direction: column;
-      gap: 8px;
-      font-size: 0.9rem;
-      color: #cbd5e1;
-    }
-    .features li::before {
-      content: "✓ ";
-      color: var(--ok);
-      font-weight: 700;
-    }
-    .price-row {
-      display: flex;
-      align-items: baseline;
-      justify-content: space-between;
-      padding-top: 14px;
-      border-top: 1px solid var(--border);
-    }
-    .price { font-size: 1.45rem; font-weight: 700; }
-    .price-note { font-size: 0.82rem; color: var(--muted); }
-
-    .legal-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-      gap: 20px;
-    }
-    .legal-box {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 22px;
-    }
-    .legal-box h3 { font-size: 1.05rem; margin-bottom: 10px; }
-    .legal-box p { color: var(--muted); font-size: 0.9rem; }
-
-    .contact-card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 26px;
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 18px;
-    }
-    .contact-label { font-size: 0.8rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.06em; }
-    .contact-val { font-size: 0.98rem; font-weight: 600; margin-top: 4px; word-break: break-word; }
-
-    footer {
-      padding: 32px 0 48px;
-      color: var(--muted);
-      font-size: 0.86rem;
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      gap: 12px;
-    }
+    .btn-primary { background: var(--bronze); border-color: var(--bronze); color: #FFF; }
+    .btn-primary:hover { background: #845633; }
+    .link-chev { font-weight: 600; font-size: 0.9rem; color: var(--bronze); display: inline-flex; align-items: center; gap: 6px; }
+    footer { background: var(--stone); border-top: 1px solid var(--line-light); padding: 40px 24px; font-size: 0.82rem; color: var(--muted); }
+    .footer-inner { max-width: 1080px; margin: 0 auto; display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
   </style>
 </head>
 <body>
-  <header>
-    <div class="container nav">
-      <div class="brand">
-        <span>AutoMint Labs</span>
-        <span class="brand-badge">Software Studio</span>
-      </div>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="./index.html">AUTOMINT LABS</a>
       <nav class="nav-links">
-        <a href="#products">Products</a>
-        <a href="#terms">Terms</a>
-        <a href="#privacy">Privacy</a>
-        <a href="#refunds">Refunds</a>
-        <a href="#contact">Contact</a>
+        <a href="./mncbranding/">MELT &amp; CORE</a>
+        <a href="./childmyungri/">아이기질 명리연구소</a>
+        <a href="#portfolio">10대 서비스</a>
+        <button type="button" data-open-inquiry="storefront-nav">협업 문의</button>
       </nav>
     </div>
   </header>
 
-  <main class="container">
-    <section class="hero">
-      <span class="eyebrow">Independent Web &amp; Developer Utilities</span>
-      <h1>Practical calculators, compliance tools, and CLI utilities for sellers, creators, and software teams.</h1>
-      <p>
-        AutoMint Labs (operated by Leonard in the Republic of Korea) builds lightweight, zero-bloat
-        browser utilities, seller margin &amp; compliance tools, and local CLI automation packs.
-        All products run privately on your device and are delivered digitally as downloadable packages and license keys.
-      </p>
-      <div class="hero-meta">
-        <span class="pill">100% Digital Software Delivery</span>
-        <span class="pill">Instant License Key Checkout</span>
-        <span class="pill">Merchant of Record: Polar.sh</span>
-      </div>
-    </section>
-
-    <section id="products">
-      <h2>Digital Software Products</h2>
-      <p class="section-sub">
-        One-time digital licenses for online sellers, creators, engineers, and AI builders.
-      </p>
-      <div class="grid">
-        <article class="card">
-          <div>
-            <div class="card-top">
-              <h3><a href="https://leonard1021-bot.github.io/mcpatlas/">MCPAtlas Pro Snapshot &amp; Team CLI</a></h3>
-              <span class="tag" style="color: var(--ok); border-color: rgba(52, 211, 153, 0.35);">Live Now</span>
-            </div>
-            <p style="margin-top: 10px;">
-              Directory of 1,400+ official MCP Registry servers with a one-click <code>mcp.json</code> config builder,
-              offline JSON/CSV snapshot pack, and zero-dependency sync CLI.
-            </p>
-            <ul class="features" style="margin-top: 16px;">
-              <li>Offline JSON &amp; CSV snapshot of 1,400+ MCP servers</li>
-              <li><code>mcpatlas_sync.py</code> CLI for Cursor, Claude Desktop &amp; VS Code</li>
-              <li><a href="https://leonard1021-bot.github.io/mcpatlas/">Explore free directory</a> or <a href="https://buy.polar.sh/polar_cl_Nk43TbhHnvzyO2JtNZZAWl3ZGNRnHO5osKmn52Dyv35">buy Pro bundle</a></li>
-            </ul>
-          </div>
-          <div class="price-row">
-            <span class="price">$19 USD</span>
-            <a href="https://buy.polar.sh/polar_cl_Nk43TbhHnvzyO2JtNZZAWl3ZGNRnHO5osKmn52Dyv35" class="price-note" style="color: var(--accent); font-weight: 600;">Checkout on Polar &rarr;</a>
-          </div>
-        </article>
-
-        <article class="card">
-          <div>
-            <div class="card-top">
-              <h3><a href="https://leonard1021-bot.github.io/mcpconfigbridge/">MCPConfigBridge Pro Sync CLI &amp; 8-Client Bundle</a></h3>
-              <span class="tag" style="color: var(--ok); border-color: rgba(52, 211, 153, 0.35);">Live Now</span>
-            </div>
-            <p style="margin-top: 10px;">
-              Zero-upload 8-client MCP config transpiler (JSON &amp; Codex TOML), Windows <code>cmd /c</code> fixer,
-              SARIF 2.1.0 secret-audit CLI (<code>mcpbridge.py</code>), and 20 curated stack presets.
-            </p>
-            <ul class="features" style="margin-top: 16px;">
-              <li>8-client sync across Claude, Cursor, VS Code, Windsurf, Zed, Codex &amp; Cline</li>
-              <li>Zero-dependency <code>mcpbridge.py</code> CLI with SARIF secret-hygiene audit</li>
-              <li><a href="https://leonard1021-bot.github.io/mcpconfigbridge/">Open free converter studio</a> or <a href="https://buy.polar.sh/polar_cl_svPqx6vubauiWQd2A4GShztLQL5kY8iDqNe1F38oZZu">buy Pro bundle</a></li>
-            </ul>
-          </div>
-          <div class="price-row">
-            <span class="price">$19 USD</span>
-            <a href="https://buy.polar.sh/polar_cl_svPqx6vubauiWQd2A4GShztLQL5kY8iDqNe1F38oZZu" class="price-note" style="color: var(--accent); font-weight: 600;">Checkout on Polar &rarr;</a>
-          </div>
-        </article>
-
-        <article class="card">
-          <div>
-            <div class="card-top">
-              <h3><a href="https://leonard1021-bot.github.io/comfynodeatlas/">ComfyNodeAtlas Pro Preflight &amp; Headless Deploy Kit</a></h3>
-              <span class="tag" style="color: var(--ok); border-color: rgba(52, 211, 153, 0.35);">Live Now</span>
-            </div>
-            <p style="margin-top: 10px;">
-              Zero-upload ComfyUI <code>workflow.json</code> &amp; <code>workflow_api.json</code> preflight inspector
-              indexing 6,115 custom nodes, 567 models, and 44,445 <code>class_type</code> mappings.
-            </p>
-            <ul class="features" style="margin-top: 16px;">
-              <li>1-Click <code>install_nodes.sh</code>, <code>aria2c</code> model downloader, Dockerfile &amp; RunPod scripts</li>
-              <li>Offline 6,115-node SQLite &amp; JSON preflight CLI (<code>comfy_preflight.py</code>)</li>
-              <li><a href="https://leonard1021-bot.github.io/comfynodeatlas/">Open free preflight studio</a> or <a href="https://buy.polar.sh/polar_cl_coG9s4GZKieVGEkiGFHI5Tn8vmXIffkgw9Y2S1OIwzi">buy Pro kit</a></li>
-            </ul>
-          </div>
-          <div class="price-row">
-            <span class="price">$19 USD</span>
-            <a href="https://buy.polar.sh/polar_cl_coG9s4GZKieVGEkiGFHI5Tn8vmXIffkgw9Y2S1OIwzi" class="price-note" style="color: var(--accent); font-weight: 600;">Checkout on Polar &rarr;</a>
-          </div>
-        </article>
-
-        <article class="card">
-          <div>
-            <div class="card-top">
-              <h3><a href="https://leonard1021-bot.github.io/ggufatlas/">GGUFAtlas Pro Local AI Fleet Pack</a></h3>
-              <span class="tag" style="color: var(--ok); border-color: rgba(52, 211, 153, 0.35);">Live Now</span>
-            </div>
-            <p style="margin-top: 10px;">
-              Zero-upload Hugging Face GGUF quantization, KV-cache VRAM fit matrix, and Ollama execution hub
-              indexing 140+ top GGUF repositories and 1,940+ exact-byte variants.
-            </p>
-            <ul class="features" style="margin-top: 16px;">
-              <li>1-Click custom <code>Modelfile</code>, <code>ollama run</code> &amp; Docker Compose generator</li>
-              <li>Offline SQLite &amp; JSON catalog + VRAM preflight CLI (<code>gguf_preflight.py</code>)</li>
-              <li><a href="https://leonard1021-bot.github.io/ggufatlas/">Open free VRAM calculator</a> or <a href="https://buy.polar.sh/polar_cl_7vooEcFNYqeBvaoRI29Quzj9IY7Zdxapn3Slm1LoveX">buy Pro pack</a></li>
-            </ul>
-          </div>
-          <div class="price-row">
-            <span class="price">$19 USD</span>
-            <a href="https://buy.polar.sh/polar_cl_7vooEcFNYqeBvaoRI29Quzj9IY7Zdxapn3Slm1LoveX" class="price-note" style="color: var(--accent); font-weight: 600;">Checkout on Polar &rarr;</a>
-          </div>
-        </article>
-
-        <article class="card">
-          <div>
-            <div class="card-top">
-              <h3><a href="https://leonard1021-bot.github.io/dutybridgestudio/">DutyBridge Studio Pro Seller Pack</a></h3>
-              <span class="tag" style="color: var(--ok); border-color: rgba(52, 211, 153, 0.35);">Live Now</span>
-            </div>
-            <p style="margin-top: 10px;">
-              100% private browser cross-border margin preflight, 1&ndash;5 HS bundle loss simulator,
-              and Etsy/Shopify bulk safe-price CSV patcher with zero server uploads.
-            </p>
-            <ul class="features" style="margin-top: 16px;">
-              <li>EU &euro;3 duty + &euro;2 handling &amp; US tariff margin calculator + A4 PDF reports</li>
-              <li>Unlimited Etsy &amp; Shopify bulk CSV safe-price patcher &amp; HS/Origin/PID fix sheet</li>
-              <li><a href="https://leonard1021-bot.github.io/dutybridgestudio/">Open free seller studio</a> or <a href="https://buy.polar.sh/polar_cl_BvbZKN1BwfqjV3TbA1gQyc5f40rsOMslTI0WV2ZppIO">buy Pro pack</a></li>
-            </ul>
-          </div>
-          <div class="price-row">
-            <span class="price">$19 USD</span>
-            <a href="https://buy.polar.sh/polar_cl_BvbZKN1BwfqjV3TbA1gQyc5f40rsOMslTI0WV2ZppIO" class="price-note" style="color: var(--accent); font-weight: 600;">Checkout on Polar &rarr;</a>
-          </div>
-        </article>
-
-        <article class="card">
-          <div>
-            <div class="card-top">
-              <h3><a href="https://leonard1021-bot.github.io/childmyungri/">아이기질 명리연구소 (ChildMyungri Lab)</a></h3>
-              <span class="tag" style="color: var(--ok); border-color: rgba(52, 211, 153, 0.35);">Live Now</span>
-            </div>
-            <p style="margin-top: 10px;">
-              5대 명리 고전(연해자평·자평진전·궁통보감·적천수·삼명통회)과 정밀 절입 만세력으로 아이 기질,
-              부모 궁합, 15문항 인생 바이블 및 매일 쓰는 육아일기 객관 코칭을 제공하는 무료 PWA.
-            </p>
-            <ul class="features" style="margin-top: 16px;">
-              <li>100% 브라우저 로컬 연산 &amp; 육아일기 객관적 명리 피드백 코치</li>
-              <li>무료 체험 + 보상형 열람권 / $5 바이블 패스 / $15 패밀리 Pro</li>
-              <li><a href="https://leonard1021-bot.github.io/childmyungri/">무료 분석기 바로 열기</a> or <a href="https://buy.polar.sh/polar_cl_c4fDBEx31AtY1bqlcyMFTB9kZ1IpvyFJLo3Ey1vcl0Q">buy $5 Bible Pass</a></li>
-            </ul>
-          </div>
-          <div class="price-row">
-            <span class="price">$5 / $15 USD</span>
-            <a href="https://buy.polar.sh/polar_cl_1Xmkoq5nEodSJWkUm3Rt003pAUHZtCeECRZX71uq7yA" class="price-note" style="color: var(--accent); font-weight: 600;">Family Pro on Polar &rarr;</a>
-          </div>
-        </article>
-
-        <article class="card">
-          <div>
-            <div class="card-top">
-              <h3><a href="https://leonard1021-bot.github.io/noadbitesatlas/">NoAdBites Atlas — 0%-Ad Local Food Atlas</a></h3>
-              <span class="tag" style="color: var(--ok); border-color: rgba(52, 211, 153, 0.35);">Live Now</span>
-            </div>
-            <p style="margin-top: 10px;">
-              0%-sponsored local food atlas across 17 global neighborhoods (614 spots), 3-second outside-the-door
-              tourist-trap checker, and 1-tap local-language review finder with printable A4 pocket guides.
-            </p>
-            <ul class="features" style="margin-top: 16px;">
-              <li>100% browser-local execution with zero sign-up &amp; zero GPS tracking</li>
-              <li>Free Explorer + Rewarded Unlock / $5 City Pocket Pass / $12 Global Pass</li>
-              <li><a href="https://leonard1021-bot.github.io/noadbitesatlas/">Open free food atlas</a> or <a href="https://buy.polar.sh/polar_cl_PNMU7phN4RshmYJ3k4d2AqzXrx0S7rwddKtnE4JcpTG">buy $5 City Pass</a></li>
-            </ul>
-          </div>
-          <div class="price-row">
-            <span class="price">$5 / $12 USD</span>
-            <a href="https://buy.polar.sh/polar_cl_sKlnOIPA9UwDZue6FQkAJYGjRODI6IhFIkH231kVjvH" class="price-note" style="color: var(--accent); font-weight: 600;">Global Pass on Polar &rarr;</a>
-          </div>
-        </article>
-
-        <article class="card">
-          <div>
-            <div class="card-top">
-              <h3><a href="https://leonard1021-bot.github.io/chemisaju/">ChemiSaju Card — 오행 케미 9:16 네컷 카드 스튜디오</a></h3>
-              <span class="tag" style="color: var(--ok); border-color: rgba(52, 211, 153, 0.35);">Live Now</span>
-            </div>
-            <p style="margin-top: 10px;">
-              3-second browser-local K-Saju Five-Elements compatibility studio with 1080&times;1920 9:16 Instagram Story
-              receipt PNGs, zero-server secret invite links (even without knowing their birthday), and up-to-12-member team pairing matrices.
-            </p>
-            <ul class="features" style="margin-top: 16px;">
-              <li>100% browser-local execution with zero sign-up &amp; zero birth-date server storage</li>
-              <li>Free 9:16 Card + Rewarded Deep Insights / $5 Starter Pass / $12 Circle &amp; Team Pass</li>
-              <li><a href="https://leonard1021-bot.github.io/chemisaju/">Open free chemistry studio</a> or <a href="https://buy.polar.sh/polar_cl_Imk4jcJJ2i1SM8GA2rXOnCJ4tFYctHAv5qsPc2Sw1El">buy $5 Starter Pass</a></li>
-            </ul>
-          </div>
-          <div class="price-row">
-            <span class="price">$5 / $12 USD</span>
-            <a href="https://buy.polar.sh/polar_cl_hQABnXWmQn3uc0ToVZ7Ofb4nxrRGzw4XaTjMj3RioV5" class="price-note" style="color: var(--accent); font-weight: 600;">Team Pass on Polar &rarr;</a>
-          </div>
-        </article>
-
-        <article class="card">
-          <div>
-            <div class="card-top">
-              <h3><a href="https://leonard1021-bot.github.io/sidebtapeletter/">SideB TapeLetter — A/B면 카세트 편지 &amp; 1:1 J-카드 스튜디오</a></h3>
-              <span class="tag" style="color: var(--ok); border-color: rgba(52, 211, 153, 0.35);">Live Now</span>
-            </div>
-            <p style="margin-top: 10px;">
-              Zero-login, zero-server A/B side digital mixtape letter with 30-second song previews, anti-blank-page
-              liner note prompts, Side B reply relay, 9:16 story PNGs, and 1:1 printable Norelco J-cards (101.6&times;103.5mm).
-            </p>
-            <ul class="features" style="margin-top: 16px;">
-              <li>Dual-reel rotating deck, C-46/C-60/C-90 timing &amp; 7s leader buffer, zero server storage</li>
-              <li>Free A/B Reply + 6-Person Circle / $5 Starter Keepsake / $15 Circle Archive Pro</li>
-              <li><a href="https://leonard1021-bot.github.io/sidebtapeletter/">Open free tape studio</a> or <a href="https://buy.polar.sh/polar_cl_EGtCHykBmfm1shYupURL4WCwV45Go0HsCCNeQ2ngWTE">buy $5 Starter Pass</a></li>
-            </ul>
-          </div>
-          <div class="price-row">
-            <span class="price">$5 / $15 USD</span>
-            <a href="https://buy.polar.sh/polar_cl_jSh7F7igXbl5pguD2O4y3udmqNYC9KNdWnwl71z2Mo7" class="price-note" style="color: var(--accent); font-weight: 600;">Circle Pro on Polar &rarr;</a>
-          </div>
-        </article>
-
-        <article class="card">
-          <div>
-            <div class="card-top">
-              <h3><a href="https://leonard1021-bot.github.io/lugfitdialbook/">LugFit &amp; DialBook Studio — Espresso Fit &amp; Dial-In Log</a></h3>
-              <span class="tag" style="color: var(--ok); border-color: rgba(52, 211, 153, 0.35);">Live Now</span>
-            </div>
-            <p style="margin-top: 10px;">
-              Zero-upload 64-machine espresso portafilter ear (2-ear vs 3-ear), precision tamper (53.3/57.35/58.55mm),
-              4/7 o&apos;clock gasket fixer (8.0 vs 8.5mm), 1.7mm puck-screen headspace math, and <code>#recipe=</code> morning shot logbook.
-            </p>
-            <ul class="features" style="margin-top: 16px;">
-              <li>100% browser-local execution with 64-machine specs, SVG ear/clock diagrams &amp; 100 pSEO guides</li>
-              <li>Free Checker + DialBook / $5 Starter Pass / $15 Espresso Vault Pro</li>
-              <li><a href="https://leonard1021-bot.github.io/lugfitdialbook/">Open free espresso studio</a> or <a href="https://buy.polar.sh/polar_cl_uJVHfjuDpuj7yKGfglQyF2RsuWS3d9L95Jl9T4Pb2R4">buy $5 Starter Pass</a></li>
-            </ul>
-          </div>
-          <div class="price-row">
-            <span class="price">$5 / $15 USD</span>
-            <a href="https://buy.polar.sh/polar_cl_mZVkJHpyFND1sn7rHbjVDbevISMxjWfOl3uAT0M1SnE" class="price-note" style="color: var(--accent); font-weight: 600;">Vault Pro on Polar &rarr;</a>
-          </div>
-        </article>
-
-        <article class="card">
-          <div>
-            <div class="card-top">
-              <h3><a href="https://leonard1021-bot.github.io/cabinpawsatlas/">CabinPaws Atlas — Pet Cabin Squish &amp; Quarantine Studio</a></h3>
-              <span class="tag" style="color: var(--ok); border-color: rgba(52, 211, 153, 0.35);">Live Now</span>
-            </div>
-            <p style="margin-top: 10px;">
-              Zero-upload 16-airline soft carrier squish checker, 1&ndash;3 leg connecting flight weakest-link audit,
-              Japan/EU/Korea/US CDC quarantine reverse timeline (.ics), and A4 4-language emergency cage tags.
-            </p>
-            <ul class="features" style="margin-top: 16px;">
-              <li>100% browser-local execution with SVG under-seat squish preview &amp; 4-language cage tags</li>
-              <li>Free Checker + Quarantine Guide / $5 Starter Cabin Pass / $15 Multi-Pet Relocation Pro</li>
-              <li><a href="https://leonard1021-bot.github.io/cabinpawsatlas/">Open free pet travel studio</a> or <a href="https://buy.polar.sh/polar_cl_gKOFL0XggN8TJT7IvVFAFqMZFo2UJoHuqyya53glzB5">buy $5 Starter Pass</a></li>
-            </ul>
-          </div>
-          <div class="price-row">
-            <span class="price">$5 / $15 USD</span>
-            <a href="https://buy.polar.sh/polar_cl_Vp4qJVYu7bveMxDkrFItJ5sWNfzZLpH2KlQcU1fMdLu" class="price-note" style="color: var(--accent); font-weight: 600;">Multi-Pet Pro on Polar &rarr;</a>
-          </div>
-        </article>
-
-        <article class="card">
-          <div>
-            <div class="card-top">
-              <h3><a href="https://leonard1021-bot.github.io/calmcuesync/">CalmCue Sync Family Clinical &amp; Co-Parent Pro</a></h3>
-              <span class="tag" style="color: var(--ok); border-color: rgba(52, 211, 153, 0.35);">Live Now</span>
-            </div>
-            <p style="margin-top: 10px;">
-              Zero-login, zero-server 10-second 3-tap child meltdown trigger logger (ages 3&ndash;11, KO/EN),
-              <code>#sync=</code> QR co-parent &amp; grandparent merge, caregiver consistency score, and 1-click A4 pediatrician/counselor PDF reports.
-            </p>
-            <ul class="features" style="margin-top: 16px;">
-              <li>100% browser-local execution with zero sign-up &amp; zero cloud uploads</li>
-              <li>Free Logger + 18 Scripts / $5 Starter Pass / $15 Family Clinical &amp; Co-Parent Pro</li>
-              <li><a href="https://leonard1021-bot.github.io/calmcuesync/">Open free 10-sec logger</a> or <a href="https://buy.polar.sh/polar_cl_9nwZk5SoOyKg0ouQp8wPTahvAz2gQ8OuOw1BQ4U0FTj">buy $5 Starter Pass</a></li>
-            </ul>
-          </div>
-          <div class="price-row">
-            <span class="price">$5 / $15 USD</span>
-            <a href="https://buy.polar.sh/polar_cl_mxaraW0gvxbwyY2M0H2YLtd9AoWN0XVgFJ0Sg3edSve" class="price-note" style="color: var(--accent); font-weight: 600;">Family Pro on Polar &rarr;</a>
-          </div>
-        </article>
-
-        <article class="card">
-          <div>
-            <div class="card-top">
-              <h3><a href="https://leonard1021-bot.github.io/calmcuepress/">CalmCue Press &amp; Family App Hub</a></h3>
-              <span class="tag" style="color: var(--ok); border-color: rgba(52, 211, 153, 0.35);">Live Now</span>
-            </div>
-            <p style="margin-top: 10px;">
-              10-second non-clinical child meltdown coping coach with 1-click scenario demos,
-              24+ Korean &amp; English long-form parenting guides, and zero-server QR co-parent family hub.
-            </p>
-            <ul class="features" style="margin-top: 16px;">
-              <li>100% browser-local execution with 24+ KO/EN long-form parenting guides</li>
-              <li>Free 10-Sec Coach + 1-Click Demos / $5 Starter Pass / $15 Family Clinical Pro</li>
-              <li><a href="https://leonard1021-bot.github.io/calmcuepress/">Open free coach &amp; press</a> or <a href="https://buy.polar.sh/polar_cl_9nwZk5SoOyKg0ouQp8wPTahvAz2gQ8OuOw1BQ4U0FTj">buy $5 Starter Pass</a></li>
-            </ul>
-          </div>
-          <div class="price-row">
-            <span class="price">$5 / $15 USD</span>
-            <a href="https://buy.polar.sh/polar_cl_mxaraW0gvxbwyY2M0H2YLtd9AoWN0XVgFJ0Sg3edSve" class="price-note" style="color: var(--accent); font-weight: 600;">Family Pro on Polar &rarr;</a>
-          </div>
-        </article>
-
-        <article class="card">
-          <div>
-            <div class="card-top">
-              <h3><a href="https://leonard1021-bot.github.io/bidshield/">BidShield Vault — 무업로드 견적 가리기 &amp; 3사 비교·선금 감사</a></h3>
-              <span class="tag" style="color: var(--ok); border-color: rgba(52, 211, 153, 0.35);">Live Now</span>
-            </div>
-            <p style="margin-top: 10px;">
-              Zero-upload contractor &amp; auto repair quote PII redactor (EXIF/GPS strip &amp; permanent opaque pixel blackout),
-              4-trade 3-bid equal-scope comparison, and 3-second deposit &amp; lien-waiver audit with 96+ KO/EN guides.
-            </p>
-            <ul class="features" style="margin-top: 16px;">
-              <li>100% browser-local PNG blackout &amp; regex VIN/address/phone scrubber (zero uploads)</li>
-              <li>Free Redactor &amp; 3-Bid Audit / $5 Starter Bid Pass / $15 Pro Binder Pass</li>
-              <li><a href="https://leonard1021-bot.github.io/bidshield/">Open free BidShield workbench</a> or <a href="https://buy.polar.sh/polar_cl_F33qjhPUEC1q3FZlgkSty960vabDfzlHyLKPu0hBdbA">buy $5 Starter Pass</a></li>
-            </ul>
-          </div>
-          <div class="price-row">
-            <span class="price">$5 / $15 USD</span>
-            <a href="https://buy.polar.sh/polar_cl_WQOmyz23HuxKIzjdWfk8f9UgVMvxWt8dJcQ6O3vJm1n" class="price-note" style="color: var(--accent); font-weight: 600;">Pro Binder on Polar &rarr;</a>
-          </div>
-        </article>
-
-        <article class="card">
-          <div>
-            <div class="card-top">
-              <h3><a href="https://leonard1021-bot.github.io/mncbranding/">Melt &amp; Core Branding Studio — 왜 내 사업은 브랜딩이 막막한가? &amp; 브랜딩 북 3부작</a></h3>
-              <span class="tag" style="color: var(--ok); border-color: rgba(52, 211, 153, 0.35);">Live Now</span>
-            </div>
-            <p style="margin-top: 10px;">
-              Free branding mini-book (Vol.0) with Cloudflare D1 email lead capture and a 5-layer secure web reader for the Melt &amp; Core Branding Trilogy (Vol.1 CORE, Vol.2 MELT, Vol.3 MONOLITH).
-            </p>
-            <ul class="features" style="margin-top: 16px;">
-              <li>Zero-cost email gate &amp; 7-point brand diagnosis in browser</li>
-              <li>Server-streamed paid books ($15 single / $35 all-in-one master pass, 2-device lock + watermark)</li>
-              <li><a href="https://leonard1021-bot.github.io/mncbranding/">Open Free Mini-Book</a> or <a href="https://buy.polar.sh/polar_cl_lXMy0xdx9t2OIZIEZeHiIvekdwH4k0HWLmNJT2HtHyd">get 3-Book Master Pass ($35)</a></li>
-            </ul>
-          </div>
-          <div class="price-row">
-            <span class="price">$0 / $15 / $35 USD</span>
-            <a href="https://buy.polar.sh/polar_cl_lXMy0xdx9t2OIZIEZeHiIvekdwH4k0HWLmNJT2HtHyd" class="price-note" style="color: var(--accent); font-weight: 600;">Master Pass on Polar &rarr;</a>
-          </div>
-        </article>
-
-        <article class="card">
-          <div>
-            <div class="card-top">
-              <h3>LLM Token &amp; Cost Simulator Pro Pack</h3>
-              <span class="tag">Digital License</span>
-            </div>
-            <p style="margin-top: 10px;">
-              Estimate monthly LLM API spend across major model providers using synced public catalog pricing,
-              cache-hit assumptions, and batch workload profiles.
-            </p>
-            <ul class="features" style="margin-top: 16px;">
-              <li>Bulk CSV &amp; JSON workload cost report exporter</li>
-              <li>Local CLI budget-check script for CI/CD pipelines</li>
-              <li>Instant digital download &amp; personal/commercial license key</li>
-            </ul>
-          </div>
-          <div class="price-row">
-            <span class="price">$9 USD</span>
-            <span class="price-note">One-time digital license</span>
-          </div>
-        </article>
-
-        <article class="card">
-          <div>
-            <div class="card-top">
-              <h3>KEV + EPSS Vulnerability Priority CLI &amp; SARIF Gate</h3>
-              <span class="tag">DevSecOps CLI</span>
-            </div>
-            <p style="margin-top: 10px;">
-              Prioritize real-world exploited CVEs by combining CISA KEV status and FIRST EPSS probability scores
-              directly against your repository lockfiles.
-            </p>
-            <ul class="features" style="margin-top: 16px;">
-              <li>SBOM &amp; lockfile batch audit CLI with SARIF 2.1.0 output</li>
-              <li>Offline SQLite vulnerability snapshot &amp; delta feed</li>
-              <li>Instant digital download &amp; team-ready license key</li>
-            </ul>
-          </div>
-          <div class="price-row">
-            <span class="price">$19 USD</span>
-            <span class="price-note">One-time digital license</span>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <section id="policies">
-      <h2>Policies &amp; Legal</h2>
-      <p class="section-sub">Clear, transparent terms for all digital software purchases.</p>
-      <div class="legal-grid">
-        <div class="legal-box" id="terms">
-          <h3>Terms of Service</h3>
-          <p>
-            All products sold by AutoMint Labs are digital software tools, CLI scripts, and downloadable
-            developer resources. Upon completing checkout, you receive a non-exclusive, non-transferable
-            license to use the software for personal or internal commercial development workflows.
-            Redistribution or resale of raw license keys or source packages is prohibited.
-          </p>
-        </div>
-
-        <div class="legal-box" id="privacy">
-          <h3>Privacy Policy</h3>
-          <p>
-            We collect only the minimum information required to deliver your digital software license and
-            provide customer support. Payments, invoicing, and global sales tax/VAT compliance are securely
-            processed by our Merchant of Record, Polar.sh. We do not sell or share customer data with
-            third-party advertisers.
-          </p>
-        </div>
-
-        <div class="legal-box" id="refunds">
-          <h3>14-Day Refund Policy</h3>
-          <p>
-            If a digital software package or CLI tool does not work as described or you are not satisfied
-            with your purchase, you may request a full refund within 14 days of the transaction date by
-            contacting our support email below with your order number.
-          </p>
+  <main>
+    <section class="band band-obsidian">
+      <div class="band-inner">
+        <span class="eyebrow">MELT &amp; CORE × AUTOMINT VENTURE STUDIO</span>
+        <h1 class="hero-display">일상의 결핍을 해결하는<br />10개의 독립 웹 스튜디오.</h1>
+        <p class="lead">로그인 강요 없이 브라우저에서 즉시 작동하는 개인정보 보호형 웹 서비스와 브랜딩 출판물을 설계·운영합니다.</p>
+        <div style="display:flex;gap:14px;flex-wrap:wrap;align-items:center;">
+          <a class="btn btn-primary" href="./mncbranding/">MELT &amp; CORE 공식 스튜디오</a>
+          <button type="button" class="btn" style="border-color:rgba(255,255,255,.24);color:#FFF;" data-open-inquiry="storefront-hero">프로젝트 · 제휴 문의</button>
         </div>
       </div>
     </section>
 
-    <section id="contact" style="border-bottom: none;">
-      <h2>Contact &amp; Operator Information</h2>
-      <p class="section-sub">Direct support for licensing, technical questions, and refund requests.</p>
-      <div class="contact-card">
-        <div>
-          <div class="contact-label">Studio / Operator</div>
-          <div class="contact-val">AutoMint Labs (Leonard)</div>
+    <section id="portfolio" class="band band-white">
+      <div class="band-inner">
+        <span class="eyebrow">ACTIVE PORTFOLIO · 10 FLAGSHIPS</span>
+        <h2 class="section-display">가동 중인 10개 소비자 서비스</h2>
+        <div class="hairline-grid">
+          <div class="cell">
+            <div><span class="tag">FLAGSHIP 01 · BRANDING STUDIO</span><h3>Melt &amp; Core Branding Studio</h3><p>무료 브랜딩 진단 미니북과 5중 보안 웹 리더 기반 초·중·심화 브랜딩 북 3부작.</p></div>
+            <a class="link-chev" href="./mncbranding/">스튜디오 열기 ›</a>
+          </div>
+          <div class="cell">
+            <div><span class="tag">FLAGSHIP 02 · PARENTING MYUNGRI</span><h3>아이기질 명리연구소</h3><p>생년월일시 5대 고전 분석 기반 자녀 기질·부모 궁합·일일 양육 리포트.</p></div>
+            <a class="link-chev" href="./childmyungri/">서비스 열기 ›</a>
+          </div>
+          <div class="cell">
+            <div><span class="tag">03 · TRUST CURATION</span><h3>NoAdBites Atlas</h3><p>광고성 리뷰를 배제한 현지인 기준 미식·관광 트랩 3초 판독기.</p></div>
+            <a class="link-chev" href="./noadbitesatlas/">서비스 열기 ›</a>
+          </div>
+          <div class="cell">
+            <div><span class="tag">04 · CHEMISTRY CARD</span><h3>ChemiSaju Card</h3><p>두 사람의 오행 케미를 9:16 스토리 카드로 즉시 생성하는 무서버 스튜디오.</p></div>
+            <a class="link-chev" href="./chemisaju/">서비스 열기 ›</a>
+          </div>
+          <div class="cell">
+            <div><span class="tag">05 · ANALOG LETTER</span><h3>SideB TapeLetter</h3><p>A/B 사이드 카세트 믹스테이프 감성 편지와 프린트 J-Card 제작기.</p></div>
+            <a class="link-chev" href="./sidebtapeletter/">서비스 열기 ›</a>
+          </div>
+          <div class="cell">
+            <div><span class="tag">06 · PET TRAVEL</span><h3>CabinPaws Atlas</h3><p>항공사별 반려동물 기내 반입 캐리어 규격과 검역 일정 1초 계산기.</p></div>
+            <a class="link-chev" href="./cabinpawsatlas/">서비스 열기 ›</a>
+          </div>
+          <div class="cell">
+            <div><span class="tag">07 · CO-PARENTING</span><h3>CalmCue Sync</h3><p>아이 떼쓰기·감정 폭발 순간 부모가 함께 쓰는 10초 ABC 대처 코치.</p></div>
+            <a class="link-chev" href="./calmcuesync/">서비스 열기 ›</a>
+          </div>
+          <div class="cell">
+            <div><span class="tag">08 · FAMILY MAGAZINE</span><h3>CalmCue Press</h3><p>한영 이중언어 양육 아티클과 가족 생활 앱 허브.</p></div>
+            <a class="link-chev" href="./calmcuepress/">서비스 열기 ›</a>
+          </div>
+          <div class="cell">
+            <div><span class="tag">09 · ESPRESSO LOG</span><h3>LugFit &amp; DialBook</h3><p>에스프레소 머신별 포터필터 호환 규격 및 추출 다이얼인 기록장.</p></div>
+            <a class="link-chev" href="./lugfitdialbook/">서비스 열기 ›</a>
+          </div>
+          <div class="cell">
+            <div><span class="tag">10 · QUOTE AUDIT</span><h3>BidShield Vault</h3><p>서버 업로드 없이 견적서 개인정보를 가리고 3개 업체를 비교 검증하는 도구.</p></div>
+            <a class="link-chev" href="./bidshield/">서비스 열기 ›</a>
+          </div>
         </div>
-        <div>
-          <div class="contact-label">Support Email</div>
-          <div class="contact-val"><a href="mailto:leonard1021@gmail.com">leonard1021@gmail.com</a></div>
-        </div>
-        <div>
-          <div class="contact-label">GitHub</div>
-          <div class="contact-val"><a href="https://github.com/leonard1021-bot" target="_blank" rel="noopener">github.com/leonard1021-bot</a></div>
-        </div>
-        <div>
-          <div class="contact-label">Country</div>
-          <div class="contact-val">Republic of Korea</div>
-        </div>
+      </div>
+    </section>
+
+    <section class="band band-stone">
+      <div class="band-inner">
+        <span class="eyebrow">ARCHITECTURE &amp; CONTACT</span>
+        <h2 class="section-display">서버에 남기지 않는 프라이버시 원칙</h2>
+        <p class="lead">모든 분석 도구는 사용자 브라우저 안에서 직접 계산되며, 결제는 글로벌 Stripe(Polar) 단건 결제로 투명하게 처리됩니다. 협업·제휴 문의는 실시간으로 담당자에게 보고됩니다.</p>
+        <button type="button" class="btn btn-primary" data-open-inquiry="storefront-footer">프로젝트 및 제휴 문의하기</button>
       </div>
     </section>
   </main>
 
-  <footer class="container">
-    <span>&copy; 2026 AutoMint Labs. All rights reserved.</span>
-    <span>Digital Software, Seller &amp; Developer Utilities · Republic of Korea</span>
+  <footer>
+    <div class="footer-inner">
+      <div><strong>AutoMint Labs · MELT &amp; CORE</strong> — Republic of Korea · Contact: meltandcore@gmail.com</div>
+      <div><a href="./mncbranding/privacy.html">Privacy</a> · <a href="./mncbranding/terms.html">Terms</a></div>
+    </div>
   </footer>
   <script defer src="/telemetry.js" data-pipeline="storefront"></script>
 </body>
