@@ -24,8 +24,8 @@
     "screenshot-desktop.png": "1280x800"
   },
   "sitemap_urls": 108,
-  "updated_at": "2026-12-30T03:30:58Z",
-  "built_at": "2026-12-30T03:30:58Z",
+  "updated_at": "2026-12-30T23:33:56Z",
+  "built_at": "2026-12-30T23:33:56Z",
   "health_url": "https://leonard1021-bot.github.io/lugfitdialbook/v1/meta.json",
   "freshness_glob": "pipelines/lugfitdialbook/dist/data/*.json"
 }
