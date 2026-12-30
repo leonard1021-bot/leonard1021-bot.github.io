@@ -1,8 +1,6 @@
-# 아이기질 명리연구소 (ChildMyungri Lab)
+# 아이기질 명리연구소 — 5대 고전 자녀 기질·클라우드 육아일기
 
-> 5대 명리 고전 + 정밀 절입 만세력으로 3초 무료 기질 분석 & 육아일기 피드백 코칭 제공
+> 연해자평·자평진전·궁통보감·적천수·삼명통회 기반 아이 기질·부모 궁합 및 클라우드 육아일기 코칭
 
-## Who It Helps & Pain Point Solved
-- Problem solved: 아이의 타고난 기질과 부모와의 충돌 원인, 매일 쓰는 육아일기 객관적 대처법
-- Free Live Tool: https://leonard1021-bot.github.io/childmyungri/
-- Pro Toolkit / Instant Unlock: https://buy.polar.sh/polar_cl_c4fDBEx31AtY1bqlcyMFTB9kZ1IpvyFJLo3Ey1vcl0Q
+## Key Pages
+- [https://leonard1021-bot.github.io/childmyungri/](https://leonard1021-bot.github.io/childmyungri/)

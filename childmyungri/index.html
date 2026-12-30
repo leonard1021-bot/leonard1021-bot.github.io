@@ -16,6 +16,7 @@
         <span class="brand-pill" id="tier-badge">무료 체험판</span>
       </div>
       <div style="display:flex;gap:8px;">
+        <button type="button" class="btn btn-sm" data-open-inquiry="childmyungri-top">협업·제휴 문의</button>
         <button type="button" class="btn btn-sm" id="btn-share-top">공유</button>
         <button type="button" class="btn btn-sm no-print" id="btn-print">PDF 인쇄</button>
       </div>
@@ -120,6 +121,24 @@
       </div>
 
       <div id="tab-diary" class="hidden">
+        <section class="card no-print" id="cloud-vault-card" style="border-left:3px solid var(--accent);">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;">
+            <h2 style="margin:0;font-size:1.05rem;">클라우드 육아일기 로그인 · 기기 간 자동 동기화</h2>
+            <span class="brand-pill" id="cloud-sync-badge">미연동 (현재 기기만 저장)</span>
+          </div>
+          <p style="font-size:0.84rem;color:var(--muted);margin:8px 0 12px;">이메일과 4~8자리 숫자 PIN을 입력하면 유튜브 앱·스마트폰·PC 어디서든 아이 프로필과 육아일기 코칭 기록이 그대로 이어집니다.</p>
+          <div class="form-grid" style="grid-template-columns:1fr 180px;">
+            <label>이메일<input id="cloud-email" type="email" placeholder="parent@example.com" /></label>
+            <label>PIN (숫자 4~8자리)<input id="cloud-pin" type="password" inputmode="numeric" maxlength="8" placeholder="예: 1234" /></label>
+          </div>
+          <div style="margin-top:10px;display:flex;flex-wrap:wrap;gap:8px;align-items:center;">
+            <button type="button" class="btn btn-primary btn-sm" id="btn-cloud-load">기존 일기 불러오기(로그인)</button>
+            <button type="button" class="btn btn-sm" id="btn-cloud-save">신규 등록 / 클라우드 저장</button>
+            <button type="button" class="btn btn-sm hidden" id="btn-cloud-logout">로그아웃</button>
+          </div>
+          <div id="cloud-status-msg" style="font-size:0.82rem;color:var(--accent);margin-top:8px;"></div>
+        </section>
+
         <section class="card">
           <h2>육아 대화·일기 객관적 명리 코치</h2>
           <p style="font-size:0.86rem;color:var(--muted);" id="diary-quota"></p>

@@ -7,6 +7,134 @@
   var POLAR_CM5_BENEFIT_ID = "a2c77a18-cd57-43dc-8536-4b0f6719271b";
   var POLAR_CMPRO_BENEFIT_ID = "289a47af-6315-4ac6-87d8-4a40d6f03afb";
   var STORAGE_KEY = "childmyungri_state_v1";
+  var CLOUD_AUTH_KEY = "childmyungri_cloud_auth_v1";
+  var TELEMETRY_API = "https://automint-telemetry.automintlabs.workers.dev";
+  var cloudAuth = loadCloudAuth();
+
+  function loadCloudAuth() {
+    try {
+      var raw = window.localStorage.getItem(CLOUD_AUTH_KEY);
+      if (raw) {
+        var p = JSON.parse(raw);
+        if (p && p.email && p.pin) return { email: p.email, pin: p.pin };
+      }
+    } catch (_) {}
+    return null;
+  }
+
+  function saveCloudAuth(auth) {
+    cloudAuth = auth;
+    try {
+      if (auth) window.localStorage.setItem(CLOUD_AUTH_KEY, JSON.stringify(auth));
+      else window.localStorage.removeItem(CLOUD_AUTH_KEY);
+    } catch (_) {}
+    renderCloudStatus();
+  }
+
+  function renderCloudStatus() {
+    var badge = $("cloud-sync-badge");
+    var logoutBtn = $("btn-cloud-logout");
+    if (!badge) return;
+    if (cloudAuth && cloudAuth.email) {
+      badge.textContent = "클라우드 동기화 중 (" + cloudAuth.email + ")";
+      if ($("cloud-email") && !$("cloud-email").value) $("cloud-email").value = cloudAuth.email;
+      if ($("cloud-pin") && !$("cloud-pin").value) $("cloud-pin").value = cloudAuth.pin;
+      if (logoutBtn) logoutBtn.classList.remove("hidden");
+    } else {
+      badge.textContent = "미연동 (현재 기기만 저장)";
+      if (logoutBtn) logoutBtn.classList.add("hidden");
+    }
+  }
+
+  function buildVaultPayload() {
+    return {
+      child: readChildInput(),
+      parent: readParentInput(),
+      tier: state.tier,
+      rewardCredits: state.rewardCredits,
+      unlockedQ: state.unlockedQ,
+      diary: state.diary,
+      licenseKey: state.licenseKey,
+    };
+  }
+
+  function syncVaultToCloud(explicitEmail, explicitPin, silent) {
+    var email = (explicitEmail || (cloudAuth && cloudAuth.email) || "").trim().toLowerCase();
+    var pin = (explicitPin || (cloudAuth && cloudAuth.pin) || "").trim();
+    if (!email || !/^\d{4,8}$/.test(pin)) {
+      if (!silent) $("cloud-status-msg").textContent = "이메일과 숫자 4~8자리 PIN을 정확히 입력해 주세요.";
+      return Promise.resolve(false);
+    }
+    if (!silent) $("cloud-status-msg").textContent = "클라우드에 안전하게 저장 중...";
+    return fetch(TELEMETRY_API + "/v1/childmyungri/vault-save", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ email: email, pin: pin, vault: buildVaultPayload() }),
+    })
+      .then(function (r) { return r.json().then(function (d) { return { ok: r.ok, d: d }; }); })
+      .then(function (res) {
+        if (!res.ok || !res.d.ok) {
+          if (!silent) $("cloud-status-msg").textContent = (res.d && res.d.message) || "저장에 실패했습니다.";
+          return false;
+        }
+        saveCloudAuth({ email: email, pin: pin });
+        if (!silent) {
+          $("cloud-status-msg").textContent = (res.d.created ? "클라우드 계정 등록 및 저장 완료 (" : "클라우드 동기화 완료 (") + res.d.updated_at + ")";
+        }
+        return true;
+      })
+      .catch(function () {
+        if (!silent) $("cloud-status-msg").textContent = "네트워크 연결이 지연되고 있습니다. 잠시 후 다시 시도해 주세요.";
+        return false;
+      });
+  }
+
+  function loadVaultFromCloud(email, pin) {
+    email = (email || "").trim().toLowerCase();
+    pin = (pin || "").trim();
+    if (!email || !/^\d{4,8}$/.test(pin)) {
+      $("cloud-status-msg").textContent = "이메일과 숫자 4~8자리 PIN을 입력해 주세요.";
+      return;
+    }
+    $("cloud-status-msg").textContent = "클라우드 기록을 불러오는 중...";
+    fetch(TELEMETRY_API + "/v1/childmyungri/vault-load", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ email: email, pin: pin }),
+    })
+      .then(function (r) { return r.json().then(function (d) { return { ok: r.ok, d: d }; }); })
+      .then(function (res) {
+        if (!res.ok || !res.d.ok) {
+          $("cloud-status-msg").textContent = (res.d && res.d.message) || "기록을 불러오지 못했습니다.";
+          return;
+        }
+        var v = res.d.vault || {};
+        if (v.child) {
+          $("c-name").value = v.child.name || "우리 아이";
+          $("c-year").value = v.child.year || 2019;
+          $("c-month").value = v.child.month || 6;
+          $("c-day").value = v.child.day || 14;
+          syncDateFromYmd("c");
+          $("c-hour").value = v.child.hour != null ? v.child.hour : 11;
+          $("c-min").value = v.child.minute != null ? v.child.minute : 20;
+          syncGenderUi(v.child.gender === "M" ? "M" : "F");
+          $("c-hour-unknown").checked = Boolean(v.child.hourUnknown);
+          $("c-truesolar").checked = v.child.useTrueSolar !== false;
+        }
+        state.tier = v.tier || state.tier || "FREE";
+        state.rewardCredits = Math.max(Number(state.rewardCredits || 0), Number(v.rewardCredits || 0));
+        state.unlockedQ = Object.assign({}, state.unlockedQ, v.unlockedQ || {});
+        if (Array.isArray(v.diary) && v.diary.length > 0) state.diary = v.diary;
+        if (v.licenseKey) state.licenseKey = v.licenseKey;
+        saveState();
+        saveCloudAuth({ email: email, pin: pin });
+        runAnalysis(true);
+        $("cloud-status-msg").textContent = "로그인 완료! 최근 저장된 일기 " + state.diary.length + "건이 복원되었습니다.";
+      })
+      .catch(function () {
+        $("cloud-status-msg").textContent = "네트워크 연결이 지연되고 있습니다.";
+      });
+  }
 
   var SAMPLES = {
     fire_girl: {
@@ -304,6 +432,9 @@
     $("d-text").value = "";
     track("tool_run");
     renderDiary();
+    if (cloudAuth && cloudAuth.email) {
+      syncVaultToCloud(cloudAuth.email, cloudAuth.pin, true);
+    }
   }
 
   window.__openRewardModal = function (target) {
@@ -465,6 +596,23 @@
     $("btn-print").addEventListener("click", function () { window.print(); });
     $("polar-5-link").href = POLAR_5_URL;
     $("polar-15-link").href = POLAR_15_URL;
+    if ($("btn-cloud-load")) {
+      $("btn-cloud-load").addEventListener("click", function () {
+        loadVaultFromCloud($("cloud-email").value, $("cloud-pin").value);
+      });
+    }
+    if ($("btn-cloud-save")) {
+      $("btn-cloud-save").addEventListener("click", function () {
+        syncVaultToCloud($("cloud-email").value, $("cloud-pin").value, false);
+      });
+    }
+    if ($("btn-cloud-logout")) {
+      $("btn-cloud-logout").addEventListener("click", function () {
+        saveCloudAuth(null);
+        $("cloud-status-msg").textContent = "클라우드 연동을 해제했습니다. (이 기기 기록은 유지됩니다)";
+      });
+    }
+    renderCloudStatus();
 
     document.querySelectorAll(".nav-tab").forEach(function (btn) {
       btn.addEventListener("click", function () {
@@ -480,8 +628,16 @@
 
     try {
       var params = new URLSearchParams(window.location.search);
+      var qYear = Number(params.get("year") || 0);
+      if (qYear >= 2005 && qYear <= 2026) {
+        $("c-year").value = qYear;
+        syncDateFromYmd("c");
+        runAnalysis(true);
+      }
       if (params.get("tab") === "match" || params.get("utm_source") === "yt_shorts") {
         switchTab("tab-match");
+      } else if (params.get("tab") === "diary") {
+        switchTab("tab-diary");
       }
     } catch (_) {}
 
