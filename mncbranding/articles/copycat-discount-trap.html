@@ -42,6 +42,7 @@
           <div class="action-row" style="margin-top:32px;">
             <a class="btn btn-primary" href="../index.html#free-minibook">무료 미니북 즉시 열람 (0원)</a>
             <a class="link-chevron" href="../index.html#branding-trilogy">초·중·심화 브랜딩 북 보기 <span class="chev" aria-hidden="true">›</span></a>
+            <button type="button" class="link-chevron" data-open-inquiry="article-cta">1:1 프로젝트 협업 문의 <span class="chev" aria-hidden="true">›</span></button>
           </div>
         </article>
       </div>
@@ -67,6 +68,121 @@
     <div>Founder &amp; Head of Core: 김상혁 · Contact: meltandcore@gmail.com · 무단 복제 및 외부 배포 금지</div>
   </div>
 </footer>
+  <!-- Live Slide-Over Inquiry Studio Drawer (2-Step Smart Qualification) -->
+  <div id="inquiry-backdrop" class="inquiry-backdrop" aria-hidden="true">
+    <div class="inquiry-drawer" role="dialog" aria-modal="true" aria-labelledby="inquiry-drawer-title">
+      <div class="inquiry-head">
+        <div>
+          <span class="eyebrow" style="margin-bottom:6px;">LIVE INQUIRY DESK · 협업 적합성 사전 진단</span>
+          <h2 id="inquiry-drawer-title" style="margin:0;font-size:1.35rem;color:#FFFFFF;">전담 구축 프로젝트 문의</h2>
+          <p class="muted-text" style="margin-top:6px;">접수 즉시 총괄 디렉터 텔레그램으로 전달되며, 24시간 내 1차 진단 회신을 약속드립니다.</p>
+        </div>
+        <button type="button" id="btn-close-inquiry" class="inquiry-close" aria-label="문의창 닫기">&times;</button>
+      </div>
+      <div class="inquiry-trust-strip">
+        <span>01. 대표·디렉터 직통 검토</span>
+        <span>02. 24시간 내 1차 진단 메모</span>
+        <span>03. 비밀유지(NDA) 및 스팸 0%</span>
+      </div>
+      <div class="inquiry-progress" data-inquiry-progress="1">
+        <div class="inquiry-progress-step is-active" data-step-ind="1">STEP 01 · 트랙 및 현황</div>
+        <div class="inquiry-progress-step" data-step-ind="2">STEP 02 · 예산 및 연락처</div>
+      </div>
+      <form id="inquiry-form" novalidate>
+        <input type="text" id="inq-hp" name="website_hp" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px;opacity:0;" aria-hidden="true" />
+        <div data-inquiry-step="1">
+          <div class="inquiry-field">
+            <label for="inq-type">1. 희망 프로젝트 트랙 선택 (클릭)</label>
+            <div class="inquiry-chip-grid" role="group" aria-label="희망 트랙 선택">
+              <button type="button" class="inquiry-chip is-selected" data-track-chip="Core 본질·카피 스프린트" aria-pressed="true">Core 본질·카피 스프린트</button>
+              <button type="button" class="inquiry-chip" data-track-chip="BI·웹 아키텍처 리빌딩" aria-pressed="false">BI·웹 아키텍처 리빌딩</button>
+              <button type="button" class="inquiry-chip" data-track-chip="컴퍼니빌딩·수익 플라이휠" aria-pressed="false">컴퍼니빌딩·수익 플라이휠</button>
+              <button type="button" class="inquiry-chip" data-track-chip="브랜딩 북 단체·강연·기타" aria-pressed="false">브랜딩 북 단체·강연·기타</button>
+            </div>
+            <select id="inq-type" class="hidden" aria-hidden="true" tabindex="-1">
+              <option value="Core 본질·카피 스프린트">Core 본질·카피 스프린트</option>
+              <option value="BI·웹 아키텍처 리빌딩">BI·웹 아키텍처 리빌딩</option>
+              <option value="컴퍼니빌딩·수익 플라이휠">컴퍼니빌딩·수익 플라이휠</option>
+              <option value="브랜딩 북 단체·강연·기타">브랜딩 북 단체·강연·기타</option>
+            </select>
+          </div>
+          <div class="inquiry-field">
+            <label>2. 현재 사업 운영 단계</label>
+            <div class="inquiry-chip-grid" role="group" aria-label="현재 운영 단계">
+              <button type="button" class="inquiry-chip is-selected" data-stage-chip="런칭 준비 중" aria-pressed="true">런칭 준비 중</button>
+              <button type="button" class="inquiry-chip" data-stage-chip="운영 중(매출 정체)" aria-pressed="false">운영 중(매출 정체)</button>
+              <button type="button" class="inquiry-chip" data-stage-chip="리브랜딩·확장" aria-pressed="false">리브랜딩·확장</button>
+            </div>
+          </div>
+          <div class="inquiry-field">
+            <label for="inq-url">3. 현재 웹사이트·SNS·스마트스토어 주소(URL, 선택)</label>
+            <input id="inq-url" type="url" placeholder="https:// (없으시면 비워두셔도 됩니다)" />
+          </div>
+          <button type="button" id="btn-inquiry-next" class="btn btn-primary" style="width:100%;">다음 단계: 예산·연락처 입력 ›</button>
+        </div>
+        <div data-inquiry-step="2" class="hidden">
+          <div class="inquiry-field">
+            <label for="inq-budget">1. 예상 예산 범위 (클릭 또는 직접 수정)</label>
+            <div class="inquiry-chip-grid" role="group" aria-label="예산 티어 선택">
+              <button type="button" class="inquiry-chip" data-budget-tier="150~300만 원 미만 (Core 스프린트)" aria-pressed="false">150~300만 원 미만 (Core 스프린트)</button>
+              <button type="button" class="inquiry-chip is-selected" data-budget-tier="300~700만 원 (BI·웹 리빌딩)" aria-pressed="true">300~700만 원 (BI·웹 리빌딩)</button>
+              <button type="button" class="inquiry-chip" data-budget-tier="700만 원 이상 (컴퍼니빌딩)" aria-pressed="false">700만 원 이상 (컴퍼니빌딩)</button>
+              <button type="button" class="inquiry-chip" data-budget-tier="자체 실행 우선 (미니북/3부작 문의)" aria-pressed="false">자체 실행 우선 (미니북/3부작 문의)</button>
+            </div>
+            <input id="inq-budget" type="text" value="300~700만 원 (BI·웹 리빌딩)" placeholder="예: 300~700만 원 (직접 입력 가능)" />
+          </div>
+          <div class="inquiry-field">
+            <label>2. 희망 착수 일정</label>
+            <div class="inquiry-chip-grid" role="group" aria-label="희망 착수 일정">
+              <button type="button" class="inquiry-chip is-selected" data-timeline-chip="즉시(2주 내)" aria-pressed="true">즉시(2주 내)</button>
+              <button type="button" class="inquiry-chip" data-timeline-chip="1개월 내" aria-pressed="false">1개월 내</button>
+              <button type="button" class="inquiry-chip" data-timeline-chip="일정 조율 가능" aria-pressed="false">일정 조율 가능</button>
+            </div>
+          </div>
+          <div class="inquiry-field">
+            <label for="inq-name">3. 성함 또는 회사/브랜드명 *</label>
+            <input id="inq-name" type="text" required placeholder="예: 홍길동 / 스튜디오 라움" />
+          </div>
+          <div class="inquiry-field">
+            <label for="inq-contact">4. 회신받을 이메일 또는 연락처 *</label>
+            <input id="inq-contact" type="text" required placeholder="예: name@company.com 또는 010-0000-0000" />
+          </div>
+          <div class="inquiry-field">
+            <label for="inq-message">5. 현재 가장 해결하고 싶은 1가지 과제 *</label>
+            <textarea id="inq-message" rows="3" required placeholder="현재 사업에서 가장 시급히 풀고 싶은 문제를 적어 주세요."></textarea>
+          </div>
+          <div style="display:flex;gap:10px;flex-wrap:wrap;">
+            <button type="button" id="btn-inquiry-prev" class="btn" style="flex:0 0 auto;">‹ 이전</button>
+            <button id="btn-submit-inquiry" type="submit" class="btn btn-primary" style="flex:1 1 200px;">협업 문의 실시간 접수하기</button>
+          </div>
+        </div>
+        <p id="inquiry-status" class="muted-text" style="margin-top:12px;"></p>
+      </form>
+      <div id="inquiry-done-card" class="inquiry-done-card hidden">
+        <div class="inquiry-done-badge" id="inquiry-done-code">INQ-00000000-0000</div>
+        <h3 style="margin:10px 0 6px;color:#FFFFFF;">총괄 디렉터 텔레그램 실시간 전달 완료</h3>
+        <p class="muted-text">접수하신 내용이 D1 보안 데이터베이스에 기록되고 총괄 디렉터에게 즉시 전달되었습니다.</p>
+        <div class="inquiry-timeline">
+          <div><strong>01 · 24시간 내</strong> <span>총괄기획자·디자이너 직접 검토 후 1차 진단 회신</span></div>
+          <div><strong>02 · Day 2~3</strong> <span>30분 1:1 정렬 미팅 (적합성·일정 확인)</span></div>
+          <div><strong>03 · 착수</strong> <span>범위·견적 확정 및 마일스톤 제작</span></div>
+        </div>
+        <div class="inquiry-prep-list">
+          <strong style="display:block;color:#D4A378;font-size:0.78rem;letter-spacing:0.06em;margin-bottom:6px;">사전 미팅 전 준비하시면 좋은 3가지</strong>
+          <div>1) 현재 상세페이지 또는 웹사이트 링크</div>
+          <div>2) 고객에게 가장 많이 받는 질문 1가지</div>
+          <div>3) 희망하시는 목표 단가 또는 월 목표</div>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:8px;margin-top:16px;">
+          <a id="btn-done-go-vol0" class="btn btn-sm" href="../index.html#free-minibook">무료 미니북 Vol.0 먼저 확인하기</a>
+          <a id="btn-done-go-trilogy" class="btn btn-primary btn-sm" href="../index.html#branding-trilogy">브랜딩 북 3부작($35) 살펴보기</a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div id="security-toast" class="security-toast hidden" role="status"></div>
+  <script src="../assets/config.js"></script>
+  <script src="../assets/app.js"></script>
   <script defer src="/telemetry.js" data-pipeline="mncbranding"></script>
 </body>
 </html>

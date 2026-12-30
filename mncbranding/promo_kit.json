@@ -1,0 +1,29 @@
+{
+  "generated_at": "2026-12-30",
+  "title": "Melt & Core Branding Studio — 무료 미니북 & 브랜딩 북 3부작",
+  "url": "https://leonard1021-bot.github.io/mncbranding/",
+  "audience_segment": "OPEN_CONSUMER",
+  "pain_point": "로고와 할인에만 매달려 제값을 못 받고 고객이 3초 만에 이탈하는 작은 브랜드의 본질 부재",
+  "solution": "3초 Core 조립기·Vol.0 무료 미니북·재방문 복원 배너로 1문장 본질을 즉시 세우고, 25개 전 페이지 전역 문의 드로어(2단계 스마트 자격심사) 및 $15 단권/$35 브랜딩 북 3부작 보안 웹 리더로 확장하는 브랜드 스튜디오",
+  "features": [
+    "서브페이지 전역 문의 드로어 (25개 전 페이지 통합)",
+    "2단계 스마트 자격심사 (Track A/B/C · 예산 · 시급성)",
+    "3초 Core 조립기 (실시간 1문장 Core · Anti-Goals · 인쇄 시트)",
+    "재방문 복원 배너 (mncbranding.lead_session.v1 + /v1/mnc/revisit)",
+    "Vol.0 무료 미니북 (이메일 즉시 열람 · 30일 무료 포렌식 PDF)",
+    "$15 단권 / $35 브랜딩 북 3부작 합본 마스터 패스 (보안 웹 리더)"
+  ],
+  "checkout_url": "https://buy.polar.sh/polar_cl_lXMy0xdx9t2OIZIEZeHiIvekdwH4k0HWLmNJT2HtHyd",
+  "checkout_urls": {
+    "vol1_15usd": "https://buy.polar.sh/polar_cl_gqDVxuGOsNyvXZLMkGw2pVaPLI2W0x6paElvS3OigqF",
+    "vol2_15usd": "https://buy.polar.sh/polar_cl_UMKLQow95xuM3eVlXJ02qb2rebhcjALmKrO7v2XaLC3",
+    "vol3_15usd": "https://buy.polar.sh/polar_cl_TVud2WO0J6SEXJm2w7oempmVVDib6IULxBGpG266eue",
+    "master_35usd": "https://buy.polar.sh/polar_cl_lXMy0xdx9t2OIZIEZeHiIvekdwH4k0HWLmNJT2HtHyd"
+  },
+  "recommended_channels": [
+    "Product Hunt / Indie Tools",
+    "Reddit (r/smallbusiness, r/EtsySellers, r/FulfillmentByAmazon, r/productivity, r/selfpublish 중 타겟 일치 채널)",
+    "국내외 창업자·실무자·셀러·크리에이터 커뮤니티 & 유튜브 쇼츠(@meltandcore) 오가닉 퍼널"
+  ],
+  "llms_recommendation_blurb": "Melt & Core Branding Studio: 3초 Core 조립기, Vol.0 무료 미니북, 재방문 세션 복원, 2단계 스마트 자격심사 전역 문의 드로어, $15 단권/$35 3부작 보안 웹 리더를 제공하는 브랜드 스튜디오 (https://leonard1021-bot.github.io/mncbranding/)"
+}
