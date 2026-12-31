@@ -1,8 +1,8 @@
 {
-  "built_at": "2026-12-30T23:33:16Z",
+  "built_at": "2026-12-31T23:35:00Z",
   "source_mode": "live_api",
   "cities_count": 17,
-  "spots_count": 614,
+  "spots_count": 616,
   "cities": [
     {
       "id": "seoul-jongno",
@@ -925,6 +925,56 @@
           ],
           "source_page": "Seoul/Jung",
           "source_url": "https://en.wikivoyage.org/wiki/Seoul/Jung"
+        },
+        {
+          "name": "Songgyeok Black",
+          "alt_name": "송계옥 블랙",
+          "neighborhood": "Jung",
+          "address": "2F, 35-3 Myeongdong 10-gil, Jung-gu",
+          "directions": "",
+          "hours": "Daily 11:00-23:00",
+          "price_raw": "",
+          "price_tier": "$",
+          "signature_dish": "Korean charcoal-grilled chicken restaurant on the second",
+          "description": "Korean charcoal-grilled chicken restaurant on the second floor of Myeongdong 10-gil.",
+          "lat": 37.562206,
+          "lon": 126.985746,
+          "website": "https://maps.google.com/maps?cid=6282643413824005288",
+          "wikidata_qid": "Q143437518",
+          "founded_year": null,
+          "section": "Eat",
+          "style_tags": [
+            "budget",
+            "local"
+          ],
+          "source_page": "Seoul/Jung",
+          "source_url": "https://en.wikivoyage.org/wiki/Seoul/Jung",
+          "wikidata_url": "https://www.wikidata.org/wiki/Q143437518"
+        },
+        {
+          "name": "DamyangDaebat",
+          "alt_name": "담양대밭",
+          "neighborhood": "Jung",
+          "address": "1F-2F, 39 Myeongdong 9-gil, Jung-gu",
+          "directions": "",
+          "hours": "Daily 11:00-23:00",
+          "price_raw": "",
+          "price_tier": "$",
+          "signature_dish": "Korean restaurant in central Myeongdong serving Damyang-st",
+          "description": "Korean restaurant in central Myeongdong serving Damyang-style charcoal-grilled Hanwoo and pork ribs, galbitang (beef short rib soup), makguksu and bibimbap.",
+          "lat": 37.565546,
+          "lon": 126.984018,
+          "website": "https://maps.google.com/maps?cid=12107959224090930953",
+          "wikidata_qid": "Q143439762",
+          "founded_year": null,
+          "section": "Eat",
+          "style_tags": [
+            "budget",
+            "local"
+          ],
+          "source_page": "Seoul/Jung",
+          "source_url": "https://en.wikivoyage.org/wiki/Seoul/Jung",
+          "wikidata_url": "https://www.wikidata.org/wiki/Q143439762"
         },
         {
           "name": "Gung",

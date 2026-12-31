@@ -13,7 +13,7 @@
 - A4 printable foldable pocket guide + offline city/global pocket passes.
 
 ## City Guides
-- [Seoul (Jongno) (40 spots)](https://leonard1021-bot.github.io/noadbitesatlas/cities/seoul-jongno-zero-ad-local-food-guide.html)
+- [Seoul (Jongno) (42 spots)](https://leonard1021-bot.github.io/noadbitesatlas/cities/seoul-jongno-zero-ad-local-food-guide.html)
 - [Tokyo (Shinjuku) (21 spots)](https://leonard1021-bot.github.io/noadbitesatlas/cities/tokyo-shinjuku-where-locals-eat-guide.html)
 - [Naples (24 spots)](https://leonard1021-bot.github.io/noadbitesatlas/cities/naples-authentic-local-food-no-tourist-traps.html)
 - [Bangkok (37 spots)](https://leonard1021-bot.github.io/noadbitesatlas/cities/bangkok-yaowarat-local-eats-guide.html)
