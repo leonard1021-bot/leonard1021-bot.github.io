@@ -132,14 +132,28 @@
     <!-- Stage 03: Free Mini-Book Email Gate & 7-Point Brand Diagnosis -->
     <section id="free-minibook" class="band band-stone">
       <div class="band-inner" data-reveal>
+        <div id="yt-shorts-bridge" class="yt-shorts-bridge hidden" role="region" aria-label="유튜브 쇼츠 유입 맞춤 안내">
+          <div class="yt-shorts-bridge-copy">
+            <span class="eyebrow" style="margin-bottom:4px;">SHORTS BRIDGE · 방문 경로 연결(에피소드 맞춤)</span>
+            <div id="yt-shorts-bridge-text" class="yt-shorts-bridge-text">쇼츠에서 오셨군요 — 이메일 입력 전 1장 먼저 맛보기로 핵심 기준부터 확인해 보세요.</div>
+          </div>
+          <div class="yt-shorts-bridge-actions">
+            <button type="button" id="btn-yt-bridge-preview" class="btn btn-primary btn-sm">이메일 없이 1장 먼저 맛보기</button>
+            <button type="button" id="btn-yt-bridge-focus" class="btn btn-sm">전체 5장 + PDF 받기</button>
+          </div>
+        </div>
+
         <div id="revisit-banner" class="revisit-banner hidden" role="region" aria-label="직전 열람 복원">
           <div class="revisit-banner-copy">
-            <span class="eyebrow" style="margin-bottom:4px;">WELCOME BACK · SESSION RESTORED</span>
+            <span id="revisit-eyebrow" class="eyebrow" style="margin-bottom:4px;">WELCOME BACK · SESSION RESTORED</span>
             <div id="revisit-summary-text" class="revisit-summary-text">다시 오셨군요 — Vol.0 · Ch.01 이어 읽기</div>
           </div>
           <div class="revisit-banner-actions">
             <button type="button" id="btn-revisit-resume" class="btn btn-primary btn-sm">직전 챕터 이어 읽기</button>
             <button type="button" id="btn-revisit-core" class="btn btn-sm">내 Core 초안 바로 수정</button>
+            <button type="button" id="btn-revisit-optin" class="btn btn-sm hidden">실전 워크북 후속 메일 1클릭 구독 켜기</button>
+            <button type="button" id="btn-revisit-inquiry" class="btn btn-sm hidden" data-open-inquiry="revisit-banner">1:1 스튜디오 적용 진단 요청</button>
+            <a id="btn-revisit-trilogy" class="btn btn-sm hidden" href="#branding-trilogy">3부작 합본 선행 학습($35)</a>
           </div>
         </div>
 
@@ -156,6 +170,32 @@
           <span>실전 브랜딩 워크북·칼럼·상품 안내(광고성 정보 포함) 이메일 수신에 동의합니다 (선택)</span>
         </label>
         <p id="lead-status" class="muted-text" style="margin-top:12px;"></p>
+
+        <div id="vol0-instant-preview" class="vol0-instant-preview">
+          <div class="vol0-instant-bar">
+            <button type="button" id="btn-vol0-instant-toggle" class="btn btn-sm" aria-expanded="false" aria-controls="vol0-instant-panel">이메일 입력 전, Vol.0 핵심 1장 먼저 보기 ›</button>
+            <span class="muted-text" style="font-size:0.82rem;">가입·이메일 입력 없이 10초 만에 핵심 1장을 미리 확인할 수 있습니다.</span>
+          </div>
+          <div id="vol0-instant-panel" class="vol0-instant-panel hidden">
+            <span class="eyebrow" style="margin-bottom:6px;">VOL.0 CHAPTER 01 · 이메일 전 10초 미리보기</span>
+            <h3>로고부터 고치면 100% 실패하는 이유</h3>
+            <p>대부분의 창업자가 사업이 막히거나 매출이 정체될 때 가장 먼저 찾는 것이 로고 리뉴얼과 예쁜 상세페이지입니다. 하지만 중심에 단단한 기준(Core)이 없는 상태에서 포장지만 바꾸면, 고객은 '어디선가 본 것 같은 비싼 복제품'으로 인식하고 3초 만에 이탈합니다.</p>
+            <p style="margin-top:10px;">브랜딩은 예쁜 그림을 그리는 작업이 아니라 '고객이 우리 회사를 경쟁사 대신 선택해야만 하는 단 하나의 이유'를 먼저 고정하는 설계입니다. 겉을 감싸는 디자인(Melt)은 그 다음 순서입니다.</p>
+            <div class="vol0-instant-grid">
+              <div class="vol0-instant-cell">
+                <span class="eyebrow" style="color:var(--ink-muted);margin-bottom:6px;">BEFORE · 300만 원 외주 문장</span>
+                <p>"20년 노하우의 최고급 프리미엄 원두로 고객 만족을 최우선으로 합니다."</p>
+              </div>
+              <div class="vol0-instant-cell is-after">
+                <span class="eyebrow" style="margin-bottom:6px;">AFTER · 3초 Core 1줄</span>
+                <p>"오후 3시 시끄러운 카페에서 집중이 깨지는 1인 기획자가, 소음 차단 창가석으로 2시간 몰입을 끝내는 동네 로스터리."</p>
+              </div>
+            </div>
+            <div class="vol0-instant-footer">
+              <button type="button" id="btn-vol0-instant-cta" class="btn btn-primary btn-sm">나머지 4장 + 내 사업 7문항 진단 + 개인 비밀번호 PDF 소장하기 ›</button>
+            </div>
+          </div>
+        </div>
 
         <div class="diag-wrap">
           <h3>내 사업 브랜딩 막막함 7문항 자가진단</h3>
@@ -220,7 +260,7 @@
             </div>
           </div>
 
-          <div class="reader-unlock-bar">
+          <div id="reader-unlock-bar" class="reader-unlock-bar">
             <input id="unlock-email" class="field-input" type="email" placeholder="구매 시 사용한 이메일 주소" aria-label="구매 이메일" />
             <input id="unlock-key" class="field-input" type="text" placeholder="라이선스 키 입력 (MNC1-... / MNCALL-...)" aria-label="라이선스 키" />
             <button id="btn-unlock-paid" type="button" class="btn btn-dark btn-sm">정품 인증 및 열람</button>
@@ -318,7 +358,10 @@
               <span class="eyebrow">NEXT STEP 01 · FULL TRILOGY</span>
               <h3>Vol.0 무료 미니북으로 감을 잡으셨다면</h3>
               <p class="muted-text">초급(Core)·중급(Melt)·심화(Monolith) 워크시트와 실제 수익 계단 설계도 전체를 지금 1회 결제($35 합본 패스)로 평생 소장하세요.</p>
-              <a class="link-chevron" href="#branding-trilogy">브랜딩 북 3부작 &amp; 합본 패스 보기 <span class="chev" aria-hidden="true">›</span></a>
+              <div class="action-row" style="margin-top:14px;gap:12px;">
+                <a id="reader-next-buy-master" class="btn btn-primary btn-sm" data-checkout="master" href="https://buy.polar.sh/polar_cl_lXMy0xdx9t2OIZIEZeHiIvekdwH4k0HWLmNJT2HtHyd" target="_blank" rel="noopener noreferrer">3권 합본 마스터 패스 ($35)</a>
+                <a class="link-chevron" href="#branding-trilogy">브랜딩 북 3부작 &amp; 합본 패스 보기 <span class="chev" aria-hidden="true">›</span></a>
+              </div>
             </div>
             <div class="split-cell is-mnc">
               <span class="eyebrow">NEXT STEP 02 · 1:1 STUDIO PARTNER</span>
@@ -392,8 +435,9 @@
         <p class="lead-copy">단권 평생 열람 패스 각 $15 (약 20,900원) · 3권 전체 합본 마스터 패스 $35 (약 48,500원 · $10 할인). 정기구독 없는 1회 결제로 보안 웹 리더에서 평생 열람됩니다.</p>
 
         <div class="hairline-grid-4">
-          <div class="tier-cell">
+          <div class="tier-cell" data-tier-card="vol1">
             <div>
+              <div class="tier-rec-badge hidden" data-tier-badge="vol1">내 자가진단 우선 추천</div>
               <div class="tier-tag">VOL.1 · BEGINNER (CORE)</div>
               <h3>초급편: 본질과 한 줄 정의</h3>
               <div class="tier-price">$15 <span class="tier-price-sub">(약 20,900원)</span></div>
@@ -407,11 +451,12 @@
                 <li>06. 1페이지 Core 헌법 워크시트</li>
               </ul>
             </div>
-            <a id="buy-vol1" class="btn" data-checkout="vol1" href="#" target="_blank" rel="noopener noreferrer">초급편 구매하기 ($15)</a>
+            <a id="buy-vol1" class="btn" data-checkout="vol1" href="https://buy.polar.sh/polar_cl_gqDVxuGOsNyvXZLMkGw2pVaPLI2W0x6paElvS3OigqF" target="_blank" rel="noopener noreferrer">초급편 구매하기 ($15)</a>
           </div>
 
-          <div class="tier-cell">
+          <div class="tier-cell" data-tier-card="vol2">
             <div>
+              <div class="tier-rec-badge hidden" data-tier-badge="vol2">내 자가진단 우선 추천</div>
               <div class="tier-tag">VOL.2 · INTERMEDIATE (MELT)</div>
               <h3>중급편: 시각·언어 감각</h3>
               <div class="tier-price">$15 <span class="tier-price-sub">(약 20,900원)</span></div>
@@ -425,11 +470,12 @@
                 <li>06. 비주얼·버벌 디자인 명세 워크시트</li>
               </ul>
             </div>
-            <a id="buy-vol2" class="btn" data-checkout="vol2" href="#" target="_blank" rel="noopener noreferrer">중급편 구매하기 ($15)</a>
+            <a id="buy-vol2" class="btn" data-checkout="vol2" href="https://buy.polar.sh/polar_cl_UMKLQow95xuM3eVlXJ02qb2rebhcjALmKrO7v2XaLC3" target="_blank" rel="noopener noreferrer">중급편 구매하기 ($15)</a>
           </div>
 
-          <div class="tier-cell">
+          <div class="tier-cell" data-tier-card="vol3">
             <div>
+              <div class="tier-rec-badge hidden" data-tier-badge="vol3">내 자가진단 우선 추천</div>
               <div class="tier-tag">VOL.3 · ADVANCED (MONOLITH)</div>
               <h3>심화편: 가격 결정권과 팬덤</h3>
               <div class="tier-price">$15 <span class="tier-price-sub">(약 20,900원)</span></div>
@@ -443,10 +489,10 @@
                 <li>06. 90일 스케일업 마스터플랜</li>
               </ul>
             </div>
-            <a id="buy-vol3" class="btn" data-checkout="vol3" href="#" target="_blank" rel="noopener noreferrer">심화편 구매하기 ($15)</a>
+            <a id="buy-vol3" class="btn" data-checkout="vol3" href="https://buy.polar.sh/polar_cl_TVud2WO0J6SEXJm2w7oempmVVDib6IULxBGpG266eue" target="_blank" rel="noopener noreferrer">심화편 구매하기 ($15)</a>
           </div>
 
-          <div class="tier-cell featured">
+          <div class="tier-cell featured" data-tier-card="master">
             <div>
               <div class="tier-tag">BEST CHOICE · ALL-IN-ONE MASTER</div>
               <h3>초·중·심화 3권 합본 패스</h3>
@@ -458,7 +504,7 @@
                 <li>향후 개정판 챕터 자동 무료 업데이트</li>
               </ul>
             </div>
-            <a id="buy-master" class="btn btn-primary" data-checkout="master" href="#" target="_blank" rel="noopener noreferrer">3권 합본 마스터 패스 ($35)</a>
+            <a id="buy-master" class="btn btn-primary" data-checkout="master" href="https://buy.polar.sh/polar_cl_lXMy0xdx9t2OIZIEZeHiIvekdwH4k0HWLmNJT2HtHyd" target="_blank" rel="noopener noreferrer">3권 합본 마스터 패스 ($35)</a>
           </div>
         </div>
 
@@ -470,15 +516,15 @@
       </div>
     </section>
 
-    <!-- Stage 06: 20 pSEO Branding Articles -->
+    <!-- Stage 06: 40 pSEO Branding Articles -->
     <section class="band band-white">
       <div class="band-inner" data-reveal>
-        <span class="eyebrow">BRANDING ARCHIVE · 20 GUIDES</span>
-        <h2>브랜딩 오해와 해결 칼럼 20선</h2>
-        <p class="lead-copy">창업자와 사장님이 가장 많이 검색하는 브랜딩 고민 20가지를 멜트앤코어의 시선으로 정리했습니다.</p>
+        <span class="eyebrow">BRANDING ARCHIVE · 40 GUIDES</span>
+        <h2>창업자 실전 진단 칼럼 40선</h2>
+        <p class="lead-copy">창업자와 사장님이 가장 많이 검색하는 네이밍·상세페이지·가격·본질 고민을 멜트앤코어의 시선으로 정리했습니다.</p>
         <div id="articles-preview-grid" class="article-grid"></div>
         <div style="margin-top:24px;">
-          <a class="link-chevron" href="./articles/index.html">전체 브랜딩 칼럼 20편 읽기 <span class="chev" aria-hidden="true">›</span></a>
+          <a class="link-chevron" href="./articles/index.html">전체 브랜딩 칼럼 읽기 <span class="chev" aria-hidden="true">›</span></a>
         </div>
       </div>
     </section>
@@ -522,12 +568,48 @@
         </div>
 
         <div style="margin-top:48px;">
+          <span class="eyebrow">FIT BOUNDARY · 서로 결이 맞는지 확인하는 기준</span>
+          <h3 style="font-size:1.45rem;color:#FFFFFF;margin-bottom:6px;">협업 시너지가 나는 대표님과 정중히 사양하는 의뢰</h3>
+          <div class="fit-boundary-grid">
+            <div class="dark-cell fit-cell">
+              <span class="eyebrow">FIT · 함께할 때 성과가 나는 대표님</span>
+              <ul class="toc-mini">
+                <li>제품과 서비스의 본질(Core)을 고객 언어로 분명하게 세우고 싶은 대표님</li>
+                <li>과장 광고나 저가 할인 대신 신뢰와 절제미로 제값을 받고 싶은 팀</li>
+                <li>주간 마일스톤 실물 검수와 솔직한 피드백으로 속도를 맞추실 수 있는 분</li>
+              </ul>
+            </div>
+            <div class="dark-cell fit-cell is-antifit">
+              <span class="eyebrow" style="color:var(--ink-light-muted);">ANTI-FIT · 정중히 사양하는 의뢰</span>
+              <ul class="toc-mini">
+                <li>목적·기준 없이 시안만 여러 개 받아 최저가로 비교하려는 의뢰</li>
+                <li>허위 고객 후기, 가짜 마감 타이머, 근거 없는 정가 할인 배지 제작 요청</li>
+                <li>내부 진단 없이 경쟁사 상세페이지와 문구만 그대로 복제하려는 경우</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div id="partnership-fit-finder" class="fit-finder-box">
+          <span class="eyebrow" style="margin-bottom:6px;">10-SECOND FIT FINDER · 내 병목에 맞는 트랙 찾기</span>
+          <h3 style="font-size:1.25rem;color:#FFFFFF;margin-bottom:6px;">지금 가장 시급한 사업 병목 1가지를 눌러보세요</h3>
+          <p class="muted-text">선택 즉시 아래 추천 트랙 카드가 강조되며 예상 기간과 1주차 착수 산출물을 바로 보여드립니다.</p>
+          <div class="fit-finder-row" role="group" aria-label="사업 병목 선택">
+            <button type="button" class="fit-finder-btn" data-fit-track="track-a">01. 고객이 3초 만에 뭘 파는지 모르고 이탈해요</button>
+            <button type="button" class="fit-finder-btn" data-fit-track="track-b">02. 제품은 좋은데 사이트가 촌스럽고 신뢰가 안 가요</button>
+            <button type="button" class="fit-finder-btn" data-fit-track="track-c">03. 무료 유입부터 유료·고가까지 자동 수익 구조가 없어요</button>
+          </div>
+          <div id="fit-finder-result" class="fit-finder-result hidden"></div>
+        </div>
+
+        <div style="margin-top:48px;">
           <span class="eyebrow">MODULAR TRACKS · 실제 받아보실 결과물과 범위</span>
           <h3 style="font-size:1.45rem;color:#FFFFFF;margin-bottom:6px;">사업 단계에 맞는 3가지 전담 구축 프로젝트 트랙</h3>
           <p class="muted-text">모호한 대행 계약 대신, 기간·실물 결과물·예산 기준을 투명하게 공개합니다.</p>
           <div class="dark-hairline-grid-3">
-            <div class="dark-cell dark-track-cell">
+            <div class="dark-cell dark-track-cell" data-track-card="track-a">
               <div>
+                <div class="tier-rec-badge hidden" data-track-badge="track-a">RECOMMENDED FIT</div>
                 <span class="eyebrow">TRACK A · 1~2주 스프린트</span>
                 <h3>Core 본질 &amp; 3초 카피 스프린트</h3>
                 <div class="track-budget">150만 원 ~ 300만 원 미만</div>
@@ -540,8 +622,9 @@
               </div>
               <button type="button" class="btn btn-sm" data-open-inquiry="track-a" data-preset-track="Core 본질·카피 스프린트" data-preset-budget="150~300만 원 미만 (Core 스프린트)">이 트랙으로 문의하기</button>
             </div>
-            <div class="dark-cell dark-track-cell is-featured">
+            <div class="dark-cell dark-track-cell is-featured" data-track-card="track-b">
               <div>
+                <div class="tier-rec-badge hidden" data-track-badge="track-b">RECOMMENDED FIT</div>
                 <span class="eyebrow">TRACK B · 3~5주 풀 리빌딩</span>
                 <h3>브랜드 BI &amp; Apple·Braun급 웹 아키텍처 리빌딩</h3>
                 <div class="track-budget">300만 원 ~ 700만 원</div>
@@ -554,8 +637,9 @@
               </div>
               <button type="button" class="btn btn-primary btn-sm" data-open-inquiry="track-b" data-preset-track="BI·웹 아키텍처 리빌딩" data-preset-budget="300~700만 원 (BI·웹 리빌딩)">이 트랙으로 문의하기</button>
             </div>
-            <div class="dark-cell dark-track-cell">
+            <div class="dark-cell dark-track-cell" data-track-card="track-c">
               <div>
+                <div class="tier-rec-badge hidden" data-track-badge="track-c">RECOMMENDED FIT</div>
                 <span class="eyebrow">TRACK C · 6주+ 파트너십</span>
                 <h3>컴퍼니빌딩 &amp; 무인 수익 플라이휠 구축</h3>
                 <div class="track-budget">700만 원 이상 / 장기 파트너십</div>
@@ -568,6 +652,17 @@
               <button type="button" class="btn btn-sm" data-open-inquiry="track-c" data-preset-track="컴퍼니빌딩·수익 플라이휠" data-preset-budget="700만 원 이상 (컴퍼니빌딩)">이 트랙으로 문의하기</button>
             </div>
           </div>
+        </div>
+
+        <div id="deliverable-specimen-tabs" class="specimen-wrap">
+          <span class="eyebrow" style="margin-bottom:6px;">SAMPLE OUTPUT · 실제 납품 결과물 미리보기</span>
+          <h3 style="font-size:1.35rem;color:#FFFFFF;margin-bottom:8px;">계약 전, 실제로 손에 쥐게 되는 3종 실물 골격 미리보기</h3>
+          <div class="specimen-tabs-bar" role="tablist" aria-label="납품 결과물 미리보기">
+            <button type="button" class="specimen-tab-btn is-active" role="tab" aria-selected="true" data-specimen="constitution">01. A4 1페이지 브랜드 헌법</button>
+            <button type="button" class="specimen-tab-btn" role="tab" aria-selected="false" data-specimen="wireframe">02. Hook-Core-Proof 와이어프레임</button>
+            <button type="button" class="specimen-tab-btn" role="tab" aria-selected="false" data-specimen="ladder">03. 4단 수익 계단 설계도</button>
+          </div>
+          <div id="deliverable-specimen-panel" class="specimen-panel"></div>
         </div>
 
         <div style="margin-top:48px;">
@@ -652,6 +747,8 @@
         <div class="inquiry-progress-step is-active" data-step-ind="1">STEP 01 · 트랙 및 현황</div>
         <div class="inquiry-progress-step" data-step-ind="2">STEP 02 · 예산 및 연락처</div>
       </div>
+
+      <div id="inquiry-live-brief" class="inquiry-live-brief" aria-live="polite"></div>
 
       <form id="inquiry-form" novalidate>
         <input type="text" id="inq-hp" name="website_hp" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px;opacity:0;" aria-hidden="true" />
@@ -753,7 +850,10 @@
           <div>3) 희망하시는 목표 단가 또는 월 목표</div>
         </div>
 
+        <div id="inquiry-done-summary" class="inquiry-done-summary"></div>
+
         <div style="display:flex;flex-direction:column;gap:8px;margin-top:16px;">
+          <button type="button" id="btn-copy-inquiry-brief" class="btn btn-sm">접수 브리핑 요약 복사하기</button>
           <a id="btn-done-go-vol0" class="btn btn-sm" href="#free-minibook">무료 미니북 Vol.0 먼저 확인하기</a>
           <a id="btn-done-go-trilogy" class="btn btn-primary btn-sm" href="#branding-trilogy">브랜딩 북 3부작($35) 살펴보기</a>
         </div>

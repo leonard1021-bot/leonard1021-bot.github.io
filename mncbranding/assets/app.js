@@ -6,6 +6,142 @@
   var DEVICE_KEY = "mncbranding.device_id.v1";
   var AUTH_KEY = "mncbranding.auth.v1";
   var LEAD_SESSION_KEY = "mncbranding.lead_session.v1";
+  var READER_PREFS_KEY = "mncbranding.reader_prefs.v1";
+  var INQUIRY_DRAFT_KEY = "mncbranding.inquiry_draft.v1";
+
+  var VOLUME_SYLLABUS = {
+    vol1: {
+      badge: "VOL.1 · BEGINNER (CORE)",
+      title: "초급편: 본질과 한 줄 정의",
+      price: "$15 (약 20,900원 · 1회 결제 평생 소장)",
+      chapters: [
+        "01. 브랜드의 출발점은 상품 스펙이 아니라 고객의 결핍이다",
+        "02. 3초 안에 각인되는 One-Line Core 공식",
+        "03. 기억에 남는 네이밍과 태그라인의 대조 구조",
+        "04. 경쟁 없는 시장을 여는 카테고리 재정의 기술",
+        "05. 상세페이지 첫 화면 3문장 Hook-Core-Proof",
+        "06. 1페이지 브랜드 Core 헌법 실전 워크시트",
+      ],
+      deliverables: "3초 한 줄 정의 문장 + 무경쟁 카테고리 이름표 + A4 1페이지 Core 헌법",
+    },
+    vol2: {
+      badge: "VOL.2 · INTERMEDIATE (MELT)",
+      title: "중급편: 시각·언어 감각",
+      price: "$15 (약 20,900원 · 1회 결제 평생 소장)",
+      chapters: [
+        "01. 감각이 왜 가격 프리미엄을 만드는가",
+        "02. Apple × Braun 85:12:3 컬러 황금비와 빼기의 법칙",
+        "03. 유치한 AI 티를 지우는 브랜드 언어 사전",
+        "04. 경계심을 녹이는 1클릭 선체험 Melt Trigger 3단계",
+        "05. 모바일 360px 타이포와 엄지손가락 터치 리듬",
+        "06. 비주얼·버벌 디자인 명세서 실전 워크시트",
+      ],
+      deliverables: "85:12:3 브랜드 컬러 규격 + 금지어/권장어 사전 + 360px 전환 명세서",
+    },
+    vol3: {
+      badge: "VOL.3 · ADVANCED (MONOLITH)",
+      title: "심화편: 가격 결정권과 팬덤",
+      price: "$15 (약 20,900원 · 1회 결제 평생 소장)",
+      chapters: [
+        "01. 할인 쿠폰 없이 제값을 받는 가격 결정권 설계",
+        "02. 스펙을 이기는 창업자의 서사와 브랜드 세계관",
+        "03. 무료 미끼-입문-핵심-고가 4단 수익 계단",
+        "04. 광고비 0원 쇼츠·칼럼 무인 집객 플라이휠",
+        "05. 브랜드 품격을 지키는 금지 헌법 (Anti-Goals)",
+        "06. 90일 무명 사업 스케일업 마스터플랜",
+      ],
+      deliverables: "할인 없는 가격 결정표 + 4단 수익 계단 설계도 + 90일 실행 로드맵",
+    },
+    master: {
+      badge: "BEST CHOICE · ALL-IN-ONE MASTER",
+      title: "초·중·심화 3권 합본 마스터 패스",
+      price: "$35 (단권 3권 $45 대비 $10 즉시 절약)",
+      chapters: [
+        "Vol.1 초급편(Core 본질) 6장 + 워크시트 전편",
+        "Vol.2 중급편(Melt 감각) 6장 + 워크시트 전편",
+        "Vol.3 심화편(Monolith 수익 계단) 6장 + 워크시트 전편",
+        "전용 보안 웹 리더 평생 열람 (최대 2대 기기 지원)",
+        "3중 유출 감식 코드가 적용된 개인 암호화 PDF 3종",
+        "향후 개정판 챕터 및 실전 사례 자동 무료 업데이트",
+      ],
+      deliverables: "Vol.1~3 전권 + 평생 웹 리더 + 개인 암호화 PDF 3종",
+    },
+  };
+
+  var YT_EPISODE_BRIDGE_MAP = {
+    yt_ep01: "[EP.01 쇼츠에서 오셨군요] 로고 300만 원 대신 먼저 확인할 5가지 질문 — 이메일 없이 1장 먼저 맛보기",
+    yt_ep02: "[EP.02 쇼츠에서 오셨군요] 2030 전체 타겟 함정에서 빠져나오는 단 1명 타겟 기준 — 1장 먼저 맛보기",
+    yt_ep03: "[EP.03 쇼츠에서 오셨군요] 돌멩이와 설탕물 대신 페레로 로쉐 2단 구조 세우기 — 1장 먼저 맛보기",
+    yt_ep04: "[EP.04 쇼츠에서 오셨군요] 1등 상세페이지 복붙과 할인 노예 탈출 기준 — 1장 먼저 맛보기",
+    yt_ep05: "[EP.05 쇼츠에서 오셨군요] 회원가입 장벽 대신 1초 만에 실력을 보여주는 구조 — 1장 먼저 맛보기",
+    yt_ep06: "[EP.06 쇼츠에서 오셨군요] 유치한 AI 티와 무지개 색감을 지우는 85:12:3 기준 — 1장 먼저 맛보기",
+    yt_ep07: "[EP.07 쇼츠에서 오셨군요] 상세페이지 첫 3문장 Hook-Core-Proof 공식 — 1장 먼저 맛보기",
+    yt_ep08: "[EP.08 쇼츠에서 오셨군요] 만년 2등 가격표를 벗는 새 카테고리 1번 선언법 — 1장 먼저 맛보기",
+    yt_ep09: "[EP.09 쇼츠에서 오셨군요] 방문자 90% 이탈을 막는 무가입 선체험 흐름 — 1장 먼저 맛보기",
+    yt_ep10: "[EP.10 쇼츠에서 오셨군요] 구독 피로 시대에 첫 유료 결제를 여는 단건 패스 구조 — 1장 먼저 맛보기",
+    yt_ep11: "[EP.11 쇼츠에서 오셨군요] 경쟁사가 6개월 안에 못 베끼는 창업자 서사 짓기 — 1장 먼저 맛보기",
+    yt_ep12: "[EP.12 쇼츠에서 오셨군요] 광고비 수도꼭지 대신 마르지 않는 콘텐츠 우물 파기 — 1장 먼저 맛보기",
+    yt_ep13: "[EP.13 쇼츠에서 오셨군요] 무료 맛보기에서 유료 결제로 이어지는 4단 수익 계단 — 1장 먼저 맛보기",
+    yt_ep14: "[EP.14 쇼츠에서 오셨군요] 브랜드 단가와 품격을 지키는 절대 금지 헌법 — 1장 먼저 맛보기",
+    yt_ep15: "[EP.15 쇼츠에서 오셨군요] 로고부터 고치다 꼬인 브랜딩 순서 3단계 바로잡기 — 1장 먼저 맛보기",
+  };
+
+  var PARTNERSHIP_FIT_MAP = {
+    "track-a": {
+      title: "Track A · Core 본질 & 3초 카피 스프린트",
+      duration: "1~2주",
+      week1: "1주차 착수 산출물: 경쟁 공백 포지셔닝 초안 + 3초 한 줄 정의 3안 + Hook-Core-Proof 도입부",
+      presetTrack: "Core 본질·카피 스프린트",
+      presetBudget: "150~300만 원 미만 (Core 스프린트)",
+    },
+    "track-b": {
+      title: "Track B · 브랜드 BI & Apple·Braun급 웹 아키텍처 리빌딩",
+      duration: "3~5주",
+      week1: "1주차 착수 산출물: 85:12:3 비주얼 규격서 + 첫 화면(Above-the-Fold) 반응형 와이어프레임",
+      presetTrack: "BI·웹 아키텍처 리빌딩",
+      presetBudget: "300~700만 원 (BI·웹 리빌딩)",
+    },
+    "track-c": {
+      title: "Track C · 컴퍼니빌딩 & 무인 수익 플라이휠 구축",
+      duration: "6주+",
+      week1: "1주차 착수 산출물: 4단 수익 계단 아키텍처 + 무료 입구→유료 전환 D1·텔레그램 자동화 청사진",
+      presetTrack: "컴퍼니빌딩·수익 플라이휠",
+      presetBudget: "700만 원 이상 (컴퍼니빌딩)",
+    },
+  };
+
+  var SPECIMEN_DATA = {
+    constitution: {
+      eyebrow: "실물 예시 01 · A4 1페이지 브랜드 헌법",
+      title: "대표와 디자이너가 매번 흔들리지 않게 고정하는 1장 기준서",
+      desc: "어떤 광고 문구를 쓸지, 어떤 시안을 거절할지 3초 만에 판단하는 브랜드 운영 헌법입니다.",
+      items: [
+        { k: "01. 3초 한 줄 정의", v: "[핵심 고객 1명]이 [가장 아픈 상황]일 때 [우리만의 방식]으로 해결하는 브랜드" },
+        { k: "02. 절대 금지 3조", v: "추상 형용사(최고/혁신) 금지 · 근거 없는 상시 할인 배지 금지 · 무지개 색감 금지" },
+        { k: "03. 페레로 로쉐 기준", v: "하단 Core(약속·문제해결·가격구조) × 상단 Melt(85:12:3 절제미·1초 선체험)" },
+      ],
+    },
+    wireframe: {
+      eyebrow: "실물 예시 02 · Hook-Core-Proof 와이어프레임",
+      title: "방문자가 3초 만에 스크롤을 내리게 만드는 첫 화면 설계도",
+      desc: "모바일 360px 기준 시선 흐름과 터치 동선을 1px 직각 그리드로 미리 확정합니다.",
+      items: [
+        { k: "01. HOOK (0~3초)", v: "방문자의 현재 아픔과 비교 기준을 찌르는 단 1줄 헤드라인 + 10초 미리보기" },
+        { k: "02. CORE (3~10초)", v: "경쟁사 대비 달라지는 3가지 구조적 차이 + 무료 자가점검 체험" },
+        { k: "03. PROOF (10초+)", v: "허위 후기 대신 실제 작동 사례 + 24시간 회신 약속 및 다음 행동 버튼" },
+      ],
+    },
+    ladder: {
+      eyebrow: "실물 예시 03 · 4단 수익 계단 설계도",
+      title: "무료로 실력을 증명하고 할인 없이 제값을 받는 수익 연결 구조",
+      desc: "단발성 유입으로 끝나지 않고 무료→소액→합본→1:1 프로젝트까지 자연스럽게 이어집니다.",
+      items: [
+        { k: "01. 입구(무료)", v: "쇼츠/칼럼 유입 -> 가입 없는 10초 체험 & Vol.0 무료 리드 자석" },
+        { k: "02. 검증(소액 단권)", v: "$15 단권 패스로 결제 마찰 제거 후 문제 해결 체감" },
+        { k: "03. 확장(합본·파트너십)", v: "$35 합본 패스 및 1:1 전담 구축 트랙으로 자연스러운 연결" },
+      ],
+    },
+  };
 
   var TIER_META = {
     vol1: {
@@ -91,8 +227,100 @@
     visitedChapters: {},
     fullscreen: false,
     toastTimer: null,
+    syncTimer: null,
+    upsellTab: "master",
     deviceId: getOrCreateDeviceId(),
   };
+
+  function loadReaderPrefs() {
+    try {
+      var raw = JSON.parse(localStorage.getItem(READER_PREFS_KEY) || "null");
+      return raw && typeof raw === "object" ? raw : {};
+    } catch (_) {
+      return {};
+    }
+  }
+
+  function saveReaderPrefs(patch) {
+    var cur = loadReaderPrefs();
+    var next = Object.assign({}, cur, patch || {});
+    try {
+      localStorage.setItem(READER_PREFS_KEY, JSON.stringify(next));
+    } catch (_) {}
+    return next;
+  }
+
+  function resolveSourceTag() {
+    var q = new URLSearchParams(window.location.search || "");
+    return (q.get("src") || q.get("utm_content") || q.get("utm_source") || "direct").trim();
+  }
+
+  function appendCustomerEmailToUrl(baseUrl, email) {
+    var cleanBase = String(baseUrl || "").trim();
+    var cleanEmail = String(email || "").trim();
+    if (!cleanBase || cleanBase === "#" || !cleanEmail || cleanEmail.indexOf("@") === -1) return cleanBase;
+    var sep = cleanBase.indexOf("?") !== -1 ? "&" : "?";
+    return cleanBase + sep + "customer_email=" + encodeURIComponent(cleanEmail);
+  }
+
+  function getActiveLeadEmail() {
+    var sess = loadLeadSession();
+    var unlockEl = $("unlock-email");
+    var leadEl = $("lead-email-input");
+    return (
+      (sess && sess.email) ||
+      (unlockEl && unlockEl.value.trim()) ||
+      (leadEl && leadEl.value.trim()) ||
+      ""
+    );
+  }
+
+  function applyCheckoutEmailPrefill() {
+    if (!CFG.checkout_urls) return;
+    var email = getActiveLeadEmail();
+    document.querySelectorAll("a[data-checkout]").forEach(function (anchor) {
+      var tier = anchor.getAttribute("data-checkout") || "master";
+      var base = CFG.checkout_urls[tier] || CFG.checkout_urls.master || "";
+      if (!base) return;
+      anchor.href = appendCustomerEmailToUrl(base, email);
+    });
+  }
+
+  function updateTrilogyDiagBadge() {
+    var sess = loadLeadSession();
+    var recTier = TIER_META[sess.recTier] ? sess.recTier : "";
+    document.querySelectorAll("[data-tier-card]").forEach(function (card) {
+      var tier = card.getAttribute("data-tier-card") || "";
+      var matched = Boolean(recTier && tier === recTier);
+      card.classList.toggle("is-diag-recommended", matched);
+    });
+    document.querySelectorAll("[data-tier-badge]").forEach(function (badge) {
+      var tier = badge.getAttribute("data-tier-badge") || "";
+      badge.classList.toggle("hidden", !recTier || tier !== recTier);
+    });
+  }
+
+  function syncLeadStateToCloud() {
+    var sess = loadLeadSession();
+    if (!sess.revisitToken) return;
+    if (state.syncTimer) clearTimeout(state.syncTimer);
+    state.syncTimer = setTimeout(function () {
+      var cur = loadLeadSession();
+      if (!cur.revisitToken) return;
+      fetch(API_BASE + "/v1/mnc/lead-state", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        keepalive: true,
+        body: JSON.stringify({
+          revisit_token: cur.revisitToken,
+          chapter_idx: Number(cur.chapterIdx || 0),
+          diag_tier: cur.recTier || "",
+          diag_counts: cur.diagCounts || {},
+          core_draft: cur.coreDraft || {},
+        }),
+      }).catch(function () {});
+    }, 1200);
+  }
 
   function loadLeadSession() {
     try {
@@ -287,29 +515,69 @@
     return html.join("");
   }
 
+  function renderUpsellTabContent(tabKey) {
+    var syl = VOLUME_SYLLABUS[tabKey] || VOLUME_SYLLABUS.master;
+    var targetCheckout = tabKey === "master" ? "master" : tabKey;
+    var rawUrl = (CFG.checkout_urls && CFG.checkout_urls[targetCheckout]) || "#branding-trilogy";
+    var emailUrl = appendCustomerEmailToUrl(rawUrl, getActiveLeadEmail());
+    var chList = syl.chapters.map(function (c) {
+      return "<li>" + esc(c) + "</li>";
+    }).join("");
+    var ctaLabel = tabKey === "master" ? "3권 합본 마스터 패스 열기 ($35 · $10 할인)" : syl.title + " 바로 열기 ($15)";
+    return (
+      '<div style="font-size:0.74rem;letter-spacing:0.1em;color:#D4A378;font-weight:700;">' + esc(syl.badge) + "</div>" +
+      '<div style="font-size:1.05rem;font-weight:800;color:#FFFFFF;margin:4px 0;">' + esc(syl.title) + " · " + esc(syl.price) + "</div>" +
+      '<ul class="toc-mini" style="margin:8px 0 12px;">' + chList + "</ul>" +
+      '<div style="font-size:0.84rem;color:#D4A378;font-weight:600;margin-bottom:12px;">완독 후 손에 남는 결과물: ' + esc(syl.deliverables) + "</div>" +
+      '<a class="btn btn-primary btn-sm" data-checkout="' + esc(targetCheckout) + '" href="' + esc(emailUrl) + '" target="_blank" rel="noopener noreferrer">' + esc(ctaLabel) + "</a>"
+    );
+  }
+
   function renderUpsellBridgeHtml() {
     var sess = loadLeadSession();
     var recTier = TIER_META[sess.recTier] ? sess.recTier : "vol1";
     var meta = TIER_META[recTier];
-    var masterUrl = (CFG.checkout_urls && CFG.checkout_urls.master) || "#branding-trilogy";
-    var recUrl = (CFG.checkout_urls && CFG.checkout_urls[recTier]) || "#branding-trilogy";
+    var masterUrl = appendCustomerEmailToUrl((CFG.checkout_urls && CFG.checkout_urls.master) || "#branding-trilogy", getActiveLeadEmail());
+    var recUrl = appendCustomerEmailToUrl((CFG.checkout_urls && CFG.checkout_urls[recTier]) || "#branding-trilogy", getActiveLeadEmail());
     var artPrefix = getArticleHrefPrefix();
     var artLinks = meta.articles
       .map(function (a) {
         return '<li><a href="' + esc(artPrefix + a.slug) + '">' + esc(a.title) + "</a></li>";
       })
       .join("");
+    var activeTab = VOLUME_SYLLABUS[state.upsellTab] ? state.upsellTab : "master";
+    var coreWho = sess.coreDraft && sess.coreDraft.who ? String(sess.coreDraft.who).trim() : "";
+    var contextNote = coreWho
+      ? "저장된 핵심 고객 초안 [" + coreWho + "] 기준 · "
+      : "";
+    var diagNote = sess.checkedCount ? "자가진단 " + sess.checkedCount + "/7 해당 · " : "";
+    var tabsHtml = [
+      { k: "vol1", lbl: "Vol.1 초급($15)" },
+      { k: "vol2", lbl: "Vol.2 중급($15)" },
+      { k: "vol3", lbl: "Vol.3 심화($15)" },
+      { k: "master", lbl: "3권 합본 BEST($35)" },
+    ].map(function (t) {
+      var cls = t.k === activeTab ? "upsell-tab-btn is-active" : "upsell-tab-btn";
+      return '<button type="button" class="' + cls + '" data-upsell-tab="' + t.k + '">' + esc(t.lbl) + "</button>";
+    }).join("");
 
     return (
-      '<div class="upsell-bridge">' +
-      '<span class="eyebrow">NEXT STEP · PERSONALIZED TRILOGY BRIDGE</span>' +
+      '<div id="upsell-bridge-card" class="upsell-bridge">' +
+      '<span class="eyebrow">NEXT STEP · 무료 맛보기 후 전체 열기</span>' +
       '<h3 style="font-size:1.25rem;margin-bottom:8px;">무료 미니북 완독자 맞춤 안내 — 추천 우선순위: ' + esc(meta.label) + "</h3>" +
-      "<p>" + esc(meta.bottleneck) + " 먼저 아래 <strong>3초 한 줄 Core 조립기</strong>에서 우리 사업 문장을 뽑아보신 뒤, 해당 권수 워크시트($15) 또는 3권 합본 마스터 패스($35 · $10 할인)로 평생 남는 브랜드 헌법을 완성하세요.</p>" +
+      "<p>" + esc(contextNote + diagNote + meta.bottleneck) + " 단권 3권($45) 대비 <strong>$10 즉시 절약되는 3권 합본($35)</strong>으로 전권 워크시트를 평생 소장하세요.</p>" +
+      '<div class="upsell-compare-tabs" role="tablist" aria-label="브랜딩 북 3권 비교">' + tabsHtml + "</div>" +
+      '<div id="upsell-tab-panel" class="upsell-tab-panel">' + renderUpsellTabContent(activeTab) + "</div>" +
+      '<div class="upsell-trust-strip">' +
+      "<span>01. Polar 단건 결제 (정기구독 없음)</span>" +
+      "<span>02. MNC1-/MNCALL- 키 복사</span>" +
+      "<span>03. 1줄 붙여넣기 후 최대 2대 기기 평생 열람</span>" +
+      "</div>" +
       '<div style="margin:14px 0 4px;padding:12px 14px;background:#161618;border-left:2px solid #9E6B43;">' +
       '<div style="font-size:0.76rem;color:#D4A378;font-weight:700;margin-bottom:6px;">내 진단(' + esc(meta.shortLabel) + ') 연동 추천 칼럼 2편</div>' +
       '<ul style="margin:0;padding-left:18px;font-size:0.86rem;display:flex;flex-direction:column;gap:4px;">' + artLinks + "</ul></div>" +
       '<div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:16px;">' +
-      '<a class="btn btn-primary" data-checkout="master" href="' + esc(masterUrl) + '" target="_blank" rel="noopener noreferrer">3권 합본 마스터 패스 열기 ($35 · $10 할인)</a>' +
+      '<a class="btn btn-primary" data-checkout="master" href="' + esc(masterUrl) + '" target="_blank" rel="noopener noreferrer">합본으로 한 번에 완성하기 ($35 · $10 할인)</a>' +
       '<a class="btn" style="background:#1C1C1E;color:#FFFFFF;border-color:#3A3834;" data-checkout="' + esc(recTier) + '" href="' + esc(recUrl) + '" target="_blank" rel="noopener noreferrer">' + esc(meta.shortLabel) + ' 추천권 바로 열기 ($15)</a>' +
       '<a class="btn" style="background:transparent;color:#FFFFFF;border-color:rgba(255,255,255,0.28);" href="#core-builder">3초 한 줄 Core 조립하기</a>' +
       '<button type="button" class="btn" style="background:transparent;color:#D4A378;border-color:rgba(212,163,120,0.45);" data-open-inquiry="upsell-bridge">1:1 스튜디오 직접 진단 요청</button>' +
@@ -330,6 +598,7 @@
     if (state.chapterIdx >= chapters.length) state.chapterIdx = Math.max(0, chapters.length - 1);
 
     state.visitedChapters[book.id + ":" + state.chapterIdx] = true;
+    saveReaderPrefs({ visitedChapters: state.visitedChapters });
     var visitedCount = chapters.filter(function (_c, idx) {
       return Boolean(state.visitedChapters[book.id + ":" + idx]);
     }).length;
@@ -387,14 +656,34 @@
       if (box) box.innerHTML = pageHtml;
       if (navBar) {
         navBar.classList.remove("hidden");
+        var isLastChap = state.chapterIdx >= chapters.length - 1;
         if ($("btn-prev-chapter")) $("btn-prev-chapter").disabled = state.chapterIdx <= 0;
-        if ($("btn-next-chapter")) $("btn-next-chapter").disabled = state.chapterIdx >= chapters.length - 1;
+        var nextBtn = $("btn-next-chapter");
+        if (nextBtn) {
+          nextBtn.disabled = false;
+          if (isLastChap) {
+            if (book.id === "vol0") {
+              nextBtn.textContent = "완독 완료 · 내 맞춤 3부작 확인하기 ›";
+              nextBtn.setAttribute("data-complete-action", "upsell");
+            } else if (book.id === "vol3") {
+              nextBtn.textContent = "1:1 스튜디오 협업 점검하기 ›";
+              nextBtn.setAttribute("data-complete-action", "inquiry");
+            } else {
+              nextBtn.textContent = "다음 권으로 이어 읽기 ›";
+              nextBtn.setAttribute("data-complete-action", "next-vol");
+            }
+          } else {
+            nextBtn.textContent = "다음 챕터 ›";
+            nextBtn.removeAttribute("data-complete-action");
+          }
+        }
         if ($("reader-page-indicator")) {
           $("reader-page-indicator").textContent =
             "PAGE " + String(state.chapterIdx + 1).padStart(2, "0") + " / " + String(chapters.length).padStart(2, "0");
         }
       }
     }
+    applyCheckoutEmailPrefill();
   }
 
   function renderBook(book, wm, pdfSec, shouldUnfold, initialChapterIdx) {
@@ -425,22 +714,29 @@
     if (!emptyEl) return;
     emptyEl.classList.remove("hidden");
     var info = TEASERS[vol] || TEASERS.vol1;
-    var buyUrl = (CFG.checkout_urls && CFG.checkout_urls[vol]) || "#";
-    var masterUrl = (CFG.checkout_urls && CFG.checkout_urls.master) || "#";
+    var syl = VOLUME_SYLLABUS[vol] || VOLUME_SYLLABUS.vol1;
+    var buyUrl = appendCustomerEmailToUrl((CFG.checkout_urls && CFG.checkout_urls[vol]) || "#", getActiveLeadEmail());
+    var masterUrl = appendCustomerEmailToUrl((CFG.checkout_urls && CFG.checkout_urls.master) || "#", getActiveLeadEmail());
+    var chHtml = syl.chapters.map(function (c) {
+      return "<li>" + esc(c) + "</li>";
+    }).join("");
     emptyEl.innerHTML =
       '<div style="padding:16px 4px;">' +
       '<div class="teaser-fade-box">' +
       '<span class="eyebrow">' + esc(info.badge) + "</span>" +
       "<h2>" + esc(info.title) + "</h2>" +
       '<p style="margin:10px 0;">' + esc(info.teaser) + "</p>" +
+      '<div style="margin:14px 0;padding:12px 14px;background:#FFFFFF;border:1px solid rgba(29,29,31,0.12);">' +
+      '<strong style="font-size:0.82rem;color:#1D1D1F;display:block;margin-bottom:6px;">공개 6장 목차 미리보기</strong>' +
+      '<ul style="margin:0;padding-left:18px;font-size:0.84rem;color:#6E6E73;line-height:1.65;">' + chHtml + "</ul></div>" +
       '<p style="font-size:0.9rem;font-weight:700;color:#9E6B43;margin:0;">' + esc(info.outcome) + "</p>" +
       '<div class="teaser-fade-mask"></div>' +
       "</div>" +
       '<div style="text-align:center;padding:8px 12px 24px;">' +
-      '<p class="muted-text" style="max-width:540px;margin:0 auto 18px;">유료 권 전체 본문과 실전 워크시트는 보안 정책상 서버에만 보관됩니다. 결제 완료 후 이메일로 발송되는 라이선스 키를 위 입력창에 넣으시면 1초 만에 열람됩니다.</p>' +
+      '<p class="muted-text" style="max-width:560px;margin:0 auto 14px;">정품 소장자 전용 보안 열람 구간입니다. 회원가입 없이 1초 라이선스 키 열람(최대 2대 기기) + 개인 암호화 PDF 소장이 즉시 연결됩니다.</p>' +
       '<div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap;">' +
       '<a class="btn btn-dark" data-checkout="' + esc(vol) + '" href="' + esc(buyUrl) + '" target="_blank" rel="noopener noreferrer">이 권 정품 패스 구매하고 전문 읽기 ($15)</a>' +
-      '<a class="btn btn-primary" data-checkout="master" href="' + esc(masterUrl) + '" target="_blank" rel="noopener noreferrer">초·중·심화 3권 합본으로 전권 열기 ($35)</a>' +
+      '<a class="btn btn-primary" data-checkout="master" href="' + esc(masterUrl) + '" target="_blank" rel="noopener noreferrer">초·중·심화 3권 합본으로 전권 열기 ($35 · $10 절약)</a>' +
       "</div></div></div>";
   }
 
@@ -464,16 +760,100 @@
     var summaryEl = $("revisit-summary-text");
     if (!banner || !summaryEl) return;
     var sess = loadLeadSession();
-    if (!sess.email && !sess.revisitToken && !sess.coreDraft && !sess.recTier) {
+    var hasPaidAuth = false;
+    try {
+      var authSaved = JSON.parse(localStorage.getItem(AUTH_KEY) || "null");
+      hasPaidAuth = Boolean(authSaved && authSaved.key);
+    } catch (_) {}
+
+    if (!sess.email && !sess.revisitToken && !sess.coreDraft && !sess.recTier && !hasPaidAuth) {
       banner.classList.add("hidden");
       return;
     }
-    var chNum = String((Number(sess.chapterIdx) || 0) + 1).padStart(2, "0");
-    var recLabel = (TIER_META[sess.recTier] && TIER_META[sess.recTier].shortLabel) || "Vol.1 초급";
-    var parts = ["다시 오셨군요 — Vol.0 · Ch." + chNum + " 이어 읽기"];
-    if (sess.recTier) parts.push("내 진단 추천: " + recLabel);
-    summaryEl.textContent = parts.join(" · ");
+
+    var stage = sess.convertedStage || (hasPaidAuth ? "PAID" : "LEAD");
+    if (hasPaidAuth && stage !== "PAID") stage = "PAID";
+
+    var eyebrowEl = $("revisit-eyebrow");
+    var resumeBtn = $("btn-revisit-resume");
+    var coreBtn = $("btn-revisit-core");
+    var optinBtn = $("btn-revisit-optin");
+    var inquiryBtn = $("btn-revisit-inquiry");
+    var trilogyBtn = $("btn-revisit-trilogy");
+
+    if (stage === "PAID") {
+      if (eyebrowEl) eyebrowEl.textContent = "VERIFIED OWNER · 정품 독자 환영";
+      summaryEl.textContent = "정품 독자님 환영합니다 — Vol.1~3 전체 워크시트 열람 가능";
+      if (resumeBtn) {
+        resumeBtn.textContent = "보안 북 리더에서 유료 권 열기";
+        resumeBtn.classList.remove("hidden");
+      }
+      if (coreBtn) coreBtn.classList.add("hidden");
+      if (optinBtn) optinBtn.classList.add("hidden");
+      if (inquiryBtn) inquiryBtn.classList.remove("hidden");
+      if (trilogyBtn) trilogyBtn.classList.add("hidden");
+    } else if (stage === "INQUIRY") {
+      if (eyebrowEl) eyebrowEl.textContent = "PARTNERSHIP DESK · 접수 검토 중";
+      summaryEl.textContent = "협업 문의가 접수되어 총괄 디렉터가 검토 중입니다";
+      if (resumeBtn) {
+        resumeBtn.textContent = "Vol.0 / Core 초안 확인";
+        resumeBtn.classList.remove("hidden");
+      }
+      if (coreBtn) coreBtn.classList.add("hidden");
+      if (optinBtn) optinBtn.classList.add("hidden");
+      if (inquiryBtn) inquiryBtn.classList.add("hidden");
+      if (trilogyBtn) trilogyBtn.classList.remove("hidden");
+    } else {
+      if (eyebrowEl) eyebrowEl.textContent = "WELCOME BACK · SESSION RESTORED";
+      var chNum = String((Number(sess.chapterIdx) || 0) + 1).padStart(2, "0");
+      var recLabel = (TIER_META[sess.recTier] && TIER_META[sess.recTier].shortLabel) || "Vol.1 초급";
+      var parts = ["다시 오셨군요 — Vol.0 · Ch." + chNum + " 이어 읽기"];
+      if (sess.recTier) parts.push("내 진단 추천: " + recLabel);
+      summaryEl.textContent = parts.join(" · ");
+      if (resumeBtn) {
+        resumeBtn.textContent = "직전 챕터 이어 읽기";
+        resumeBtn.classList.remove("hidden");
+      }
+      if (coreBtn) coreBtn.classList.remove("hidden");
+      if (optinBtn) {
+        optinBtn.classList.toggle("hidden", Boolean(sess.marketingOptIn) || !sess.revisitToken);
+      }
+      if (inquiryBtn) inquiryBtn.classList.add("hidden");
+      if (trilogyBtn) trilogyBtn.classList.add("hidden");
+    }
     banner.classList.remove("hidden");
+  }
+
+  function applyDiagCountsToDom(diagCounts, skipSync) {
+    var list = $("diag-list");
+    if (!list || !diagCounts || typeof diagCounts !== "object") return;
+    var rem = {
+      vol1: Number(diagCounts.vol1 || 0),
+      vol2: Number(diagCounts.vol2 || 0),
+      vol3: Number(diagCounts.vol3 || 0),
+    };
+    list.querySelectorAll("input[type=checkbox]").forEach(function (cb) {
+      var t = cb.getAttribute("data-tier");
+      if (rem[t] > 0) {
+        cb.checked = true;
+        rem[t] -= 1;
+      } else {
+        cb.checked = false;
+      }
+    });
+    if (typeof window.__mncRenderDiagSummary === "function") {
+      window.__mncRenderDiagSummary(Boolean(skipSync));
+    }
+  }
+
+  function applyCoreDraftToDom(coreDraft, skipSync) {
+    if (!coreDraft || typeof coreDraft !== "object") return;
+    if ($("core-who") && coreDraft.who !== undefined) $("core-who").value = String(coreDraft.who || "");
+    if ($("core-pain") && coreDraft.pain !== undefined) $("core-pain").value = String(coreDraft.pain || "");
+    if ($("core-how") && coreDraft.how !== undefined) $("core-how").value = String(coreDraft.how || "");
+    if (typeof window.__mncRefreshCorePreview === "function") {
+      window.__mncRefreshCorePreview(Boolean(skipSync), coreDraft.sample);
+    }
   }
 
   function restoreFromRevisitToken(token, opts) {
@@ -493,13 +873,40 @@
         }
         var sess = loadLeadSession();
         var recTier = res.data.diag_tier || sess.recTier || "";
-        var savedChapter = Number(sess.chapterIdx) || 0;
+        var savedChapter =
+          typeof res.data.last_chapter_idx === "number" && res.data.last_chapter_idx > 0
+            ? res.data.last_chapter_idx
+            : (Number(sess.chapterIdx) || 0);
+        var mergedCore = res.data.core_draft && (res.data.core_draft.who || res.data.core_draft.pain || res.data.core_draft.how)
+          ? res.data.core_draft
+          : sess.coreDraft;
+        var mergedCounts = res.data.diag_counts && typeof res.data.diag_counts === "object"
+          ? res.data.diag_counts
+          : sess.diagCounts;
+        var checkedTotal = mergedCounts
+          ? Number(mergedCounts.vol1 || 0) + Number(mergedCounts.vol2 || 0) + Number(mergedCounts.vol3 || 0)
+          : Number(sess.checkedCount || 0);
+
         saveLeadSession({
           email: res.data.email,
           vol: "vol0",
+          chapterIdx: savedChapter,
           revisitToken: res.data.revisit_token || token,
           recTier: recTier,
+          diagCounts: mergedCounts || {},
+          checkedCount: checkedTotal,
+          coreDraft: mergedCore || undefined,
+          marketingOptIn: Boolean(res.data.marketing_opt_in),
+          convertedStage: String(res.data.converted_stage || sess.convertedStage || "LEAD"),
+          revisitCount: Number(res.data.revisit_count || 0),
         });
+
+        if (mergedCounts) applyDiagCountsToDom(mergedCounts, true);
+        if (mergedCore) applyCoreDraftToDom(mergedCore, true);
+        updateTrilogyDiagBadge();
+        applyCheckoutEmailPrefill();
+        if (typeof window.__mncRefreshInquiryBrief === "function") window.__mncRefreshInquiryBrief();
+
         state.booksCache.vol0 = res.data.book;
         if ($("lead-email-input") && !$("lead-email-input").value) $("lead-email-input").value = res.data.email;
         if ($("unlock-email") && !$("unlock-email").value) $("unlock-email").value = res.data.email;
@@ -508,7 +915,10 @@
         renderRevisitBanner();
         track("revisit_return");
         if (statusEl) statusEl.textContent = "복원 완료 (" + res.data.email + "). 직전 읽던 챕터부터 이어서 열람됩니다.";
-        if (opts && opts.scrollToReader && $("secure-book-reader")) {
+        if (opts && opts.optinHint && $("btn-revisit-optin") && !$("btn-revisit-optin").classList.contains("hidden")) {
+          $("btn-revisit-optin").classList.add("is-optin-highlighted");
+          if ($("revisit-banner")) $("revisit-banner").scrollIntoView({ behavior: "smooth", block: "center" });
+        } else if (opts && opts.scrollToReader && $("secure-book-reader")) {
           $("secure-book-reader").scrollIntoView({ behavior: "smooth", block: "start" });
         }
       })
@@ -528,10 +938,12 @@
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({
         email: email,
-        source: source || "web",
+        source: source || resolveSourceTag() || "web",
         marketing_opt_in: marketingOptIn,
         diag_tier: sess.recTier || "",
         diag_count: Number(sess.checkedCount || 0),
+        diag_counts: sess.diagCounts || {},
+        core_draft: sess.coreDraft || {},
       }),
     })
       .then(function (r) { return r.json().then(function (d) { return { ok: r.ok, data: d }; }); })
@@ -545,15 +957,18 @@
         saveLeadSession({
           email: email,
           vol: "vol0",
-          chapterIdx: 0,
+          chapterIdx: Number(res.data.last_chapter_idx || 0),
           revisitToken: res.data.revisit_token || sess.revisitToken || "",
+          marketingOptIn: Boolean(res.data.marketing_opt_in),
+          convertedStage: String(res.data.converted_stage || sess.convertedStage || "LEAD"),
         });
+        applyCheckoutEmailPrefill();
         setActiveVolButton("vol0");
-        renderBook(res.data.book, res.data.watermark, res.data.pdf_security, true, 0);
+        renderBook(res.data.book, res.data.watermark, res.data.pdf_security, true, Number(res.data.last_chapter_idx || 0));
         renderRevisitBanner();
         if (statusEl) statusEl.textContent = "인증 완료. 전용 북 리더가 펼쳐지며 무료 미니북(Vol.0)이 열렸습니다.";
         track("tool_run");
-        $("secure-book-reader").scrollIntoView({ behavior: "smooth", block: "start" });
+        if ($("secure-book-reader")) $("secure-book-reader").scrollIntoView({ behavior: "smooth", block: "start" });
         if (res.data.pdf_security && res.data.pdf_security.mailer_ready) {
           buildAndDispatchPdf(false);
         }
@@ -585,10 +1000,17 @@
         try {
           localStorage.setItem(AUTH_KEY, JSON.stringify({ email: email, key: key }));
         } catch (_) {}
+        saveLeadSession({ email: email, convertedStage: "PAID" });
+        applyCheckoutEmailPrefill();
+        renderRevisitBanner();
         state.booksCache[targetVol] = res.data.book;
         setActiveVolButton(targetVol);
         renderBook(res.data.book, res.data.watermark, res.data.pdf_security, true);
-        showToast("정품 인증 완료. 전용 북 리더가 열렸습니다.");
+        var isMasterKey = (res.data.allowed_volumes && res.data.allowed_volumes.length === 3) || String(key || "").toUpperCase().indexOf("MNCALL") === 0;
+        if (isMasterKey && $("reader-auth-badge")) {
+          $("reader-auth-badge").textContent = "합본 마스터 인증됨 — Vol.1·2·3 자유 열람 (" + email + ")";
+        }
+        showToast(isMasterKey ? "합본 마스터 인증됨 — Vol.1·2·3 자유 열람이 열렸습니다." : "정품 인증 완료. 전용 북 리더가 열렸습니다.");
         if (res.data.pdf_security && res.data.pdf_security.mailer_ready) {
           buildAndDispatchPdf(false);
         }
@@ -602,7 +1024,8 @@
     var list = $("diag-list");
     var out = $("diag-result");
     if (!list || !out) return;
-    list.addEventListener("change", function () {
+
+    function computeAndRender(skipSync) {
       var counts = { vol1: 0, vol2: 0, vol3: 0 };
       list.querySelectorAll("input[type=checkbox]:checked").forEach(function (cb) {
         var t = cb.getAttribute("data-tier");
@@ -612,7 +1035,10 @@
       if (total === 0) {
         out.innerHTML = "";
         saveLeadSession({ checkedCount: 0, diagCounts: counts, recTier: "" });
+        updateTrilogyDiagBadge();
         renderRevisitBanner();
+        if (typeof window.__mncRefreshInquiryBrief === "function") window.__mncRefreshInquiryBrief();
+        if (!skipSync) syncLeadStateToCloud();
         return;
       }
       var recTier = "vol1";
@@ -624,13 +1050,15 @@
       var meta = TIER_META[recTier];
       var recLabel = meta.label;
       saveLeadSession({ checkedCount: total, diagCounts: counts, recTier: recTier });
+      updateTrilogyDiagBadge();
       renderRevisitBanner();
+      if (typeof window.__mncRefreshInquiryBrief === "function") window.__mncRefreshInquiryBrief();
       if (state.currentBook && state.currentBook.id === "vol0") {
         renderBookSpread(null);
       }
 
-      var recUrl = (CFG.checkout_urls && CFG.checkout_urls[recTier]) || "#branding-trilogy";
-      var masterUrl = (CFG.checkout_urls && CFG.checkout_urls.master) || "#branding-trilogy";
+      var recUrl = appendCustomerEmailToUrl((CFG.checkout_urls && CFG.checkout_urls[recTier]) || "#branding-trilogy", getActiveLeadEmail());
+      var masterUrl = appendCustomerEmailToUrl((CFG.checkout_urls && CFG.checkout_urls.master) || "#branding-trilogy", getActiveLeadEmail());
       var artPrefix = getArticleHrefPrefix();
       var artLinks = meta.articles
         .map(function (a) {
@@ -652,7 +1080,17 @@
         '<a class="btn btn-primary btn-sm" data-checkout="master" href="' + esc(masterUrl) + '" target="_blank" rel="noopener noreferrer">3권 합본 ($35)</a>' +
         highIntentBtn +
         "</div></div>";
-    });
+      if (!skipSync) syncLeadStateToCloud();
+    }
+
+    window.__mncRenderDiagSummary = computeAndRender;
+    list.addEventListener("change", function () { computeAndRender(false); });
+    var initSess = loadLeadSession();
+    if (initSess.diagCounts && initSess.checkedCount) {
+      applyDiagCountsToDom(initSess.diagCounts, true);
+    } else {
+      updateTrilogyDiagBadge();
+    }
   }
 
   function setupCoreBuilder() {
@@ -677,7 +1115,10 @@
       return w + "이(가) " + p + " 상황일 때, " + h + "으로 단번에 끝내는 브랜드";
     }
 
-    function updatePreview(skipSave) {
+    function updatePreview(skipSave, sampleOverride) {
+      if (sampleOverride && CORE_SAMPLES[sampleOverride]) {
+        activeSample = sampleOverride;
+      }
       var who = whoEl.value.trim();
       var pain = painEl.value.trim();
       var how = howEl.value.trim();
@@ -689,12 +1130,15 @@
           coreDraft: { who: who, pain: pain, how: how, sample: activeSample },
         });
         renderRevisitBanner();
+        if (typeof window.__mncRefreshInquiryBrief === "function") window.__mncRefreshInquiryBrief();
+        syncLeadStateToCloud();
       }
       if (who && pain && how && !trackedBuilt) {
         trackedBuilt = true;
         track("core_draft_built");
       }
     }
+    window.__mncRefreshCorePreview = updatePreview;
 
     var sess = loadLeadSession();
     if (sess.coreDraft) {
@@ -779,7 +1223,7 @@
 
     var coreTrilogy = $("btn-core-trilogy");
     if (coreTrilogy && CFG.checkout_urls && CFG.checkout_urls.master) {
-      coreTrilogy.href = CFG.checkout_urls.master;
+      coreTrilogy.href = appendCustomerEmailToUrl(CFG.checkout_urls.master, getActiveLeadEmail());
       coreTrilogy.target = "_blank";
       coreTrilogy.rel = "noopener noreferrer";
       coreTrilogy.setAttribute("data-checkout", "master");
@@ -865,6 +1309,203 @@
     els.forEach(function (el) { obs.observe(el); });
   }
 
+  function setupShortsBridgeAndInstantPreview() {
+    var bridge = $("yt-shorts-bridge");
+    var bridgeText = $("yt-shorts-bridge-text");
+    var srcTag = resolveSourceTag().toLowerCase();
+    if (bridge && bridgeText && YT_EPISODE_BRIDGE_MAP[srcTag]) {
+      bridgeText.textContent = YT_EPISODE_BRIDGE_MAP[srcTag];
+      bridge.classList.remove("hidden");
+    }
+
+    var toggleBtn = $("btn-vol0-instant-toggle");
+    var panel = $("vol0-instant-panel");
+    var trackedPreview = false;
+
+    function openInstantPanel() {
+      if (!panel) return;
+      panel.classList.remove("hidden");
+      if (toggleBtn) {
+        toggleBtn.setAttribute("aria-expanded", "true");
+        toggleBtn.textContent = "미리보기 닫기";
+      }
+      if (!trackedPreview) {
+        trackedPreview = true;
+        track("tool_run");
+      }
+    }
+
+    if (toggleBtn && panel) {
+      toggleBtn.addEventListener("click", function () {
+        var isHidden = panel.classList.contains("hidden");
+        if (isHidden) {
+          openInstantPanel();
+        } else {
+          panel.classList.add("hidden");
+          toggleBtn.setAttribute("aria-expanded", "false");
+          toggleBtn.textContent = "이메일 입력 전, Vol.0 핵심 1장 먼저 보기 ›";
+        }
+      });
+    }
+
+    if ($("btn-yt-bridge-preview")) {
+      $("btn-yt-bridge-preview").addEventListener("click", function () {
+        openInstantPanel();
+        if (panel) panel.scrollIntoView({ behavior: "smooth", block: "center" });
+      });
+    }
+
+    if ($("btn-yt-bridge-focus")) {
+      $("btn-yt-bridge-focus").addEventListener("click", function () {
+        if ($("lead-form")) $("lead-form").scrollIntoView({ behavior: "smooth", block: "center" });
+        if ($("lead-email-input")) $("lead-email-input").focus();
+      });
+    }
+
+    if ($("btn-vol0-instant-cta")) {
+      $("btn-vol0-instant-cta").addEventListener("click", function () {
+        if ($("lead-form")) $("lead-form").scrollIntoView({ behavior: "smooth", block: "center" });
+        if ($("lead-email-input")) $("lead-email-input").focus();
+      });
+    }
+  }
+
+  function setupPartnershipExtras() {
+    var fitRoot = $("partnership-fit-finder");
+    var fitResult = $("fit-finder-result");
+    if (fitRoot && fitResult) {
+      fitRoot.querySelectorAll("[data-fit-track]").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          var key = btn.getAttribute("data-fit-track") || "track-a";
+          var info = PARTNERSHIP_FIT_MAP[key];
+          if (!info) return;
+          fitRoot.querySelectorAll("[data-fit-track]").forEach(function (b) {
+            b.classList.toggle("is-active", b.getAttribute("data-fit-track") === key);
+          });
+          document.querySelectorAll("[data-track-card]").forEach(function (card) {
+            card.classList.toggle("is-recommended-fit", card.getAttribute("data-track-card") === key);
+          });
+          document.querySelectorAll("[data-track-badge]").forEach(function (badge) {
+            badge.classList.toggle("hidden", badge.getAttribute("data-track-badge") !== key);
+          });
+          fitResult.innerHTML =
+            '<div style="flex:1 1 320px;">' +
+            '<div style="font-size:0.74rem;letter-spacing:0.1em;color:#D4A378;font-weight:700;">RECOMMENDED FIT · 예상 기간 ' + esc(info.duration) + "</div>" +
+            '<strong style="display:block;color:#FFFFFF;font-size:1.02rem;margin:4px 0;">' + esc(info.title) + "</strong>" +
+            '<div class="muted-text">' + esc(info.week1) + "</div></div>" +
+            '<button type="button" class="btn btn-primary btn-sm" data-open-inquiry="' + esc(key) + '" data-preset-track="' + esc(info.presetTrack) + '" data-preset-budget="' + esc(info.presetBudget) + '">이 트랙으로 바로 문의하기</button>';
+          fitResult.classList.remove("hidden");
+        });
+      });
+    }
+
+    var specWrap = $("deliverable-specimen-tabs");
+    var specPanel = $("deliverable-specimen-panel");
+    if (specWrap && specPanel) {
+      function renderSpecimen(key) {
+        var data = SPECIMEN_DATA[key] || SPECIMEN_DATA.constitution;
+        specWrap.querySelectorAll("[data-specimen]").forEach(function (b) {
+          var active = b.getAttribute("data-specimen") === key;
+          b.classList.toggle("is-active", active);
+          b.setAttribute("aria-selected", active ? "true" : "false");
+        });
+        var cells = data.items.map(function (it) {
+          return '<div class="specimen-kv"><strong>' + esc(it.k) + '</strong><span style="color:#E5E5E7;">' + esc(it.v) + "</span></div>";
+        }).join("");
+        specPanel.innerHTML =
+          '<span class="eyebrow" style="margin-bottom:4px;">' + esc(data.eyebrow) + "</span>" +
+          '<h4 style="color:#FFFFFF;font-size:1.1rem;margin:0 0 6px;">' + esc(data.title) + "</h4>" +
+          '<p class="muted-text">' + esc(data.desc) + "</p>" +
+          '<div class="specimen-grid">' + cells + "</div>";
+      }
+      specWrap.querySelectorAll("[data-specimen]").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          renderSpecimen(btn.getAttribute("data-specimen") || "constitution");
+        });
+      });
+      renderSpecimen("constitution");
+    }
+  }
+
+  function setupClinicWidget() {
+    var root = document.querySelector("[data-clinic-widget]") || $("clinic-widget");
+    if (!root) return;
+    var inputEl = root.querySelector("[data-clinic-input]") || $("clinic-input");
+    var runBtn = root.querySelector("[data-clinic-run]") || $("btn-clinic-run");
+    var outEl = root.querySelector("[data-clinic-result]") || $("clinic-result");
+    if (!inputEl || !outEl) return;
+
+    var CLINIC_SAMPLES = {
+      naming: "100% 리얼 제주감귤 수제청",
+      copy: "저희 브랜드는 최고의 프리미엄 원료를 사용하여 혁신적인 품질을 제공합니다",
+      discount: "원가 59,000원 -> 오늘만 무조건 50% 특가 29,500원",
+    };
+
+    function analyzeText(raw) {
+      var text = String(raw || "").trim();
+      if (!text) {
+        outEl.innerHTML = '<div class="clinic-result-box"><strong>문장이나 브랜드명을 먼저 입력하거나 위 샘플 버튼을 눌러보세요.</strong></div>';
+        return;
+      }
+      var alerts = [];
+      var fixes = [];
+      if (/100%|리얼|수제|제주|원조|명품/.test(text) && text.length <= 28) {
+        alerts.push("특허청에서 '누구나 쓰는 평범한 단어'라며 거절하는 이유(성질표시·지명·일반명사 결합)에 해당할 위험이 높습니다.");
+        fixes.push("지명·재료명 앞에 상반된 조어나 고객 결과 키워드를 붙여 키프리스 무료 조회부터 확인하세요.");
+      }
+      if (/저희|당사|최고|프리미엄|혁신|정성/.test(text)) {
+        alerts.push("공급자 주어('저희')와 추상 형용사('최고/프리미엄/혁신적')가 포함되어 방문자가 3초 안에 이탈할 가능성이 큽니다.");
+        fixes.push("주어를 '고객의 아픈 순간'으로 바꾸고 Hook-Core-Proof 3문장 구조로 교체하세요.");
+      }
+      if (/원가|특가|무조건|50%|할인|오늘만/.test(text)) {
+        alerts.push("근거 없는 상시 정가 할인은 표시광고법 위반 위험과 '원래 싼 제품'이라는 신뢰 하락을 부릅니다.");
+        fixes.push("단품 할인 대신 비교 기준 가격 세우기(세트 구성)와 환불 보장으로 가격 저항을 낮추세요.");
+      }
+      if (!alerts.length) {
+        alerts.push("치명적 금기어는 감지되지 않았습니다. 이제 '누가 + 언제 + 어떻게' 3초 한 줄 구조를 더 날카롭게 다듬어 보세요.");
+        fixes.push("고객이 실제로 검색하는 구체적 상황 동사를 첫 8자 안에 배치하면 체류 시간이 올라갑니다.");
+      }
+      var summaryTxt = "[멜트앤코어 10초 클리닉 진단]\n입력: " + text + "\n진단: " + alerts.join(" ") + "\n처방: " + fixes.join(" ");
+      outEl.innerHTML =
+        '<div class="clinic-result-box">' +
+        '<strong style="display:block;color:#9E6B43;margin-bottom:6px;">10초 브라우저 자가점검 결과 (서버 전송 0%)</strong>' +
+        '<p style="margin:0 0 8px;">' + esc(alerts.join(" ")) + "</p>" +
+        '<p style="margin:0 0 12px;font-weight:600;">처방: ' + esc(fixes.join(" ")) + "</p>" +
+        '<button type="button" class="btn btn-sm" data-clinic-copy>진단 결과 요약 복사</button>' +
+        "</div>";
+      var copyBtn = outEl.querySelector("[data-clinic-copy]");
+      if (copyBtn) {
+        copyBtn.addEventListener("click", function () {
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(summaryTxt).then(function () {
+              showToast("진단 결과 요약이 클립보드에 복사되었습니다.");
+            }).catch(function () {});
+          }
+        });
+      }
+      track("tool_run");
+    }
+
+    root.querySelectorAll("[data-clinic-sample]").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var key = btn.getAttribute("data-clinic-sample") || "";
+        if (CLINIC_SAMPLES[key]) {
+          inputEl.value = CLINIC_SAMPLES[key];
+          root.querySelectorAll("[data-clinic-sample]").forEach(function (b) {
+            b.classList.toggle("is-active", b.getAttribute("data-clinic-sample") === key);
+          });
+          analyzeText(inputEl.value);
+        }
+      });
+    });
+
+    if (runBtn) {
+      runBtn.addEventListener("click", function () {
+        analyzeText(inputEl.value);
+      });
+    }
+  }
+
   function setupInquiryDrawer() {
     var backdrop = $("inquiry-backdrop");
     var closeBtn = $("btn-close-inquiry");
@@ -880,6 +1521,8 @@
     var stepInd2 = backdrop.querySelector('[data-step-ind="2"]');
     var nextBtn = $("btn-inquiry-next");
     var prevBtn = $("btn-inquiry-prev");
+    var liveBriefEl = $("inquiry-live-brief");
+    var lastDoneSummary = "";
 
     var drawerState = {
       step: 1,
@@ -889,6 +1532,34 @@
       timeline: "즉시(2주 내)",
     };
 
+    function loadInquiryDraft() {
+      try {
+        var raw = JSON.parse(localStorage.getItem(INQUIRY_DRAFT_KEY) || "null");
+        return raw && typeof raw === "object" ? raw : null;
+      } catch (_) {
+        return null;
+      }
+    }
+
+    function saveInquiryDraft() {
+      try {
+        localStorage.setItem(
+          INQUIRY_DRAFT_KEY,
+          JSON.stringify({
+            step: drawerState.step,
+            track: drawerState.track,
+            stage: drawerState.stage,
+            budget: drawerState.budget,
+            timeline: drawerState.timeline,
+            url: ($("inq-url") && $("inq-url").value) || "",
+            name: ($("inq-name") && $("inq-name").value) || "",
+            contact: ($("inq-contact") && $("inq-contact").value) || "",
+            message: ($("inq-message") && $("inq-message").value) || "",
+          })
+        );
+      } catch (_) {}
+    }
+
     function syncChipGroup(attr, value) {
       backdrop.querySelectorAll("[" + attr + "]").forEach(function (btn) {
         var matched = btn.getAttribute(attr) === value;
@@ -896,6 +1567,25 @@
         btn.setAttribute("aria-pressed", matched ? "true" : "false");
       });
     }
+
+    function renderLiveBrief() {
+      if (!liveBriefEl) return;
+      var sess = loadLeadSession();
+      var core = sess.coreDraft || {};
+      var coreSummary = core.who || core.pain || core.how
+        ? [core.who || "-", core.pain || "-", core.how || "-"].join(" / ")
+        : "작성 전 (무료 미니북 하단에서 조립 가능)";
+      var diagSummary = sess.checkedCount
+        ? sess.checkedCount + "/7 해당 · 우선 추천 " + ((TIER_META[sess.recTier] && TIER_META[sess.recTier].shortLabel) || "Vol.1")
+        : "미진단";
+      liveBriefEl.innerHTML =
+        "<strong>10초 사전 브리핑 요약 (문의 접수 시 자동 첨부)</strong>" +
+        "<div>선택 트랙: " + esc(drawerState.track) + " · 단계: " + esc(drawerState.stage) + "</div>" +
+        "<div>예산/일정: " + esc(($("inq-budget") && $("inq-budget").value) || drawerState.budget) + " · " + esc(drawerState.timeline) + "</div>" +
+        "<div>연동된 3초 Core 초안: " + esc(coreSummary) + "</div>" +
+        "<div>연동된 자가진단: " + esc(diagSummary) + "</div>";
+    }
+    window.__mncRefreshInquiryBrief = renderLiveBrief;
 
     function setStep(num) {
       drawerState.step = num === 2 ? 2 : 1;
@@ -905,13 +1595,15 @@
       if (stepInd1) stepInd1.classList.toggle("is-active", drawerState.step === 1);
       if (stepInd2) stepInd2.classList.toggle("is-active", drawerState.step === 2);
       if (statusEl) statusEl.textContent = "";
+      saveInquiryDraft();
+      renderLiveBrief();
     }
 
-    function applyPreset(trigger) {
-      if (!trigger) return;
-      var ctx = trigger.getAttribute("data-open-inquiry") || "";
-      var presetTrack = trigger.getAttribute("data-preset-track") || "";
-      var presetBudget = trigger.getAttribute("data-preset-budget") || "";
+    function applyPreset(trigger, directOpts) {
+      var ctx = (trigger && trigger.getAttribute("data-open-inquiry")) || (directOpts && directOpts.track) || "";
+      var presetTrack = (trigger && trigger.getAttribute("data-preset-track")) || "";
+      var presetBudget = (trigger && trigger.getAttribute("data-preset-budget")) || "";
+      var presetStage = (directOpts && directOpts.stage) || "";
       if (!presetTrack) {
         if (ctx === "track-a") presetTrack = "Core 본질·카피 스프린트";
         else if (ctx === "track-b") presetTrack = "BI·웹 아키텍처 리빌딩";
@@ -928,18 +1620,52 @@
         syncChipGroup("data-track-chip", presetTrack);
       }
       if ($("inq-type")) $("inq-type").value = drawerState.track;
+      if (presetStage) {
+        drawerState.stage = presetStage;
+        syncChipGroup("data-stage-chip", presetStage);
+      }
       if (presetBudget) {
         drawerState.budget = presetBudget;
         syncChipGroup("data-budget-tier", presetBudget);
       }
       if ($("inq-budget")) $("inq-budget").value = drawerState.budget;
+      renderLiveBrief();
     }
 
-    function openDrawer(trigger) {
+    var savedDraft = loadInquiryDraft();
+    if (savedDraft) {
+      if (savedDraft.track) drawerState.track = savedDraft.track;
+      if (savedDraft.stage) drawerState.stage = savedDraft.stage;
+      if (savedDraft.budget) drawerState.budget = savedDraft.budget;
+      if (savedDraft.timeline) drawerState.timeline = savedDraft.timeline;
+      if (savedDraft.step === 2) drawerState.step = 2;
+      syncChipGroup("data-track-chip", drawerState.track);
+      syncChipGroup("data-stage-chip", drawerState.stage);
+      syncChipGroup("data-budget-tier", drawerState.budget);
+      syncChipGroup("data-timeline-chip", drawerState.timeline);
+      if ($("inq-type")) $("inq-type").value = drawerState.track;
+      if ($("inq-budget")) $("inq-budget").value = drawerState.budget;
+      if ($("inq-url") && savedDraft.url) $("inq-url").value = savedDraft.url;
+      if ($("inq-name") && savedDraft.name) $("inq-name").value = savedDraft.name;
+      if ($("inq-contact") && savedDraft.contact) $("inq-contact").value = savedDraft.contact;
+      if ($("inq-message") && savedDraft.message) $("inq-message").value = savedDraft.message;
+    }
+    var sessInit = loadLeadSession();
+    if ($("inq-contact") && !$("inq-contact").value && sessInit.email) {
+      $("inq-contact").value = sessInit.email;
+    }
+    renderLiveBrief();
+
+    function openDrawer(trigger, directOpts) {
       if (doneCard) doneCard.classList.add("hidden");
       form.classList.remove("hidden");
-      setStep(1);
-      applyPreset(trigger);
+      setStep(drawerState.step || 1);
+      if (trigger || directOpts) {
+        setStep(1);
+        applyPreset(trigger, directOpts);
+      } else {
+        renderLiveBrief();
+      }
       backdrop.classList.add("is-open");
       backdrop.setAttribute("aria-hidden", "false");
       track("inquiry_open");
@@ -959,6 +1685,8 @@
         drawerState.track = btn.getAttribute("data-track-chip") || "";
         syncChipGroup("data-track-chip", drawerState.track);
         if ($("inq-type")) $("inq-type").value = drawerState.track;
+        saveInquiryDraft();
+        renderLiveBrief();
       });
     });
 
@@ -966,6 +1694,8 @@
       btn.addEventListener("click", function () {
         drawerState.stage = btn.getAttribute("data-stage-chip") || "";
         syncChipGroup("data-stage-chip", drawerState.stage);
+        saveInquiryDraft();
+        renderLiveBrief();
       });
     });
 
@@ -974,6 +1704,8 @@
         drawerState.budget = btn.getAttribute("data-budget-tier") || "";
         syncChipGroup("data-budget-tier", drawerState.budget);
         if ($("inq-budget")) $("inq-budget").value = drawerState.budget;
+        saveInquiryDraft();
+        renderLiveBrief();
       });
     });
 
@@ -981,7 +1713,19 @@
       btn.addEventListener("click", function () {
         drawerState.timeline = btn.getAttribute("data-timeline-chip") || "";
         syncChipGroup("data-timeline-chip", drawerState.timeline);
+        saveInquiryDraft();
+        renderLiveBrief();
       });
+    });
+
+    ["inq-url", "inq-budget", "inq-name", "inq-contact", "inq-message"].forEach(function (fid) {
+      var el = $(fid);
+      if (el) {
+        el.addEventListener("input", function () {
+          saveInquiryDraft();
+          renderLiveBrief();
+        });
+      }
     });
 
     if (nextBtn) {
@@ -1000,7 +1744,7 @@
       var trigger = e.target && e.target.closest ? e.target.closest("[data-open-inquiry]") : null;
       if (trigger) {
         e.preventDefault();
-        openDrawer(trigger);
+        openDrawer(trigger, null);
       }
     });
 
@@ -1017,6 +1761,19 @@
     }
     if ($("btn-done-go-trilogy")) {
       $("btn-done-go-trilogy").addEventListener("click", function () { closeDrawer(); });
+    }
+    if ($("btn-copy-inquiry-brief")) {
+      $("btn-copy-inquiry-brief").addEventListener("click", function () {
+        var txt = lastDoneSummary || ($("inquiry-done-summary") && $("inquiry-done-summary").textContent) || "";
+        if (!txt) return;
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(txt).then(function () {
+            showToast("접수 브리핑 요약이 클립보드에 복사되었습니다.");
+          }).catch(function () {
+            showToast("요약 문장을 직접 선택해 복사해 주세요.");
+          });
+        }
+      });
     }
 
     form.addEventListener("submit", function (e) {
@@ -1057,6 +1814,14 @@
       if (sess.checkedCount) {
         prefixes.push("[자가진단: " + sess.checkedCount + "/7 · 추천 " + (sess.recTier || "vol1") + "]");
       }
+      if (sess.coreDraft && (sess.coreDraft.who || sess.coreDraft.pain || sess.coreDraft.how)) {
+        prefixes.push(
+          "[3초 Core 초안: " +
+            (sess.coreDraft.who || "-") + " / " +
+            (sess.coreDraft.pain || "-") + " / " +
+            (sess.coreDraft.how || "-") + "]"
+        );
+      }
       var combinedMessage = (prefixes.length ? prefixes.join("\n") + "\n" : "") + rawMessage;
       combinedMessage = combinedMessage.slice(0, 2000);
 
@@ -1084,8 +1849,24 @@
             return;
           }
           track("inquiry_submit");
-          if ($("inquiry-done-code")) {
-            $("inquiry-done-code").textContent = String(res.data.inquiry_code || "INQ-CONFIRMED");
+          var code = String(res.data.inquiry_code || "INQ-CONFIRMED");
+          if ($("inquiry-done-code")) $("inquiry-done-code").textContent = code;
+          lastDoneSummary =
+            "[MELT & CORE 협업 문의 접수 요약]\n" +
+            "접수번호: " + code + "\n" +
+            "트랙: " + inquiryType + "\n" +
+            "예산/일정: " + budgetTimeline + "\n" +
+            "성함/회사: " + name + "\n" +
+            "연락처: " + contact + "\n" +
+            "과제: " + rawMessage;
+          if ($("inquiry-done-summary")) $("inquiry-done-summary").textContent = lastDoneSummary;
+          try {
+            localStorage.removeItem(INQUIRY_DRAFT_KEY);
+          } catch (_) {}
+          var curSess = loadLeadSession();
+          if (curSess.convertedStage !== "PAID") {
+            saveLeadSession({ convertedStage: "INQUIRY" });
+            renderRevisitBanner();
           }
           form.reset();
           form.classList.add("hidden");
@@ -1099,12 +1880,7 @@
   }
 
   document.addEventListener("DOMContentLoaded", function () {
-    if (CFG.checkout_urls) {
-      if ($("buy-vol1")) $("buy-vol1").href = CFG.checkout_urls.vol1;
-      if ($("buy-vol2")) $("buy-vol2").href = CFG.checkout_urls.vol2;
-      if ($("buy-vol3")) $("buy-vol3").href = CFG.checkout_urls.vol3;
-      if ($("buy-master")) $("buy-master").href = CFG.checkout_urls.master;
-    }
+    applyCheckoutEmailPrefill();
 
     document.addEventListener("click", function (e) {
       var target = e.target && e.target.closest ? e.target.closest("[data-checkout]") : null;
@@ -1116,54 +1892,130 @@
       }
     });
 
+    var prefs = loadReaderPrefs();
+    if (prefs.paperTheme && $("reader-shell")) {
+      $("reader-shell").classList.remove("theme-paper", "theme-white", "theme-night");
+      $("reader-shell").classList.add(prefs.paperTheme);
+      state.paperTheme = prefs.paperTheme;
+      document.querySelectorAll("[data-paper-theme]").forEach(function (b) {
+        b.classList.toggle("is-active", b.getAttribute("data-paper-theme") === prefs.paperTheme);
+      });
+    }
+    if (prefs.fontSize && $("reader-viewport")) {
+      $("reader-viewport").classList.remove("font-sm", "font-md", "font-lg");
+      $("reader-viewport").classList.add(prefs.fontSize);
+      document.querySelectorAll("[data-font]").forEach(function (b) {
+        b.classList.toggle("is-active", b.getAttribute("data-font") === prefs.fontSize);
+      });
+    }
+    if (prefs.viewMode === "paged" || prefs.viewMode === "scroll") {
+      state.viewMode = prefs.viewMode;
+      document.querySelectorAll("[data-view-mode]").forEach(function (b) {
+        b.classList.toggle("is-active", b.getAttribute("data-view-mode") === state.viewMode);
+      });
+    }
+    if (prefs.visitedChapters && typeof prefs.visitedChapters === "object") {
+      state.visitedChapters = prefs.visitedChapters;
+    }
+
+    setupShortsBridgeAndInstantPreview();
     setupDiagnosis();
     setupCoreBuilder();
     setupSecurityGuards();
     renderArticlesPreview();
     setupRevealChoreography();
+    setupPartnershipExtras();
+    setupClinicWidget();
     setupInquiryDrawer();
     renderRevisitBanner();
 
+    var hasSavedAuth = false;
     try {
       var saved = JSON.parse(localStorage.getItem(AUTH_KEY) || "null");
       if (saved && saved.email && saved.key) {
+        hasSavedAuth = true;
         if ($("unlock-email")) $("unlock-email").value = saved.email;
         if ($("unlock-key")) $("unlock-key").value = saved.key;
       }
     } catch (_) {}
 
     var q = new URLSearchParams(window.location.search);
-    if (q.get("checkout") === "success") {
-      if ($("checkout-success-banner")) $("checkout-success-banner").classList.remove("hidden");
-      if ($("secure-book-reader")) $("secure-book-reader").scrollIntoView({ behavior: "smooth" });
-      if ($("unlock-key")) $("unlock-key").focus();
-    }
-
     var revisitParam = q.get("revisit");
+    var checkoutParam = q.get("checkout");
     var stepParam = q.get("step");
     var openParam = q.get("open");
+    var trackParam = q.get("track");
+    var stageParam = q.get("stage");
+    var optinHintParam = q.get("optin_hint");
+    var painParam = q.get("pain");
+
     if (revisitParam) {
       restoreFromRevisitToken(revisitParam, {
-        scrollToReader: stepParam !== "d2" && window.location.hash !== "#core-builder" && openParam !== "inquiry",
+        scrollToReader: checkoutParam !== "success" && stepParam !== "d2" && window.location.hash !== "#core-builder" && openParam !== "inquiry",
+        optinHint: optinHintParam === "1",
       });
     }
-    if (stepParam === "d2" || window.location.hash === "#core-builder") {
+
+    if (checkoutParam === "success") {
+      if ($("checkout-success-banner")) $("checkout-success-banner").classList.remove("hidden");
+      if ($("reader-unlock-bar")) $("reader-unlock-bar").classList.add("is-highlighted");
+      var sessEmail = loadLeadSession().email || "";
+      if (!hasSavedAuth && sessEmail && $("unlock-email") && !$("unlock-email").value) {
+        $("unlock-email").value = sessEmail;
+      }
+      var qVol = (q.get("vol") || "").toLowerCase();
+      if (["vol1", "vol2", "vol3"].indexOf(qVol) !== -1) {
+        setActiveVolButton(qVol);
+      }
+      var qKey = (q.get("license_key") || "").trim();
+      if (qKey && $("unlock-key") && !$("unlock-key").value) {
+        $("unlock-key").value = qKey;
+      }
+      if ($("secure-book-reader")) $("secure-book-reader").scrollIntoView({ behavior: "smooth" });
+      if ($("unlock-key")) $("unlock-key").focus();
+    } else if (openParam === "inquiry" && typeof window.__mncOpenInquiryDrawer === "function") {
+      setTimeout(function () {
+        window.__mncOpenInquiryDrawer(null, { track: trackParam || "", stage: stageParam || "" });
+      }, 180);
+    } else if (stepParam === "d2" || window.location.hash === "#core-builder") {
       if ($("core-builder")) {
         setTimeout(function () {
           $("core-builder").scrollIntoView({ behavior: "smooth", block: "start" });
         }, 120);
       }
-    }
-    if (openParam === "inquiry" && typeof window.__mncOpenInquiryDrawer === "function") {
-      setTimeout(function () {
-        window.__mncOpenInquiryDrawer(null);
-      }, 180);
+    } else if (optinHintParam === "1" && !revisitParam) {
+      if ($("btn-revisit-optin") && !$("btn-revisit-optin").classList.contains("hidden")) {
+        $("btn-revisit-optin").classList.add("is-optin-highlighted");
+      }
+      if ($("revisit-banner")) $("revisit-banner").scrollIntoView({ behavior: "smooth", block: "center" });
+    } else if (painParam && $("diag-list")) {
+      var painTierMap = { naming_trademark: "vol1", detail_copy: "vol2", pricing_margin: "vol3", core_execution: "vol1" };
+      var targetPainTier = painTierMap[painParam] || "";
+      if (targetPainTier) {
+        $("diag-list").querySelectorAll('input[data-tier="' + targetPainTier + '"]').forEach(function (cb) {
+          cb.checked = true;
+        });
+        if (typeof window.__mncRenderDiagSummary === "function") window.__mncRenderDiagSummary(true);
+      }
+      $("diag-list").scrollIntoView({ behavior: "smooth", block: "center" });
     }
 
     if ($("btn-revisit-resume")) {
       $("btn-revisit-resume").addEventListener("click", function () {
         var sess = loadLeadSession();
         var chIdx = Number(sess.chapterIdx) || 0;
+        if (sess.convertedStage === "PAID" && (state.booksCache.vol1 || state.booksCache.vol2 || state.booksCache.vol3)) {
+          var paidVol = state.booksCache.vol1 ? "vol1" : (state.booksCache.vol2 ? "vol2" : "vol3");
+          setActiveVolButton(paidVol);
+          renderBook(state.booksCache[paidVol], state.watermark, state.pdfSecurity, true, 0);
+          if ($("secure-book-reader")) $("secure-book-reader").scrollIntoView({ behavior: "smooth", block: "start" });
+          return;
+        }
+        if (sess.convertedStage === "PAID" && $("unlock-email") && $("unlock-email").value && $("unlock-key") && $("unlock-key").value) {
+          unlockPaidVolume("vol1", $("unlock-email").value.trim(), $("unlock-key").value.trim());
+          if ($("secure-book-reader")) $("secure-book-reader").scrollIntoView({ behavior: "smooth", block: "start" });
+          return;
+        }
         if (state.booksCache.vol0) {
           setActiveVolButton("vol0");
           renderBook(state.booksCache.vol0, state.watermark, state.pdfSecurity, true, chIdx);
@@ -1185,12 +2037,41 @@
       });
     }
 
+    if ($("btn-revisit-optin")) {
+      $("btn-revisit-optin").addEventListener("click", function () {
+        var sess = loadLeadSession();
+        if (!sess.revisitToken) return;
+        var optBtn = $("btn-revisit-optin");
+        optBtn.disabled = true;
+        fetch(API_BASE + "/v1/mnc/optin-upgrade", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ revisit_token: sess.revisitToken }),
+        })
+          .then(function (r) { return r.json().then(function (d) { return { ok: r.ok, data: d }; }); })
+          .then(function (res) {
+            optBtn.disabled = false;
+            if (!res.ok || !res.data.ok) {
+              showToast("구독 설정 변경 중 오류가 발생했습니다.");
+              return;
+            }
+            saveLeadSession({ marketingOptIn: true });
+            renderRevisitBanner();
+            showToast("실전 워크북·칼럼 후속 안내 구독이 켜졌습니다.");
+          })
+          .catch(function () {
+            optBtn.disabled = false;
+            showToast("네트워크 지연으로 다시 시도해 주세요.");
+          });
+      });
+    }
+
     var leadForm = $("lead-form");
     if (leadForm) {
       leadForm.addEventListener("submit", function (e) {
         e.preventDefault();
         var em = ($("lead-email-input").value || "").trim();
-        var src = q.get("utm_source") || "direct";
+        var src = resolveSourceTag() || "direct";
         openFreeMiniBook(em, src);
       });
     }
@@ -1212,7 +2093,7 @@
           return;
         }
         if (vol === "vol0") {
-          $("free-minibook").scrollIntoView({ behavior: "smooth" });
+          if ($("free-minibook")) $("free-minibook").scrollIntoView({ behavior: "smooth" });
           return;
         }
         var em = ($("unlock-email").value || "").trim();
@@ -1232,6 +2113,7 @@
         if (!vp) return;
         vp.classList.remove("font-sm", "font-md", "font-lg");
         vp.classList.add(cls);
+        saveReaderPrefs({ fontSize: cls });
         document.querySelectorAll("[data-font]").forEach(function (b) {
           b.classList.toggle("is-active", b.getAttribute("data-font") === cls);
         });
@@ -1241,6 +2123,7 @@
     document.querySelectorAll("[data-view-mode]").forEach(function (btn) {
       btn.addEventListener("click", function () {
         state.viewMode = btn.getAttribute("data-view-mode") || "paged";
+        saveReaderPrefs({ viewMode: state.viewMode });
         document.querySelectorAll("[data-view-mode]").forEach(function (b) {
           b.classList.toggle("is-active", b.getAttribute("data-view-mode") === state.viewMode);
         });
@@ -1256,6 +2139,7 @@
         shell.classList.remove("theme-paper", "theme-white", "theme-night");
         shell.classList.add(th);
         state.paperTheme = th;
+        saveReaderPrefs({ paperTheme: th });
         document.querySelectorAll("[data-paper-theme]").forEach(function (b) {
           b.classList.toggle("is-active", b.getAttribute("data-paper-theme") === th);
         });
@@ -1277,16 +2161,35 @@
           saveLeadSession({ chapterIdx: state.chapterIdx });
           renderRevisitBanner();
           renderBookSpread("prev");
+          syncLeadStateToCloud();
         }
       });
     }
     if ($("btn-next-chapter")) {
       $("btn-next-chapter").addEventListener("click", function () {
+        var btn = $("btn-next-chapter");
+        var action = btn.getAttribute("data-complete-action");
+        if (action === "upsell") {
+          var bridge = $("upsell-bridge-card") || document.querySelector(".upsell-bridge");
+          if (bridge) bridge.scrollIntoView({ behavior: "smooth", block: "center" });
+          return;
+        }
+        if (action === "next-vol" && state.currentBook) {
+          var nextVol = state.currentBook.id === "vol1" ? "vol2" : "vol3";
+          var targetBtn = document.querySelector('[data-vol="' + nextVol + '"]');
+          if (targetBtn) targetBtn.click();
+          return;
+        }
+        if (action === "inquiry" && typeof window.__mncOpenInquiryDrawer === "function") {
+          window.__mncOpenInquiryDrawer(null, { track: "track-c" });
+          return;
+        }
         if (state.currentBook && state.chapterIdx < (state.currentBook.chapters || []).length - 1) {
           state.chapterIdx += 1;
           saveLeadSession({ chapterIdx: state.chapterIdx });
           renderRevisitBanner();
           renderBookSpread("next");
+          syncLeadStateToCloud();
         }
       });
     }
@@ -1302,15 +2205,29 @@
           saveLeadSession({ chapterIdx: state.chapterIdx });
           renderRevisitBanner();
           if (state.viewMode === "scroll") state.viewMode = "paged";
+          saveReaderPrefs({ viewMode: state.viewMode });
           document.querySelectorAll("[data-view-mode]").forEach(function (b) {
             b.classList.toggle("is-active", b.getAttribute("data-view-mode") === state.viewMode);
           });
           renderBookSpread(dir);
+          syncLeadStateToCloud();
         }
       });
     }
 
     if ($("reader-content")) {
+      $("reader-content").addEventListener("click", function (e) {
+        var tabBtn = e.target && e.target.closest ? e.target.closest("[data-upsell-tab]") : null;
+        if (tabBtn) {
+          var key = tabBtn.getAttribute("data-upsell-tab") || "master";
+          state.upsellTab = key;
+          $("reader-content").querySelectorAll("[data-upsell-tab]").forEach(function (b) {
+            b.classList.toggle("is-active", b.getAttribute("data-upsell-tab") === key);
+          });
+          var panel = $("upsell-tab-panel");
+          if (panel) panel.innerHTML = renderUpsellTabContent(key);
+        }
+      });
       $("reader-content").addEventListener("change", function (e) {
         var inp = e.target && e.target.matches && e.target.matches("[data-chk-key]") ? e.target : null;
         if (!inp) return;
@@ -1347,11 +2264,13 @@
         saveLeadSession({ chapterIdx: state.chapterIdx });
         renderRevisitBanner();
         renderBookSpread("next");
+        syncLeadStateToCloud();
       } else if (e.key === "ArrowLeft" && state.chapterIdx > 0) {
         state.chapterIdx -= 1;
         saveLeadSession({ chapterIdx: state.chapterIdx });
         renderRevisitBanner();
         renderBookSpread("prev");
+        syncLeadStateToCloud();
       } else if (e.key === "Escape" && state.fullscreen) {
         state.fullscreen = false;
         document.body.classList.remove("reader-fullscreen");

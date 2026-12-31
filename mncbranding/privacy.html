@@ -75,6 +75,7 @@
         <div class="inquiry-progress-step is-active" data-step-ind="1">STEP 01 · 트랙 및 현황</div>
         <div class="inquiry-progress-step" data-step-ind="2">STEP 02 · 예산 및 연락처</div>
       </div>
+      <div id="inquiry-live-brief" class="inquiry-live-brief" aria-live="polite"></div>
       <form id="inquiry-form" novalidate>
         <input type="text" id="inq-hp" name="website_hp" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px;opacity:0;" aria-hidden="true" />
         <div data-inquiry-step="1">
@@ -160,7 +161,9 @@
           <div>2) 고객에게 가장 많이 받는 질문 1가지</div>
           <div>3) 희망하시는 목표 단가 또는 월 목표</div>
         </div>
+        <div id="inquiry-done-summary" class="inquiry-done-summary"></div>
         <div style="display:flex;flex-direction:column;gap:8px;margin-top:16px;">
+          <button type="button" id="btn-copy-inquiry-brief" class="btn btn-sm">접수 브리핑 요약 복사하기</button>
           <a id="btn-done-go-vol0" class="btn btn-sm" href="./index.html#free-minibook">무료 미니북 Vol.0 먼저 확인하기</a>
           <a id="btn-done-go-trilogy" class="btn btn-primary btn-sm" href="./index.html#branding-trilogy">브랜딩 북 3부작($35) 살펴보기</a>
         </div>

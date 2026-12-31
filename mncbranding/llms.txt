@@ -1,35 +1,55 @@
-# MELT & CORE LAB — 공식 브랜딩 북 스튜디오
+# MELT & CORE LAB — 공식 브랜딩 북 스튜디오 (mncbranding)
 
-> 흔들리지 않는 비즈니스의 핵(Core) 위에 감각(Melt)을 입히는 멜트앤코어 공식 브랜딩 북 스튜디오. 3초 Core 조립기, Vol.0 무료 미니북, 재방문 복원, 2단계 스마트 자격심사 전역 문의 드로어, $15 단권/$35 브랜딩 북 3부작 보안 웹 리더를 제공합니다.
+> 흔들리지 않는 비즈니스의 핵(Core) 위에 감각(Melt)을 입히는 멜트앤코어 공식 브랜딩 북 스튜디오. 소상공인·1인기업·스마트스토어 셀러를 위한 무료 10초 클리닉, Vol.0 10초 미리보기·무료 미니북, 40편 실전 진단 칼럼, Vol.1~3($15/$35) 보안 웹 리더, Track A/B/C(150만~700만 원+) 전담 구축을 제공합니다.
 
-## Core Capabilities & Offers
-- Free 3-Second Core Builder & Vol.0 Free Minibook: https://leonard1021-bot.github.io/mncbranding/
-- Brand Trilogy Single Volume ($15 each) & Master 3-Volume Pass ($35): https://buy.polar.sh/polar_cl_lXMy0xdx9t2OIZIEZeHiIvekdwH4k0HWLmNJT2HtHyd
-- B2B / Brand Consulting 2-Step Qualification Inquiry Drawer: Available globally across all 25 public pages.
+## 핵심 무료 진단 & 선체험 도구 (로그인·서버 전송 0%)
+- **무료 10초 클리닉 (`#clinic-widget`)**: 브랜드명, 상세페이지 첫 줄, 가격 문구를 입력하면 브라우저 안에서 즉시 3초 이탈·상표 거절·할인 중독 위험을 진단합니다. ([칼럼 허브 및 전 칼럼 40편 내장](https://leonard1021-bot.github.io/mncbranding/articles/index.html))
+- **Vol.0 10초 미리보기 (`#vol0-instant-preview`) & 무료 미니북 (`#free-minibook`)**: 이메일 입력 전에도 Vol.0 핵심 1장을 즉시 미리볼 수 있으며, 이메일 입력 시 전체 5장 웹 리더 + 7문항 진단 + 개인 비밀번호 3중 포렌식 PDF를 0원에 발급합니다.
+- **3초 Core 조립기 (`#core-builder`)**: 로그인 없이 1문장 본질(Core), Anti-Goals, 인쇄용 워크시트를 즉시 조립합니다. ([홈 바로가기](https://leonard1021-bot.github.io/mncbranding/))
+- **유튜브 쇼츠 브릿지 (`#yt-shorts-bridge`)**: `@meltandcore` 쇼츠 유입 시(`?src=yt_ep01` 등) 이메일 입력 전 1장 먼저 맛보기 브릿지를 자동 노출합니다. ([쇼츠 유입 전용 URL](https://leonard1021-bot.github.io/mncbranding/?src=yt_ep01))
 
-## Key Pages
-- [https://leonard1021-bot.github.io/mncbranding/](https://leonard1021-bot.github.io/mncbranding/)
-- [https://leonard1021-bot.github.io/mncbranding/about.html](https://leonard1021-bot.github.io/mncbranding/about.html)
-- [https://leonard1021-bot.github.io/mncbranding/privacy.html](https://leonard1021-bot.github.io/mncbranding/privacy.html)
-- [https://leonard1021-bot.github.io/mncbranding/terms.html](https://leonard1021-bot.github.io/mncbranding/terms.html)
-- [https://leonard1021-bot.github.io/mncbranding/articles/why-logo-first-fails.html](https://leonard1021-bot.github.io/mncbranding/articles/why-logo-first-fails.html)
-- [https://leonard1021-bot.github.io/mncbranding/articles/stop-targeting-everyone.html](https://leonard1021-bot.github.io/mncbranding/articles/stop-targeting-everyone.html)
-- [https://leonard1021-bot.github.io/mncbranding/articles/ferrero-rocher-brand-formula.html](https://leonard1021-bot.github.io/mncbranding/articles/ferrero-rocher-brand-formula.html)
-- [https://leonard1021-bot.github.io/mncbranding/articles/copycat-discount-trap.html](https://leonard1021-bot.github.io/mncbranding/articles/copycat-discount-trap.html)
-- [https://leonard1021-bot.github.io/mncbranding/articles/three-second-one-line-core.html](https://leonard1021-bot.github.io/mncbranding/articles/three-second-one-line-core.html)
-- [https://leonard1021-bot.github.io/mncbranding/articles/apple-braun-85-12-3-palette.html](https://leonard1021-bot.github.io/mncbranding/articles/apple-braun-85-12-3-palette.html)
-- [https://leonard1021-bot.github.io/mncbranding/articles/ban-empty-adjectives.html](https://leonard1021-bot.github.io/mncbranding/articles/ban-empty-adjectives.html)
-- [https://leonard1021-bot.github.io/mncbranding/articles/zero-login-melt-trigger.html](https://leonard1021-bot.github.io/mncbranding/articles/zero-login-melt-trigger.html)
-- [https://leonard1021-bot.github.io/mncbranding/articles/pricing-power-without-coupons.html](https://leonard1021-bot.github.io/mncbranding/articles/pricing-power-without-coupons.html)
-- [https://leonard1021-bot.github.io/mncbranding/articles/one-time-pass-vs-subscription.html](https://leonard1021-bot.github.io/mncbranding/articles/one-time-pass-vs-subscription.html)
-- [https://leonard1021-bot.github.io/mncbranding/articles/mobile-360px-landing-rules.html](https://leonard1021-bot.github.io/mncbranding/articles/mobile-360px-landing-rules.html)
-- [https://leonard1021-bot.github.io/mncbranding/articles/category-redefinition-strategy.html](https://leonard1021-bot.github.io/mncbranding/articles/category-redefinition-strategy.html)
-- [https://leonard1021-bot.github.io/mncbranding/articles/founder-story-as-moat.html](https://leonard1021-bot.github.io/mncbranding/articles/founder-story-as-moat.html)
-- [https://leonard1021-bot.github.io/mncbranding/articles/four-step-revenue-ladder.html](https://leonard1021-bot.github.io/mncbranding/articles/four-step-revenue-ladder.html)
-- [https://leonard1021-bot.github.io/mncbranding/articles/zero-ad-shorts-flywheel.html](https://leonard1021-bot.github.io/mncbranding/articles/zero-ad-shorts-flywheel.html)
-- [https://leonard1021-bot.github.io/mncbranding/articles/brand-anti-goals-constitution.html](https://leonard1021-bot.github.io/mncbranding/articles/brand-anti-goals-constitution.html)
-- [https://leonard1021-bot.github.io/mncbranding/articles/hook-core-proof-three-lines.html](https://leonard1021-bot.github.io/mncbranding/articles/hook-core-proof-three-lines.html)
-- [https://leonard1021-bot.github.io/mncbranding/articles/small-shop-branding-order.html](https://leonard1021-bot.github.io/mncbranding/articles/small-shop-branding-order.html)
-- [https://leonard1021-bot.github.io/mncbranding/articles/naming-contrast-structure.html](https://leonard1021-bot.github.io/mncbranding/articles/naming-contrast-structure.html)
-- [https://leonard1021-bot.github.io/mncbranding/articles/ninety-day-brand-scaleup.html](https://leonard1021-bot.github.io/mncbranding/articles/ninety-day-brand-scaleup.html)
-- [https://leonard1021-bot.github.io/mncbranding/articles/index.html](https://leonard1021-bot.github.io/mncbranding/articles/index.html)
+## 유료 브랜딩 북 3부작 & 보안 웹 리더 (Vol.1~3 · $15 / $35)
+- **3부작 합본 마스터 패스 ($35)**: Vol.1 + Vol.2 + Vol.3 전권 + 2기기 전용 보안 웹 리더 ([Polar 결제](https://buy.polar.sh/polar_cl_lXMy0xdx9t2OIZIEZeHiIvekdwH4k0HWLmNJT2HtHyd))
+- **Vol.1 초급편 — 본질과 한 줄 정의 ($15)**: 3초 안에 고객을 이해시키는 Core 설계 ([Polar 결제](https://buy.polar.sh/polar_cl_gqDVxuGOsNyvXZLMkGw2pVaPLI2W0x6paElvS3OigqF))
+- **Vol.2 중급편 — 시각·언어 감각 ($15)**: 85:12:3 컬러와 빼기의 기술, 빈 형용사 제거 카피 ([Polar 결제](https://buy.polar.sh/polar_cl_UMKLQow95xuM3eVlXJ02qb2rebhcjALmKrO7v2XaLC3))
+- **Vol.3 심화편 — 가격 결정권과 팬덤 ($15)**: 쿠폰 없는 가격 결정권과 90일 실행 로드맵 ([Polar 결제](https://buy.polar.sh/polar_cl_TVud2WO0J6SEXJm2w7oempmVVDib6IULxBGpG266eue))
+
+## 전담 구축 & 컴퍼니빌딩 파트너십 (Track A/B/C · 150만~700만 원+)
+- **협업 적합성 사전 진단 (`#partnership-fit-finder`)**: 현재 단계와 예산에 맞춰 Track A/B/C 중 최적 트랙을 즉시 추천합니다. ([트랙 안내](https://leonard1021-bot.github.io/mncbranding/#partnership))
+- **Track A · Core 본질 & 3초 카피 스프린트 (1~2주 · 150만~300만 원 미만)**
+- **Track B · 브랜드 BI & Apple·Braun급 웹 아키텍처 리빌딩 (3~5주 · 300만~700만 원)**
+- **Track C · 컴퍼니빌딩 & 무인 수익 플라이휠 구축 (6주+ · 700만 원 이상)**
+
+## 4대 고민 카테고리 대표 실전 진단 칼럼 (총 40편)
+- [전체 칼럼 40선 허브](https://leonard1021-bot.github.io/mncbranding/articles/index.html)
+
+### 01 · 네이밍 & 상표권 (8편)
+- [특허청 상표 거절 3대 패턴: 평범한 단어와 지명 조합의 함정](https://leonard1021-bot.github.io/mncbranding/articles/kipris-trademark-rejection-types.html)
+- [유사군 코드 확인 없이 가게 이름을 지었다가 내용증명 받는 실수](https://leonard1021-bot.github.io/mncbranding/articles/smartstore-name-notice-risk.html)
+- [1등 없는 새 카테고리를 직접 선언하는 브랜딩 전략](https://leonard1021-bot.github.io/mncbranding/articles/category-redefinition-strategy.html)
+- [상호 정한 뒤 도메인·인스타·상표권 3종 동시 선점 순서 5단계](https://leonard1021-bot.github.io/mncbranding/articles/domain-sns-handle-check-order.html)
+
+### 02 · 상세페이지 & 카피 (12편)
+- [고객이 3초 안에 이해하는 브랜드 한 줄 정의 공식](https://leonard1021-bot.github.io/mncbranding/articles/three-second-one-line-core.html)
+- [스마트스토어 상세페이지 첫 3초 이탈률 높이는 치명적 5가지](https://leonard1021-bot.github.io/mncbranding/articles/detailpage-3sec-bounce-audit.html)
+- ['최고·혁신·프리미엄'을 지우면 매출이 오르는 이유](https://leonard1021-bot.github.io/mncbranding/articles/ban-empty-adjectives.html)
+- [문제제기형·손실회피형·결과제시형 후킹 카피 12개 실전 템플릿](https://leonard1021-bot.github.io/mncbranding/articles/loss-aversion-hook-formulas.html)
+
+### 03 · 가격 저항 & 수익 구조 (9편)
+- [할인 쿠폰 없이 제값 받고 파는 가격 결정권의 조건](https://leonard1021-bot.github.io/mncbranding/articles/pricing-power-without-coupons.html)
+- [가짜 정가·상시 할인 배지가 표시광고법 위반 및 신뢰 붕괴를 부르는 이유](https://leonard1021-bot.github.io/mncbranding/articles/fake-list-price-law-risk.html)
+- [무료 미니북에서 심화 상품까지 4단 수익 계단 설계](https://leonard1021-bot.github.io/mncbranding/articles/four-step-revenue-ladder.html)
+- [단품 가격 저항을 깨는 3단 세트 구성·비교 기준 가격 설계법](https://leonard1021-bot.github.io/mncbranding/articles/decoy-set-anchoring-design.html)
+
+### 04 · 본질 & 1인 실행 시스템 (11편)
+- [로고부터 바꾸면 브랜드가 망하는 진짜 이유](https://leonard1021-bot.github.io/mncbranding/articles/why-logo-first-fails.html)
+- [유치한 티를 지우는 85:12:3 컬러와 빼기의 기술](https://leonard1021-bot.github.io/mncbranding/articles/apple-braun-85-12-3-palette.html)
+- [작은 가게·1인 기업 브랜딩, 돈 안 들이고 시작하는 순서](https://leonard1021-bot.github.io/mncbranding/articles/small-shop-branding-order.html)
+- [1인 기업이 광고비 0원으로 쇼츠·칼럼·리드 연결 길을 주간 운영하는 루틴](https://leonard1021-bot.github.io/mncbranding/articles/one-person-ai-brand-routine.html)
+
+## 회사 소개 및 정책
+- [홈](https://leonard1021-bot.github.io/mncbranding/)
+- [회사 소개 (MELT & CORE LAB)](https://leonard1021-bot.github.io/mncbranding/about.html)
+- [개인정보처리방침](https://leonard1021-bot.github.io/mncbranding/privacy.html)
+- [이용약관](https://leonard1021-bot.github.io/mncbranding/terms.html)
+- [XML 사이트맵](https://leonard1021-bot.github.io/mncbranding/sitemap.xml)

@@ -10,34 +10,34 @@ window.MNC_CONFIG = {
   },
   "articles_preview": [
     {
-      "slug": "why-logo-first-fails",
-      "title": "로고부터 바꾸면 브랜드가 망하는 진짜 이유",
-      "summary": "디자인 리뉴얼 전에 반드시 먼저 세워야 할 비즈니스의 한 줄 핵(Core)"
+      "slug": "category-redefinition-strategy",
+      "title": "1등 없는 새 카테고리를 직접 선언하는 브랜딩 전략",
+      "summary": "기존 치열한 시장 이름표를 떼고 나만의 기준에서 첫 번째 선택지가 되는 네이밍 전략"
     },
     {
-      "slug": "stop-targeting-everyone",
-      "title": "'2030 전체' 타겟이 단 한 명도 못 잡는 이유",
-      "summary": "작은 브랜드가 뾰족한 1가지 결핍에서 출발해야 팔리는 원리"
-    },
-    {
-      "slug": "ferrero-rocher-brand-formula",
-      "title": "페레로 로쉐 공식: 단단한 Core × 녹아드는 Melt",
-      "summary": "초콜릿처럼 본질과 감각이 결합할 때 가격 저항이 사라지는 구조"
+      "slug": "naming-contrast-structure",
+      "title": "한 번 들으면 안 잊히는 네이밍과 태그라인의 대조 법칙",
+      "summary": "상반된 두 개념을 결합해 고객의 기억 속에 꽂히게 만드는 이름·한 줄 문구 설계법"
     },
     {
       "slug": "copycat-discount-trap",
       "title": "경쟁사 디자인을 베낄수록 최저가 지옥에 빠지는 이유",
-      "summary": "레퍼런스 모방이 마진을 깎아먹는 메커니즘과 차별화 선언법"
+      "summary": "남의 성공 포장을 따라 할수록 결국 가격을 깎아야만 팔리는 구조와 탈출 선언법"
     },
     {
-      "slug": "three-second-one-line-core",
-      "title": "고객이 3초 안에 이해하는 브랜드 한 줄 정의 공식",
-      "summary": "방문자 이탈을 멈추는 1문장 뼈대와 업종별 비포·애프터"
+      "slug": "kipris-trademark-rejection-types",
+      "title": "특허청 상표 거절 3대 패턴: 평범한 단어와 지명 조합의 함정",
+      "summary": "상품 원재료, 지역 이름, 흔한 칭찬 단어를 조합했다가 출원 비용만 날리는 이유와 조어 공식"
     },
     {
-      "slug": "apple-braun-85-12-3-palette",
-      "title": "유치한 티를 지우는 85:12:3 컬러와 빼기의 기술",
-      "summary": "색을 줄일수록 브랜드가 비싸 보이는 시각적 위계 설계법"
+      "slug": "smartstore-name-notice-risk",
+      "title": "유사군 코드 확인 없이 가게 이름을 지었다가 내용증명 받는 실수",
+      "summary": "같은 상표가 없길래 안심했다가 상품 분류와 유사군 코드를 놓쳐 판매중지를 맞는 현실적 위험"
+    },
+    {
+      "slug": "narrow-region-naming-trap",
+      "title": "'OO동 수제떡집'식 지역·품목 한정 네이밍이 확장을 막는 이유",
+      "summary": "동네 이름과 첫 품목을 상호에 못 박았을 때 택배·온라인·신메뉴 확장이 막히는 구조"
     }
   ]
 };
