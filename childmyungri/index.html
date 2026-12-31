@@ -39,8 +39,47 @@
       </div>
     </section>
 
-    <section class="card no-print">
+    <section class="card no-print" id="preset-strip">
+      <div class="preset-strip-head">
+        <h2 style="margin:0;font-size:1.05rem;">상황별 1초 무료 체험 (생일 입력 전 먼저 확인하기)</h2>
+        <p style="margin:4px 0 0;font-size:0.84rem;color:var(--muted);">지금 가장 막막한 상황을 고르면 대표 기질 충돌 요약과 바로 써먹는 대화 대사 1줄이 즉시 열립니다.</p>
+      </div>
+      <div class="preset-strip-grid">
+        <button type="button" class="btn preset-btn" data-preset="sibling_conflict">
+          <span class="preset-btn-title">형제 비교 갈등</span>
+          <span class="preset-btn-sub">예시로 1초 체험하기</span>
+        </button>
+        <button type="button" class="btn preset-btn" data-preset="media_off">
+          <span class="preset-btn-title">미디어 끄기 폭발</span>
+          <span class="preset-btn-sub">예시로 1초 체험하기</span>
+        </button>
+        <button type="button" class="btn preset-btn" data-preset="home_explosion">
+          <span class="preset-btn-title">순둥이 집안 폭발</span>
+          <span class="preset-btn-sub">예시로 1초 체험하기</span>
+        </button>
+        <button type="button" class="btn preset-btn" data-preset="night_guilt">
+          <span class="preset-btn-title">밤 자책·부부 온도차</span>
+          <span class="preset-btn-sub">예시로 1초 체험하기</span>
+        </button>
+      </div>
+      <div id="preset-preview-box" class="preset-preview-box hidden">
+        <div class="preset-preview-title" id="preset-preview-title"></div>
+        <p class="preset-preview-clash" id="preset-preview-clash"></p>
+        <div class="preset-preview-script-box">
+          <span class="preset-script-label">바로 써먹는 실전 대사 1줄</span>
+          <p class="preset-preview-script" id="preset-preview-script"></p>
+        </div>
+        <button type="button" class="btn btn-primary btn-sm" id="btn-preset-to-form">우리 아이 실제 생년월일로 남은 치트키 대사 3줄 + 부모 상극도 확인하기</button>
+      </div>
+    </section>
+
+    <section class="card no-print" id="analyze-form">
       <h2>1. 아이 · 부모 기본 정보</h2>
+      <div id="child-switcher-bar" class="child-switcher-bar">
+        <div id="child-tabs-list" class="child-tabs-list"></div>
+        <button type="button" class="btn btn-sm" id="btn-add-child">+ 둘째·셋째 아이 추가 (패밀리 Pro)</button>
+        <button type="button" class="btn btn-sm hidden" id="btn-remove-child">현재 프로필 삭제</button>
+      </div>
       <div class="form-grid">
         <label>아이 이름/애칭<input id="c-name" type="text" value="서연(7세)" /></label>
         <label>생년월일<input id="c-birthdate" type="date" value="2019-06-14" /></label>
@@ -92,6 +131,10 @@
     </section>
 
     <div id="results-area" class="hidden">
+      <div id="revisit-continuity-bar" class="revisit-continuity-bar hidden no-print">
+        <span id="revisit-continuity-text" class="revisit-continuity-text"></span>
+        <button type="button" class="btn btn-sm" id="btn-revisit-diary">오늘 10초 일기 이어쓰기</button>
+      </div>
       <div class="results-status-bar no-print" id="results-status-bar">
         <span class="results-status-text" id="results-status-text">현재 열람 가능: 3 / 15문항 · 남은 무료 코칭: 2회</span>
         <button type="button" class="btn btn-primary btn-sm" id="btn-jump-unlock">15문항 전체 열기 ($5~)</button>
@@ -107,6 +150,13 @@
         <section class="card">
           <h2>5대 명리 고전(五大古典) 입체 풀이</h2>
           <div id="classics-list"></div>
+          <div class="match-bridge no-print" id="classics-bridge">
+            <p class="match-bridge-title">방금 읽은 아이 기질이 부모님과 어디서 부딪힐까요?</p>
+            <div class="match-bridge-actions">
+              <button type="button" class="btn btn-primary" id="btn-classics-match">2. 부모-자녀 기질 궁합 바로 보기</button>
+              <button type="button" class="btn" id="btn-classics-questions">3. 15가지 인생 답안 미리보기</button>
+            </div>
+          </div>
         </section>
       </div>
 
@@ -153,8 +203,37 @@
 
         <section class="card">
           <h2>육아 대화·일기 객관적 명리 코치</h2>
-          <p style="font-size:0.86rem;color:var(--muted);" id="diary-quota"></p>
+          <div class="diary-top-row">
+            <p style="font-size:0.86rem;color:var(--muted);margin:0;" id="diary-quota"></p>
+            <button type="button" class="btn btn-sm no-print" id="btn-diary-sample">예시 일기 1초 체험하기</button>
+          </div>
+          <div id="diary-sample-preview" class="diary-sample-preview hidden no-print"></div>
+          <div id="diary-rhythm-card" class="diary-rhythm-card no-print">
+            <div class="rhythm-header">
+              <span class="rhythm-title" id="rhythm-title-text">부담 없는 주간 육아 리듬 (주 3일 목표)</span>
+              <span class="rhythm-meta" id="rhythm-meta-text">이번 주 3일 목표 중 0일 달성</span>
+            </div>
+            <div id="rhythm-week-grid" class="rhythm-week-grid"></div>
+            <p id="diary-pattern-insight" class="diary-pattern-insight hidden"></p>
+          </div>
+          <div class="diary-quick-wrap no-print">
+            <span class="diary-sub-label">10초 원터치 상황 선택</span>
+            <div id="diary-quick-chips" class="diary-quick-chips">
+              <button type="button" class="btn btn-sm quick-chip-btn" data-quick-chip="media">유튜브·게임 끄기 폭발</button>
+              <button type="button" class="btn btn-sm quick-chip-btn" data-quick-chip="homework">숙제·준비물 미루기</button>
+              <button type="button" class="btn btn-sm quick-chip-btn" data-quick-chip="sibling">형제 다툼·양보 갈등</button>
+              <button type="button" class="btn btn-sm quick-chip-btn" data-quick-chip="bedtime">잠자리 떼쓰기·엄마 자책</button>
+            </div>
+          </div>
           <div class="form-grid" style="grid-template-columns:1fr;">
+            <div class="diary-mood-wrap">
+              <span class="diary-sub-label">지금 부모님 마음 온도</span>
+              <div id="d-mood" class="d-mood-seg" role="group" aria-label="부모 감정 온도">
+                <button type="button" class="seg-btn active" data-mood="여유 있음">여유 있음</button>
+                <button type="button" class="seg-btn" data-mood="지침">지침</button>
+                <button type="button" class="seg-btn" data-mood="욱함·자책">욱함·자책</button>
+              </div>
+            </div>
             <label>오늘 상황 분류
               <select id="d-situation">
                 <option value="숙제/학습 거부">숙제 / 학습 거부</option>
@@ -173,19 +252,27 @@
             <button type="button" class="btn btn-sm" id="btn-diary-export">일기장 백업 저장(.json)</button>
             <label class="btn btn-sm" style="margin:0;cursor:pointer;flex-direction:row;">백업 파일 불러오기<input id="diary-import-file" type="file" accept=".json,application/json" style="display:none;" /></label>
           </div>
+          <div class="diary-reminder-row no-print">
+            <button type="button" class="btn btn-sm" id="btn-diary-ics">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="18"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+              <span>매일 밤 9시 30분 캘린더 알림 받기</span>
+            </button>
+            <button type="button" class="btn btn-sm hidden" id="btn-pwa-install">홈화면에 바로가기 추가</button>
+          </div>
           <div id="diary-history"></div>
         </section>
       </div>
 
       <section class="card no-print" id="unlock-panel">
-        <h2>15문항 바이블 &amp; 일기장 열람권</h2>
-        <div class="trust-strip">
+        <h2 id="unlock-personalized-title">15문항 바이블 &amp; 일기장 열람권</h2>
+        <div id="pro-owned-summary" class="pro-owned-summary hidden">패밀리 Pro 이용 중 · 다자녀 3프로필 / A4 PDF 인쇄 / 클라우드 동기화</div>
+        <div class="trust-strip" id="unlock-trust-strip">
           <div class="trust-item">1. 월 자동결제(구독) 없음 — 한 번 결제로 끝</div>
           <div class="trust-item">2. 결제 즉시 영수증·이메일로 구매 확인 코드 발급</div>
-          <div class="trust-item">3. 클라우드 이메일·비밀번호에 영구 연동</div>
+          <div class="trust-item">3. 입력한 이메일 자동 연결 (결제 시 중복 입력 생략)</div>
         </div>
-        <div class="pricing-grid">
-          <div class="price-card">
+        <div class="pricing-grid" id="pricing-grid">
+          <div class="price-card" id="price-card-cm5">
             <h3>15문항 바이블 &amp; PDF 패스</h3>
             <p style="font-size:1.25rem;font-weight:700;margin:6px 0;">$5 <span style="font-size:0.8rem;font-weight:500;color:var(--muted);">(약 6,900원 · 1회 결제)</span></p>
             <ul class="price-checklist">
@@ -194,26 +281,32 @@
               <li><svg class="check-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="3 8.5 6.5 12 13 4.5"/></svg><span>A4 PDF 인쇄 평생 소장</span></li>
             </ul>
             <a id="polar-5-link" class="btn btn-primary" href="https://buy.polar.sh/polar_cl_c4fDBEx31AtY1bqlcyMFTB9kZ1IpvyFJLo3Ey1vcl0Q" target="_blank" rel="noopener" data-checkout-tier="CM5" data-checkout-source="unlock_panel">$5 바이블 패스 구매</a>
+            <span id="cm5-owned-badge" class="owned-badge hidden">이미 보유 중인 패스</span>
           </div>
-          <div class="price-card featured">
+          <div class="price-card featured" id="price-card-cmpro">
             <span class="featured-badge">가장 많이 선택 · 매일 육아일기 무제한</span>
             <h3>패밀리 무제한 일기장 Pro</h3>
             <p style="font-size:1.25rem;font-weight:700;margin:6px 0;">$15 <span style="font-size:0.8rem;font-weight:500;color:var(--muted);">(약 20,900원 · 1회 결제 · 일기 무제한)</span></p>
             <ul class="price-checklist">
               <li><svg class="check-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="3 8.5 6.5 12 13 4.5"/></svg><span>Q1~Q15 전 문항 &amp; A4 PDF 인쇄 포함</span></li>
               <li><svg class="check-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="3 8.5 6.5 12 13 4.5"/></svg><span>매일 쓰는 육아일기 객관 코칭 무제한</span></li>
-              <li><svg class="check-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="3 8.5 6.5 12 13 4.5"/></svg><span>다자녀 등록 &amp; 스마트폰·PC 클라우드 자동 동기화</span></li>
+              <li><svg class="check-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="3 8.5 6.5 12 13 4.5"/></svg><span>첫째 · 둘째 · 셋째 전환하기 (최대 3명) &amp; 클라우드 동기화</span></li>
             </ul>
             <a id="polar-15-link" class="btn btn-primary" href="https://buy.polar.sh/polar_cl_1Xmkoq5nEodSJWkUm3Rt003pAUHZtCeECRZX71uq7yA" target="_blank" rel="noopener" data-checkout-tier="CMPRO" data-checkout-source="unlock_panel">$15 패밀리 Pro 구매</a>
           </div>
         </div>
+        <p id="checkout-help-box" class="checkout-help-box">영문 Polar 공식 결제창(Apple Pay · 해외결제 카드 10초)이 새 탭으로 열리며, 입력하신 이메일로 CM5-/CMPRO- 코드가 즉시 발송됩니다.</p>
         <div id="checkout-return-banner" class="checkout-return-banner hidden">
-          방금 결제를 마치셨나요? 영수증이나 이메일의 CM5-... / CMPRO-... 확인 코드를 아래에 붙여넣으면 1초 만에 열립니다.
+          <span id="checkout-return-text">방금 결제를 마치셨나요? 영수증이나 이메일의 CM5-... / CMPRO-... 확인 코드를 아래에 붙여넣으면 1초 만에 열립니다.</span>
+          <span class="checkout-recovery-note"> 영수증 메일이 안 보일 때: <a href="https://polar.sh/purchases" target="_blank" rel="noopener">polar.sh/purchases 확인 안내</a> · 적용 시 클라우드에 자동 백업됩니다.</span>
         </div>
-        <div class="license-row">
-          <input id="license-input" type="text" placeholder="구매 후 받은 확인 코드 (CM5-... 또는 CMPRO-...)" style="flex:1;min-width:220px;" />
-          <button type="button" class="btn" id="btn-license-apply">구매 확인 코드 적용하기</button>
-        </div>
+        <details id="license-details" class="license-details" open>
+          <summary class="license-summary">이미 받은 구매 확인 코드 입력하기</summary>
+          <div class="license-row">
+            <input id="license-input" type="text" placeholder="구매 후 받은 확인 코드 (CM5-... 또는 CMPRO-...)" style="flex:1;min-width:220px;" />
+            <button type="button" class="btn" id="btn-license-apply">구매 확인 코드 적용하기</button>
+          </div>
+        </details>
       </section>
     </div>
 
@@ -221,7 +314,7 @@
 
     <section class="card" style="font-size:0.84rem;color:var(--muted);line-height:1.8;">
       <strong>패밀리 육아 허브 &amp; 가이드:</strong>
-      <a href="./guides/index.html" style="color:var(--accent);font-weight:600;">출생연도·오행 기질별 60종 무료 가이드</a> ·
+      <a href="./guides/index.html" style="color:var(--accent);font-weight:600;">출생연도·오행 기질별 112종 무료 가이드</a> ·
       <a href="https://leonard1021-bot.github.io/calmcuepress/?utm_source=childmyungri&amp;utm_medium=family_hub" target="_blank" rel="noopener" style="color:var(--accent);font-weight:600;">24편 실전 육아 매거진 (CalmCue Press)</a> ·
       <a href="https://leonard1021-bot.github.io/calmcuesync/?utm_source=childmyungri&amp;utm_medium=family_hub" target="_blank" rel="noopener">10초 떼쓰기 부부 코치</a> ·
       <a href="./privacy.html" style="color:var(--muted);">개인정보처리방침</a> ·
@@ -256,9 +349,11 @@
   <div id="diary-upsell-modal" class="modal-backdrop hidden no-print">
     <div class="modal-box">
       <h3 style="margin-top:0;">무료 육아일기 코칭 횟수를 모두 사용했습니다</h3>
-      <p style="font-size:0.88rem;color:var(--muted);">방금 적으신 아이와의 상황 기록은 그대로 보존되어 있습니다. 아래 열람권을 적용하면 즉시 객관적 코칭 결과를 확인할 수 있습니다.</p>
+      <p id="diary-upsell-dynamic-copy" style="font-size:0.88rem;color:var(--text);font-weight:600;margin:0 0 8px;"></p>
+      <p style="font-size:0.86rem;color:var(--muted);margin-top:0;">방금 적으신 아이와의 상황 기록은 그대로 보존되어 있습니다. 아래 열람권을 적용하면 즉시 객관적 코칭 결과를 확인할 수 있습니다.</p>
       <div class="diary-upsell-actions">
         <a id="btn-upsell-pro" class="btn btn-primary" href="https://buy.polar.sh/polar_cl_1Xmkoq5nEodSJWkUm3Rt003pAUHZtCeECRZX71uq7yA" target="_blank" rel="noopener" data-checkout-tier="CMPRO" data-checkout-source="diary_modal">$15 패밀리 무제한 Pro 즉시 열기 (구독 없음 · 1회 결제)</a>
+        <a id="btn-upsell-bible-downsell" class="btn btn-sm" href="https://buy.polar.sh/polar_cl_c4fDBEx31AtY1bqlcyMFTB9kZ1IpvyFJLo3Ey1vcl0Q" target="_blank" rel="noopener" data-checkout-tier="CM5" data-checkout-source="diary_modal_downsell">$5 바이블만 먼저 열기 (15문항 + PDF)</a>
         <button type="button" class="btn" id="btn-upsell-share">지인에게 공유하고 오늘 +1회 체험 받기 (최초 1회)</button>
         <p id="diary-upsell-bonus-used" class="hidden" style="margin:0;font-size:0.82rem;color:var(--muted);">무료 보너스 체험(+1회)을 이미 사용하셨습니다.</p>
         <button type="button" class="btn btn-sm" id="btn-upsell-have-code">이미 받은 구매 확인 코드 입력하기</button>
@@ -266,6 +361,8 @@
       </div>
     </div>
   </div>
+
+  <div id="cm-toast" class="cm-toast hidden no-print" role="status" aria-live="polite"></div>
 
   <script src="./assets/ad_config.js"></script>
   <script src="./assets/manse_engine.js"></script>

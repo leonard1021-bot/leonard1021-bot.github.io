@@ -3,18 +3,946 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>출생연도·기질별 60종 무료 육아 명리 가이드 — 아이기질 명리연구소</title>
+  <title>출생연도·고민별 112종 무료 육아 명리 가이드 (2012~2027) — 아이기질 명리연구소</title>
+  <meta name="description" content="2012년 임진년부터 2027년 정미년 붉은 양띠까지 16개 출생연도 x 7대 육아 고민 112종 무중복 5대 고전 가이드 탐색 허브." />
+  <link rel="canonical" href="https://leonard1021-bot.github.io/childmyungri/guides/index.html" />
   <link rel="stylesheet" href="../assets/style.css" />
+  <style>
+  .guide-shell { padding-top: 22px; padding-bottom: 48px; }
+  .guide-crumb { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; font-size: 0.8rem; color: var(--muted); margin-bottom: 14px; }
+  .guide-crumb a { color: var(--muted); text-decoration: none; border-bottom: 1px solid var(--border); }
+  .guide-meta-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 10px; margin: 14px 0; }
+  .guide-meta-cell { background: var(--bg); border: 1px solid var(--border); padding: 12px; border-radius: 0 !important; box-shadow: none !important; }
+  .guide-meta-label { font-size: 0.74rem; font-weight: 700; color: var(--accent); margin-bottom: 4px; }
+  .guide-meta-val { font-size: 0.86rem; color: var(--text); line-height: 1.5; }
+  .guide-note-box { background: var(--accent-soft); border-left: 3px solid var(--accent); padding: 12px 14px; margin: 12px 0; font-size: 0.86rem; color: var(--text); }
+  .season-rx-card { background: var(--surface); border: 1.5px solid var(--accent); padding: 18px; margin: 18px 0; border-radius: 0 !important; box-shadow: none !important; }
+  .season-rx-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; margin: 12px 0; }
+  .season-btn { min-height: 44px; padding: 8px 10px; border: 1px solid var(--border); background: var(--bg); color: var(--text); font-size: 0.84rem; font-weight: 600; cursor: pointer; border-radius: 0 !important; box-shadow: none !important; }
+  .season-btn.active { background: var(--accent); border-color: var(--accent); color: #ffffff; }
+  .guide-rx-box { background: var(--bg); border: 1px solid var(--border); padding: 14px; border-radius: 0 !important; }
+  .guide-rx-climate { font-size: 0.8rem; font-weight: 700; color: var(--accent); margin-bottom: 6px; }
+  .guide-rx-text { font-size: 0.9rem; color: var(--text); margin: 0 0 8px; line-height: 1.6; }
+  .guide-rx-sub { font-size: 0.84rem; color: var(--muted); margin: 4px 0; line-height: 1.55; }
+  .talk-set-grid { display: grid; gap: 10px; margin: 12px 0; }
+  .talk-set-item { border: 1px solid var(--border); background: var(--bg); padding: 12px 14px; }
+  .talk-scene { font-size: 0.78rem; font-weight: 700; color: var(--accent); margin-bottom: 6px; }
+  .guide-checklist { list-style: none; padding: 0; margin: 12px 0; display: flex; flex-direction: column; gap: 8px; }
+  .guide-checklist li { display: flex; align-items: flex-start; gap: 8px; background: var(--bg); border: 1px solid var(--border); padding: 10px 12px; font-size: 0.88rem; }
+  .guide-q-grid { display: grid; gap: 10px; margin: 12px 0; }
+  .guide-q-card { border: 1px solid var(--border); background: var(--bg); padding: 12px 14px; }
+  .guide-q-badge { display: inline-block; font-size: 0.72rem; font-weight: 700; color: var(--accent); background: var(--accent-soft); padding: 2px 8px; margin-bottom: 6px; }
+  .guide-q-title { font-size: 0.9rem; font-weight: 700; margin-bottom: 4px; color: var(--text); }
+  .guide-q-desc { font-size: 0.84rem; color: var(--muted); margin: 0; line-height: 1.55; }
+  .guide-cta-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+  .guide-share-msg { margin-top: 8px; font-size: 0.82rem; font-weight: 600; color: var(--accent); min-height: 1.2em; }
+  .guide-affiliate-box { margin-top: 14px; padding: 12px 14px; background: var(--surface-alt); border: 1px solid var(--border); }
+  .guide-faq-item { border-top: 1px solid var(--border); padding: 12px 0; }
+  .guide-faq-q { font-size: 0.92rem; font-weight: 700; margin: 0 0 6px; color: var(--text); }
+  .guide-faq-a { font-size: 0.86rem; color: var(--muted); margin: 0; line-height: 1.6; }
+  .guide-links-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 8px; margin-top: 10px; }
+  .guide-link-chip { display: block; padding: 10px 12px; border: 1px solid var(--border); background: var(--bg); color: var(--text); text-decoration: none; font-size: 0.84rem; font-weight: 600; }
+  .guide-link-chip:hover { border-color: var(--accent); background: var(--surface-alt); }
+  .guide-filter-bar { display: flex; flex-direction: column; gap: 10px; background: var(--bg); border: 1px solid var(--border); padding: 14px; margin: 14px 0; }
+  .guide-filter-row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+  .filter-chip { min-height: 38px; padding: 6px 12px; border: 1px solid var(--border); background: var(--surface); color: var(--text); font-size: 0.8rem; font-weight: 600; cursor: pointer; border-radius: 0 !important; box-shadow: none !important; }
+  .filter-chip.active { background: var(--accent); border-color: var(--accent); color: #ffffff; }
+  .hub-cards-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 10px; margin-top: 14px; }
+  .hub-card { display: flex; flex-direction: column; justify-content: space-between; border: 1px solid var(--border); background: var(--bg); padding: 14px; text-decoration: none; color: var(--text); border-radius: 0 !important; box-shadow: none !important; }
+  .hub-card:hover { border-color: var(--accent); background: var(--surface-alt); }
+  .hub-card-tag { font-size: 0.72rem; font-weight: 700; color: var(--accent); margin-bottom: 6px; }
+  .hub-card-title { font-size: 0.92rem; font-weight: 700; line-height: 1.45; margin-bottom: 6px; }
+  .hub-card-desc { font-size: 0.8rem; color: var(--muted); line-height: 1.5; }
+  @media (max-width: 540px) {
+    .season-rx-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .guide-cta-row .btn { width: 100%; }
+    .hub-cards-grid { grid-template-columns: 1fr; }
+  }
+</style>
 </head>
 <body>
-  <main class="container" style="padding-top:24px;">
+  <main class="container guide-shell">
     <div class="card">
-      <a href="../index.html" class="btn btn-sm">← 분석기 홈으로</a>
-      <h1 style="margin-top:14px;">출생연도·기질별 60종 무료 육아 가이드</h1>
-      <ul style="line-height:1.9;"><li><a href="./2015-study.html">2015년생 을미년(乙未) 아이 공부·숙제 미루는 습관 잡기 — 5대 고전 명리 육아 가이드</a></li><li><a href="./2015-emotion.html">2015년생 을미년(乙未) 아이 떼쓰기·감정 폭발 대처법 — 5대 고전 명리 육아 가이드</a></li><li><a href="./2015-parent-clash.html">2015년생 을미년(乙未) 아이 부모와 기질이 부딪힐 때 — 5대 고전 명리 육아 가이드</a></li><li><a href="./2015-focus.html">2015년생 을미년(乙未) 아이 스마트폰·산만함 집중력 회복 — 5대 고전 명리 육아 가이드</a></li><li><a href="./2015-career-2026.html">2015년생 을미년(乙未) 아이 2026~2027년 학업·성향 흐름 — 5대 고전 명리 육아 가이드</a></li><li><a href="./2016-study.html">2016년생 병신년(丙申) 아이 공부·숙제 미루는 습관 잡기 — 5대 고전 명리 육아 가이드</a></li><li><a href="./2016-emotion.html">2016년생 병신년(丙申) 아이 떼쓰기·감정 폭발 대처법 — 5대 고전 명리 육아 가이드</a></li><li><a href="./2016-parent-clash.html">2016년생 병신년(丙申) 아이 부모와 기질이 부딪힐 때 — 5대 고전 명리 육아 가이드</a></li><li><a href="./2016-focus.html">2016년생 병신년(丙申) 아이 스마트폰·산만함 집중력 회복 — 5대 고전 명리 육아 가이드</a></li><li><a href="./2016-career-2026.html">2016년생 병신년(丙申) 아이 2026~2027년 학업·성향 흐름 — 5대 고전 명리 육아 가이드</a></li><li><a href="./2017-study.html">2017년생 정유년(丁酉) 아이 공부·숙제 미루는 습관 잡기 — 5대 고전 명리 육아 가이드</a></li><li><a href="./2017-emotion.html">2017년생 정유년(丁酉) 아이 떼쓰기·감정 폭발 대처법 — 5대 고전 명리 육아 가이드</a></li><li><a href="./2017-parent-clash.html">2017년생 정유년(丁酉) 아이 부모와 기질이 부딪힐 때 — 5대 고전 명리 육아 가이드</a></li><li><a href="./2017-focus.html">2017년생 정유년(丁酉) 아이 스마트폰·산만함 집중력 회복 — 5대 고전 명리 육아 가이드</a></li><li><a href="./2017-career-2026.html">2017년생 정유년(丁酉) 아이 2026~2027년 학업·성향 흐름 — 5대 고전 명리 육아 가이드</a></li><li><a href="./2018-study.html">2018년생 무술년(戊戌) 아이 공부·숙제 미루는 습관 잡기 — 5대 고전 명리 육아 가이드</a></li><li><a href="./2018-emotion.html">2018년생 무술년(戊戌) 아이 떼쓰기·감정 폭발 대처법 — 5대 고전 명리 육아 가이드</a></li><li><a href="./2018-parent-clash.html">2018년생 무술년(戊戌) 아이 부모와 기질이 부딪힐 때 — 5대 고전 명리 육아 가이드</a></li><li><a href="./2018-focus.html">2018년생 무술년(戊戌) 아이 스마트폰·산만함 집중력 회복 — 5대 고전 명리 육아 가이드</a></li><li><a href="./2018-career-2026.html">2018년생 무술년(戊戌) 아이 2026~2027년 학업·성향 흐름 — 5대 고전 명리 육아 가이드</a></li><li><a href="./2019-study.html">2019년생 기해년(己亥) 아이 공부·숙제 미루는 습관 잡기 — 5대 고전 명리 육아 가이드</a></li><li><a href="./2019-emotion.html">2019년생 기해년(己亥) 아이 떼쓰기·감정 폭발 대처법 — 5대 고전 명리 육아 가이드</a></li><li><a href="./2019-parent-clash.html">2019년생 기해년(己亥) 아이 부모와 기질이 부딪힐 때 — 5대 고전 명리 육아 가이드</a></li><li><a href="./2019-focus.html">2019년생 기해년(己亥) 아이 스마트폰·산만함 집중력 회복 — 5대 고전 명리 육아 가이드</a></li><li><a href="./2019-career-2026.html">2019년생 기해년(己亥) 아이 2026~2027년 학업·성향 흐름 — 5대 고전 명리 육아 가이드</a></li><li><a href="./2020-study.html">2020년생 경자년(庚子) 아이 공부·숙제 미루는 습관 잡기 — 5대 고전 명리 육아 가이드</a></li><li><a href="./2020-emotion.html">2020년생 경자년(庚子) 아이 떼쓰기·감정 폭발 대처법 — 5대 고전 명리 육아 가이드</a></li><li><a href="./2020-parent-clash.html">2020년생 경자년(庚子) 아이 부모와 기질이 부딪힐 때 — 5대 고전 명리 육아 가이드</a></li><li><a href="./2020-focus.html">2020년생 경자년(庚子) 아이 스마트폰·산만함 집중력 회복 — 5대 고전 명리 육아 가이드</a></li><li><a href="./2020-career-2026.html">2020년생 경자년(庚子) 아이 2026~2027년 학업·성향 흐름 — 5대 고전 명리 육아 가이드</a></li><li><a href="./2021-study.html">2021년생 신축년(辛丑) 아이 공부·숙제 미루는 습관 잡기 — 5대 고전 명리 육아 가이드</a></li><li><a href="./2021-emotion.html">2021년생 신축년(辛丑) 아이 떼쓰기·감정 폭발 대처법 — 5대 고전 명리 육아 가이드</a></li><li><a href="./2021-parent-clash.html">2021년생 신축년(辛丑) 아이 부모와 기질이 부딪힐 때 — 5대 고전 명리 육아 가이드</a></li><li><a href="./2021-focus.html">2021년생 신축년(辛丑) 아이 스마트폰·산만함 집중력 회복 — 5대 고전 명리 육아 가이드</a></li><li><a href="./2021-career-2026.html">2021년생 신축년(辛丑) 아이 2026~2027년 학업·성향 흐름 — 5대 고전 명리 육아 가이드</a></li><li><a href="./2022-study.html">2022년생 임인년(壬寅) 아이 공부·숙제 미루는 습관 잡기 — 5대 고전 명리 육아 가이드</a></li><li><a href="./2022-emotion.html">2022년생 임인년(壬寅) 아이 떼쓰기·감정 폭발 대처법 — 5대 고전 명리 육아 가이드</a></li><li><a href="./2022-parent-clash.html">2022년생 임인년(壬寅) 아이 부모와 기질이 부딪힐 때 — 5대 고전 명리 육아 가이드</a></li><li><a href="./2022-focus.html">2022년생 임인년(壬寅) 아이 스마트폰·산만함 집중력 회복 — 5대 고전 명리 육아 가이드</a></li><li><a href="./2022-career-2026.html">2022년생 임인년(壬寅) 아이 2026~2027년 학업·성향 흐름 — 5대 고전 명리 육아 가이드</a></li><li><a href="./2023-study.html">2023년생 계묘년(癸卯) 아이 공부·숙제 미루는 습관 잡기 — 5대 고전 명리 육아 가이드</a></li><li><a href="./2023-emotion.html">2023년생 계묘년(癸卯) 아이 떼쓰기·감정 폭발 대처법 — 5대 고전 명리 육아 가이드</a></li><li><a href="./2023-parent-clash.html">2023년생 계묘년(癸卯) 아이 부모와 기질이 부딪힐 때 — 5대 고전 명리 육아 가이드</a></li><li><a href="./2023-focus.html">2023년생 계묘년(癸卯) 아이 스마트폰·산만함 집중력 회복 — 5대 고전 명리 육아 가이드</a></li><li><a href="./2023-career-2026.html">2023년생 계묘년(癸卯) 아이 2026~2027년 학업·성향 흐름 — 5대 고전 명리 육아 가이드</a></li><li><a href="./2024-study.html">2024년생 갑진년(甲辰) 아이 공부·숙제 미루는 습관 잡기 — 5대 고전 명리 육아 가이드</a></li><li><a href="./2024-emotion.html">2024년생 갑진년(甲辰) 아이 떼쓰기·감정 폭발 대처법 — 5대 고전 명리 육아 가이드</a></li><li><a href="./2024-parent-clash.html">2024년생 갑진년(甲辰) 아이 부모와 기질이 부딪힐 때 — 5대 고전 명리 육아 가이드</a></li><li><a href="./2024-focus.html">2024년생 갑진년(甲辰) 아이 스마트폰·산만함 집중력 회복 — 5대 고전 명리 육아 가이드</a></li><li><a href="./2024-career-2026.html">2024년생 갑진년(甲辰) 아이 2026~2027년 학업·성향 흐름 — 5대 고전 명리 육아 가이드</a></li><li><a href="./2025-study.html">2025년생 을사년(乙巳) 아이 공부·숙제 미루는 습관 잡기 — 5대 고전 명리 육아 가이드</a></li><li><a href="./2025-emotion.html">2025년생 을사년(乙巳) 아이 떼쓰기·감정 폭발 대처법 — 5대 고전 명리 육아 가이드</a></li><li><a href="./2025-parent-clash.html">2025년생 을사년(乙巳) 아이 부모와 기질이 부딪힐 때 — 5대 고전 명리 육아 가이드</a></li><li><a href="./2025-focus.html">2025년생 을사년(乙巳) 아이 스마트폰·산만함 집중력 회복 — 5대 고전 명리 육아 가이드</a></li><li><a href="./2025-career-2026.html">2025년생 을사년(乙巳) 아이 2026~2027년 학업·성향 흐름 — 5대 고전 명리 육아 가이드</a></li><li><a href="./2026-study.html">2026년생 병오년(丙午) 아이 공부·숙제 미루는 습관 잡기 — 5대 고전 명리 육아 가이드</a></li><li><a href="./2026-emotion.html">2026년생 병오년(丙午) 아이 떼쓰기·감정 폭발 대처법 — 5대 고전 명리 육아 가이드</a></li><li><a href="./2026-parent-clash.html">2026년생 병오년(丙午) 아이 부모와 기질이 부딪힐 때 — 5대 고전 명리 육아 가이드</a></li><li><a href="./2026-focus.html">2026년생 병오년(丙午) 아이 스마트폰·산만함 집중력 회복 — 5대 고전 명리 육아 가이드</a></li><li><a href="./2026-career-2026.html">2026년생 병오년(丙午) 아이 2026~2027년 학업·성향 흐름 — 5대 고전 명리 육아 가이드</a></li></ul>
+      <div class="guide-cta-row" style="margin-top:0;margin-bottom:12px;">
+        <a href="../index.html" class="btn btn-sm">분석기 홈으로</a>
+        <a href="./2027-season-johu.html" class="btn btn-sm">2027 정미년(붉은 양띠) 가이드 바로가기</a>
+      </div>
+      <h1>출생연도·고민별 112종 무료 육아 명리 가이드</h1>
+      <p style="color:var(--muted);margin-top:6px;">2012년(사춘기)부터 2027년 정미년(붉은 양띠 · 2월 4일 입춘 기준)까지 16개 연도와 7대 양육 고민을 5대 고전으로 풀어낸 무중복 가이드입니다.</p>
+
+      <div class="guide-filter-bar" aria-label="가이드 필터 및 검색">
+        <label for="guide-search-input">키워드 실시간 검색 (출생연도 · 띠 · 고민)
+          <input id="guide-search-input" type="search" placeholder="예: 2027, 양띠, 사춘기, 유튜브, 형제, 집중력" />
+        </label>
+        <div class="guide-filter-row" aria-label="연령대 필터">
+          <button type="button" class="filter-chip active" data-age-filter="all">전체 112종</button>
+<button type="button" class="filter-chip" data-age-filter="teen">사춘기 2012~2014</button>
+<button type="button" class="filter-chip" data-age-filter="elem">초등 2015~2019</button>
+<button type="button" class="filter-chip" data-age-filter="kids">유아 2020~2024</button>
+<button type="button" class="filter-chip" data-age-filter="infant">영아·예비 2025~2027</button>
+        </div>
+        <div class="guide-filter-row" aria-label="고민 유형 필터">
+          <button type="button" class="filter-chip active" data-topic-filter="all">전체 고민</button>
+<button type="button" class="filter-chip" data-topic-filter="study">공부·숙제</button>
+<button type="button" class="filter-chip" data-topic-filter="emotion">감정·떼쓰기</button>
+<button type="button" class="filter-chip" data-topic-filter="parent-clash">부모 기질 충돌</button>
+<button type="button" class="filter-chip" data-topic-filter="focus">집중력·미디어</button>
+<button type="button" class="filter-chip" data-topic-filter="career-2026">2026~2027 흐름</button>
+<button type="button" class="filter-chip" data-topic-filter="peer-sibling">형제·또래 관계</button>
+<button type="button" class="filter-chip" data-topic-filter="season-johu">계절 정서 온도</button>
+        </div>
+        <div class="guide-filter-row" style="justify-content:space-between;">
+          <span id="guide-filter-count" style="font-size:0.84rem;font-weight:700;color:var(--accent);">표시 중: 112 / 112종</span>
+          <button type="button" id="btn-filter-reset" class="btn btn-sm">필터 초기화</button>
+        </div>
+      </div>
+
+      <div id="hub-cards-grid" class="hub-cards-grid">
+        <a class="hub-card" href="./2012-study.html" data-age="teen" data-topic="study" data-search="2012 임진년(壬辰) 검은 용띠 자존·통찰형 · 중등 전환기 공부·숙제·배움 리듬 잡기 공부·숙제 사춘기·중등 (2012~2014)">
+          <div>
+            <div class="hub-card-tag">2012년생 검은 용띠 · 공부·숙제</div>
+            <div class="hub-card-title">2012년생 임진년(壬辰) 검은 용띠 공부·숙제·배움 리듬 잡기 — 5대 고전 명리 육아 가이드</div>
+          </div>
+          <div class="hub-card-desc">강압적 잔소리 대신 타고난 기질에 맞춘 10분 시작 스위치와 자기결정권 설계</div>
+        </a>
+<a class="hub-card" href="./2012-emotion.html" data-age="teen" data-topic="emotion" data-search="2012 임진년(壬辰) 검은 용띠 자존·통찰형 · 중등 전환기 떼쓰기·감정 폭발 대처법 감정·떼쓰기 사춘기·중등 (2012~2014)">
+          <div>
+            <div class="hub-card-tag">2012년생 검은 용띠 · 감정·떼쓰기</div>
+            <div class="hub-card-title">2012년생 임진년(壬辰) 검은 용띠 떼쓰기·감정 폭발 대처법 — 5대 고전 명리 육아 가이드</div>
+          </div>
+          <div class="hub-card-desc">훈육 타이밍을 늦추고 조후(아이 마음의 정서 온도)를 맞추는 부모 대화 대본</div>
+        </a>
+<a class="hub-card" href="./2012-parent-clash.html" data-age="teen" data-topic="parent-clash" data-search="2012 임진년(壬辰) 검은 용띠 자존·통찰형 · 중등 전환기 부모와 기질이 부딪힐 때 부모 기질 충돌 사춘기·중등 (2012~2014)">
+          <div>
+            <div class="hub-card-tag">2012년생 검은 용띠 · 부모 기질 충돌</div>
+            <div class="hub-card-title">2012년생 임진년(壬辰) 검은 용띠 부모와 기질이 부딪힐 때 — 5대 고전 명리 육아 가이드</div>
+          </div>
+          <div class="hub-card-desc">서로 속도·기준이 부딪히는 조합에서 아이 자존감을 지키며 규칙을 세우는 법</div>
+        </a>
+<a class="hub-card" href="./2012-focus.html" data-age="teen" data-topic="focus" data-search="2012 임진년(壬辰) 검은 용띠 자존·통찰형 · 중등 전환기 스마트폰·산만함 집중력 회복 집중력·미디어 사춘기·중등 (2012~2014)">
+          <div>
+            <div class="hub-card-tag">2012년생 검은 용띠 · 집중력·미디어</div>
+            <div class="hub-card-title">2012년생 임진년(壬辰) 검은 용띠 스마트폰·산만함 집중력 회복 — 5대 고전 명리 육아 가이드</div>
+          </div>
+          <div class="hub-card-desc">넘치는 에너지를 혼내지 않고 놀이·운동·말로 안전하게 빼주는 집중 루틴</div>
+        </a>
+<a class="hub-card" href="./2012-career-2026.html" data-age="teen" data-topic="career-2026" data-search="2012 임진년(壬辰) 검은 용띠 자존·통찰형 · 중등 전환기 2026~2027년 환경 바람과 타고난 그릇 2026~2027 흐름 사춘기·중등 (2012~2014)">
+          <div>
+            <div class="hub-card-tag">2012년생 검은 용띠 · 2026~2027 흐름</div>
+            <div class="hub-card-title">2012년생 임진년(壬辰) 검은 용띠 2026~2027년 환경 바람과 타고난 그릇 — 5대 고전 명리 육아 가이드</div>
+          </div>
+          <div class="hub-card-desc">세운(올해와 내년에 불어오는 환경 바람)에 맞춰 꼭 챙겨야 할 핵심 경험 1가지</div>
+        </a>
+<a class="hub-card" href="./2012-peer-sibling.html" data-age="teen" data-topic="peer-sibling" data-search="2012 임진년(壬辰) 검은 용띠 자존·통찰형 · 중등 전환기 형제·또래 관계 &amp; 양보 갈등 형제·또래 관계 사춘기·중등 (2012~2014)">
+          <div>
+            <div class="hub-card-tag">2012년생 검은 용띠 · 형제·또래 관계</div>
+            <div class="hub-card-title">2012년생 임진년(壬辰) 검은 용띠 형제·또래 관계 &amp; 양보 갈등 — 5대 고전 명리 육아 가이드</div>
+          </div>
+          <div class="hub-card-desc">첫째·둘째 기질 차이와 친구 관계에서 박탈감 없이 선을 긋는 중재 대화법</div>
+        </a>
+<a class="hub-card" href="./2012-season-johu.html" data-age="teen" data-topic="season-johu" data-search="2012 임진년(壬辰) 검은 용띠 자존·통찰형 · 중등 전환기 태어난 계절별 정서 온도 &amp; 환경 처방 계절 정서 온도 사춘기·중등 (2012~2014)">
+          <div>
+            <div class="hub-card-tag">2012년생 검은 용띠 · 계절 정서 온도</div>
+            <div class="hub-card-title">2012년생 임진년(壬辰) 검은 용띠 태어난 계절별 정서 온도 &amp; 환경 처방 — 5대 고전 명리 육아 가이드</div>
+          </div>
+          <div class="hub-card-desc">같은 해에 태어나도 봄·여름·가을·겨울에 따라 달라지는 조후(정서 온도) 맞춤 루틴</div>
+        </a>
+<a class="hub-card" href="./2013-study.html" data-age="teen" data-topic="study" data-search="2013 계사년(癸巳) 검은 뱀띠 섬세·전략형 · 사춘기 입문기 공부·숙제·배움 리듬 잡기 공부·숙제 사춘기·중등 (2012~2014)">
+          <div>
+            <div class="hub-card-tag">2013년생 검은 뱀띠 · 공부·숙제</div>
+            <div class="hub-card-title">2013년생 계사년(癸巳) 검은 뱀띠 공부·숙제·배움 리듬 잡기 — 5대 고전 명리 육아 가이드</div>
+          </div>
+          <div class="hub-card-desc">강압적 잔소리 대신 타고난 기질에 맞춘 10분 시작 스위치와 자기결정권 설계</div>
+        </a>
+<a class="hub-card" href="./2013-emotion.html" data-age="teen" data-topic="emotion" data-search="2013 계사년(癸巳) 검은 뱀띠 섬세·전략형 · 사춘기 입문기 떼쓰기·감정 폭발 대처법 감정·떼쓰기 사춘기·중등 (2012~2014)">
+          <div>
+            <div class="hub-card-tag">2013년생 검은 뱀띠 · 감정·떼쓰기</div>
+            <div class="hub-card-title">2013년생 계사년(癸巳) 검은 뱀띠 떼쓰기·감정 폭발 대처법 — 5대 고전 명리 육아 가이드</div>
+          </div>
+          <div class="hub-card-desc">훈육 타이밍을 늦추고 조후(아이 마음의 정서 온도)를 맞추는 부모 대화 대본</div>
+        </a>
+<a class="hub-card" href="./2013-parent-clash.html" data-age="teen" data-topic="parent-clash" data-search="2013 계사년(癸巳) 검은 뱀띠 섬세·전략형 · 사춘기 입문기 부모와 기질이 부딪힐 때 부모 기질 충돌 사춘기·중등 (2012~2014)">
+          <div>
+            <div class="hub-card-tag">2013년생 검은 뱀띠 · 부모 기질 충돌</div>
+            <div class="hub-card-title">2013년생 계사년(癸巳) 검은 뱀띠 부모와 기질이 부딪힐 때 — 5대 고전 명리 육아 가이드</div>
+          </div>
+          <div class="hub-card-desc">서로 속도·기준이 부딪히는 조합에서 아이 자존감을 지키며 규칙을 세우는 법</div>
+        </a>
+<a class="hub-card" href="./2013-focus.html" data-age="teen" data-topic="focus" data-search="2013 계사년(癸巳) 검은 뱀띠 섬세·전략형 · 사춘기 입문기 스마트폰·산만함 집중력 회복 집중력·미디어 사춘기·중등 (2012~2014)">
+          <div>
+            <div class="hub-card-tag">2013년생 검은 뱀띠 · 집중력·미디어</div>
+            <div class="hub-card-title">2013년생 계사년(癸巳) 검은 뱀띠 스마트폰·산만함 집중력 회복 — 5대 고전 명리 육아 가이드</div>
+          </div>
+          <div class="hub-card-desc">넘치는 에너지를 혼내지 않고 놀이·운동·말로 안전하게 빼주는 집중 루틴</div>
+        </a>
+<a class="hub-card" href="./2013-career-2026.html" data-age="teen" data-topic="career-2026" data-search="2013 계사년(癸巳) 검은 뱀띠 섬세·전략형 · 사춘기 입문기 2026~2027년 환경 바람과 타고난 그릇 2026~2027 흐름 사춘기·중등 (2012~2014)">
+          <div>
+            <div class="hub-card-tag">2013년생 검은 뱀띠 · 2026~2027 흐름</div>
+            <div class="hub-card-title">2013년생 계사년(癸巳) 검은 뱀띠 2026~2027년 환경 바람과 타고난 그릇 — 5대 고전 명리 육아 가이드</div>
+          </div>
+          <div class="hub-card-desc">세운(올해와 내년에 불어오는 환경 바람)에 맞춰 꼭 챙겨야 할 핵심 경험 1가지</div>
+        </a>
+<a class="hub-card" href="./2013-peer-sibling.html" data-age="teen" data-topic="peer-sibling" data-search="2013 계사년(癸巳) 검은 뱀띠 섬세·전략형 · 사춘기 입문기 형제·또래 관계 &amp; 양보 갈등 형제·또래 관계 사춘기·중등 (2012~2014)">
+          <div>
+            <div class="hub-card-tag">2013년생 검은 뱀띠 · 형제·또래 관계</div>
+            <div class="hub-card-title">2013년생 계사년(癸巳) 검은 뱀띠 형제·또래 관계 &amp; 양보 갈등 — 5대 고전 명리 육아 가이드</div>
+          </div>
+          <div class="hub-card-desc">첫째·둘째 기질 차이와 친구 관계에서 박탈감 없이 선을 긋는 중재 대화법</div>
+        </a>
+<a class="hub-card" href="./2013-season-johu.html" data-age="teen" data-topic="season-johu" data-search="2013 계사년(癸巳) 검은 뱀띠 섬세·전략형 · 사춘기 입문기 태어난 계절별 정서 온도 &amp; 환경 처방 계절 정서 온도 사춘기·중등 (2012~2014)">
+          <div>
+            <div class="hub-card-tag">2013년생 검은 뱀띠 · 계절 정서 온도</div>
+            <div class="hub-card-title">2013년생 계사년(癸巳) 검은 뱀띠 태어난 계절별 정서 온도 &amp; 환경 처방 — 5대 고전 명리 육아 가이드</div>
+          </div>
+          <div class="hub-card-desc">같은 해에 태어나도 봄·여름·가을·겨울에 따라 달라지는 조후(정서 온도) 맞춤 루틴</div>
+        </a>
+<a class="hub-card" href="./2014-study.html" data-age="teen" data-topic="study" data-search="2014 갑오년(甲午) 푸른 말띠 직진·표현형 · 초등 고학년 공부·숙제·배움 리듬 잡기 공부·숙제 사춘기·중등 (2012~2014)">
+          <div>
+            <div class="hub-card-tag">2014년생 푸른 말띠 · 공부·숙제</div>
+            <div class="hub-card-title">2014년생 갑오년(甲午) 푸른 말띠 공부·숙제·배움 리듬 잡기 — 5대 고전 명리 육아 가이드</div>
+          </div>
+          <div class="hub-card-desc">강압적 잔소리 대신 타고난 기질에 맞춘 10분 시작 스위치와 자기결정권 설계</div>
+        </a>
+<a class="hub-card" href="./2014-emotion.html" data-age="teen" data-topic="emotion" data-search="2014 갑오년(甲午) 푸른 말띠 직진·표현형 · 초등 고학년 떼쓰기·감정 폭발 대처법 감정·떼쓰기 사춘기·중등 (2012~2014)">
+          <div>
+            <div class="hub-card-tag">2014년생 푸른 말띠 · 감정·떼쓰기</div>
+            <div class="hub-card-title">2014년생 갑오년(甲午) 푸른 말띠 떼쓰기·감정 폭발 대처법 — 5대 고전 명리 육아 가이드</div>
+          </div>
+          <div class="hub-card-desc">훈육 타이밍을 늦추고 조후(아이 마음의 정서 온도)를 맞추는 부모 대화 대본</div>
+        </a>
+<a class="hub-card" href="./2014-parent-clash.html" data-age="teen" data-topic="parent-clash" data-search="2014 갑오년(甲午) 푸른 말띠 직진·표현형 · 초등 고학년 부모와 기질이 부딪힐 때 부모 기질 충돌 사춘기·중등 (2012~2014)">
+          <div>
+            <div class="hub-card-tag">2014년생 푸른 말띠 · 부모 기질 충돌</div>
+            <div class="hub-card-title">2014년생 갑오년(甲午) 푸른 말띠 부모와 기질이 부딪힐 때 — 5대 고전 명리 육아 가이드</div>
+          </div>
+          <div class="hub-card-desc">서로 속도·기준이 부딪히는 조합에서 아이 자존감을 지키며 규칙을 세우는 법</div>
+        </a>
+<a class="hub-card" href="./2014-focus.html" data-age="teen" data-topic="focus" data-search="2014 갑오년(甲午) 푸른 말띠 직진·표현형 · 초등 고학년 스마트폰·산만함 집중력 회복 집중력·미디어 사춘기·중등 (2012~2014)">
+          <div>
+            <div class="hub-card-tag">2014년생 푸른 말띠 · 집중력·미디어</div>
+            <div class="hub-card-title">2014년생 갑오년(甲午) 푸른 말띠 스마트폰·산만함 집중력 회복 — 5대 고전 명리 육아 가이드</div>
+          </div>
+          <div class="hub-card-desc">넘치는 에너지를 혼내지 않고 놀이·운동·말로 안전하게 빼주는 집중 루틴</div>
+        </a>
+<a class="hub-card" href="./2014-career-2026.html" data-age="teen" data-topic="career-2026" data-search="2014 갑오년(甲午) 푸른 말띠 직진·표현형 · 초등 고학년 2026~2027년 환경 바람과 타고난 그릇 2026~2027 흐름 사춘기·중등 (2012~2014)">
+          <div>
+            <div class="hub-card-tag">2014년생 푸른 말띠 · 2026~2027 흐름</div>
+            <div class="hub-card-title">2014년생 갑오년(甲午) 푸른 말띠 2026~2027년 환경 바람과 타고난 그릇 — 5대 고전 명리 육아 가이드</div>
+          </div>
+          <div class="hub-card-desc">세운(올해와 내년에 불어오는 환경 바람)에 맞춰 꼭 챙겨야 할 핵심 경험 1가지</div>
+        </a>
+<a class="hub-card" href="./2014-peer-sibling.html" data-age="teen" data-topic="peer-sibling" data-search="2014 갑오년(甲午) 푸른 말띠 직진·표현형 · 초등 고학년 형제·또래 관계 &amp; 양보 갈등 형제·또래 관계 사춘기·중등 (2012~2014)">
+          <div>
+            <div class="hub-card-tag">2014년생 푸른 말띠 · 형제·또래 관계</div>
+            <div class="hub-card-title">2014년생 갑오년(甲午) 푸른 말띠 형제·또래 관계 &amp; 양보 갈등 — 5대 고전 명리 육아 가이드</div>
+          </div>
+          <div class="hub-card-desc">첫째·둘째 기질 차이와 친구 관계에서 박탈감 없이 선을 긋는 중재 대화법</div>
+        </a>
+<a class="hub-card" href="./2014-season-johu.html" data-age="teen" data-topic="season-johu" data-search="2014 갑오년(甲午) 푸른 말띠 직진·표현형 · 초등 고학년 태어난 계절별 정서 온도 &amp; 환경 처방 계절 정서 온도 사춘기·중등 (2012~2014)">
+          <div>
+            <div class="hub-card-tag">2014년생 푸른 말띠 · 계절 정서 온도</div>
+            <div class="hub-card-title">2014년생 갑오년(甲午) 푸른 말띠 태어난 계절별 정서 온도 &amp; 환경 처방 — 5대 고전 명리 육아 가이드</div>
+          </div>
+          <div class="hub-card-desc">같은 해에 태어나도 봄·여름·가을·겨울에 따라 달라지는 조후(정서 온도) 맞춤 루틴</div>
+        </a>
+<a class="hub-card" href="./2015-study.html" data-age="elem" data-topic="study" data-search="2015 을미년(乙未) 푸른 양띠 섬세·내면 관찰형 공부·숙제·배움 리듬 잡기 공부·숙제 초등 (2015~2019)">
+          <div>
+            <div class="hub-card-tag">2015년생 푸른 양띠 · 공부·숙제</div>
+            <div class="hub-card-title">2015년생 을미년(乙未) 푸른 양띠 공부·숙제·배움 리듬 잡기 — 5대 고전 명리 육아 가이드</div>
+          </div>
+          <div class="hub-card-desc">강압적 잔소리 대신 타고난 기질에 맞춘 10분 시작 스위치와 자기결정권 설계</div>
+        </a>
+<a class="hub-card" href="./2015-emotion.html" data-age="elem" data-topic="emotion" data-search="2015 을미년(乙未) 푸른 양띠 섬세·내면 관찰형 떼쓰기·감정 폭발 대처법 감정·떼쓰기 초등 (2015~2019)">
+          <div>
+            <div class="hub-card-tag">2015년생 푸른 양띠 · 감정·떼쓰기</div>
+            <div class="hub-card-title">2015년생 을미년(乙未) 푸른 양띠 떼쓰기·감정 폭발 대처법 — 5대 고전 명리 육아 가이드</div>
+          </div>
+          <div class="hub-card-desc">훈육 타이밍을 늦추고 조후(아이 마음의 정서 온도)를 맞추는 부모 대화 대본</div>
+        </a>
+<a class="hub-card" href="./2015-parent-clash.html" data-age="elem" data-topic="parent-clash" data-search="2015 을미년(乙未) 푸른 양띠 섬세·내면 관찰형 부모와 기질이 부딪힐 때 부모 기질 충돌 초등 (2015~2019)">
+          <div>
+            <div class="hub-card-tag">2015년생 푸른 양띠 · 부모 기질 충돌</div>
+            <div class="hub-card-title">2015년생 을미년(乙未) 푸른 양띠 부모와 기질이 부딪힐 때 — 5대 고전 명리 육아 가이드</div>
+          </div>
+          <div class="hub-card-desc">서로 속도·기준이 부딪히는 조합에서 아이 자존감을 지키며 규칙을 세우는 법</div>
+        </a>
+<a class="hub-card" href="./2015-focus.html" data-age="elem" data-topic="focus" data-search="2015 을미년(乙未) 푸른 양띠 섬세·내면 관찰형 스마트폰·산만함 집중력 회복 집중력·미디어 초등 (2015~2019)">
+          <div>
+            <div class="hub-card-tag">2015년생 푸른 양띠 · 집중력·미디어</div>
+            <div class="hub-card-title">2015년생 을미년(乙未) 푸른 양띠 스마트폰·산만함 집중력 회복 — 5대 고전 명리 육아 가이드</div>
+          </div>
+          <div class="hub-card-desc">넘치는 에너지를 혼내지 않고 놀이·운동·말로 안전하게 빼주는 집중 루틴</div>
+        </a>
+<a class="hub-card" href="./2015-career-2026.html" data-age="elem" data-topic="career-2026" data-search="2015 을미년(乙未) 푸른 양띠 섬세·내면 관찰형 2026~2027년 환경 바람과 타고난 그릇 2026~2027 흐름 초등 (2015~2019)">
+          <div>
+            <div class="hub-card-tag">2015년생 푸른 양띠 · 2026~2027 흐름</div>
+            <div class="hub-card-title">2015년생 을미년(乙未) 푸른 양띠 2026~2027년 환경 바람과 타고난 그릇 — 5대 고전 명리 육아 가이드</div>
+          </div>
+          <div class="hub-card-desc">세운(올해와 내년에 불어오는 환경 바람)에 맞춰 꼭 챙겨야 할 핵심 경험 1가지</div>
+        </a>
+<a class="hub-card" href="./2015-peer-sibling.html" data-age="elem" data-topic="peer-sibling" data-search="2015 을미년(乙未) 푸른 양띠 섬세·내면 관찰형 형제·또래 관계 &amp; 양보 갈등 형제·또래 관계 초등 (2015~2019)">
+          <div>
+            <div class="hub-card-tag">2015년생 푸른 양띠 · 형제·또래 관계</div>
+            <div class="hub-card-title">2015년생 을미년(乙未) 푸른 양띠 형제·또래 관계 &amp; 양보 갈등 — 5대 고전 명리 육아 가이드</div>
+          </div>
+          <div class="hub-card-desc">첫째·둘째 기질 차이와 친구 관계에서 박탈감 없이 선을 긋는 중재 대화법</div>
+        </a>
+<a class="hub-card" href="./2015-season-johu.html" data-age="elem" data-topic="season-johu" data-search="2015 을미년(乙未) 푸른 양띠 섬세·내면 관찰형 태어난 계절별 정서 온도 &amp; 환경 처방 계절 정서 온도 초등 (2015~2019)">
+          <div>
+            <div class="hub-card-tag">2015년생 푸른 양띠 · 계절 정서 온도</div>
+            <div class="hub-card-title">2015년생 을미년(乙未) 푸른 양띠 태어난 계절별 정서 온도 &amp; 환경 처방 — 5대 고전 명리 육아 가이드</div>
+          </div>
+          <div class="hub-card-desc">같은 해에 태어나도 봄·여름·가을·겨울에 따라 달라지는 조후(정서 온도) 맞춤 루틴</div>
+        </a>
+<a class="hub-card" href="./2016-study.html" data-age="elem" data-topic="study" data-search="2016 병신년(丙申) 붉은 원숭이띠 영리·표현·호기심형 공부·숙제·배움 리듬 잡기 공부·숙제 초등 (2015~2019)">
+          <div>
+            <div class="hub-card-tag">2016년생 붉은 원숭이띠 · 공부·숙제</div>
+            <div class="hub-card-title">2016년생 병신년(丙申) 붉은 원숭이띠 공부·숙제·배움 리듬 잡기 — 5대 고전 명리 육아 가이드</div>
+          </div>
+          <div class="hub-card-desc">강압적 잔소리 대신 타고난 기질에 맞춘 10분 시작 스위치와 자기결정권 설계</div>
+        </a>
+<a class="hub-card" href="./2016-emotion.html" data-age="elem" data-topic="emotion" data-search="2016 병신년(丙申) 붉은 원숭이띠 영리·표현·호기심형 떼쓰기·감정 폭발 대처법 감정·떼쓰기 초등 (2015~2019)">
+          <div>
+            <div class="hub-card-tag">2016년생 붉은 원숭이띠 · 감정·떼쓰기</div>
+            <div class="hub-card-title">2016년생 병신년(丙申) 붉은 원숭이띠 떼쓰기·감정 폭발 대처법 — 5대 고전 명리 육아 가이드</div>
+          </div>
+          <div class="hub-card-desc">훈육 타이밍을 늦추고 조후(아이 마음의 정서 온도)를 맞추는 부모 대화 대본</div>
+        </a>
+<a class="hub-card" href="./2016-parent-clash.html" data-age="elem" data-topic="parent-clash" data-search="2016 병신년(丙申) 붉은 원숭이띠 영리·표현·호기심형 부모와 기질이 부딪힐 때 부모 기질 충돌 초등 (2015~2019)">
+          <div>
+            <div class="hub-card-tag">2016년생 붉은 원숭이띠 · 부모 기질 충돌</div>
+            <div class="hub-card-title">2016년생 병신년(丙申) 붉은 원숭이띠 부모와 기질이 부딪힐 때 — 5대 고전 명리 육아 가이드</div>
+          </div>
+          <div class="hub-card-desc">서로 속도·기준이 부딪히는 조합에서 아이 자존감을 지키며 규칙을 세우는 법</div>
+        </a>
+<a class="hub-card" href="./2016-focus.html" data-age="elem" data-topic="focus" data-search="2016 병신년(丙申) 붉은 원숭이띠 영리·표현·호기심형 스마트폰·산만함 집중력 회복 집중력·미디어 초등 (2015~2019)">
+          <div>
+            <div class="hub-card-tag">2016년생 붉은 원숭이띠 · 집중력·미디어</div>
+            <div class="hub-card-title">2016년생 병신년(丙申) 붉은 원숭이띠 스마트폰·산만함 집중력 회복 — 5대 고전 명리 육아 가이드</div>
+          </div>
+          <div class="hub-card-desc">넘치는 에너지를 혼내지 않고 놀이·운동·말로 안전하게 빼주는 집중 루틴</div>
+        </a>
+<a class="hub-card" href="./2016-career-2026.html" data-age="elem" data-topic="career-2026" data-search="2016 병신년(丙申) 붉은 원숭이띠 영리·표현·호기심형 2026~2027년 환경 바람과 타고난 그릇 2026~2027 흐름 초등 (2015~2019)">
+          <div>
+            <div class="hub-card-tag">2016년생 붉은 원숭이띠 · 2026~2027 흐름</div>
+            <div class="hub-card-title">2016년생 병신년(丙申) 붉은 원숭이띠 2026~2027년 환경 바람과 타고난 그릇 — 5대 고전 명리 육아 가이드</div>
+          </div>
+          <div class="hub-card-desc">세운(올해와 내년에 불어오는 환경 바람)에 맞춰 꼭 챙겨야 할 핵심 경험 1가지</div>
+        </a>
+<a class="hub-card" href="./2016-peer-sibling.html" data-age="elem" data-topic="peer-sibling" data-search="2016 병신년(丙申) 붉은 원숭이띠 영리·표현·호기심형 형제·또래 관계 &amp; 양보 갈등 형제·또래 관계 초등 (2015~2019)">
+          <div>
+            <div class="hub-card-tag">2016년생 붉은 원숭이띠 · 형제·또래 관계</div>
+            <div class="hub-card-title">2016년생 병신년(丙申) 붉은 원숭이띠 형제·또래 관계 &amp; 양보 갈등 — 5대 고전 명리 육아 가이드</div>
+          </div>
+          <div class="hub-card-desc">첫째·둘째 기질 차이와 친구 관계에서 박탈감 없이 선을 긋는 중재 대화법</div>
+        </a>
+<a class="hub-card" href="./2016-season-johu.html" data-age="elem" data-topic="season-johu" data-search="2016 병신년(丙申) 붉은 원숭이띠 영리·표현·호기심형 태어난 계절별 정서 온도 &amp; 환경 처방 계절 정서 온도 초등 (2015~2019)">
+          <div>
+            <div class="hub-card-tag">2016년생 붉은 원숭이띠 · 계절 정서 온도</div>
+            <div class="hub-card-title">2016년생 병신년(丙申) 붉은 원숭이띠 태어난 계절별 정서 온도 &amp; 환경 처방 — 5대 고전 명리 육아 가이드</div>
+          </div>
+          <div class="hub-card-desc">같은 해에 태어나도 봄·여름·가을·겨울에 따라 달라지는 조후(정서 온도) 맞춤 루틴</div>
+        </a>
+<a class="hub-card" href="./2017-study.html" data-age="elem" data-topic="study" data-search="2017 정유년(丁酉) 붉은 닭띠 정교·집중·완벽주의형 공부·숙제·배움 리듬 잡기 공부·숙제 초등 (2015~2019)">
+          <div>
+            <div class="hub-card-tag">2017년생 붉은 닭띠 · 공부·숙제</div>
+            <div class="hub-card-title">2017년생 정유년(丁酉) 붉은 닭띠 공부·숙제·배움 리듬 잡기 — 5대 고전 명리 육아 가이드</div>
+          </div>
+          <div class="hub-card-desc">강압적 잔소리 대신 타고난 기질에 맞춘 10분 시작 스위치와 자기결정권 설계</div>
+        </a>
+<a class="hub-card" href="./2017-emotion.html" data-age="elem" data-topic="emotion" data-search="2017 정유년(丁酉) 붉은 닭띠 정교·집중·완벽주의형 떼쓰기·감정 폭발 대처법 감정·떼쓰기 초등 (2015~2019)">
+          <div>
+            <div class="hub-card-tag">2017년생 붉은 닭띠 · 감정·떼쓰기</div>
+            <div class="hub-card-title">2017년생 정유년(丁酉) 붉은 닭띠 떼쓰기·감정 폭발 대처법 — 5대 고전 명리 육아 가이드</div>
+          </div>
+          <div class="hub-card-desc">훈육 타이밍을 늦추고 조후(아이 마음의 정서 온도)를 맞추는 부모 대화 대본</div>
+        </a>
+<a class="hub-card" href="./2017-parent-clash.html" data-age="elem" data-topic="parent-clash" data-search="2017 정유년(丁酉) 붉은 닭띠 정교·집중·완벽주의형 부모와 기질이 부딪힐 때 부모 기질 충돌 초등 (2015~2019)">
+          <div>
+            <div class="hub-card-tag">2017년생 붉은 닭띠 · 부모 기질 충돌</div>
+            <div class="hub-card-title">2017년생 정유년(丁酉) 붉은 닭띠 부모와 기질이 부딪힐 때 — 5대 고전 명리 육아 가이드</div>
+          </div>
+          <div class="hub-card-desc">서로 속도·기준이 부딪히는 조합에서 아이 자존감을 지키며 규칙을 세우는 법</div>
+        </a>
+<a class="hub-card" href="./2017-focus.html" data-age="elem" data-topic="focus" data-search="2017 정유년(丁酉) 붉은 닭띠 정교·집중·완벽주의형 스마트폰·산만함 집중력 회복 집중력·미디어 초등 (2015~2019)">
+          <div>
+            <div class="hub-card-tag">2017년생 붉은 닭띠 · 집중력·미디어</div>
+            <div class="hub-card-title">2017년생 정유년(丁酉) 붉은 닭띠 스마트폰·산만함 집중력 회복 — 5대 고전 명리 육아 가이드</div>
+          </div>
+          <div class="hub-card-desc">넘치는 에너지를 혼내지 않고 놀이·운동·말로 안전하게 빼주는 집중 루틴</div>
+        </a>
+<a class="hub-card" href="./2017-career-2026.html" data-age="elem" data-topic="career-2026" data-search="2017 정유년(丁酉) 붉은 닭띠 정교·집중·완벽주의형 2026~2027년 환경 바람과 타고난 그릇 2026~2027 흐름 초등 (2015~2019)">
+          <div>
+            <div class="hub-card-tag">2017년생 붉은 닭띠 · 2026~2027 흐름</div>
+            <div class="hub-card-title">2017년생 정유년(丁酉) 붉은 닭띠 2026~2027년 환경 바람과 타고난 그릇 — 5대 고전 명리 육아 가이드</div>
+          </div>
+          <div class="hub-card-desc">세운(올해와 내년에 불어오는 환경 바람)에 맞춰 꼭 챙겨야 할 핵심 경험 1가지</div>
+        </a>
+<a class="hub-card" href="./2017-peer-sibling.html" data-age="elem" data-topic="peer-sibling" data-search="2017 정유년(丁酉) 붉은 닭띠 정교·집중·완벽주의형 형제·또래 관계 &amp; 양보 갈등 형제·또래 관계 초등 (2015~2019)">
+          <div>
+            <div class="hub-card-tag">2017년생 붉은 닭띠 · 형제·또래 관계</div>
+            <div class="hub-card-title">2017년생 정유년(丁酉) 붉은 닭띠 형제·또래 관계 &amp; 양보 갈등 — 5대 고전 명리 육아 가이드</div>
+          </div>
+          <div class="hub-card-desc">첫째·둘째 기질 차이와 친구 관계에서 박탈감 없이 선을 긋는 중재 대화법</div>
+        </a>
+<a class="hub-card" href="./2017-season-johu.html" data-age="elem" data-topic="season-johu" data-search="2017 정유년(丁酉) 붉은 닭띠 정교·집중·완벽주의형 태어난 계절별 정서 온도 &amp; 환경 처방 계절 정서 온도 초등 (2015~2019)">
+          <div>
+            <div class="hub-card-tag">2017년생 붉은 닭띠 · 계절 정서 온도</div>
+            <div class="hub-card-title">2017년생 정유년(丁酉) 붉은 닭띠 태어난 계절별 정서 온도 &amp; 환경 처방 — 5대 고전 명리 육아 가이드</div>
+          </div>
+          <div class="hub-card-desc">같은 해에 태어나도 봄·여름·가을·겨울에 따라 달라지는 조후(정서 온도) 맞춤 루틴</div>
+        </a>
+<a class="hub-card" href="./2018-study.html" data-age="elem" data-topic="study" data-search="2018 무술년(戊戌) 황금 개띠 듬직·신의·원칙형 공부·숙제·배움 리듬 잡기 공부·숙제 초등 (2015~2019)">
+          <div>
+            <div class="hub-card-tag">2018년생 황금 개띠 · 공부·숙제</div>
+            <div class="hub-card-title">2018년생 무술년(戊戌) 황금 개띠 공부·숙제·배움 리듬 잡기 — 5대 고전 명리 육아 가이드</div>
+          </div>
+          <div class="hub-card-desc">강압적 잔소리 대신 타고난 기질에 맞춘 10분 시작 스위치와 자기결정권 설계</div>
+        </a>
+<a class="hub-card" href="./2018-emotion.html" data-age="elem" data-topic="emotion" data-search="2018 무술년(戊戌) 황금 개띠 듬직·신의·원칙형 떼쓰기·감정 폭발 대처법 감정·떼쓰기 초등 (2015~2019)">
+          <div>
+            <div class="hub-card-tag">2018년생 황금 개띠 · 감정·떼쓰기</div>
+            <div class="hub-card-title">2018년생 무술년(戊戌) 황금 개띠 떼쓰기·감정 폭발 대처법 — 5대 고전 명리 육아 가이드</div>
+          </div>
+          <div class="hub-card-desc">훈육 타이밍을 늦추고 조후(아이 마음의 정서 온도)를 맞추는 부모 대화 대본</div>
+        </a>
+<a class="hub-card" href="./2018-parent-clash.html" data-age="elem" data-topic="parent-clash" data-search="2018 무술년(戊戌) 황금 개띠 듬직·신의·원칙형 부모와 기질이 부딪힐 때 부모 기질 충돌 초등 (2015~2019)">
+          <div>
+            <div class="hub-card-tag">2018년생 황금 개띠 · 부모 기질 충돌</div>
+            <div class="hub-card-title">2018년생 무술년(戊戌) 황금 개띠 부모와 기질이 부딪힐 때 — 5대 고전 명리 육아 가이드</div>
+          </div>
+          <div class="hub-card-desc">서로 속도·기준이 부딪히는 조합에서 아이 자존감을 지키며 규칙을 세우는 법</div>
+        </a>
+<a class="hub-card" href="./2018-focus.html" data-age="elem" data-topic="focus" data-search="2018 무술년(戊戌) 황금 개띠 듬직·신의·원칙형 스마트폰·산만함 집중력 회복 집중력·미디어 초등 (2015~2019)">
+          <div>
+            <div class="hub-card-tag">2018년생 황금 개띠 · 집중력·미디어</div>
+            <div class="hub-card-title">2018년생 무술년(戊戌) 황금 개띠 스마트폰·산만함 집중력 회복 — 5대 고전 명리 육아 가이드</div>
+          </div>
+          <div class="hub-card-desc">넘치는 에너지를 혼내지 않고 놀이·운동·말로 안전하게 빼주는 집중 루틴</div>
+        </a>
+<a class="hub-card" href="./2018-career-2026.html" data-age="elem" data-topic="career-2026" data-search="2018 무술년(戊戌) 황금 개띠 듬직·신의·원칙형 2026~2027년 환경 바람과 타고난 그릇 2026~2027 흐름 초등 (2015~2019)">
+          <div>
+            <div class="hub-card-tag">2018년생 황금 개띠 · 2026~2027 흐름</div>
+            <div class="hub-card-title">2018년생 무술년(戊戌) 황금 개띠 2026~2027년 환경 바람과 타고난 그릇 — 5대 고전 명리 육아 가이드</div>
+          </div>
+          <div class="hub-card-desc">세운(올해와 내년에 불어오는 환경 바람)에 맞춰 꼭 챙겨야 할 핵심 경험 1가지</div>
+        </a>
+<a class="hub-card" href="./2018-peer-sibling.html" data-age="elem" data-topic="peer-sibling" data-search="2018 무술년(戊戌) 황금 개띠 듬직·신의·원칙형 형제·또래 관계 &amp; 양보 갈등 형제·또래 관계 초등 (2015~2019)">
+          <div>
+            <div class="hub-card-tag">2018년생 황금 개띠 · 형제·또래 관계</div>
+            <div class="hub-card-title">2018년생 무술년(戊戌) 황금 개띠 형제·또래 관계 &amp; 양보 갈등 — 5대 고전 명리 육아 가이드</div>
+          </div>
+          <div class="hub-card-desc">첫째·둘째 기질 차이와 친구 관계에서 박탈감 없이 선을 긋는 중재 대화법</div>
+        </a>
+<a class="hub-card" href="./2018-season-johu.html" data-age="elem" data-topic="season-johu" data-search="2018 무술년(戊戌) 황금 개띠 듬직·신의·원칙형 태어난 계절별 정서 온도 &amp; 환경 처방 계절 정서 온도 초등 (2015~2019)">
+          <div>
+            <div class="hub-card-tag">2018년생 황금 개띠 · 계절 정서 온도</div>
+            <div class="hub-card-title">2018년생 무술년(戊戌) 황금 개띠 태어난 계절별 정서 온도 &amp; 환경 처방 — 5대 고전 명리 육아 가이드</div>
+          </div>
+          <div class="hub-card-desc">같은 해에 태어나도 봄·여름·가을·겨울에 따라 달라지는 조후(정서 온도) 맞춤 루틴</div>
+        </a>
+<a class="hub-card" href="./2019-study.html" data-age="elem" data-topic="study" data-search="2019 기해년(己亥) 황금 돼지띠 지혜·실속·포용형 공부·숙제·배움 리듬 잡기 공부·숙제 초등 (2015~2019)">
+          <div>
+            <div class="hub-card-tag">2019년생 황금 돼지띠 · 공부·숙제</div>
+            <div class="hub-card-title">2019년생 기해년(己亥) 황금 돼지띠 공부·숙제·배움 리듬 잡기 — 5대 고전 명리 육아 가이드</div>
+          </div>
+          <div class="hub-card-desc">강압적 잔소리 대신 타고난 기질에 맞춘 10분 시작 스위치와 자기결정권 설계</div>
+        </a>
+<a class="hub-card" href="./2019-emotion.html" data-age="elem" data-topic="emotion" data-search="2019 기해년(己亥) 황금 돼지띠 지혜·실속·포용형 떼쓰기·감정 폭발 대처법 감정·떼쓰기 초등 (2015~2019)">
+          <div>
+            <div class="hub-card-tag">2019년생 황금 돼지띠 · 감정·떼쓰기</div>
+            <div class="hub-card-title">2019년생 기해년(己亥) 황금 돼지띠 떼쓰기·감정 폭발 대처법 — 5대 고전 명리 육아 가이드</div>
+          </div>
+          <div class="hub-card-desc">훈육 타이밍을 늦추고 조후(아이 마음의 정서 온도)를 맞추는 부모 대화 대본</div>
+        </a>
+<a class="hub-card" href="./2019-parent-clash.html" data-age="elem" data-topic="parent-clash" data-search="2019 기해년(己亥) 황금 돼지띠 지혜·실속·포용형 부모와 기질이 부딪힐 때 부모 기질 충돌 초등 (2015~2019)">
+          <div>
+            <div class="hub-card-tag">2019년생 황금 돼지띠 · 부모 기질 충돌</div>
+            <div class="hub-card-title">2019년생 기해년(己亥) 황금 돼지띠 부모와 기질이 부딪힐 때 — 5대 고전 명리 육아 가이드</div>
+          </div>
+          <div class="hub-card-desc">서로 속도·기준이 부딪히는 조합에서 아이 자존감을 지키며 규칙을 세우는 법</div>
+        </a>
+<a class="hub-card" href="./2019-focus.html" data-age="elem" data-topic="focus" data-search="2019 기해년(己亥) 황금 돼지띠 지혜·실속·포용형 스마트폰·산만함 집중력 회복 집중력·미디어 초등 (2015~2019)">
+          <div>
+            <div class="hub-card-tag">2019년생 황금 돼지띠 · 집중력·미디어</div>
+            <div class="hub-card-title">2019년생 기해년(己亥) 황금 돼지띠 스마트폰·산만함 집중력 회복 — 5대 고전 명리 육아 가이드</div>
+          </div>
+          <div class="hub-card-desc">넘치는 에너지를 혼내지 않고 놀이·운동·말로 안전하게 빼주는 집중 루틴</div>
+        </a>
+<a class="hub-card" href="./2019-career-2026.html" data-age="elem" data-topic="career-2026" data-search="2019 기해년(己亥) 황금 돼지띠 지혜·실속·포용형 2026~2027년 환경 바람과 타고난 그릇 2026~2027 흐름 초등 (2015~2019)">
+          <div>
+            <div class="hub-card-tag">2019년생 황금 돼지띠 · 2026~2027 흐름</div>
+            <div class="hub-card-title">2019년생 기해년(己亥) 황금 돼지띠 2026~2027년 환경 바람과 타고난 그릇 — 5대 고전 명리 육아 가이드</div>
+          </div>
+          <div class="hub-card-desc">세운(올해와 내년에 불어오는 환경 바람)에 맞춰 꼭 챙겨야 할 핵심 경험 1가지</div>
+        </a>
+<a class="hub-card" href="./2019-peer-sibling.html" data-age="elem" data-topic="peer-sibling" data-search="2019 기해년(己亥) 황금 돼지띠 지혜·실속·포용형 형제·또래 관계 &amp; 양보 갈등 형제·또래 관계 초등 (2015~2019)">
+          <div>
+            <div class="hub-card-tag">2019년생 황금 돼지띠 · 형제·또래 관계</div>
+            <div class="hub-card-title">2019년생 기해년(己亥) 황금 돼지띠 형제·또래 관계 &amp; 양보 갈등 — 5대 고전 명리 육아 가이드</div>
+          </div>
+          <div class="hub-card-desc">첫째·둘째 기질 차이와 친구 관계에서 박탈감 없이 선을 긋는 중재 대화법</div>
+        </a>
+<a class="hub-card" href="./2019-season-johu.html" data-age="elem" data-topic="season-johu" data-search="2019 기해년(己亥) 황금 돼지띠 지혜·실속·포용형 태어난 계절별 정서 온도 &amp; 환경 처방 계절 정서 온도 초등 (2015~2019)">
+          <div>
+            <div class="hub-card-tag">2019년생 황금 돼지띠 · 계절 정서 온도</div>
+            <div class="hub-card-title">2019년생 기해년(己亥) 황금 돼지띠 태어난 계절별 정서 온도 &amp; 환경 처방 — 5대 고전 명리 육아 가이드</div>
+          </div>
+          <div class="hub-card-desc">같은 해에 태어나도 봄·여름·가을·겨울에 따라 달라지는 조후(정서 온도) 맞춤 루틴</div>
+        </a>
+<a class="hub-card" href="./2020-study.html" data-age="kids" data-topic="study" data-search="2020 경자년(庚子) 하얀 쥐띠 결단·탐구·자존형 공부·숙제·배움 리듬 잡기 공부·숙제 유아 (2020~2024)">
+          <div>
+            <div class="hub-card-tag">2020년생 하얀 쥐띠 · 공부·숙제</div>
+            <div class="hub-card-title">2020년생 경자년(庚子) 하얀 쥐띠 공부·숙제·배움 리듬 잡기 — 5대 고전 명리 육아 가이드</div>
+          </div>
+          <div class="hub-card-desc">강압적 잔소리 대신 타고난 기질에 맞춘 10분 시작 스위치와 자기결정권 설계</div>
+        </a>
+<a class="hub-card" href="./2020-emotion.html" data-age="kids" data-topic="emotion" data-search="2020 경자년(庚子) 하얀 쥐띠 결단·탐구·자존형 떼쓰기·감정 폭발 대처법 감정·떼쓰기 유아 (2020~2024)">
+          <div>
+            <div class="hub-card-tag">2020년생 하얀 쥐띠 · 감정·떼쓰기</div>
+            <div class="hub-card-title">2020년생 경자년(庚子) 하얀 쥐띠 떼쓰기·감정 폭발 대처법 — 5대 고전 명리 육아 가이드</div>
+          </div>
+          <div class="hub-card-desc">훈육 타이밍을 늦추고 조후(아이 마음의 정서 온도)를 맞추는 부모 대화 대본</div>
+        </a>
+<a class="hub-card" href="./2020-parent-clash.html" data-age="kids" data-topic="parent-clash" data-search="2020 경자년(庚子) 하얀 쥐띠 결단·탐구·자존형 부모와 기질이 부딪힐 때 부모 기질 충돌 유아 (2020~2024)">
+          <div>
+            <div class="hub-card-tag">2020년생 하얀 쥐띠 · 부모 기질 충돌</div>
+            <div class="hub-card-title">2020년생 경자년(庚子) 하얀 쥐띠 부모와 기질이 부딪힐 때 — 5대 고전 명리 육아 가이드</div>
+          </div>
+          <div class="hub-card-desc">서로 속도·기준이 부딪히는 조합에서 아이 자존감을 지키며 규칙을 세우는 법</div>
+        </a>
+<a class="hub-card" href="./2020-focus.html" data-age="kids" data-topic="focus" data-search="2020 경자년(庚子) 하얀 쥐띠 결단·탐구·자존형 스마트폰·산만함 집중력 회복 집중력·미디어 유아 (2020~2024)">
+          <div>
+            <div class="hub-card-tag">2020년생 하얀 쥐띠 · 집중력·미디어</div>
+            <div class="hub-card-title">2020년생 경자년(庚子) 하얀 쥐띠 스마트폰·산만함 집중력 회복 — 5대 고전 명리 육아 가이드</div>
+          </div>
+          <div class="hub-card-desc">넘치는 에너지를 혼내지 않고 놀이·운동·말로 안전하게 빼주는 집중 루틴</div>
+        </a>
+<a class="hub-card" href="./2020-career-2026.html" data-age="kids" data-topic="career-2026" data-search="2020 경자년(庚子) 하얀 쥐띠 결단·탐구·자존형 2026~2027년 환경 바람과 타고난 그릇 2026~2027 흐름 유아 (2020~2024)">
+          <div>
+            <div class="hub-card-tag">2020년생 하얀 쥐띠 · 2026~2027 흐름</div>
+            <div class="hub-card-title">2020년생 경자년(庚子) 하얀 쥐띠 2026~2027년 환경 바람과 타고난 그릇 — 5대 고전 명리 육아 가이드</div>
+          </div>
+          <div class="hub-card-desc">세운(올해와 내년에 불어오는 환경 바람)에 맞춰 꼭 챙겨야 할 핵심 경험 1가지</div>
+        </a>
+<a class="hub-card" href="./2020-peer-sibling.html" data-age="kids" data-topic="peer-sibling" data-search="2020 경자년(庚子) 하얀 쥐띠 결단·탐구·자존형 형제·또래 관계 &amp; 양보 갈등 형제·또래 관계 유아 (2020~2024)">
+          <div>
+            <div class="hub-card-tag">2020년생 하얀 쥐띠 · 형제·또래 관계</div>
+            <div class="hub-card-title">2020년생 경자년(庚子) 하얀 쥐띠 형제·또래 관계 &amp; 양보 갈등 — 5대 고전 명리 육아 가이드</div>
+          </div>
+          <div class="hub-card-desc">첫째·둘째 기질 차이와 친구 관계에서 박탈감 없이 선을 긋는 중재 대화법</div>
+        </a>
+<a class="hub-card" href="./2020-season-johu.html" data-age="kids" data-topic="season-johu" data-search="2020 경자년(庚子) 하얀 쥐띠 결단·탐구·자존형 태어난 계절별 정서 온도 &amp; 환경 처방 계절 정서 온도 유아 (2020~2024)">
+          <div>
+            <div class="hub-card-tag">2020년생 하얀 쥐띠 · 계절 정서 온도</div>
+            <div class="hub-card-title">2020년생 경자년(庚子) 하얀 쥐띠 태어난 계절별 정서 온도 &amp; 환경 처방 — 5대 고전 명리 육아 가이드</div>
+          </div>
+          <div class="hub-card-desc">같은 해에 태어나도 봄·여름·가을·겨울에 따라 달라지는 조후(정서 온도) 맞춤 루틴</div>
+        </a>
+<a class="hub-card" href="./2021-study.html" data-age="kids" data-topic="study" data-search="2021 신축년(辛丑) 하얀 소띠 단단·끈기·장인형 공부·숙제·배움 리듬 잡기 공부·숙제 유아 (2020~2024)">
+          <div>
+            <div class="hub-card-tag">2021년생 하얀 소띠 · 공부·숙제</div>
+            <div class="hub-card-title">2021년생 신축년(辛丑) 하얀 소띠 공부·숙제·배움 리듬 잡기 — 5대 고전 명리 육아 가이드</div>
+          </div>
+          <div class="hub-card-desc">강압적 잔소리 대신 타고난 기질에 맞춘 10분 시작 스위치와 자기결정권 설계</div>
+        </a>
+<a class="hub-card" href="./2021-emotion.html" data-age="kids" data-topic="emotion" data-search="2021 신축년(辛丑) 하얀 소띠 단단·끈기·장인형 떼쓰기·감정 폭발 대처법 감정·떼쓰기 유아 (2020~2024)">
+          <div>
+            <div class="hub-card-tag">2021년생 하얀 소띠 · 감정·떼쓰기</div>
+            <div class="hub-card-title">2021년생 신축년(辛丑) 하얀 소띠 떼쓰기·감정 폭발 대처법 — 5대 고전 명리 육아 가이드</div>
+          </div>
+          <div class="hub-card-desc">훈육 타이밍을 늦추고 조후(아이 마음의 정서 온도)를 맞추는 부모 대화 대본</div>
+        </a>
+<a class="hub-card" href="./2021-parent-clash.html" data-age="kids" data-topic="parent-clash" data-search="2021 신축년(辛丑) 하얀 소띠 단단·끈기·장인형 부모와 기질이 부딪힐 때 부모 기질 충돌 유아 (2020~2024)">
+          <div>
+            <div class="hub-card-tag">2021년생 하얀 소띠 · 부모 기질 충돌</div>
+            <div class="hub-card-title">2021년생 신축년(辛丑) 하얀 소띠 부모와 기질이 부딪힐 때 — 5대 고전 명리 육아 가이드</div>
+          </div>
+          <div class="hub-card-desc">서로 속도·기준이 부딪히는 조합에서 아이 자존감을 지키며 규칙을 세우는 법</div>
+        </a>
+<a class="hub-card" href="./2021-focus.html" data-age="kids" data-topic="focus" data-search="2021 신축년(辛丑) 하얀 소띠 단단·끈기·장인형 스마트폰·산만함 집중력 회복 집중력·미디어 유아 (2020~2024)">
+          <div>
+            <div class="hub-card-tag">2021년생 하얀 소띠 · 집중력·미디어</div>
+            <div class="hub-card-title">2021년생 신축년(辛丑) 하얀 소띠 스마트폰·산만함 집중력 회복 — 5대 고전 명리 육아 가이드</div>
+          </div>
+          <div class="hub-card-desc">넘치는 에너지를 혼내지 않고 놀이·운동·말로 안전하게 빼주는 집중 루틴</div>
+        </a>
+<a class="hub-card" href="./2021-career-2026.html" data-age="kids" data-topic="career-2026" data-search="2021 신축년(辛丑) 하얀 소띠 단단·끈기·장인형 2026~2027년 환경 바람과 타고난 그릇 2026~2027 흐름 유아 (2020~2024)">
+          <div>
+            <div class="hub-card-tag">2021년생 하얀 소띠 · 2026~2027 흐름</div>
+            <div class="hub-card-title">2021년생 신축년(辛丑) 하얀 소띠 2026~2027년 환경 바람과 타고난 그릇 — 5대 고전 명리 육아 가이드</div>
+          </div>
+          <div class="hub-card-desc">세운(올해와 내년에 불어오는 환경 바람)에 맞춰 꼭 챙겨야 할 핵심 경험 1가지</div>
+        </a>
+<a class="hub-card" href="./2021-peer-sibling.html" data-age="kids" data-topic="peer-sibling" data-search="2021 신축년(辛丑) 하얀 소띠 단단·끈기·장인형 형제·또래 관계 &amp; 양보 갈등 형제·또래 관계 유아 (2020~2024)">
+          <div>
+            <div class="hub-card-tag">2021년생 하얀 소띠 · 형제·또래 관계</div>
+            <div class="hub-card-title">2021년생 신축년(辛丑) 하얀 소띠 형제·또래 관계 &amp; 양보 갈등 — 5대 고전 명리 육아 가이드</div>
+          </div>
+          <div class="hub-card-desc">첫째·둘째 기질 차이와 친구 관계에서 박탈감 없이 선을 긋는 중재 대화법</div>
+        </a>
+<a class="hub-card" href="./2021-season-johu.html" data-age="kids" data-topic="season-johu" data-search="2021 신축년(辛丑) 하얀 소띠 단단·끈기·장인형 태어난 계절별 정서 온도 &amp; 환경 처방 계절 정서 온도 유아 (2020~2024)">
+          <div>
+            <div class="hub-card-tag">2021년생 하얀 소띠 · 계절 정서 온도</div>
+            <div class="hub-card-title">2021년생 신축년(辛丑) 하얀 소띠 태어난 계절별 정서 온도 &amp; 환경 처방 — 5대 고전 명리 육아 가이드</div>
+          </div>
+          <div class="hub-card-desc">같은 해에 태어나도 봄·여름·가을·겨울에 따라 달라지는 조후(정서 온도) 맞춤 루틴</div>
+        </a>
+<a class="hub-card" href="./2022-study.html" data-age="kids" data-topic="study" data-search="2022 임인년(壬寅) 검은 호랑이띠 기개·리더·개척형 공부·숙제·배움 리듬 잡기 공부·숙제 유아 (2020~2024)">
+          <div>
+            <div class="hub-card-tag">2022년생 검은 호랑이띠 · 공부·숙제</div>
+            <div class="hub-card-title">2022년생 임인년(壬寅) 검은 호랑이띠 공부·숙제·배움 리듬 잡기 — 5대 고전 명리 육아 가이드</div>
+          </div>
+          <div class="hub-card-desc">강압적 잔소리 대신 타고난 기질에 맞춘 10분 시작 스위치와 자기결정권 설계</div>
+        </a>
+<a class="hub-card" href="./2022-emotion.html" data-age="kids" data-topic="emotion" data-search="2022 임인년(壬寅) 검은 호랑이띠 기개·리더·개척형 떼쓰기·감정 폭발 대처법 감정·떼쓰기 유아 (2020~2024)">
+          <div>
+            <div class="hub-card-tag">2022년생 검은 호랑이띠 · 감정·떼쓰기</div>
+            <div class="hub-card-title">2022년생 임인년(壬寅) 검은 호랑이띠 떼쓰기·감정 폭발 대처법 — 5대 고전 명리 육아 가이드</div>
+          </div>
+          <div class="hub-card-desc">훈육 타이밍을 늦추고 조후(아이 마음의 정서 온도)를 맞추는 부모 대화 대본</div>
+        </a>
+<a class="hub-card" href="./2022-parent-clash.html" data-age="kids" data-topic="parent-clash" data-search="2022 임인년(壬寅) 검은 호랑이띠 기개·리더·개척형 부모와 기질이 부딪힐 때 부모 기질 충돌 유아 (2020~2024)">
+          <div>
+            <div class="hub-card-tag">2022년생 검은 호랑이띠 · 부모 기질 충돌</div>
+            <div class="hub-card-title">2022년생 임인년(壬寅) 검은 호랑이띠 부모와 기질이 부딪힐 때 — 5대 고전 명리 육아 가이드</div>
+          </div>
+          <div class="hub-card-desc">서로 속도·기준이 부딪히는 조합에서 아이 자존감을 지키며 규칙을 세우는 법</div>
+        </a>
+<a class="hub-card" href="./2022-focus.html" data-age="kids" data-topic="focus" data-search="2022 임인년(壬寅) 검은 호랑이띠 기개·리더·개척형 스마트폰·산만함 집중력 회복 집중력·미디어 유아 (2020~2024)">
+          <div>
+            <div class="hub-card-tag">2022년생 검은 호랑이띠 · 집중력·미디어</div>
+            <div class="hub-card-title">2022년생 임인년(壬寅) 검은 호랑이띠 스마트폰·산만함 집중력 회복 — 5대 고전 명리 육아 가이드</div>
+          </div>
+          <div class="hub-card-desc">넘치는 에너지를 혼내지 않고 놀이·운동·말로 안전하게 빼주는 집중 루틴</div>
+        </a>
+<a class="hub-card" href="./2022-career-2026.html" data-age="kids" data-topic="career-2026" data-search="2022 임인년(壬寅) 검은 호랑이띠 기개·리더·개척형 2026~2027년 환경 바람과 타고난 그릇 2026~2027 흐름 유아 (2020~2024)">
+          <div>
+            <div class="hub-card-tag">2022년생 검은 호랑이띠 · 2026~2027 흐름</div>
+            <div class="hub-card-title">2022년생 임인년(壬寅) 검은 호랑이띠 2026~2027년 환경 바람과 타고난 그릇 — 5대 고전 명리 육아 가이드</div>
+          </div>
+          <div class="hub-card-desc">세운(올해와 내년에 불어오는 환경 바람)에 맞춰 꼭 챙겨야 할 핵심 경험 1가지</div>
+        </a>
+<a class="hub-card" href="./2022-peer-sibling.html" data-age="kids" data-topic="peer-sibling" data-search="2022 임인년(壬寅) 검은 호랑이띠 기개·리더·개척형 형제·또래 관계 &amp; 양보 갈등 형제·또래 관계 유아 (2020~2024)">
+          <div>
+            <div class="hub-card-tag">2022년생 검은 호랑이띠 · 형제·또래 관계</div>
+            <div class="hub-card-title">2022년생 임인년(壬寅) 검은 호랑이띠 형제·또래 관계 &amp; 양보 갈등 — 5대 고전 명리 육아 가이드</div>
+          </div>
+          <div class="hub-card-desc">첫째·둘째 기질 차이와 친구 관계에서 박탈감 없이 선을 긋는 중재 대화법</div>
+        </a>
+<a class="hub-card" href="./2022-season-johu.html" data-age="kids" data-topic="season-johu" data-search="2022 임인년(壬寅) 검은 호랑이띠 기개·리더·개척형 태어난 계절별 정서 온도 &amp; 환경 처방 계절 정서 온도 유아 (2020~2024)">
+          <div>
+            <div class="hub-card-tag">2022년생 검은 호랑이띠 · 계절 정서 온도</div>
+            <div class="hub-card-title">2022년생 임인년(壬寅) 검은 호랑이띠 태어난 계절별 정서 온도 &amp; 환경 처방 — 5대 고전 명리 육아 가이드</div>
+          </div>
+          <div class="hub-card-desc">같은 해에 태어나도 봄·여름·가을·겨울에 따라 달라지는 조후(정서 온도) 맞춤 루틴</div>
+        </a>
+<a class="hub-card" href="./2023-study.html" data-age="kids" data-topic="study" data-search="2023 계묘년(癸卯) 검은 토끼띠 감수성·직관·창의형 공부·숙제·배움 리듬 잡기 공부·숙제 유아 (2020~2024)">
+          <div>
+            <div class="hub-card-tag">2023년생 검은 토끼띠 · 공부·숙제</div>
+            <div class="hub-card-title">2023년생 계묘년(癸卯) 검은 토끼띠 공부·숙제·배움 리듬 잡기 — 5대 고전 명리 육아 가이드</div>
+          </div>
+          <div class="hub-card-desc">강압적 잔소리 대신 타고난 기질에 맞춘 10분 시작 스위치와 자기결정권 설계</div>
+        </a>
+<a class="hub-card" href="./2023-emotion.html" data-age="kids" data-topic="emotion" data-search="2023 계묘년(癸卯) 검은 토끼띠 감수성·직관·창의형 떼쓰기·감정 폭발 대처법 감정·떼쓰기 유아 (2020~2024)">
+          <div>
+            <div class="hub-card-tag">2023년생 검은 토끼띠 · 감정·떼쓰기</div>
+            <div class="hub-card-title">2023년생 계묘년(癸卯) 검은 토끼띠 떼쓰기·감정 폭발 대처법 — 5대 고전 명리 육아 가이드</div>
+          </div>
+          <div class="hub-card-desc">훈육 타이밍을 늦추고 조후(아이 마음의 정서 온도)를 맞추는 부모 대화 대본</div>
+        </a>
+<a class="hub-card" href="./2023-parent-clash.html" data-age="kids" data-topic="parent-clash" data-search="2023 계묘년(癸卯) 검은 토끼띠 감수성·직관·창의형 부모와 기질이 부딪힐 때 부모 기질 충돌 유아 (2020~2024)">
+          <div>
+            <div class="hub-card-tag">2023년생 검은 토끼띠 · 부모 기질 충돌</div>
+            <div class="hub-card-title">2023년생 계묘년(癸卯) 검은 토끼띠 부모와 기질이 부딪힐 때 — 5대 고전 명리 육아 가이드</div>
+          </div>
+          <div class="hub-card-desc">서로 속도·기준이 부딪히는 조합에서 아이 자존감을 지키며 규칙을 세우는 법</div>
+        </a>
+<a class="hub-card" href="./2023-focus.html" data-age="kids" data-topic="focus" data-search="2023 계묘년(癸卯) 검은 토끼띠 감수성·직관·창의형 스마트폰·산만함 집중력 회복 집중력·미디어 유아 (2020~2024)">
+          <div>
+            <div class="hub-card-tag">2023년생 검은 토끼띠 · 집중력·미디어</div>
+            <div class="hub-card-title">2023년생 계묘년(癸卯) 검은 토끼띠 스마트폰·산만함 집중력 회복 — 5대 고전 명리 육아 가이드</div>
+          </div>
+          <div class="hub-card-desc">넘치는 에너지를 혼내지 않고 놀이·운동·말로 안전하게 빼주는 집중 루틴</div>
+        </a>
+<a class="hub-card" href="./2023-career-2026.html" data-age="kids" data-topic="career-2026" data-search="2023 계묘년(癸卯) 검은 토끼띠 감수성·직관·창의형 2026~2027년 환경 바람과 타고난 그릇 2026~2027 흐름 유아 (2020~2024)">
+          <div>
+            <div class="hub-card-tag">2023년생 검은 토끼띠 · 2026~2027 흐름</div>
+            <div class="hub-card-title">2023년생 계묘년(癸卯) 검은 토끼띠 2026~2027년 환경 바람과 타고난 그릇 — 5대 고전 명리 육아 가이드</div>
+          </div>
+          <div class="hub-card-desc">세운(올해와 내년에 불어오는 환경 바람)에 맞춰 꼭 챙겨야 할 핵심 경험 1가지</div>
+        </a>
+<a class="hub-card" href="./2023-peer-sibling.html" data-age="kids" data-topic="peer-sibling" data-search="2023 계묘년(癸卯) 검은 토끼띠 감수성·직관·창의형 형제·또래 관계 &amp; 양보 갈등 형제·또래 관계 유아 (2020~2024)">
+          <div>
+            <div class="hub-card-tag">2023년생 검은 토끼띠 · 형제·또래 관계</div>
+            <div class="hub-card-title">2023년생 계묘년(癸卯) 검은 토끼띠 형제·또래 관계 &amp; 양보 갈등 — 5대 고전 명리 육아 가이드</div>
+          </div>
+          <div class="hub-card-desc">첫째·둘째 기질 차이와 친구 관계에서 박탈감 없이 선을 긋는 중재 대화법</div>
+        </a>
+<a class="hub-card" href="./2023-season-johu.html" data-age="kids" data-topic="season-johu" data-search="2023 계묘년(癸卯) 검은 토끼띠 감수성·직관·창의형 태어난 계절별 정서 온도 &amp; 환경 처방 계절 정서 온도 유아 (2020~2024)">
+          <div>
+            <div class="hub-card-tag">2023년생 검은 토끼띠 · 계절 정서 온도</div>
+            <div class="hub-card-title">2023년생 계묘년(癸卯) 검은 토끼띠 태어난 계절별 정서 온도 &amp; 환경 처방 — 5대 고전 명리 육아 가이드</div>
+          </div>
+          <div class="hub-card-desc">같은 해에 태어나도 봄·여름·가을·겨울에 따라 달라지는 조후(정서 온도) 맞춤 루틴</div>
+        </a>
+<a class="hub-card" href="./2024-study.html" data-age="kids" data-topic="study" data-search="2024 갑진년(甲辰) 푸른 용띠 도약·스케일·자기주도형 공부·숙제·배움 리듬 잡기 공부·숙제 유아 (2020~2024)">
+          <div>
+            <div class="hub-card-tag">2024년생 푸른 용띠 · 공부·숙제</div>
+            <div class="hub-card-title">2024년생 갑진년(甲辰) 푸른 용띠 공부·숙제·배움 리듬 잡기 — 5대 고전 명리 육아 가이드</div>
+          </div>
+          <div class="hub-card-desc">강압적 잔소리 대신 타고난 기질에 맞춘 10분 시작 스위치와 자기결정권 설계</div>
+        </a>
+<a class="hub-card" href="./2024-emotion.html" data-age="kids" data-topic="emotion" data-search="2024 갑진년(甲辰) 푸른 용띠 도약·스케일·자기주도형 떼쓰기·감정 폭발 대처법 감정·떼쓰기 유아 (2020~2024)">
+          <div>
+            <div class="hub-card-tag">2024년생 푸른 용띠 · 감정·떼쓰기</div>
+            <div class="hub-card-title">2024년생 갑진년(甲辰) 푸른 용띠 떼쓰기·감정 폭발 대처법 — 5대 고전 명리 육아 가이드</div>
+          </div>
+          <div class="hub-card-desc">훈육 타이밍을 늦추고 조후(아이 마음의 정서 온도)를 맞추는 부모 대화 대본</div>
+        </a>
+<a class="hub-card" href="./2024-parent-clash.html" data-age="kids" data-topic="parent-clash" data-search="2024 갑진년(甲辰) 푸른 용띠 도약·스케일·자기주도형 부모와 기질이 부딪힐 때 부모 기질 충돌 유아 (2020~2024)">
+          <div>
+            <div class="hub-card-tag">2024년생 푸른 용띠 · 부모 기질 충돌</div>
+            <div class="hub-card-title">2024년생 갑진년(甲辰) 푸른 용띠 부모와 기질이 부딪힐 때 — 5대 고전 명리 육아 가이드</div>
+          </div>
+          <div class="hub-card-desc">서로 속도·기준이 부딪히는 조합에서 아이 자존감을 지키며 규칙을 세우는 법</div>
+        </a>
+<a class="hub-card" href="./2024-focus.html" data-age="kids" data-topic="focus" data-search="2024 갑진년(甲辰) 푸른 용띠 도약·스케일·자기주도형 스마트폰·산만함 집중력 회복 집중력·미디어 유아 (2020~2024)">
+          <div>
+            <div class="hub-card-tag">2024년생 푸른 용띠 · 집중력·미디어</div>
+            <div class="hub-card-title">2024년생 갑진년(甲辰) 푸른 용띠 스마트폰·산만함 집중력 회복 — 5대 고전 명리 육아 가이드</div>
+          </div>
+          <div class="hub-card-desc">넘치는 에너지를 혼내지 않고 놀이·운동·말로 안전하게 빼주는 집중 루틴</div>
+        </a>
+<a class="hub-card" href="./2024-career-2026.html" data-age="kids" data-topic="career-2026" data-search="2024 갑진년(甲辰) 푸른 용띠 도약·스케일·자기주도형 2026~2027년 환경 바람과 타고난 그릇 2026~2027 흐름 유아 (2020~2024)">
+          <div>
+            <div class="hub-card-tag">2024년생 푸른 용띠 · 2026~2027 흐름</div>
+            <div class="hub-card-title">2024년생 갑진년(甲辰) 푸른 용띠 2026~2027년 환경 바람과 타고난 그릇 — 5대 고전 명리 육아 가이드</div>
+          </div>
+          <div class="hub-card-desc">세운(올해와 내년에 불어오는 환경 바람)에 맞춰 꼭 챙겨야 할 핵심 경험 1가지</div>
+        </a>
+<a class="hub-card" href="./2024-peer-sibling.html" data-age="kids" data-topic="peer-sibling" data-search="2024 갑진년(甲辰) 푸른 용띠 도약·스케일·자기주도형 형제·또래 관계 &amp; 양보 갈등 형제·또래 관계 유아 (2020~2024)">
+          <div>
+            <div class="hub-card-tag">2024년생 푸른 용띠 · 형제·또래 관계</div>
+            <div class="hub-card-title">2024년생 갑진년(甲辰) 푸른 용띠 형제·또래 관계 &amp; 양보 갈등 — 5대 고전 명리 육아 가이드</div>
+          </div>
+          <div class="hub-card-desc">첫째·둘째 기질 차이와 친구 관계에서 박탈감 없이 선을 긋는 중재 대화법</div>
+        </a>
+<a class="hub-card" href="./2024-season-johu.html" data-age="kids" data-topic="season-johu" data-search="2024 갑진년(甲辰) 푸른 용띠 도약·스케일·자기주도형 태어난 계절별 정서 온도 &amp; 환경 처방 계절 정서 온도 유아 (2020~2024)">
+          <div>
+            <div class="hub-card-tag">2024년생 푸른 용띠 · 계절 정서 온도</div>
+            <div class="hub-card-title">2024년생 갑진년(甲辰) 푸른 용띠 태어난 계절별 정서 온도 &amp; 환경 처방 — 5대 고전 명리 육아 가이드</div>
+          </div>
+          <div class="hub-card-desc">같은 해에 태어나도 봄·여름·가을·겨울에 따라 달라지는 조후(정서 온도) 맞춤 루틴</div>
+        </a>
+<a class="hub-card" href="./2025-study.html" data-age="infant" data-topic="study" data-search="2025 을사년(乙巳) 푸른 뱀띠 유연·전략·표현형 공부·숙제·배움 리듬 잡기 공부·숙제 영아·예비 (2025~2027)">
+          <div>
+            <div class="hub-card-tag">2025년생 푸른 뱀띠 · 공부·숙제</div>
+            <div class="hub-card-title">2025년생 을사년(乙巳) 푸른 뱀띠 공부·숙제·배움 리듬 잡기 — 5대 고전 명리 육아 가이드</div>
+          </div>
+          <div class="hub-card-desc">강압적 잔소리 대신 타고난 기질에 맞춘 10분 시작 스위치와 자기결정권 설계</div>
+        </a>
+<a class="hub-card" href="./2025-emotion.html" data-age="infant" data-topic="emotion" data-search="2025 을사년(乙巳) 푸른 뱀띠 유연·전략·표현형 떼쓰기·감정 폭발 대처법 감정·떼쓰기 영아·예비 (2025~2027)">
+          <div>
+            <div class="hub-card-tag">2025년생 푸른 뱀띠 · 감정·떼쓰기</div>
+            <div class="hub-card-title">2025년생 을사년(乙巳) 푸른 뱀띠 떼쓰기·감정 폭발 대처법 — 5대 고전 명리 육아 가이드</div>
+          </div>
+          <div class="hub-card-desc">훈육 타이밍을 늦추고 조후(아이 마음의 정서 온도)를 맞추는 부모 대화 대본</div>
+        </a>
+<a class="hub-card" href="./2025-parent-clash.html" data-age="infant" data-topic="parent-clash" data-search="2025 을사년(乙巳) 푸른 뱀띠 유연·전략·표현형 부모와 기질이 부딪힐 때 부모 기질 충돌 영아·예비 (2025~2027)">
+          <div>
+            <div class="hub-card-tag">2025년생 푸른 뱀띠 · 부모 기질 충돌</div>
+            <div class="hub-card-title">2025년생 을사년(乙巳) 푸른 뱀띠 부모와 기질이 부딪힐 때 — 5대 고전 명리 육아 가이드</div>
+          </div>
+          <div class="hub-card-desc">서로 속도·기준이 부딪히는 조합에서 아이 자존감을 지키며 규칙을 세우는 법</div>
+        </a>
+<a class="hub-card" href="./2025-focus.html" data-age="infant" data-topic="focus" data-search="2025 을사년(乙巳) 푸른 뱀띠 유연·전략·표현형 스마트폰·산만함 집중력 회복 집중력·미디어 영아·예비 (2025~2027)">
+          <div>
+            <div class="hub-card-tag">2025년생 푸른 뱀띠 · 집중력·미디어</div>
+            <div class="hub-card-title">2025년생 을사년(乙巳) 푸른 뱀띠 스마트폰·산만함 집중력 회복 — 5대 고전 명리 육아 가이드</div>
+          </div>
+          <div class="hub-card-desc">넘치는 에너지를 혼내지 않고 놀이·운동·말로 안전하게 빼주는 집중 루틴</div>
+        </a>
+<a class="hub-card" href="./2025-career-2026.html" data-age="infant" data-topic="career-2026" data-search="2025 을사년(乙巳) 푸른 뱀띠 유연·전략·표현형 2026~2027년 환경 바람과 타고난 그릇 2026~2027 흐름 영아·예비 (2025~2027)">
+          <div>
+            <div class="hub-card-tag">2025년생 푸른 뱀띠 · 2026~2027 흐름</div>
+            <div class="hub-card-title">2025년생 을사년(乙巳) 푸른 뱀띠 2026~2027년 환경 바람과 타고난 그릇 — 5대 고전 명리 육아 가이드</div>
+          </div>
+          <div class="hub-card-desc">세운(올해와 내년에 불어오는 환경 바람)에 맞춰 꼭 챙겨야 할 핵심 경험 1가지</div>
+        </a>
+<a class="hub-card" href="./2025-peer-sibling.html" data-age="infant" data-topic="peer-sibling" data-search="2025 을사년(乙巳) 푸른 뱀띠 유연·전략·표현형 형제·또래 관계 &amp; 양보 갈등 형제·또래 관계 영아·예비 (2025~2027)">
+          <div>
+            <div class="hub-card-tag">2025년생 푸른 뱀띠 · 형제·또래 관계</div>
+            <div class="hub-card-title">2025년생 을사년(乙巳) 푸른 뱀띠 형제·또래 관계 &amp; 양보 갈등 — 5대 고전 명리 육아 가이드</div>
+          </div>
+          <div class="hub-card-desc">첫째·둘째 기질 차이와 친구 관계에서 박탈감 없이 선을 긋는 중재 대화법</div>
+        </a>
+<a class="hub-card" href="./2025-season-johu.html" data-age="infant" data-topic="season-johu" data-search="2025 을사년(乙巳) 푸른 뱀띠 유연·전략·표현형 태어난 계절별 정서 온도 &amp; 환경 처방 계절 정서 온도 영아·예비 (2025~2027)">
+          <div>
+            <div class="hub-card-tag">2025년생 푸른 뱀띠 · 계절 정서 온도</div>
+            <div class="hub-card-title">2025년생 을사년(乙巳) 푸른 뱀띠 태어난 계절별 정서 온도 &amp; 환경 처방 — 5대 고전 명리 육아 가이드</div>
+          </div>
+          <div class="hub-card-desc">같은 해에 태어나도 봄·여름·가을·겨울에 따라 달라지는 조후(정서 온도) 맞춤 루틴</div>
+        </a>
+<a class="hub-card" href="./2026-study.html" data-age="infant" data-topic="study" data-search="2026 병오년(丙午) 붉은 말띠 열정·추진·태양형 공부·숙제·배움 리듬 잡기 공부·숙제 영아·예비 (2025~2027)">
+          <div>
+            <div class="hub-card-tag">2026년생 붉은 말띠 · 공부·숙제</div>
+            <div class="hub-card-title">2026년생 병오년(丙午) 붉은 말띠 공부·숙제·배움 리듬 잡기 — 5대 고전 명리 육아 가이드</div>
+          </div>
+          <div class="hub-card-desc">강압적 잔소리 대신 타고난 기질에 맞춘 10분 시작 스위치와 자기결정권 설계</div>
+        </a>
+<a class="hub-card" href="./2026-emotion.html" data-age="infant" data-topic="emotion" data-search="2026 병오년(丙午) 붉은 말띠 열정·추진·태양형 떼쓰기·감정 폭발 대처법 감정·떼쓰기 영아·예비 (2025~2027)">
+          <div>
+            <div class="hub-card-tag">2026년생 붉은 말띠 · 감정·떼쓰기</div>
+            <div class="hub-card-title">2026년생 병오년(丙午) 붉은 말띠 떼쓰기·감정 폭발 대처법 — 5대 고전 명리 육아 가이드</div>
+          </div>
+          <div class="hub-card-desc">훈육 타이밍을 늦추고 조후(아이 마음의 정서 온도)를 맞추는 부모 대화 대본</div>
+        </a>
+<a class="hub-card" href="./2026-parent-clash.html" data-age="infant" data-topic="parent-clash" data-search="2026 병오년(丙午) 붉은 말띠 열정·추진·태양형 부모와 기질이 부딪힐 때 부모 기질 충돌 영아·예비 (2025~2027)">
+          <div>
+            <div class="hub-card-tag">2026년생 붉은 말띠 · 부모 기질 충돌</div>
+            <div class="hub-card-title">2026년생 병오년(丙午) 붉은 말띠 부모와 기질이 부딪힐 때 — 5대 고전 명리 육아 가이드</div>
+          </div>
+          <div class="hub-card-desc">서로 속도·기준이 부딪히는 조합에서 아이 자존감을 지키며 규칙을 세우는 법</div>
+        </a>
+<a class="hub-card" href="./2026-focus.html" data-age="infant" data-topic="focus" data-search="2026 병오년(丙午) 붉은 말띠 열정·추진·태양형 스마트폰·산만함 집중력 회복 집중력·미디어 영아·예비 (2025~2027)">
+          <div>
+            <div class="hub-card-tag">2026년생 붉은 말띠 · 집중력·미디어</div>
+            <div class="hub-card-title">2026년생 병오년(丙午) 붉은 말띠 스마트폰·산만함 집중력 회복 — 5대 고전 명리 육아 가이드</div>
+          </div>
+          <div class="hub-card-desc">넘치는 에너지를 혼내지 않고 놀이·운동·말로 안전하게 빼주는 집중 루틴</div>
+        </a>
+<a class="hub-card" href="./2026-career-2026.html" data-age="infant" data-topic="career-2026" data-search="2026 병오년(丙午) 붉은 말띠 열정·추진·태양형 2026~2027년 환경 바람과 타고난 그릇 2026~2027 흐름 영아·예비 (2025~2027)">
+          <div>
+            <div class="hub-card-tag">2026년생 붉은 말띠 · 2026~2027 흐름</div>
+            <div class="hub-card-title">2026년생 병오년(丙午) 붉은 말띠 2026~2027년 환경 바람과 타고난 그릇 — 5대 고전 명리 육아 가이드</div>
+          </div>
+          <div class="hub-card-desc">세운(올해와 내년에 불어오는 환경 바람)에 맞춰 꼭 챙겨야 할 핵심 경험 1가지</div>
+        </a>
+<a class="hub-card" href="./2026-peer-sibling.html" data-age="infant" data-topic="peer-sibling" data-search="2026 병오년(丙午) 붉은 말띠 열정·추진·태양형 형제·또래 관계 &amp; 양보 갈등 형제·또래 관계 영아·예비 (2025~2027)">
+          <div>
+            <div class="hub-card-tag">2026년생 붉은 말띠 · 형제·또래 관계</div>
+            <div class="hub-card-title">2026년생 병오년(丙午) 붉은 말띠 형제·또래 관계 &amp; 양보 갈등 — 5대 고전 명리 육아 가이드</div>
+          </div>
+          <div class="hub-card-desc">첫째·둘째 기질 차이와 친구 관계에서 박탈감 없이 선을 긋는 중재 대화법</div>
+        </a>
+<a class="hub-card" href="./2026-season-johu.html" data-age="infant" data-topic="season-johu" data-search="2026 병오년(丙午) 붉은 말띠 열정·추진·태양형 태어난 계절별 정서 온도 &amp; 환경 처방 계절 정서 온도 영아·예비 (2025~2027)">
+          <div>
+            <div class="hub-card-tag">2026년생 붉은 말띠 · 계절 정서 온도</div>
+            <div class="hub-card-title">2026년생 병오년(丙午) 붉은 말띠 태어난 계절별 정서 온도 &amp; 환경 처방 — 5대 고전 명리 육아 가이드</div>
+          </div>
+          <div class="hub-card-desc">같은 해에 태어나도 봄·여름·가을·겨울에 따라 달라지는 조후(정서 온도) 맞춤 루틴</div>
+        </a>
+<a class="hub-card" href="./2027-study.html" data-age="infant" data-topic="study" data-search="2027 정미년(丁未) 붉은 양띠 촛불 정화·온화·공감·내면 뚝심형 공부·숙제·배움 리듬 잡기 공부·숙제 영아·예비 (2025~2027)">
+          <div>
+            <div class="hub-card-tag">2027년생 붉은 양띠 · 공부·숙제</div>
+            <div class="hub-card-title">2027년생 정미년(丁未) 붉은 양띠 공부·숙제·배움 리듬 잡기 — 5대 고전 명리 육아 가이드</div>
+          </div>
+          <div class="hub-card-desc">강압적 잔소리 대신 타고난 기질에 맞춘 10분 시작 스위치와 자기결정권 설계</div>
+        </a>
+<a class="hub-card" href="./2027-emotion.html" data-age="infant" data-topic="emotion" data-search="2027 정미년(丁未) 붉은 양띠 촛불 정화·온화·공감·내면 뚝심형 떼쓰기·감정 폭발 대처법 감정·떼쓰기 영아·예비 (2025~2027)">
+          <div>
+            <div class="hub-card-tag">2027년생 붉은 양띠 · 감정·떼쓰기</div>
+            <div class="hub-card-title">2027년생 정미년(丁未) 붉은 양띠 떼쓰기·감정 폭발 대처법 — 5대 고전 명리 육아 가이드</div>
+          </div>
+          <div class="hub-card-desc">훈육 타이밍을 늦추고 조후(아이 마음의 정서 온도)를 맞추는 부모 대화 대본</div>
+        </a>
+<a class="hub-card" href="./2027-parent-clash.html" data-age="infant" data-topic="parent-clash" data-search="2027 정미년(丁未) 붉은 양띠 촛불 정화·온화·공감·내면 뚝심형 부모와 기질이 부딪힐 때 부모 기질 충돌 영아·예비 (2025~2027)">
+          <div>
+            <div class="hub-card-tag">2027년생 붉은 양띠 · 부모 기질 충돌</div>
+            <div class="hub-card-title">2027년생 정미년(丁未) 붉은 양띠 부모와 기질이 부딪힐 때 — 5대 고전 명리 육아 가이드</div>
+          </div>
+          <div class="hub-card-desc">서로 속도·기준이 부딪히는 조합에서 아이 자존감을 지키며 규칙을 세우는 법</div>
+        </a>
+<a class="hub-card" href="./2027-focus.html" data-age="infant" data-topic="focus" data-search="2027 정미년(丁未) 붉은 양띠 촛불 정화·온화·공감·내면 뚝심형 스마트폰·산만함 집중력 회복 집중력·미디어 영아·예비 (2025~2027)">
+          <div>
+            <div class="hub-card-tag">2027년생 붉은 양띠 · 집중력·미디어</div>
+            <div class="hub-card-title">2027년생 정미년(丁未) 붉은 양띠 스마트폰·산만함 집중력 회복 — 5대 고전 명리 육아 가이드</div>
+          </div>
+          <div class="hub-card-desc">넘치는 에너지를 혼내지 않고 놀이·운동·말로 안전하게 빼주는 집중 루틴</div>
+        </a>
+<a class="hub-card" href="./2027-career-2026.html" data-age="infant" data-topic="career-2026" data-search="2027 정미년(丁未) 붉은 양띠 촛불 정화·온화·공감·내면 뚝심형 2026~2027년 환경 바람과 타고난 그릇 2026~2027 흐름 영아·예비 (2025~2027)">
+          <div>
+            <div class="hub-card-tag">2027년생 붉은 양띠 · 2026~2027 흐름</div>
+            <div class="hub-card-title">2027년생 정미년(丁未) 붉은 양띠 2026~2027년 환경 바람과 타고난 그릇 — 5대 고전 명리 육아 가이드</div>
+          </div>
+          <div class="hub-card-desc">세운(올해와 내년에 불어오는 환경 바람)에 맞춰 꼭 챙겨야 할 핵심 경험 1가지</div>
+        </a>
+<a class="hub-card" href="./2027-peer-sibling.html" data-age="infant" data-topic="peer-sibling" data-search="2027 정미년(丁未) 붉은 양띠 촛불 정화·온화·공감·내면 뚝심형 형제·또래 관계 &amp; 양보 갈등 형제·또래 관계 영아·예비 (2025~2027)">
+          <div>
+            <div class="hub-card-tag">2027년생 붉은 양띠 · 형제·또래 관계</div>
+            <div class="hub-card-title">2027년생 정미년(丁未) 붉은 양띠 형제·또래 관계 &amp; 양보 갈등 — 5대 고전 명리 육아 가이드</div>
+          </div>
+          <div class="hub-card-desc">첫째·둘째 기질 차이와 친구 관계에서 박탈감 없이 선을 긋는 중재 대화법</div>
+        </a>
+<a class="hub-card" href="./2027-season-johu.html" data-age="infant" data-topic="season-johu" data-search="2027 정미년(丁未) 붉은 양띠 촛불 정화·온화·공감·내면 뚝심형 태어난 계절별 정서 온도 &amp; 환경 처방 계절 정서 온도 영아·예비 (2025~2027)">
+          <div>
+            <div class="hub-card-tag">2027년생 붉은 양띠 · 계절 정서 온도</div>
+            <div class="hub-card-title">2027년생 정미년(丁未) 붉은 양띠 태어난 계절별 정서 온도 &amp; 환경 처방 — 5대 고전 명리 육아 가이드</div>
+          </div>
+          <div class="hub-card-desc">같은 해에 태어나도 봄·여름·가을·겨울에 따라 달라지는 조후(정서 온도) 맞춤 루틴</div>
+        </a>
+      </div>
     </div>
+
     <section id="automint-ad-slot" class="card hidden no-print" aria-label="추천 육아 스폰서"></section>
   </main>
+
+  <script>
+  (function () {
+    var ageFilter = "all";
+    var topicFilter = "all";
+    var searchInput = document.getElementById("guide-search-input");
+    var countEl = document.getElementById("guide-filter-count");
+    var cards = Array.prototype.slice.call(document.querySelectorAll(".hub-card"));
+    var ageBtns = document.querySelectorAll("[data-age-filter]");
+    var topicBtns = document.querySelectorAll("[data-topic-filter]");
+    var resetBtn = document.getElementById("btn-filter-reset");
+
+    function applyFilter() {
+      var q = (searchInput ? searchInput.value : "").trim().toLowerCase();
+      var shown = 0;
+      cards.forEach(function (card) {
+        var okAge = ageFilter === "all" || card.getAttribute("data-age") === ageFilter;
+        var okTopic = topicFilter === "all" || card.getAttribute("data-topic") === topicFilter;
+        var haystack = (card.getAttribute("data-search") || "").toLowerCase();
+        var okQuery = !q || haystack.indexOf(q) !== -1;
+        var visible = okAge && okTopic && okQuery;
+        card.classList.toggle("hidden", !visible);
+        if (visible) shown += 1;
+      });
+      if (countEl) countEl.textContent = "표시 중: " + shown + " / " + cards.length + "종";
+    }
+
+    ageBtns.forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        ageFilter = btn.getAttribute("data-age-filter") || "all";
+        ageBtns.forEach(function (b) { b.classList.toggle("active", b === btn); });
+        applyFilter();
+      });
+    });
+
+    topicBtns.forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        topicFilter = btn.getAttribute("data-topic-filter") || "all";
+        topicBtns.forEach(function (b) { b.classList.toggle("active", b === btn); });
+        applyFilter();
+      });
+    });
+
+    if (searchInput) searchInput.addEventListener("input", applyFilter);
+    if (resetBtn) {
+      resetBtn.addEventListener("click", function () {
+        ageFilter = "all";
+        topicFilter = "all";
+        if (searchInput) searchInput.value = "";
+        ageBtns.forEach(function (b) { b.classList.toggle("active", b.getAttribute("data-age-filter") === "all"); });
+        topicBtns.forEach(function (b) { b.classList.toggle("active", b.getAttribute("data-topic-filter") === "all"); });
+        applyFilter();
+      });
+    }
+  })();
+  </script>
   <script src="../assets/ad_config.js"></script>
   <script>(function(){var c=window.AUTOMINT_AD_CONFIG||{};var s=document.getElementById("automint-ad-slot");if(s&&c.kakaoUnitId){s.classList.remove("hidden");s.innerHTML='<ins class="kakao_ad_area" style="display:none;" data-ad-unit="'+c.kakaoUnitId+'" data-ad-width="320" data-ad-height="100"></ins>';var k=document.createElement("script");k.async=true;k.src="https://t1.daumcdn.net/kas/static/ba.min.js";document.body.appendChild(k);}})();</script>
   <script defer src="/telemetry.js" data-pipeline="childmyungri"></script>
