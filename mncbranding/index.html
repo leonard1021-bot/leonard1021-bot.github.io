@@ -136,8 +136,10 @@
           <div class="yt-shorts-bridge-copy">
             <span class="eyebrow" style="margin-bottom:4px;">SHORTS BRIDGE · 방문 경로 연결(에피소드 맞춤)</span>
             <div id="yt-shorts-bridge-text" class="yt-shorts-bridge-text">쇼츠에서 오셨군요 — 이메일 입력 전 1장 먼저 맛보기로 핵심 기준부터 확인해 보세요.</div>
+            <div id="yt-shorts-bridge-summary" class="yt-shorts-bridge-summary hidden"></div>
           </div>
           <div class="yt-shorts-bridge-actions">
+            <button type="button" id="btn-yt-bridge-apply-core" class="btn btn-primary btn-sm hidden">이 에피소드 공식으로 내 한 줄 만들어보기</button>
             <button type="button" id="btn-yt-bridge-preview" class="btn btn-primary btn-sm">이메일 없이 1장 먼저 맛보기</button>
             <button type="button" id="btn-yt-bridge-focus" class="btn btn-sm">전체 5장 + PDF 받기</button>
           </div>
@@ -191,8 +193,9 @@
                 <p>"오후 3시 시끄러운 카페에서 집중이 깨지는 1인 기획자가, 소음 차단 창가석으로 2시간 몰입을 끝내는 동네 로스터리."</p>
               </div>
             </div>
-            <div class="vol0-instant-footer">
+            <div class="vol0-instant-footer" style="display:flex;gap:10px;flex-wrap:wrap;">
               <button type="button" id="btn-vol0-instant-cta" class="btn btn-primary btn-sm">나머지 4장 + 내 사업 7문항 진단 + 개인 비밀번호 PDF 소장하기 ›</button>
+              <a id="btn-vol0-instant-trilogy" class="btn btn-sm" href="#branding-trilogy">3부작 목차·가격 먼저 비교하기</a>
             </div>
           </div>
         </div>
@@ -324,6 +327,7 @@
                   </div>
                 </div>
                 <div id="reader-toc-list" class="reader-toc-list"></div>
+                <div id="toc-upsell-mini" class="toc-upsell-mini hidden"></div>
                 <div id="toc-forensic-stamp" class="toc-forensic-stamp"></div>
               </aside>
 
@@ -423,6 +427,7 @@
               <button type="button" class="link-chevron" data-open-inquiry="core-builder">1:1 스튜디오에 초안 점검받기 <span class="chev" aria-hidden="true">›</span></button>
             </div>
           </div>
+          <div id="core-upsell-bridge" class="core-upsell-bridge hidden"></div>
         </div>
       </div>
     </section>
@@ -509,22 +514,28 @@
         </div>
 
         <div class="reassure-strip">
-          <span>Stripe 글로벌 보안 단건 결제 (국내외 겸용 Visa / Master 카드 지원)</span>
-          <span>정기구독·자동갱신 없음 (1회 결제 평생 소장)</span>
-          <span>결제 완료 즉시 이메일로 라이선스 키 자동 발급</span>
+          <span>01. Polar.sh 글로벌 MoR 단건 결제 (정기구독 0% · Visa / Master / Apple Pay · 카드사 자동 원화 환산)</span>
+          <span>02. 10초 즉시 열람 (영수증 MNC1-/MNCALL- 키 1줄 붙여넣기 · 최대 2대 기기 · 협업 시 100% 착수 크레딧)</span>
+          <span>03. 분실·기기변경 무료 복구 (이메일 접수 24시간 내 무료 재발급)</span>
         </div>
       </div>
     </section>
 
-    <!-- Stage 06: 40 pSEO Branding Articles -->
+    <!-- Stage 06: 60 pSEO Branding Articles -->
     <section class="band band-white">
       <div class="band-inner" data-reveal>
-        <span class="eyebrow">BRANDING ARCHIVE · 40 GUIDES</span>
-        <h2>창업자 실전 진단 칼럼 40선</h2>
+        <span class="eyebrow">BRANDING ARCHIVE · 60 GUIDES</span>
+        <h2>창업자 실전 진단 칼럼 60선</h2>
         <p class="lead-copy">창업자와 사장님이 가장 많이 검색하는 네이밍·상세페이지·가격·본질 고민을 멜트앤코어의 시선으로 정리했습니다.</p>
+        <div class="articles-cat-shortcuts" role="navigation" aria-label="칼럼 카테고리 바로가기">
+          <a class="articles-cat-chip" href="./articles/index.html?cat=naming_trademark">01 · 네이밍 &amp; 상표권 (12선) ›</a>
+          <a class="articles-cat-chip" href="./articles/index.html?cat=detail_copy">02 · 상세페이지 &amp; 카피 (18선) ›</a>
+          <a class="articles-cat-chip" href="./articles/index.html?cat=pricing_margin">03 · 가격 저항 &amp; 수익 구조 (14선) ›</a>
+          <a class="articles-cat-chip" href="./articles/index.html?cat=core_execution">04 · 본질 &amp; 1인 실행 시스템 (16선) ›</a>
+        </div>
         <div id="articles-preview-grid" class="article-grid"></div>
         <div style="margin-top:24px;">
-          <a class="link-chevron" href="./articles/index.html">전체 브랜딩 칼럼 읽기 <span class="chev" aria-hidden="true">›</span></a>
+          <a class="link-chevron" href="./articles/index.html">전체 60선 브랜딩 칼럼 읽기 <span class="chev" aria-hidden="true">›</span></a>
         </div>
       </div>
     </section>
@@ -543,6 +554,7 @@
             <p class="muted-text"><strong>해결한 핵심 문제:</strong> 외주 의존형 로고와 일관성 없는 브랜드 톤</p>
             <p class="muted-text" style="margin-top:8px;"><strong>단단한 Core 전략:</strong> 페레로 로쉐 공식(본질 Core × 감각 Melt) &amp; 브랜드 헌법 고정</p>
             <p class="muted-text" style="margin-top:8px;"><strong>녹아드는 Melt 구현:</strong> 1 : 1.35 바우하우스 모놀리스 · 0px 직각 그리드 · 85:12:3 컬러 규격 · 5중 보안 웹 리더</p>
+            <div style="margin-top:14px;"><a class="link-chevron" href="#secure-book-reader">보안 웹 리더 직접 체험하기 <span class="chev" aria-hidden="true">›</span></a></div>
           </div>
           <div class="dark-cell">
             <span class="eyebrow">02 · CHILDMYUNGRI LAB</span>
@@ -550,6 +562,7 @@
             <p class="muted-text"><strong>해결한 핵심 문제:</strong> 감성 위로에 머무는 육아 콘텐츠의 재방문 한계</p>
             <p class="muted-text" style="margin-top:8px;"><strong>단단한 Core 전략:</strong> 고전 명리 기반 5행 기질 3초 진단 + 매일 기록 리텐션 설계</p>
             <p class="muted-text" style="margin-top:8px;"><strong>녹아드는 Melt 구현:</strong> 무설치 웹앱 · 이메일+PIN D1 클라우드 동기화 · 무료→$5/$15 3단 수익 계단</p>
+            <div style="margin-top:14px;"><a class="link-chevron" href="https://leonard1021-bot.github.io/childmyungri/" target="_blank" rel="noopener noreferrer">가동 서비스 직접 확인하기 <span class="chev" aria-hidden="true">›</span></a></div>
           </div>
           <div class="dark-cell">
             <span class="eyebrow">03 · NOADBITES ATLAS</span>
@@ -557,6 +570,7 @@
             <p class="muted-text"><strong>해결한 핵심 문제:</strong> 협찬·광고 리뷰로 오염된 로컬 맛집 탐색 피로</p>
             <p class="muted-text" style="margin-top:8px;"><strong>단단한 Core 전략:</strong> 0% 광고 원칙 + 현지 데이터 기반 3초 함정 판독기</p>
             <p class="muted-text" style="margin-top:8px;"><strong>녹아드는 Melt 구현:</strong> 공공데이터 무인 동기화 · 보상형 열람권 + 제휴 다중 수익화</p>
+            <div style="margin-top:14px;"><a class="link-chevron" href="https://leonard1021-bot.github.io/noadbitesatlas/" target="_blank" rel="noopener noreferrer">가동 서비스 직접 확인하기 <span class="chev" aria-hidden="true">›</span></a></div>
           </div>
           <div class="dark-cell">
             <span class="eyebrow">04 · BIDSHIELD VAULT</span>
@@ -564,6 +578,7 @@
             <p class="muted-text"><strong>해결한 핵심 문제:</strong> 시공·정비 견적서 업로드 시 개인정보 유출 불안</p>
             <p class="muted-text" style="margin-top:8px;"><strong>단단한 Core 전략:</strong> 외부 서버 전송 0% 브라우저 RAM 완결 보안 처리</p>
             <p class="muted-text" style="margin-top:8px;"><strong>녹아드는 Melt 구현:</strong> Canvas EXIF 소거·영구 픽셀 마스킹 · 3사 동일조건 비교 + 단건 패스</p>
+            <div style="margin-top:14px;"><a class="link-chevron" href="https://leonard1021-bot.github.io/bidshield/" target="_blank" rel="noopener noreferrer">가동 서비스 직접 확인하기 <span class="chev" aria-hidden="true">›</span></a></div>
           </div>
         </div>
 
@@ -692,6 +707,51 @@
           </div>
         </div>
 
+        <div id="b2b-safeguards" style="margin-top:48px;">
+          <span class="eyebrow">CONTRACT SAFEGUARDS · 계약 전 불안 해소 3대 안전장치</span>
+          <h3 style="font-size:1.45rem;color:#FFFFFF;margin-bottom:6px;">분기 3팀 정원 · 100% 고객 저작권 귀속 · 3단계 분할 정산</h3>
+          <div class="dark-hairline-grid-3 b2b-safeguards-grid">
+            <div class="dark-cell">
+              <span class="eyebrow">01 · 분기 최대 3팀 정원제</span>
+              <h4>공장형 대량 수주 배제</h4>
+              <p class="muted-text">하청이나 주니어에게 넘기지 않고 총괄기획자(Core)와 총괄디렉터(Melt)가 직접 설계하고 검수하기 위해 분기당 최대 3팀만 전담합니다.</p>
+            </div>
+            <div class="dark-cell">
+              <span class="eyebrow">02 · 100% 고객 소유권 귀속 &amp; NDA</span>
+              <h4>원본 파일 및 코드 전권 이관</h4>
+              <p class="muted-text">잔금 정산 완료 시 최종 브랜드 헌법·카피·BI·웹 코드 원본 저작권 100%를 고객사에 귀속하며(공용 기반 유틸리티 제외), 문의 접수 즉시 비밀유지 원칙을 적용합니다.</p>
+            </div>
+            <div class="dark-cell">
+              <span class="eyebrow">03 · 3단계 분할 정산 안전장치</span>
+              <h4>단계별 실물 확인 후 다음 정산</h4>
+              <p class="muted-text">Track A는 착수 50%/최종 50%, Track B·C는 착수 40%/중간 승인 30%/최종 배포 30% 분할 정산하며(세금계산서·법인카드 지원), 초기 방향 불일치 시 미착수 단계 비용은 청구하지 않습니다.</p>
+            </div>
+          </div>
+        </div>
+
+        <div id="b2b-faq" class="b2b-faq-wrap">
+          <span class="eyebrow">PRACTICAL FAQ · 계약 실무 자주 묻는 질문</span>
+          <h3 style="font-size:1.35rem;color:#FFFFFF;margin-bottom:14px;">문의 전 가장 많이 확인하시는 4가지 실무 기준</h3>
+          <div class="b2b-faq-list">
+            <details class="b2b-faq-item">
+              <summary><span>Q1. 브랜딩 북($15/$35) 구매 후 1:1 프로젝트를 의뢰하면 비용이 중복되나요?</span><span class="faq-plus" aria-hidden="true">+</span></summary>
+              <div class="b2b-faq-body">중복되지 않습니다. 정품 브랜딩 북(단권 $15 또는 3부작 합본 $35)을 소장하신 대표님이 1:1 프로젝트(Track A/B/C)를 착수하실 경우 도서 결제 금액 전액을 착수금에서 100% 크레딧으로 차감해 드립니다.</div>
+            </details>
+            <details class="b2b-faq-item">
+              <summary><span>Q2. 아직 거창한 기획서나 참고 자료가 없어도 문의할 수 있나요?</span><span class="faq-plus" aria-hidden="true">+</span></summary>
+              <div class="b2b-faq-body">가능합니다. 페이지 내 3초 Core 조립기 초안이나 현재 운영 중인 스마트스토어·홈페이지 링크 1개만 남겨주셔도 24시간 내에 1차 진단 메모로 정리해 회신드립니다.</div>
+            </details>
+            <details class="b2b-faq-item">
+              <summary><span>Q3. 수정 횟수와 사내 담당자 투입 범위는 어떻게 되나요?</span><span class="faq-plus" aria-hidden="true">+</span></summary>
+              <div class="b2b-faq-body">마일스톤 단계마다 주간 1회 집중 검수 창구를 열어 방향 오차를 초기에 잡습니다. 별도 전담 마케터가 없으셔도 대표님께서 주 1회 20분 확인만 해주시면 막힘없이 완주합니다.</div>
+            </details>
+            <details class="b2b-faq-item">
+              <summary><span>Q4. 세금계산서 발행과 법인·개인카드 분할 결제가 가능한가요?</span><span class="faq-plus" aria-hidden="true">+</span></summary>
+              <div class="b2b-faq-body">전자세금계산서 발행 및 법인·개인카드 분할 정산을 모두 지원합니다. Track별 착수·중간·최종 분할 일정은 사전 정렬 미팅에서 회사 회계 일정에 맞춰 조율해 드립니다.</div>
+            </details>
+          </div>
+        </div>
+
         <div class="action-row" style="margin-top:32px;">
           <button type="button" class="btn btn-primary" data-open-inquiry="partnership-band">협업 적합성 사전 진단 시작하기</button>
           <a class="link-chevron" href="./about.html">멜트앤코어 회사 소개 확인하기 <span class="chev" aria-hidden="true">›</span></a>
@@ -762,6 +822,7 @@
               <button type="button" class="inquiry-chip" data-track-chip="컴퍼니빌딩·수익 플라이휠" aria-pressed="false">컴퍼니빌딩·수익 플라이휠</button>
               <button type="button" class="inquiry-chip" data-track-chip="브랜딩 북 단체·강연·기타" aria-pressed="false">브랜딩 북 단체·강연·기타</button>
             </div>
+            <div id="inquiry-track-hint" class="inquiry-track-hint">예상 기간 1~2주 · 분할 정산 착수 50% / 최종 50% · 1주차: 경쟁 공백 선언문 + 3초 한 줄 정의</div>
             <select id="inq-type" class="hidden" aria-hidden="true" tabindex="-1">
               <option value="Core 본질·카피 스프린트">Core 본질·카피 스프린트</option>
               <option value="BI·웹 아키텍처 리빌딩">BI·웹 아키텍처 리빌딩</option>
@@ -781,7 +842,7 @@
 
           <div class="inquiry-field">
             <label for="inq-url">3. 현재 웹사이트·SNS·스마트스토어 주소(URL, 선택)</label>
-            <input id="inq-url" type="url" placeholder="https:// (없으시면 비워두셔도 됩니다)" />
+            <input id="inq-url" type="text" inputmode="url" placeholder="smartstore.naver.com/... 또는 https:// (없으시면 비워두셔도 됩니다)" />
           </div>
 
           <button type="button" id="btn-inquiry-next" class="btn btn-primary" style="width:100%;">다음 단계: 예산·연락처 입력 ›</button>
@@ -791,12 +852,13 @@
           <div class="inquiry-field">
             <label for="inq-budget">1. 예상 예산 범위 (클릭 또는 직접 수정)</label>
             <div class="inquiry-chip-grid" role="group" aria-label="예산 티어 선택">
-              <button type="button" class="inquiry-chip" data-budget-tier="150~300만 원 미만 (Core 스프린트)" aria-pressed="false">150~300만 원 미만 (Core 스프린트)</button>
-              <button type="button" class="inquiry-chip is-selected" data-budget-tier="300~700만 원 (BI·웹 리빌딩)" aria-pressed="true">300~700만 원 (BI·웹 리빌딩)</button>
+              <button type="button" class="inquiry-chip is-selected" data-budget-tier="150~300만 원 미만 (Core 스프린트)" aria-pressed="true">150~300만 원 미만 (Core 스프린트)</button>
+              <button type="button" class="inquiry-chip" data-budget-tier="300~700만 원 (BI·웹 리빌딩)" aria-pressed="false">300~700만 원 (BI·웹 리빌딩)</button>
               <button type="button" class="inquiry-chip" data-budget-tier="700만 원 이상 (컴퍼니빌딩)" aria-pressed="false">700만 원 이상 (컴퍼니빌딩)</button>
               <button type="button" class="inquiry-chip" data-budget-tier="자체 실행 우선 (미니북/3부작 문의)" aria-pressed="false">자체 실행 우선 (미니북/3부작 문의)</button>
             </div>
-            <input id="inq-budget" type="text" value="300~700만 원 (BI·웹 리빌딩)" placeholder="예: 300~700만 원 (직접 입력 가능)" />
+            <input id="inq-budget" type="text" value="150~300만 원 미만 (Core 스프린트)" placeholder="예: 150~300만 원 미만 (직접 입력 가능)" />
+            <div id="inquiry-selfserve-callout" class="inquiry-selfserve-callout hidden"></div>
           </div>
 
           <div class="inquiry-field">

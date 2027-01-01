@@ -62,7 +62,7 @@
                 </div>
                 <div>
                   <div style="font-size:0.74rem;letter-spacing:0.1em;color:#D4A378;font-weight:700;">전환 CTA</div>
-                  <p class="muted-text" style="margin-top:4px;">지금 화면 아래 멜트앤코어 프로필 링크에서 무료 미니북을 펼쳐보세요.</p>
+                  <p class="muted-text" style="margin-top:4px;">지금 화면 아래 멜트앤코어 프로필 링크에서 로그인 없이 3초 만에 무료 미니북을 열어보세요.</p>
                 </div>
               </div>
             </div>
@@ -82,7 +82,7 @@
                 </div>
                 <div>
                   <div style="font-size:0.74rem;letter-spacing:0.1em;color:#D4A378;font-weight:700;">전환 CTA</div>
-                  <p class="muted-text" style="margin-top:4px;">지금 화면 아래 멜트앤코어 프로필 링크에서 무료 미니북을 펼쳐보세요.</p>
+                  <p class="muted-text" style="margin-top:4px;">지금 화면 아래 멜트앤코어 프로필 링크에서 로그인 없이 3초 만에 무료 미니북을 열어보세요.</p>
                 </div>
               </div>
             </div>
@@ -102,7 +102,7 @@
                 </div>
                 <div>
                   <div style="font-size:0.74rem;letter-spacing:0.1em;color:#D4A378;font-weight:700;">전환 CTA</div>
-                  <p class="muted-text" style="margin-top:4px;">지금 화면 아래 멜트앤코어 프로필 링크에서 무료 미니북을 펼쳐보세요.</p>
+                  <p class="muted-text" style="margin-top:4px;">지금 화면 아래 멜트앤코어 프로필 링크에서 로그인 없이 3초 만에 무료 미니북을 열어보세요.</p>
                 </div>
               </div>
             </div>
@@ -122,7 +122,7 @@
                 </div>
                 <div>
                   <div style="font-size:0.74rem;letter-spacing:0.1em;color:#D4A378;font-weight:700;">전환 CTA</div>
-                  <p class="muted-text" style="margin-top:4px;">지금 화면 아래 멜트앤코어 프로필 링크에서 무료 미니북을 펼쳐보세요.</p>
+                  <p class="muted-text" style="margin-top:4px;">지금 화면 아래 멜트앤코어 프로필 링크에서 로그인 없이 3초 만에 무료 미니북을 열어보세요.</p>
                 </div>
               </div>
             </div>
@@ -142,7 +142,7 @@
                 </div>
                 <div>
                   <div style="font-size:0.74rem;letter-spacing:0.1em;color:#D4A378;font-weight:700;">전환 CTA</div>
-                  <p class="muted-text" style="margin-top:4px;">지금 화면 아래 멜트앤코어 프로필 링크에서 무료 미니북을 펼쳐보세요.</p>
+                  <p class="muted-text" style="margin-top:4px;">지금 화면 아래 멜트앤코어 프로필 링크에서 로그인 없이 3초 만에 무료 미니북을 열어보세요.</p>
                 </div>
               </div>
             </div>
@@ -304,6 +304,7 @@
               <button type="button" class="inquiry-chip" data-track-chip="컴퍼니빌딩·수익 플라이휠" aria-pressed="false">컴퍼니빌딩·수익 플라이휠</button>
               <button type="button" class="inquiry-chip" data-track-chip="브랜딩 북 단체·강연·기타" aria-pressed="false">브랜딩 북 단체·강연·기타</button>
             </div>
+            <div id="inquiry-track-hint" class="inquiry-track-hint">예상 기간 1~2주 · 분할 정산 착수 50% / 최종 50% · 1주차: 경쟁 공백 선언문 + 3초 한 줄 정의</div>
             <select id="inq-type" class="hidden" aria-hidden="true" tabindex="-1">
               <option value="Core 본질·카피 스프린트">Core 본질·카피 스프린트</option>
               <option value="BI·웹 아키텍처 리빌딩">BI·웹 아키텍처 리빌딩</option>
@@ -321,7 +322,7 @@
           </div>
           <div class="inquiry-field">
             <label for="inq-url">3. 현재 웹사이트·SNS·스마트스토어 주소(URL, 선택)</label>
-            <input id="inq-url" type="url" placeholder="https:// (없으시면 비워두셔도 됩니다)" />
+            <input id="inq-url" type="text" inputmode="url" placeholder="smartstore.naver.com/... 또는 https:// (없으시면 비워두셔도 됩니다)" />
           </div>
           <button type="button" id="btn-inquiry-next" class="btn btn-primary" style="width:100%;">다음 단계: 예산·연락처 입력 ›</button>
         </div>
@@ -329,12 +330,13 @@
           <div class="inquiry-field">
             <label for="inq-budget">1. 예상 예산 범위 (클릭 또는 직접 수정)</label>
             <div class="inquiry-chip-grid" role="group" aria-label="예산 티어 선택">
-              <button type="button" class="inquiry-chip" data-budget-tier="150~300만 원 미만 (Core 스프린트)" aria-pressed="false">150~300만 원 미만 (Core 스프린트)</button>
-              <button type="button" class="inquiry-chip is-selected" data-budget-tier="300~700만 원 (BI·웹 리빌딩)" aria-pressed="true">300~700만 원 (BI·웹 리빌딩)</button>
+              <button type="button" class="inquiry-chip is-selected" data-budget-tier="150~300만 원 미만 (Core 스프린트)" aria-pressed="true">150~300만 원 미만 (Core 스프린트)</button>
+              <button type="button" class="inquiry-chip" data-budget-tier="300~700만 원 (BI·웹 리빌딩)" aria-pressed="false">300~700만 원 (BI·웹 리빌딩)</button>
               <button type="button" class="inquiry-chip" data-budget-tier="700만 원 이상 (컴퍼니빌딩)" aria-pressed="false">700만 원 이상 (컴퍼니빌딩)</button>
               <button type="button" class="inquiry-chip" data-budget-tier="자체 실행 우선 (미니북/3부작 문의)" aria-pressed="false">자체 실행 우선 (미니북/3부작 문의)</button>
             </div>
-            <input id="inq-budget" type="text" value="300~700만 원 (BI·웹 리빌딩)" placeholder="예: 300~700만 원 (직접 입력 가능)" />
+            <input id="inq-budget" type="text" value="150~300만 원 미만 (Core 스프린트)" placeholder="예: 150~300만 원 미만 (직접 입력 가능)" />
+            <div id="inquiry-selfserve-callout" class="inquiry-selfserve-callout hidden"></div>
           </div>
           <div class="inquiry-field">
             <label>2. 희망 착수 일정</label>
