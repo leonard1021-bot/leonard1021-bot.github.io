@@ -33,6 +33,93 @@
     "정인격": "학문·문서·배려 그릇 — 글을 읽고 이해하며 사람을 품는 힘이 크고, 교육·연구·자격 트랙에 강점이 있습니다.",
   };
 
+  var SEASON_DAYMASTER_MATRIX = {
+    갑: {
+      봄: { climate: "봄 소나무·생동(목旺)", rx: "의욕과 고집이 한꺼번에 뻗어 오르는 봄 나무입니다. 꺾지 말고 야외 활동과 선택권으로 가지를 뻗게 해주세요." },
+      여름: { climate: "여름 소나무·조열(화炎)", rx: "성장이 빠른 만큼 쉽게 지치고 조급해집니다. 물놀이·충분한 수분·낮잠 휴식이 집중력의 핵심 열쇠입니다." },
+      가을: { climate: "가을 소나무·단련(금剋)", rx: "예의와 기준은 깔끔하지만 꾸중 한마디에 꺾이기 쉽습니다. 훈육 전 긍정 피드백 1줄을 먼저 깔아주세요." },
+      겨울: { climate: "겨울 소나무·한랭(수冷)", rx: "생각은 깊으나 시동이 늦고 움츠러들 수 있습니다. 따뜻한 스킨십과 10분 작은 성공 경험으로 온기를 채워주세요." },
+    },
+    을: {
+      봄: { climate: "봄 덩굴·유연(목旺)", rx: "감각과 호기심이 넘쳐 산만해 보일 수 있습니다. 하루 1가지 작은 목표만 손으로 완성하는 재미를 붙여주세요." },
+      여름: { climate: "여름 꽃·갈증(화炎)", rx: "주변 분위기 열기에 쉽게 피곤해지고 짜증이 납니다. 조용한 방 조명과 시원한 물 한 잔으로 마음을 식혀주세요." },
+      가을: { climate: "가을 풀잎·예민(금剋)", rx: "눈치가 빨라 부모 표정 변화에 금방 위축됩니다. 차가운 말투 대신 1대1 귓속말 톤이 3배 잘 통합니다." },
+      겨울: { climate: "겨울 씨앗·응축(수冷)", rx: "속으로만 고민을 삼키며 겉으로 표현을 안 할 수 있습니다. 따뜻한 이불 속에서 오늘 좋았던 일 1가지를 물어봐 주세요." },
+    },
+    병: {
+      봄: { climate: "봄 태양·발산(목생화)", rx: "표현력과 발표 욕구가 활짝 핍니다. 무대·놀이·박수로 에너지를 긍정적으로 쓰게 해주면 말대꾸가 줄어듭니다." },
+      여름: { climate: "한여름 태양·과열(화炎)", rx: "기분 온도가 순식간에 100도까지 오릅니다. 화가 난 순간에는 설교를 멈추고 60초 숨 고르기부터 시작하세요." },
+      가을: { climate: "가을 노을·균형(화금)", rx: "밝고 야무진 대신 실수했을 때 스스로를 크게 책망합니다. 결과보다 시도한 용기를 크게 박수 쳐주세요." },
+      겨울: { climate: "겨울 햇살·온기(수화)", rx: "따뜻한 기질이 겨울 찬 기운에 눌려 기분이 가라앉기 쉽습니다. 햇볕 산책과 밝은 웃음 대화가 매일 필요합니다." },
+    },
+    정: {
+      봄: { climate: "봄 촛불·몰입(목생화)", rx: "한 번 꽂힌 관심사가 불꽃처럼 커집니다. 산만한 간섭을 줄이고 조용한 자기 책상 시간을 지켜주세요." },
+      여름: { climate: "여름 불꽃·예민(화炎)", rx: "속마음이 뜨거워 밤잠이 얕고 잠투정이 길어질 수 있습니다. 취침 1시간 전 화면을 끄고 어둠을 맞춰주세요." },
+      가을: { climate: "가을 촛불·정교(화금)", rx: "완벽주의가 강해지고 디테일에 예민해집니다. 틀린 것을 바로 고치려 들기보다 '어디까지 해봤어?'로 열어주세요." },
+      겨울: { climate: "겨울 등불·사색(수화)", rx: "겉은 조용하지만 내면 불씨가 살아 있습니다. 밤 3분 속마음 대화로 엄마·아빠의 따뜻한 지지를 확인시켜 주세요." },
+    },
+    무: {
+      봄: { climate: "봄 큰 산·변화(목극토)", rx: "새로운 환경 변화에 스트레스를 받기 쉬우니 등원·등교 전날 미리 내일 일정을 예고해 주세요." },
+      여름: { climate: "여름 대지·건조(화생토)", rx: "마음이 팍팍해지면 고집이 돌처럼 굳어집니다. 시원한 야외 물놀이와 웃음 섞인 유머가 고집을 녹입니다." },
+      가을: { climate: "가을 태산·신뢰(토금)", rx: "원칙과 약속이 단단해지는 시기입니다. 부모가 한 번 정한 규칙을 일관되게 지킬 때 가장 깊이 신뢰합니다." },
+      겨울: { climate: "겨울 산·과묵(토수)", rx: "속마음을 잘 드러내지 않아 답답해 보일 수 있습니다. 다그치지 말고 기다려 주면 자기 속도로 묵묵히 해냅니다." },
+    },
+    기: {
+      봄: { climate: "봄 텃밭·호기심(목극토)", rx: "주변 자극을 이것저것 받아들이느라 지치기 쉽습니다. 하원 후 15분 간식과 쉼표가 저녁 떼쓰기를 막아줍니다." },
+      여름: { climate: "여름 논밭·갈증(화생토)", rx: "열심히 맞추려다 갑자기 배가 아프거나 짜증을 낼 수 있습니다. 충분한 수분과 낮 휴식 루틴이 우선입니다." },
+      가을: { climate: "가을 정원·실속(토금)", rx: "정리 정돈과 손재주가 빛나는 시기입니다. 책상 한 칸, 블록 정리 같은 작은 완주 경험을 매일 칭찬해 주세요." },
+      겨울: { climate: "겨울 대지·보온(토수)", rx: "긴장하면 몸이 차가워지고 움직이기 싫어합니다. 따뜻한 차와 엄마의 포근한 손잡기가 시동 버튼입니다." },
+    },
+    경: {
+      봄: { climate: "봄 원석·직진(금극목)", rx: "옳고 그름을 따지며 말대꾸처럼 보일 수 있습니다. '어른이니까' 대신 짧은 이유 1줄로 규칙을 설명해 주세요." },
+      여름: { climate: "여름 강철·단련(화극금)", rx: "압박이 강하면 불꽃처럼 반항하거나 자존심을 세웁니다. 거실 공개 훈육을 피하고 단둘이 공정하게 대화하세요." },
+      가을: { climate: "가을 명검·결단(금旺)", rx: "기준이 뚜렷하고 승부욕이 강합니다. 스포츠·퍼즐·선행 도전에서 에너지를 빼주면 집안 충돌이 줄어듭니다." },
+      겨울: { climate: "겨울 강철·냉각(금생수)", rx: "머리는 총명하지만 감정 표현이 무뚝뚝해 보일 수 있습니다. 먼저 '오늘 고마웠어'라고 따뜻한 말투를 본보기로 보여주세요." },
+    },
+    신: {
+      봄: { climate: "봄 보석·섬세(금극목)", rx: "작은 실수나 어질러진 환경에도 예민하게 반응합니다. 깔끔한 정리 트레이와 예측 가능한 아침 루틴이 약입니다." },
+      여름: { climate: "여름 보석·열감(화극금)", rx: "체면이 깎이면 오래 상처받고 방문을 닫기 쉽습니다. 지적 대신 1대1로 조용히 '다음엔 이렇게 해보자'고 말해주세요." },
+      가을: { climate: "가을 세공·완벽(금旺)", rx: "미적 감각과 자존감이 높습니다. 과정의 작은 디테일 1가지를 콕 집어 인정해 주면 스스로 빛을 냅니다." },
+      겨울: { climate: "겨울 보석·맑음(금생수)", rx: "감정이 차갑게 얼면 아예 입을 닫아 버립니다. 따뜻한 무드등 아래에서 비난 없는 경청 시간을 꼭 지켜주세요." },
+    },
+    임: {
+      봄: { climate: "봄 큰 강·확장(수생목)", rx: "아이디어와 질문이 폭포처럼 쏟아집니다. 엉뚱한 질문을 자르지 말고 '같이 찾아보자'고 받아주면 영재성이 큽니다." },
+      여름: { climate: "여름 바다·파도(수화)", rx: "감정 진폭이 커져 흥분과 무기력이 번갈아 올 수 있습니다. 밤 9시 규칙적인 취침 의식으로 리듬을 잡아주세요." },
+      가을: { climate: "가을 호수·통찰(금생수)", rx: "관찰력과 논리력이 깊어지지만 행동 시동이 늦을 수 있습니다. 5분 타이머 1문제 시작 스위치로 문을 열어주세요." },
+      겨울: { climate: "겨울 심해·응축(수旺)", rx: "혼자만의 생각 세계가 매우 깊습니다. 어둡고 차가운 분위기 대신 따뜻한 햇볕 산책과 신체 놀이로 기운을 데워주세요." },
+    },
+    계: {
+      봄: { climate: "봄 단비·감수성(수생목)", rx: "상대 눈치를 빠르게 읽고 창의력이 싹틉니다. 부드러운 목소리 톤과 그림책·대화 놀이가 최고의 영양제입니다." },
+      여름: { climate: "여름 소나기·기복(수화)", rx: "낮의 자극에 쉽게 과열되어 밤에 우는 날이 생길 수 있습니다. 귀가 직후 15분 조용한 충전 시간을 고정하세요." },
+      가을: { climate: "가을 이슬·맑음(금생수)", rx: "섬세하고 깔끔하지만 차가운 말 한마디에 금세 위축됩니다. '잘못했어'보다 '다시 해보자'라는 부드러운 표현을 써주세요." },
+      겨울: { climate: "겨울 눈비·내면(수旺)", rx: "내면의 불안이나 수줍음이 깊어지기 쉽습니다. 결과 재촉을 멈추고 아이 속도에 맞춰 10초 기다려 주는 온기가 약입니다." },
+    },
+  };
+
+  var SEUN_2026_2027_BY_DAYMASTER = {
+    갑: "2026 병오·2027 정미년의 불·흙 기운이 갑목 소나무의 표현력과 결실 욕구를 크게 키웁니다. 갇힌 암기보다 몸을 쓰는 활동과 자기 선택 프로젝트를 열어야 반항이 성취로 바뀝니다.",
+    을: "2026~2027년 화(불) 기운이 을목의 재능을 밝히지만 에너지가 빨리 소진될 수 있습니다. 하교 후 15분 쉼표와 일정한 취침 시각이 2년간의 컨디션을 지킵니다.",
+    병: "2026 병오·2027 정미년은 같은 불 기운이 겹쳐 말과 감정이 뜨겁게 달아오르기 쉬운 시기입니다. 60초 숨 고르기와 물 한 잔 습관을 함께 연습하면 발표력이 큰 강점이 됩니다.",
+    정: "2026~2027년 따뜻한 불·흙 바람 속에서 집중력과 창작 욕구가 깊어집니다. 밤 스마트폰·조명을 일찍 낮춰 과각성을 막아주면 한 우물을 파는 실력이 크게 큽니다.",
+    무: "2026 병오·2027 정미년의 불이 무토 큰 산을 단단히 비추어 책임감이 자라지만 고집도 세질 수 있습니다. 갑작스러운 일정 변경 대신 전날 밤 합의가 충돌을 절반으로 줄입니다.",
+    기: "2026~2027년 따뜻한 환경 바람 속에서 실속과 정리 능력이 자랍니다. 남과 속도를 비교하지 말고 매일 작게 쌓은 성취 기록을 칭찬해 주세요.",
+    경: "2026 병오·2027 정미년의 불 기운이 경금 원석을 정교하게 단련하는 시기입니다. 공정한 규칙 1개와 스포츠·도전 과제를 주면 승부욕이 멋진 성취로 연결됩니다.",
+    신: "2026~2027년 열기가 신금 보석을 비추어 존재감이 드러나지만 예민함도 올라옵니다. 공개적인 지적을 피하고 1대1 존중 대화로 자존감을 지켜주는 것이 핵심입니다.",
+    임: "2026 병오·2027 정미년의 활기찬 불·흙 기운이 임수 바다의 아이디어를 현실 결과물로 끌어올립니다. 5분 시동 루틴과 현관 3칸 정리 구조가 큰 도움이 됩니다.",
+    계: "2026~2027년 따뜻한 환경 바람이 내성적인 계수의 표현 문을 열어주지만 감정 피로도 늘 수 있습니다. 잠들기 전 3분 속마음 대화로 정서 온도를 맞춰주세요.",
+  };
+
+  function getSeasonKeyFromChart(chart) {
+    var branchKo = chart && chart.pillars && chart.pillars.month && chart.pillars.month.branch
+      ? chart.pillars.month.branch.ko
+      : "";
+    if (branchKo === "인" || branchKo === "묘" || branchKo === "진") return "봄";
+    if (branchKo === "사" || branchKo === "오" || branchKo === "미") return "여름";
+    if (branchKo === "신" || branchKo === "유" || branchKo === "술") return "가을";
+    if (branchKo === "해" || branchKo === "자" || branchKo === "축") return "겨울";
+    return "봄";
+  }
+
   function getElSummary(chart) {
     var sorted = Object.keys(chart.elementPct).sort(function (a, b) {
       return chart.elementPct[b] - chart.elementPct[a];
@@ -46,6 +133,9 @@
     var elSum = getElSummary(chart);
     var gyeok = chart.gyeokguk;
     var y = chart.yongsin;
+    var seasonKey = getSeasonKeyFromChart(chart);
+    var seasonRow = (SEASON_DAYMASTER_MATRIX[dm.ko] && SEASON_DAYMASTER_MATRIX[dm.ko][seasonKey]) || SEASON_DAYMASTER_MATRIX["갑"]["봄"];
+    var seunNote = SEUN_2026_2027_BY_DAYMASTER[dm.ko] || SEUN_2026_2027_BY_DAYMASTER["갑"];
 
     return [
       {
@@ -60,12 +150,12 @@
       },
       {
         book: "3. 《궁통보감(窮通寶鑑)》 — 계절 조후(調候)와 아이의 정서 온도",
-        classical: "출생 계절의 한난조습(寒暖燥濕)은 '" + y.seasonClimate + "' 상태로, 시급히 온도를 맞춰주는 조후 용신(用神)은 '" + y.yongsin + "'입니다.",
-        modern: y.seasonClimate.indexOf("한랭") !== -1
-          ? "마음속에 차분함이 깊은 대신 감정이 얼어붙기 쉬워, 부모의 따뜻한 눈맞춤과 칭찬('화'의 온기)이 성적보다 먼저인 아이입니다."
+        classical: "출생 계절(" + seasonKey + " · " + seasonRow.climate + ")의 한난조습(寒暖燥濕)은 '" + y.seasonClimate + "' 상태로, 마음 온도를 맞추는 조후 균형 열쇠는 '" + y.yongsin + "'입니다.",
+        modern: seasonRow.rx + " (" + (y.seasonClimate.indexOf("한랭") !== -1
+          ? "따뜻한 눈맞춤과 칭찬의 온기가 성적보다 먼저인 아이입니다."
           : y.seasonClimate.indexOf("조열") !== -1
-          ? "에너지와 열정이 뜨거운 대신 조급함·욱함이 올라오기 쉬워, 부모가 감정의 '시원한 물(수)'처럼 한 박자 늦춰주는 여유가 약입니다."
-          : "계절 온도가 비교적 온화해, 극단적 통제보다 규칙적인 생활 리듬만 잡아주어도 스스로 균형을 잘 찾습니다.",
+          ? "한 박자 늦춰주는 여유와 물 한 잔 휴식이 약입니다."
+          : "규칙적인 생활 리듬만 잡아주어도 스스로 균형을 잘 찾습니다.") + ")",
       },
       {
         book: "4. 《적천수(滴天髓)》 — 오행 기세(氣勢) 균형과 고집 다루기",
@@ -73,13 +163,41 @@
         modern: "가장 강한 '" + elSum.strongest + "' 기질이 아이의 재능이자 동시에 고집의 원인입니다. 억지로 고치려 하면 반발하므로, 약한 '" + elSum.weakest + "' 기운(놀이·대화·생활습관)을 자연스럽게 섞어 기세를 흘려보내야 합니다.",
       },
       {
-        book: "5. 《삼명통회(三命通會)》 — 특수 물상과 현대적 재능",
-        classical: "원국 내 지지 합·충(" + (chart.interactions.branchRelations.join(", ") || "안정형 순환") + ")과 지장간 암장 기운이 아이의 숨은 재능 스펙트럼을 만듭니다.",
-        modern: chart.interactions.branchRelations.length > 0
-          ? "원국에 역동적인 합·충 변화가 있어 한 곳에 가만히 앉아 있기보다 직접 움직이고 경험할 때 두뇌 회전이 빨라지는 실전형 재능이 보입니다."
-          : "원국의 흐름이 비교적 고르게 이어져, 한 번 잡은 좋은 습관이 중·고등학교 이후 큰 누적 실력으로 폭발하는 대기만성형입니다.",
+        book: "5. 《삼명통회(三命通會)》 — 특수 물상과 2026~2027 환경 바람",
+        classical: "원국 내 지지 합·충(" + (chart.interactions.branchRelations.join(", ") || "안정형 순환") + ")과 2026 병오·2027 정미년 세운(환경 바람)이 만나 아이의 현대적 재능 스펙트럼을 만듭니다.",
+        modern: (chart.interactions.branchRelations.length > 0
+          ? "원국에 역동적인 합·충 변화가 있어 직접 움직이고 경험할 때 두뇌 회전이 빨라지는 실전형 재능이 보입니다. "
+          : "원국의 흐름이 고르게 이어져 좋은 습관이 중·고등학교 이후 큰 누적 실력으로 폭발하는 대기만성형입니다. ") + seunNote,
       },
     ];
+  }
+
+  function buildClassicsOnePageSummary(chart) {
+    var dm = chart.dayMaster;
+    var meta = DAY_MASTER_METAPHOR[dm.ko] || DAY_MASTER_METAPHOR["갑"];
+    var y = chart.yongsin;
+    var seasonKey = getSeasonKeyFromChart(chart);
+    var seasonRow = (SEASON_DAYMASTER_MATRIX[dm.ko] && SEASON_DAYMASTER_MATRIX[dm.ko][seasonKey]) || SEASON_DAYMASTER_MATRIX["갑"]["봄"];
+    var seunNote = SEUN_2026_2027_BY_DAYMASTER[dm.ko] || SEUN_2026_2027_BY_DAYMASTER["갑"];
+    var q1Line = "남의 속도를 베끼지 말고 '" + meta.praise.replace(/\.$/, "") + "' — 내 안의 " + y.yongsin + " 균형 열쇠만 지키면 제 이름으로 빛납니다.";
+
+    var dmLine = dm.ko + "(" + dm.hanja + ") · " + meta.image + " (" + chart.gyeokguk + ")";
+    var climateLine = seasonKey + "생 정서 온도(" + seasonRow.climate + ") — " + seasonRow.rx;
+    var copyText =
+      "[아이기질 명리연구소 · 오늘의 5대 고전 1장 요약 처방]\n" +
+      "- 일간·그릇: " + dmLine + "\n" +
+      "- 계절 정서 온도: " + climateLine + "\n" +
+      "- 2026~2027 핵심: " + seunNote + "\n" +
+      "- Q1 도사의 한마디: " + q1Line;
+
+    return {
+      title: "오늘의 5대 고전 1장 요약 처방 카드",
+      dmLine: dmLine,
+      climateLine: climateLine,
+      seunLine: seunNote,
+      q1Line: q1Line,
+      copyText: copyText,
+    };
   }
 
   function analyzeParentChildMatch(childChart, parentChart) {
@@ -254,6 +372,7 @@
   function coachDiaryEntry(chart, parentChart, entry) {
     var situation = entry.situation || "일반 대화";
     var text = (entry.text || "").trim();
+    var mood = entry.mood || "여유 있음";
     var dm = chart.dayMaster;
     var meta = DAY_MASTER_METAPHOR[dm.ko] || DAY_MASTER_METAPHOR["갑"];
     var y = chart.yongsin;
@@ -267,7 +386,7 @@
       diagnosis = "이 아이(" + dm.ko + dm.hanja + ", " + chart.gyeokguk + ")는 '" + meta.core + "'입니다. 숙제를 미루거나 거부한 것은 머리가 나빠서가 아니라, 과다한 '" + elSum.strongest + "' 기질이 납득할 이유를 못 찾았거나('" + y.yongsin + "' 부족) 완벽주의 압박에 시동이 안 걸린 상태입니다.";
       actionScript = "“지금 다 하라고 안 할게. 딱 10분 타이머만 켜고 1문제만 같이 읽고, 나머지는 네가 정한 시간에 하자.”";
     } else if (situation.indexOf("떼쓰기") !== -1 || situation.indexOf("감정") !== -1) {
-      diagnosis = "감정 폭발은 원국의 '" + y.seasonClimate + "' 조후 균형이 일시적으로 무너진 신호입니다. 지금 당장 논리로 훈육하면 '" + meta.hurt + "' 반응으로 역효과만 납니다.";
+      diagnosis = "감정 폭발은 원국의 '" + y.seasonClimate + "' 정서 온도 균형이 일시적으로 무너진 신호입니다. 지금 당장 논리로 훈육하면 '" + meta.hurt + "' 반응으로 역효과만 납니다.";
       actionScript = "“네가 지금 엄청 억울하고 화난 건 알겠어. 2분만 물 마시고 숨 고른 뒤에 네 얘기부터 들을게.”";
     } else if (situation.indexOf("스마트폰") !== -1 || situation.indexOf("무기력") !== -1) {
       diagnosis = "무기력이나 미디어 몰입은 아이의 '" + y.yongsin + "' 에너지가 현실 생활에서 쓸 곳을 잃고 가장 쉬운 자극으로 도피한 상태입니다. 뺏기만 하면 반발이 2배로 커집니다.";
@@ -275,6 +394,17 @@
     } else {
       diagnosis = "오늘 기록('" + (text.slice(0, 28) || situation) + "...')을 명리 구조로 보면, 아이의 '" + chart.gyeokguk + "' 본능이 자기 영역을 지키려 한 행동입니다. 감정적 위로나 죄책감 대신 '" + y.yongsin + "' 방향의 명확한 경계선이 필요합니다.";
       actionScript = "“네 마음은 이해했어. 다만 우리 집 약속은 여기까지니까, 내일은 이 부분만 다르게 해보자.”";
+    }
+
+    if (mood === "지침") {
+      diagnosis = "[지침 보호 모드] 오늘 부모님 에너지가 바닥난 상태이므로 긴 훈육 설명은 생략해도 됩니다. " + diagnosis;
+      actionScript = "“오늘은 여기까지만 하고 물 마시고 자자. 내일 1가지만 다시 정하자.”";
+    } else if (mood === "욱함·자책") {
+      diagnosis = "[10초 회복 모드] 자책은 아이를 잘 키우고 싶다는 마음의 신호입니다. 먼저 10초 숨 고른 뒤 사과와 경계선을 동시에 전하세요. " + diagnosis;
+      actionScript = "“아까는 엄마·아빠 목소리가 커서 미안해. 그래도 우리 집 약속은 지키자. 내일 이 1가지만 맞춰보자.”";
+    } else {
+      diagnosis = "[강점 확장 모드] 부모 마음에 여유가 있을 때는 아이의 '" + y.yongsin + "' 강점을 깨우는 질문형 대화가 가장 잘 작동합니다. " + diagnosis;
+      actionScript = actionScript.replace("하자.”", "어떻게 하면 제일 편할까?”");
     }
 
     if (parentChart) {
@@ -286,17 +416,69 @@
 
     return {
       situation: situation,
+      mood: mood,
       diagnosis: diagnosis,
       actionScript: actionScript,
       parentCheck: parentCheck,
     };
   }
 
+  function buildDiaryFollowUpTip(chart, entry, status) {
+    var dm = chart && chart.dayMaster ? chart.dayMaster : { ko: "갑" };
+    var meta = DAY_MASTER_METAPHOR[dm.ko] || DAY_MASTER_METAPHOR["갑"];
+    var y = chart && chart.yongsin ? chart.yongsin : { yongsin: "균형" };
+    var sit = (entry && entry.situation) || "일상 대화";
+
+    if (status === "worked") {
+      return "성공 기록입니다! '" + dm.ko + "' 기질 아이에게 이 톤이 정확히 맞았습니다. 오늘도 '" + y.yongsin + "' 강점을 1번 더 칭찬하고, 아래 버튼으로 배우자에게도 같은 대본을 공유해 훈육 톤을 맞춰보세요.";
+    }
+    if (status === "resisted") {
+      return "반발이 있었어도 괜찮습니다. '" + meta.hurt.replace(/\.$/, "") + "' 신호일 수 있으니 오늘은 말수를 절반으로 줄이고, '지금 네가 제일 불편한 1가지만 손가락으로 짚어줘'처럼 부담 없는 완화 대본으로 바꾸어 보세요. (" + sit + ")";
+    }
+    return "아직 시도 전이라면 오늘 밤 잠들기 전이나 하교 직후 딱 1번만 가볍게 읽어보세요. 완벽한 타이밍보다 짧은 한 문장이 중요합니다.";
+  }
+
+  function getDailyDiaryPrompt(chart, kstDateStr) {
+    var dm = chart && chart.dayMaster ? chart.dayMaster : { ko: "갑" };
+    var meta = DAY_MASTER_METAPHOR[dm.ko] || DAY_MASTER_METAPHOR["갑"];
+    var y = chart && chart.yongsin ? chart.yongsin : { yongsinEl: "목", yongsin: "목(木)" };
+    var dateParts = String(kstDateStr || "").split("-");
+    var dayIdx = 0;
+    if (dateParts.length === 3) {
+      var dObj = new Date(Date.UTC(Number(dateParts[0]), Number(dateParts[1]) - 1, Number(dateParts[2])));
+      if (!isNaN(dObj.getTime())) dayIdx = dObj.getUTCDay();
+    }
+    var dayNames = ["일요일", "월요일", "화요일", "수요일", "목요일", "금요일", "토요일"];
+    var dayLabel = dayNames[dayIdx] || "오늘";
+    var prompts = [
+      { q: "이번 주말 아이가 가장 눈을 반짝이며 오래 머문 놀이나 대화 1가지는 무엇이었나요?", sit: "진로/자존감 대화" },
+      { q: "새 한 주 시작 날, 등원·등교 또는 숙제 앞에서 아이가 유독 버거워한 순간이 있었나요?", sit: "숙제/학습 거부" },
+      { q: "오늘 아이와 속도가 어긋나서 내가 하려다 참았거나 결국 내뱉은 말 1문장은 무엇인가요?", sit: "떼쓰기/감정 폭발" },
+      { q: "수요일 밤 질문 — 오늘 아이가 유독 고집을 부렸던 단 1가지 순간은 무엇인가요?", sit: "떼쓰기/감정 폭발" },
+      { q: "영상·게임·스마트폰 약속을 마칠 때 오늘 아이의 표정과 반응은 어땠나요?", sit: "스마트폰/무기력" },
+      { q: "평일 내내 참던 아이가 금요일 저녁 집에 와서 쏟아낸 긴장이나 형제 다툼은 없었나요?", sit: "형제/친구 갈등" },
+      { q: "오늘 아이의 '" + meta.core + "' 장점이 살아났던 작은 순간 1개를 1줄로 남겨볼까요?", sit: "진로/자존감 대화" },
+    ];
+    var picked = prompts[dayIdx] || prompts[0];
+    return {
+      dayLabel: dayLabel,
+      question: dayLabel + " 밤 10초 질문 (" + dm.ko + " 기질 · " + y.yongsinEl + " 균형) — " + picked.q,
+      starterText: picked.q + " ",
+      suggestedSituation: picked.sit,
+    };
+  }
+
   return {
     DAY_MASTER_METAPHOR: DAY_MASTER_METAPHOR,
+    SEASON_DAYMASTER_MATRIX: SEASON_DAYMASTER_MATRIX,
+    SEUN_2026_2027_BY_DAYMASTER: SEUN_2026_2027_BY_DAYMASTER,
+    getSeasonKeyFromChart: getSeasonKeyFromChart,
     buildFiveClassics: buildFiveClassics,
+    buildClassicsOnePageSummary: buildClassicsOnePageSummary,
     analyzeParentChildMatch: analyzeParentChildMatch,
     buildFifteenQuestions: buildFifteenQuestions,
     coachDiaryEntry: coachDiaryEntry,
+    buildDiaryFollowUpTip: buildDiaryFollowUpTip,
+    getDailyDiaryPrompt: getDailyDiaryPrompt,
   };
 });

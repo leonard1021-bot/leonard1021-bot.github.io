@@ -1,10 +1,11 @@
 {
   "pipeline_id": "childmyungri",
   "name": "아이기질 명리연구소 (ChildMyungri Lab)",
-  "updated_at": "2027-01-01T08:31:49+09:00",
-  "guides_count": 112,
+  "updated_at": "2027-01-01T21:14:32+09:00",
+  "guides_count": 144,
   "years_range": "2012-2027",
-  "topics_count": 7,
+  "topics_count": 9,
+  "situations_count": 40,
   "classics": [
     "연해자평",
     "자평진전",

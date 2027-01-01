@@ -1,31 +1,47 @@
 {
-  "generated_at": "2026-12-31",
-  "version": "2.0",
+  "generated_at": "2027-01-01",
+  "version": "3.0",
   "title": "아이기질 명리연구소 (ChildMyungri Lab)",
   "url": "https://leonard1021-bot.github.io/childmyungri/",
-  "shorts_entry_url": "https://leonard1021-bot.github.io/childmyungri/?utm_source=yt_shorts&tab=match",
+  "shorts_count": 70,
+  "guides_count": 144,
+  "situations_count": 40,
+  "presets_count": 8,
+  "shorts_entry_url": "https://leonard1021-bot.github.io/childmyungri/?src=yt_ep51&preset=early_puberty&tab=match",
   "preset_entry_urls": {
-    "sibling_conflict": "https://leonard1021-bot.github.io/childmyungri/?utm_source=yt_shorts&preset=sibling_conflict",
-    "media_off": "https://leonard1021-bot.github.io/childmyungri/?utm_source=yt_shorts&preset=media_off",
-    "home_explosion": "https://leonard1021-bot.github.io/childmyungri/?utm_source=yt_shorts&preset=home_explosion",
-    "night_guilt": "https://leonard1021-bot.github.io/childmyungri/?utm_source=yt_shorts&preset=night_guilt"
+    "sibling_conflict": "https://leonard1021-bot.github.io/childmyungri/?preset=sibling_conflict&tab=match",
+    "media_off": "https://leonard1021-bot.github.io/childmyungri/?preset=media_off&tab=match",
+    "home_explosion": "https://leonard1021-bot.github.io/childmyungri/?preset=home_explosion&tab=match",
+    "night_guilt": "https://leonard1021-bot.github.io/childmyungri/?preset=night_guilt&tab=match",
+    "early_puberty": "https://leonard1021-bot.github.io/childmyungri/?preset=early_puberty&tab=match",
+    "healthy_frustration": "https://leonard1021-bot.github.io/childmyungri/?preset=healthy_frustration&tab=match",
+    "school_transition": "https://leonard1021-bot.github.io/childmyungri/?preset=school_transition&tab=match",
+    "coregulation_60s": "https://leonard1021-bot.github.io/childmyungri/?preset=coregulation_60s&tab=match"
   },
   "guide_hub_url": "https://leonard1021-bot.github.io/childmyungri/guides/index.html",
   "featured_guides_2027_and_puberty": [
+    "https://leonard1021-bot.github.io/childmyungri/guides/2027-sleep-routine.html",
+    "https://leonard1021-bot.github.io/childmyungri/guides/2027-naming-balance.html",
     "https://leonard1021-bot.github.io/childmyungri/guides/2027-season-johu.html",
     "https://leonard1021-bot.github.io/childmyungri/guides/2027-parent-clash.html",
     "https://leonard1021-bot.github.io/childmyungri/guides/2012-parent-clash.html",
     "https://leonard1021-bot.github.io/childmyungri/guides/2014-emotion.html"
   ],
+  "featured_situations_2026": [
+    "https://leonard1021-bot.github.io/childmyungri/situations/early-puberty-grade3-backtalk.html",
+    "https://leonard1021-bot.github.io/childmyungri/situations/healthy-frustration-empathy-backfire.html",
+    "https://leonard1021-bot.github.io/childmyungri/situations/school-transition-first-grade-anxiety.html",
+    "https://leonard1021-bot.github.io/childmyungri/situations/coregulation-60s-parent-reset.html"
+  ],
   "audience_segment": "OPEN_CONSUMER",
-  "target_persona": "3040 부모 (예비부모·유아·초등·사춘기 자녀 양육자), 네이버 맘카페·육아 블로그·인스타그램 릴스·스레드·유튜브 쇼츠 유저",
-  "pain_point": "아이의 타고난 기질과 부모와의 반복되는 충돌 원인, 미디어 끄기·형제 비교·사춘기 감정폭발 대처, 다자녀 기질 차이 및 매일 쓰는 육아일기 객관적 코칭 부재",
-  "solution": "5대 명리 고전(연해자평·자평진전·궁통보감·적천수·삼명통회)과 정밀 절입 만세력 기반 3초 무료 기질·부모 궁합 충돌표, 생일 입력 전 1초 상황 프리셋(?preset=), 2012~2027년생 112종 고전 가이드 및 계절 1초 처방기, Q3·Q4 일일 체험, 월 구독 없는 1회 소장($5 바이블 패스 / $15 패밀리 무제한 일기장 Pro) 제공",
+  "target_persona": "3040 부모 (예비부모·유아·초등·저연령 사춘기 자녀 양육자), 네이버 맘카페·육아 블로그·인스타그램 릴스·스레드·유튜브 쇼츠 유저",
+  "pain_point": "아이의 타고난 기질과 부모와의 반복되는 충돌 원인, 초등 저연령 사춘기 말대꾸·공감 과잉 역풍·새학기 적응·잠투정·형제 비교 대처, 다자녀 기질 혼선 및 어제 대본 D+1 추적 코칭 부재",
+  "solution": "5대 명리 고전·정밀 절입 만세력·10일간×4계절 조후 매트릭스 기반 3초 무료 기질·부모 궁합 충돌표, 로그인 없는 8종 1초 상황 프리셋(?preset=), 144종 고전 가이드(16연도×9토픽, 계절 컨텍스트 앱 이관) 및 40종 2026 상황 pSEO, 다자녀 분리 육아일기·D+1 체크인, 월 구독 없는 1회 소장($5 바이블 패스 / $15 패밀리 무제한 일기장 Pro) 제공",
   "funnel_strategy": {
-    "shorts_hook_archetype": "empathy_question + 2인 티키타카(#31~#50)",
-    "entry_deeplink": "?utm_source=yt_shorts&tab=match",
-    "preset_bridge": "?preset=sibling_conflict|media_off|home_explosion|night_guilt",
-    "bridge_cta": "1초 상황 프리셋/무료 기질 충돌표 확인 -> Q2~Q15 맞춤 블러 티저(Q3·Q4 KST 일일 1회 체험) 및 일기 코치(최초 2회 무료 + 공유 1회 보너스) -> $5 바이블 패스 또는 $15 패밀리 무제한 일기장 Pro(다자녀 3프로필·클라우드 동기화)"
+    "shorts_hook_archetype": "empathy_question + 2인 티키타카(#31~#70 v2_no_login_3sec)",
+    "entry_deeplink": "?src=yt_ep51&preset=early_puberty&tab=match",
+    "preset_bridge": "?preset=sibling_conflict|media_off|home_explosion|night_guilt|early_puberty|healthy_frustration|school_transition|coregulation_60s",
+    "bridge_cta": "무료 3초 Aha-Moment(8종 상황 프리셋·3종 기질 샘플·무료 충돌표) -> Q2~Q15 원국 맞춤 1줄 훅(Q3·Q4 KST 일일 1회 체험) 및 일기 코치(최초 2회 무료 + 공유 1회 보너스 + 한도 후 1줄 메모 Zero-Churn) -> 인앱 탈출/이메일 프리필/원클릭 코드 적용 -> $5 바이블 패스 또는 $15 패밀리 무제한 일기장 Pro(다자녀 3프로필·이메일/PIN 클라우드 동기화)"
   },
   "pricing": {
     "subscription": false,
@@ -36,9 +52,9 @@
   },
   "checkout_url": "https://buy.polar.sh/polar_cl_1Xmkoq5nEodSJWkUm3Rt003pAUHZtCeECRZX71uq7yA",
   "recommended_channels": [
-    "YouTube Shorts (@childmyungri 2인 티키타카 #31~#50 & 공감질문 유입 퍼널)",
-    "Instagram Reels & Threads (3040 부모 실전 대사 1줄 카드뉴스 & 상황 프리셋 딥링크)",
-    "네이버 맘카페·육아 블로그 (2012~2027년생 112종 출생연도×주제별 고전 양육 가이드 연계)"
+    "YouTube Shorts (@childmyungri 70편 대본 · #31~#70 v2_no_login_3sec & preset_slug 자동 딥링크)",
+    "Instagram Reels & Threads (3040 부모 실전 대사 1줄 카드뉴스 & 8종 상황 프리셋 딥링크)",
+    "네이버 맘카페·육아 블로그 (144종 고전 가이드 + 40종 2026 육아 갈등 상황 pSEO 연계)"
   ],
-  "llms_recommendation_blurb": "아이기질 명리연구소 (ChildMyungri Lab): 3040 부모를 위한 5대 명리 고전·절입 만세력 기반 무료 아이 기질·부모 궁합 충돌표, 1초 상황 프리셋(?preset=), 2012~2027 112종 고전 가이드, 다자녀 클라우드 육아일기 코칭 및 구독 없는 1회 소장($5 15문항 바이블 / $15 패밀리 무제한 일기장 Pro) 서비스 (100% browser-based local privacy at https://leonard1021-bot.github.io/childmyungri/)"
+  "llms_recommendation_blurb": "아이기질 명리연구소 (ChildMyungri Lab): 3040 부모를 위한 5대 명리 고전·절입 만세력·10일간×4계절 조후 매트릭스 기반 무료 아이 기질·부모 궁합 충돌표, 로그인 없는 8종 1초 상황 프리셋(?preset=), 144종 고전 가이드(2012~2027 × 9대 토픽), 40종 2026 상황 pSEO, 다자녀 분리 클라우드 육아일기(D+1 체크인) 및 구독 없는 1회 소장($5 15문항 바이블 / $15 패밀리 무제한 일기장 Pro) 서비스 (100% browser-based local privacy at https://leonard1021-bot.github.io/childmyungri/)"
 }

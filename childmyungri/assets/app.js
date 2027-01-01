@@ -55,6 +55,51 @@
       sampleKey: "fire_girl",
       situation: "떼쓰기/감정 폭발",
     },
+    early_puberty: {
+      title: "초등 저연령 사춘기 — 자아 영역이 깨어난 아이 × 통제형 부모",
+      clashSummary: "초등 3~5학년 아이가 방문을 닫고 말대꾸를 시작할 때 거실 공개 훈육은 방어벽만 키웁니다. 1:1 홈그라운드 질문 1개가 자존심을 열어줍니다.",
+      cheatLine: "“거실에서 따지려던 건 아니야. 간식 여기 두고 갈게, 네가 아까 화난 이유 1줄만 나중에 들려줘.”",
+      sampleKey: "metal_boy",
+      situation: "진로/자존감 대화",
+    },
+    healthy_frustration: {
+      title: "공감 과잉·건강한 좌절 — 주도성 강한 아이 × 협상에 지친 부모",
+      clashSummary: "감정 공감과 행동 허용이 섞이면 아이 중심축이 흔들립니다. 마음은 따뜻하게 안아주되 '안 되는 규칙'은 10초 침묵으로 지키는 건강한 좌절이 약입니다.",
+      cheatLine: "“속상한 건 엄마도 다 알아. 그래도 밤 9시 규칙은 못 바꿔. 1분 숨 고르고 다시 이야기하자.”",
+      sampleKey: "fire_girl",
+      situation: "떼쓰기/감정 폭발",
+    },
+    school_transition: {
+      title: "초등 입학·새학기 긴장 — 낯선 규칙에 지친 아이 × 조급한 부모",
+      clashSummary: "학교에서 눈치 보며 에너지를 다 쓴 아이는 가장 안전한 집 현관에서 긴장을 쏟아냅니다. 하교 후 15분 충전과 5분 시동 버튼이 핵심입니다.",
+      cheatLine: "“오늘 학교에서 애쓰느라 수고했어. 간식 먹고 15분 쉰 뒤에 숙제는 딱 1번 줄만 같이 읽고 시작하자.”",
+      sampleKey: "water_kid",
+      situation: "숙제/학습 거부",
+    },
+    coregulation_60s: {
+      title: "60초 부모-아이 숨 고르기 — 함께 과열된 부모 × 아이 진정 루틴",
+      clashSummary: "부모와 아이 마음이 동시에 100도일 때 긴 설교는 모두 배경 소음이 됩니다. 부모가 먼저 60초 숨을 내린 뒤 5단어 짧은 문장으로 선을 세우세요.",
+      cheatLine: "“엄마도 잠깐 60초 숨 쉬고 올게. 물 한 모금 마시고 딱 한 가지만 약속하자.”",
+      sampleKey: "fire_girl",
+      situation: "떼쓰기/감정 폭발",
+    },
+  };
+  var SEASON_DEFAULT_MD = {
+    spring: { month: 4, day: 15, label: "봄 (2~4월생)" },
+    summer: { month: 7, day: 15, label: "여름 (5~7월생)" },
+    autumn: { month: 10, day: 15, label: "가을 (8~10월생)" },
+    winter: { month: 12, day: 15, label: "겨울 (11~1월생)" },
+  };
+  var GUIDE_TOPIC_KO = {
+    study: "공부·숙제",
+    emotion: "감정·떼쓰기",
+    "parent-clash": "부모 기질 충돌",
+    focus: "집중력·미디어",
+    "career-2026": "2026~2027 흐름",
+    "peer-sibling": "형제·또래 관계",
+    "season-johu": "계절 정서 온도",
+    "sleep-routine": "수면·잠투정",
+    "naming-balance": "이름·방 오행 균형",
   };
   var QUICK_DIARY_CHIPS = {
     media: {
@@ -79,6 +124,10 @@
   var toastTimerId = null;
   var recentlyRewardedQ = null;
   var currentDiaryMood = "여유 있음";
+  var diaryScope = "child";
+  var currentPresetSlug = "";
+  var activeGuideContext = null;
+  var isUnlockPanelVisible = false;
   var deferredInstallPrompt = null;
   var cloudAuth = loadCloudAuth();
 
@@ -378,6 +427,9 @@
     if (v && v.parent) {
       loadParentIntoForm(v.parent);
     }
+    if (state.tier === "CMPRO") {
+      unlockLockedDiaryEntries();
+    }
     runAnalysis(true);
     renderCheckoutReturnBanner();
     syncCheckoutLinks();
@@ -554,10 +606,27 @@
   }
 
   function getValidCheckoutEmail() {
+    var prefillEl = $("checkout-email-prefill");
     var inputEl = $("cloud-email");
-    var raw = (inputEl && inputEl.value ? inputEl.value : (cloudAuth && cloudAuth.email) || "").trim();
+    var raw = (
+      (prefillEl && prefillEl.value ? prefillEl.value : "") ||
+      (inputEl && inputEl.value ? inputEl.value : "") ||
+      (cloudAuth && cloudAuth.email) ||
+      ""
+    ).trim();
     if (!raw || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(raw)) return "";
     return raw;
+  }
+
+  function syncEmailInputs(val, sourceId) {
+    var clean = String(val || "").trim();
+    if (sourceId !== "checkout-email-prefill" && $("checkout-email-prefill") && $("checkout-email-prefill").value !== clean) {
+      $("checkout-email-prefill").value = clean;
+    }
+    if (sourceId !== "cloud-email" && $("cloud-email") && $("cloud-email").value !== clean) {
+      $("cloud-email").value = clean;
+    }
+    syncCheckoutLinks();
   }
 
   function buildPolarCheckoutUrl(tier) {
@@ -578,6 +647,78 @@
         el.href = buildPolarCheckoutUrl(t);
       }
     });
+  }
+
+  function detectInAppBrowser(uaOverride) {
+    var ua = typeof uaOverride === "string"
+      ? uaOverride
+      : (typeof navigator !== "undefined" && navigator.userAgent) || "";
+    if (!ua) return false;
+    return /KAKAOTALK|Instagram|FBAN|FBAV|Line|YouTube|NAVER|;\s*wv\)|\bwv\b/i.test(ua);
+  }
+
+  function buildStateRestoreUrl() {
+    var base = (window.location && window.location.href ? window.location.href : "https://leonard1021-bot.github.io/childmyungri/").split("?")[0];
+    var curParams = new URLSearchParams((window.location && window.location.search) || "");
+    var out = new URLSearchParams();
+    ["src", "utm_source", "preset", "season", "guide_topic", "tab"].forEach(function (k) {
+      var v = curParams.get(k);
+      if (v) out.set(k, v);
+    });
+    if (currentPresetSlug && !out.get("preset")) out.set("preset", currentPresetSlug);
+    var cIn = readChildInput();
+    if (cIn.name) out.set("c_name", cIn.name);
+    if (cIn.year) out.set("year", String(cIn.year));
+    if (cIn.month) out.set("month", String(cIn.month));
+    if (cIn.day) out.set("day", String(cIn.day));
+    if (!isNaN(cIn.hour)) out.set("hour", String(cIn.hour));
+    if (!isNaN(cIn.minute)) out.set("min", String(cIn.minute));
+    if (cIn.gender) out.set("gender", cIn.gender);
+    var draft = $("d-text") && $("d-text").value ? $("d-text").value.trim() : "";
+    if (draft) out.set("d_draft", draft.slice(0, 180));
+    var qs = out.toString();
+    return qs ? base + "?" + qs : base;
+  }
+
+  function renderInAppGuides() {
+    var isInApp = detectInAppBrowser();
+    if ($("inapp-checkout-guide")) {
+      $("inapp-checkout-guide").classList.toggle("hidden", !isInApp || state.tier === "CMPRO");
+    }
+    if ($("modal-inapp-guide")) {
+      $("modal-inapp-guide").classList.toggle("hidden", !isInApp);
+    }
+  }
+
+  function openExternalBrowserFromInApp() {
+    var restoreUrl = buildStateRestoreUrl();
+    var ua = (typeof navigator !== "undefined" && navigator.userAgent) || "";
+    var isAndroid = /Android/i.test(ua);
+    if (navigator.clipboard && typeof navigator.clipboard.writeText === "function") {
+      navigator.clipboard.writeText(restoreUrl).catch(function () {});
+    }
+    if (isAndroid) {
+      var noProto = restoreUrl.replace(/^https?:\/\//i, "");
+      try {
+        window.location.href = "intent://" + noProto + "#Intent;scheme=https;package=com.android.chrome;end";
+      } catch (_) {}
+      showToast("입력 정보를 유지한 채 크롬으로 전환합니다. 안 열리면 주소를 붙여넣어 주세요.", "info");
+    } else {
+      showToast("입력 정보가 담긴 주소가 복사되었습니다. 우측 하단 나침반(사파리 열기) 또는 크롬에서 열어주세요.", "success");
+    }
+  }
+
+  function copyCheckoutUrlOnly(tier) {
+    var url = buildPolarCheckoutUrl(tier || (state.tier === "CM5" ? "CMPRO" : "CM5"));
+    if (navigator.clipboard && typeof navigator.clipboard.writeText === "function") {
+      navigator.clipboard.writeText(url).then(function () {
+        showToast("결제 주소를 복사했습니다. 사파리·크롬 주소창에 붙여넣어 결제해 주세요.", "success");
+      }).catch(function () {
+        showToast("결제 주소를 직접 복사해 사파리·크롬에서 열어주세요.", "warn");
+      });
+    } else {
+      showToast("사파리·크롬에서 결제 버튼을 눌러 진행해 주세요.", "info");
+    }
   }
 
   function canUseDailyQuestionReward(qId) {
@@ -702,14 +843,35 @@
   function applyPresetScenario(slug, shouldTrack) {
     var preset = PRESET_SCENARIOS[slug];
     if (!preset) return;
+    currentPresetSlug = slug;
     document.querySelectorAll(".preset-btn").forEach(function (btn) {
       btn.classList.toggle("active", btn.getAttribute("data-preset") === slug);
     });
+    if ($("preset-trust-badge")) {
+      $("preset-trust-badge").textContent = "로그인 없이 3초 무료 확인 중 · 서버 전송 0%";
+      $("preset-trust-badge").classList.remove("hidden");
+    }
     if ($("preset-preview-title")) $("preset-preview-title").textContent = preset.title;
     if ($("preset-preview-clash")) $("preset-preview-clash").textContent = preset.clashSummary;
     if ($("preset-preview-script")) $("preset-preview-script").textContent = preset.cheatLine;
     if ($("preset-preview-box")) $("preset-preview-box").classList.remove("hidden");
     if (shouldTrack) track("tool_run");
+  }
+
+  function shareCurrentPreset() {
+    var preset = PRESET_SCENARIOS[currentPresetSlug];
+    if (!preset) return;
+    var base = (window.location && window.location.href ? window.location.href : "https://leonard1021-bot.github.io/childmyungri/").split("?")[0];
+    var shareUrl = base + "?preset=" + encodeURIComponent(currentPresetSlug) + "&tab=match";
+    var text = "[아이기질 명리연구소] " + preset.title + "\n실전 대사: " + preset.cheatLine + "\n3초 무료 확인: " + shareUrl;
+    track("share_click");
+    if (navigator.share) {
+      navigator.share({ title: preset.title, text: text, url: shareUrl }).catch(function () {});
+    } else if (navigator.clipboard && typeof navigator.clipboard.writeText === "function") {
+      navigator.clipboard.writeText(text).then(function () {
+        showToast("배우자에게 보낼 상황 대사와 링크를 복사했습니다.", "success");
+      }).catch(function () {});
+    }
   }
 
   function renderChildSwitcher() {
@@ -846,8 +1008,8 @@
     $("chart-meta-line").textContent =
       "기준 절기: " + currentChart.currentTerm +
       " · 진태양시 보정: " + currentChart.input.adjustedTimeStr +
-      " · 격국: " + currentChart.gyeokguk +
-      " · 용신: " + currentChart.yongsin.yongsin;
+      " · 타고난 그릇: " + currentChart.gyeokguk +
+      " · 마음 균형 열쇠: " + currentChart.yongsin.yongsin;
 
     $("pillars-grid").innerHTML =
       renderPillarBox("시주(말년·내면)", currentChart.pillars.hour) +
@@ -872,6 +1034,33 @@
       })
       .join("");
 
+    var onePageEl = $("classics-onepage-summary");
+    if (onePageEl && typeof window.ClassicsCoach.buildClassicsOnePageSummary === "function") {
+      var op = window.ClassicsCoach.buildClassicsOnePageSummary(currentChart);
+      onePageEl.classList.remove("hidden");
+      onePageEl.innerHTML =
+        '<div class="onepage-summary-head">' +
+        '<strong>' + escapeHtml(op.title) + "</strong>" +
+        '<button type="button" class="btn btn-sm no-print" id="btn-copy-onepage-summary">1장 요약 복사</button>' +
+        "</div>" +
+        '<div class="onepage-summary-grid">' +
+        '<div class="onepage-summary-cell"><strong>일간·그릇:</strong> ' + escapeHtml(op.dmLine) + "</div>" +
+        '<div class="onepage-summary-cell"><strong>계절 정서 온도:</strong> ' + escapeHtml(op.climateLine) + "</div>" +
+        '<div class="onepage-summary-cell"><strong>2026~2027 흐름:</strong> ' + escapeHtml(op.seunLine) + "</div>" +
+        '<div class="onepage-summary-cell"><strong>Q1 한마디:</strong> ' + escapeHtml(op.q1Line) + "</div>" +
+        "</div>";
+      var cpBtn = $("btn-copy-onepage-summary");
+      if (cpBtn) {
+        cpBtn.addEventListener("click", function () {
+          if (navigator.clipboard && typeof navigator.clipboard.writeText === "function") {
+            navigator.clipboard.writeText(op.copyText).then(function () {
+              showToast("5대 고전 1장 요약 처방 카드를 복사했습니다.", "success");
+            }).catch(function () {});
+          }
+        });
+      }
+    }
+
     if (currentParentChart) {
       var m = window.ClassicsCoach.analyzeParentChildMatch(currentChart, currentParentChart);
       $("match-result").innerHTML =
@@ -891,6 +1080,8 @@
     renderResultsStatusBar();
     renderUnlockPanelState();
     renderRevisitContinuityBar();
+    renderInAppGuides();
+    updateStickyOfferBar();
     syncCheckoutLinks();
   }
 
@@ -900,23 +1091,61 @@
     return Boolean(state.unlockedQ[String(q.id)]);
   }
 
+  function getScopedDiaryEntries() {
+    var activeChild = getActiveChild();
+    var firstChildId = (state.children && state.children[0] && state.children[0].id) || activeChild.id;
+    var out = [];
+    for (var i = 0; i < state.diary.length; i += 1) {
+      var d = state.diary[i];
+      if (!d) continue;
+      var entryChildId = d.childId || firstChildId;
+      if (diaryScope === "all" || entryChildId === activeChild.id) {
+        out.push({ entry: d, origIdx: i });
+      }
+    }
+    return out;
+  }
+
+  function getCoachedDiaryCount() {
+    var cnt = 0;
+    for (var i = 0; i < state.diary.length; i += 1) {
+      if (state.diary[i] && !state.diary[i].coachingLocked) cnt += 1;
+    }
+    return cnt;
+  }
+
   function renderRevisitContinuityBar() {
     var bar = $("revisit-continuity-bar");
     var txt = $("revisit-continuity-text");
     if (!bar || !txt) return;
-    var hasContinuity = Boolean((cloudAuth && cloudAuth.email) || state.diary.length > 0);
+    var scoped = getScopedDiaryEntries();
+    var hasDiaryOrCloud = Boolean((cloudAuth && cloudAuth.email) || scoped.length > 0);
+    var hasGuideCtx = Boolean(activeGuideContext && activeGuideContext.year);
+    var hasContinuity = hasDiaryOrCloud || hasGuideCtx;
     bar.classList.toggle("hidden", !hasContinuity);
     if (!hasContinuity) return;
 
     var childName = ($("c-name") && $("c-name").value ? $("c-name").value : "우리 아이").trim();
+    if (hasGuideCtx && scoped.length === 0) {
+      var sLabel = (SEASON_DEFAULT_MD[activeGuideContext.season] && SEASON_DEFAULT_MD[activeGuideContext.season].label) || "봄 (2~4월생)";
+      var tLabel = GUIDE_TOPIC_KO[activeGuideContext.guideTopic] || "기질 양육";
+      txt.textContent = "방금 보신 " + activeGuideContext.year + "년생 · " + sLabel + " · " + tLabel + " 가이드를 바탕으로 기본 셋업이 완료되었습니다. 정확한 생일·태어난 시를 넣으면 정밀 4기둥으로 바로 바뀝니다.";
+      return;
+    }
+
     var weekDays = getKstWeekDays().map(function (d) { return d.date; });
     var recordedDates = {};
-    state.diary.forEach(function (d) {
+    scoped.forEach(function (item) {
+      var d = item.entry;
       if (d && d.date && weekDays.indexOf(d.date) !== -1) recordedDates[d.date] = true;
     });
     var weekHit = Object.keys(recordedDates).length;
-    if (state.diary.length > 0) {
-      var latest = state.diary[state.diary.length - 1];
+    if (scoped.length > 0) {
+      var latest = scoped[scoped.length - 1].entry;
+      if (!latest.coachingLocked && (!latest.followUpStatus || latest.followUpStatus === "pending")) {
+        txt.textContent = "어제 밤 대본, " + childName + "에게 통했나요? (이번 주 " + weekHit + "일 기록 중) → 1초 체크하고 오늘 일기 쓰기";
+        return;
+      }
       var snippetSource = (latest.feedback && latest.feedback.actionScript) || latest.text || "";
       var snippet = String(snippetSource).replace(/\s+/g, " ").trim().slice(0, 38);
       txt.textContent = "다시 오셨네요 — " + childName + " 이번 주 " + weekHit + "일 기록 중 · 최근 코칭 한 줄: '" + snippet + (snippetSource.length > 38 ? "..." : "") + "'";
@@ -931,7 +1160,7 @@
     if (!statusEl || !currentChart) return;
     var qs = window.ClassicsCoach.buildFifteenQuestions(currentChart);
     var openCount = qs.filter(isQUnlocked).length;
-    var freeLeft = Math.max(0, 2 + state.rewardCredits - state.diary.length);
+    var freeLeft = Math.max(0, 2 + state.rewardCredits - getCoachedDiaryCount());
     var childName = ($("c-name") && $("c-name").value ? $("c-name").value : "우리 아이").trim();
 
     if (state.tier === "CMPRO") {
@@ -1003,6 +1232,35 @@
     }
   }
 
+  function buildQuestionHook(q, chart) {
+    if (!chart || !chart.dayMaster || !chart.yongsin) return "";
+    var childName = ($("c-name") && $("c-name").value ? $("c-name").value : "우리 아이").trim();
+    var dm = chart.dayMaster;
+    var y = chart.yongsin;
+    var sortedEls = Object.keys(chart.elementPct || {}).sort(function (a, b) {
+      return chart.elementPct[b] - chart.elementPct[a];
+    });
+    var strongEl = sortedEls[0] || dm.el;
+    var weakEl = sortedEls[sortedEls.length - 1] || y.yongsinEl;
+    var age = chart.input && chart.input.year ? Math.max(0, 2027 - Number(chart.input.year)) : 7;
+
+    var hooks = {
+      2: childName + "(" + dm.ko + " 기질 · " + age + "세)의 90세 흐름 중 '" + y.gisin + "' 기운이 강해져 주의가 필요한 대운 시기를 짚어드립니다.",
+      3: "2020년대 경쟁 환경에서 '" + strongEl + "' 기운이 강한 " + childName + "이 스트레스를 받을 때 먼저 나오는 행동 패턴을 확인합니다.",
+      4: childName + "의 '" + chart.gyeokguk + "' 본능이 조율 장치 없이 그대로 자랄 때 빠지기 쉬운 주의 흐름을 점검합니다.",
+      5: childName + "의 " + dm.ko + "(" + dm.el + ") 기질이 10년 단위로 크게 방향을 틀며 '" + y.yongsin + "' 강점으로 빛나는 성장 경로를 확인합니다.",
+      6: "원국이 갈망하는 '" + y.yongsin + "' 기운이 대운과 만나 " + childName + "의 숨통이 트이고 귀인이 붙는 황금 시기를 확인합니다.",
+      7: "향후 5년(2026~2030) 환경 변화 속에서 " + childName + "(" + dm.ko + ")의 표현력과 승부욕이 어디로 뻗어갈지 미리 봅니다.",
+      8: childName + "의 초년 대운과 다음 대운에서 밀어줄 타이밍(攻)과 지켜낼 타이밍(守)의 분기점을 짚어드립니다.",
+      9: "'" + strongEl + "' 기세가 과열될 때 브레이크가 풀리는 위험 시기와 " + childName + " 맞춤 10초 멈춤 습관을 확인합니다.",
+      10: "5대 고전 종합 결과, " + childName + "의 약한 '" + weakEl + "' 기운을 가정에서 채워주는 핵심 여백 1가지를 정리했습니다.",
+      13: childName + " 원국의 합·충 기운이 세운과 만날 때 생기는 변화수를 건강한 성장 기회로 바꾸는 실전 타파법을 확인합니다.",
+      14: "'" + weakEl + "'·'" + strongEl + "' 기운 성향의 " + childName + "에게 자존감을 꺾는 말과 오늘 밤 대체 대본을 확인합니다.",
+      15: childName + "의 '" + y.yongsin + "' 균형 열쇠를 아침·방과 후·잠들기 전 가정 루틴 3가지로 바로 적용하는 방법을 봅니다.",
+    };
+    return hooks[Number(q.id)] || (childName + "의 " + dm.ko + "(" + dm.el + ") 원국과 '" + y.yongsin + "' 맞춤 해석을 확인합니다.");
+  }
+
   function renderQuestions() {
     var qs = window.ClassicsCoach.buildFifteenQuestions(currentChart);
     var cm5Url = buildPolarCheckoutUrl("CM5");
@@ -1013,6 +1271,17 @@
         var open = isQUnlocked(q);
         var valueLabel = Q_VALUE_LABELS[q.id] || "";
         var labelHtml = valueLabel ? '<div class="q-value-label">' + escapeHtml(valueLabel) + "</div>" : "";
+        var midBridgeHtml = "";
+        if (Number(q.id) === 6 && state.tier === "FREE") {
+          midBridgeHtml =
+            '<div id="questions-mid-bridge" class="questions-mid-bridge no-print">' +
+            '<p class="questions-mid-bridge-title">$5 바이블 vs $15 패밀리 Pro 한눈에 비교</p>' +
+            '<p class="questions-mid-bridge-copy">$5 바이블은 15문항 전체+A4 PDF 소장, $15 패밀리 Pro는 15문항+매일 육아일기 코칭 무제한+다자녀 3명 전환까지 월 구독 없이 1회 결제로 포함됩니다.</p>' +
+            '<div class="q-lock-actions">' +
+            '<a class="btn btn-primary btn-sm" href="' + cm5Url + '" target="_blank" rel="noopener" data-checkout-tier="CM5" data-checkout-source="questions_mid_bridge">$5 바이블 열기</a>' +
+            '<a class="btn btn-sm" href="' + cmproUrl + '" target="_blank" rel="noopener" data-checkout-tier="CMPRO" data-checkout-source="questions_mid_bridge">$15 패밀리 Pro 열기</a>' +
+            "</div></div>";
+        }
         if (open) {
           var postRewardHtml = "";
           if (recentlyRewardedQ && Number(q.id) === Number(recentlyRewardedQ) && state.tier === "FREE") {
@@ -1030,7 +1299,8 @@
             labelHtml +
             '<div class="q-body">' + escapeHtml(q.body) + "</div>" +
             postRewardHtml +
-            "</div>"
+            "</div>" +
+            midBridgeHtml
           );
         }
         var isRewardEligible = REWARD_ELIGIBLE_Q.indexOf(q.id) !== -1;
@@ -1041,6 +1311,7 @@
             : "오늘 체험 완료 · 패스 전용"
           : "패스 전용";
         var teaser = splitQuestionTeaser(q.body);
+        var hookText = buildQuestionHook(q, currentChart);
         var lockCopy = isRewardEligible
           ? canTrialToday
             ? "지인 공유 또는 3초 팁 확인으로 오늘 1문항을 무료 체험하거나 $5 패스로 15문항 전체를 열 수 있습니다."
@@ -1060,6 +1331,7 @@
           '<div class="q-head"><span>' + escapeHtml(q.title) + '</span><span class="brand-pill">' + badgeText + "</span></div>" +
           labelHtml +
           '<div class="q-teaser-wrap">' +
+          (hookText ? '<p class="q-hook-line">' + escapeHtml(hookText) + "</p>" : "") +
           '<p class="q-teaser-lead">' + escapeHtml(teaser.lead) + "</p>" +
           '<p class="q-teaser-blur" aria-hidden="true">' + escapeHtml(teaser.blurredTail) + "</p>" +
           "</div>" +
@@ -1072,7 +1344,8 @@
           cm5Url +
           '" target="_blank" rel="noopener" data-checkout-tier="CM5" data-checkout-source="question_lock">$5 바이블 전체 열기</a>' +
           proAnchorHtml +
-          "</div></div></div></div>"
+          "</div></div></div></div>" +
+          midBridgeHtml
         );
       })
       .join("");
@@ -1085,7 +1358,10 @@
     var topSitCount = 0;
     var topMood = "";
     var topMoodCount = 0;
-    state.diary.forEach(function (d) {
+    var workedCount = 0;
+    var scoped = getScopedDiaryEntries();
+    scoped.forEach(function (item) {
+      var d = item.entry;
       if (!d) return;
       var s = d.situation || "일반 대화";
       sitCounts[s] = (sitCounts[s] || 0) + 1;
@@ -1100,8 +1376,65 @@
           topMood = d.mood;
         }
       }
+      if (d.followUpStatus === "worked") workedCount += 1;
     });
-    return { topSit: topSit, topSitCount: topSitCount, topMood: topMood };
+    return { total: scoped.length, topSit: topSit, topSitCount: topSitCount, topMood: topMood, workedCount: workedCount };
+  }
+
+  function renderDiaryScopeBar() {
+    var activeChild = getActiveChild();
+    var childBtn = $("btn-scope-child");
+    var allBtn = $("btn-scope-all");
+    if (childBtn) {
+      childBtn.textContent = "현재 아이(" + (activeChild.name || "아이") + ") 기록만 보기";
+      childBtn.classList.toggle("active", diaryScope === "child");
+    }
+    if (allBtn) {
+      allBtn.classList.toggle("active", diaryScope === "all");
+    }
+  }
+
+  function renderDiaryCloudNudge() {
+    var nudge = $("diary-cloud-nudge");
+    if (!nudge) return;
+    var showNudge = !(cloudAuth && cloudAuth.email) && state.diary.length >= 1;
+    nudge.classList.toggle("hidden", !showNudge);
+  }
+
+  function renderDiaryDailyPrompt() {
+    var txt = $("diary-daily-prompt-text");
+    if (!txt || !currentChart || typeof window.ClassicsCoach.getDailyDiaryPrompt !== "function") return;
+    var p = window.ClassicsCoach.getDailyDiaryPrompt(currentChart, getKstToday());
+    txt.textContent = p.question;
+    txt.dataset.starterText = p.starterText || "";
+    txt.dataset.suggestedSit = p.suggestedSituation || "";
+  }
+
+  function renderMonthlyDiarySummary() {
+    var box = $("diary-monthly-summary");
+    var titleEl = $("monthly-summary-title");
+    var bodyEl = $("monthly-summary-body");
+    if (!box || !bodyEl) return;
+    var scoped = getScopedDiaryEntries();
+    if (scoped.length < 2) {
+      box.classList.add("hidden");
+      return;
+    }
+    var activeChild = getActiveChild();
+    var stats = getDiaryStats();
+    var thisMonth = getKstToday().slice(0, 7);
+    var monthCount = scoped.filter(function (item) {
+      return item.entry && String(item.entry.date || "").indexOf(thisMonth) === 0;
+    }).length;
+    var rate = Math.round((stats.workedCount / scoped.length) * 100);
+    if (titleEl) {
+      titleEl.textContent = (diaryScope === "all" ? "우리 집 전체" : activeChild.name) + " · 이번 달 기질·감정 리듬 요약";
+    }
+    bodyEl.textContent =
+      "누적 기록 " + scoped.length + "건(이번 달 " + monthCount + "건) · 가장 잦은 상황: " +
+      (stats.topSit || "일반 대화") + "(" + stats.topSitCount + "회) · 대본 통함 비율: " +
+      rate + "% (" + stats.workedCount + "/" + scoped.length + "건).";
+    box.classList.remove("hidden");
   }
 
   function renderDiaryRhythm() {
@@ -1112,8 +1445,10 @@
 
     var week = getKstWeekDays();
     var today = getKstToday();
+    var scoped = getScopedDiaryEntries();
     var recordedDates = {};
-    state.diary.forEach(function (d) {
+    scoped.forEach(function (item) {
+      var d = item.entry;
       if (d && d.date) recordedDates[d.date] = true;
     });
 
@@ -1136,12 +1471,12 @@
     meta.textContent = "이번 주 3일 목표 중 " + weekHits + "일 달성" + (stats.topSit ? " · 가장 잦은 상황: " + stats.topSit : "");
 
     if (insight) {
-      if (state.diary.length >= 2) {
-        var first = state.diary[0];
-        var last = state.diary[state.diary.length - 1];
+      if (scoped.length >= 2) {
+        var first = scoped[0].entry;
+        var last = scoped[scoped.length - 1].entry;
         insight.classList.remove("hidden");
         insight.textContent =
-          "패턴 요약 (" + state.diary.length + "건 누적): 가장 자주 기록된 갈등은 '" + stats.topSit + "'(" + stats.topSitCount + "회)" +
+          "패턴 요약 (" + scoped.length + "건 누적): 가장 자주 기록된 갈등은 '" + stats.topSit + "'(" + stats.topSitCount + "회)" +
           (stats.topMood ? ", 주된 마음 온도는 '" + stats.topMood + "'" : "") +
           "입니다. 첫 기록(" + first.date + ")부터 최근(" + last.date + ")까지 아이와의 대화 패턴이 차분히 쌓이고 있습니다.";
       } else {
@@ -1166,20 +1501,84 @@
     return baseCheck;
   }
 
+  function setDiaryFollowUp(origIdx, status) {
+    var entry = state.diary[origIdx];
+    if (!entry) return;
+    if (!currentChart) runAnalysis(true);
+    entry.followUpStatus = status;
+    if (typeof window.ClassicsCoach.buildDiaryFollowUpTip === "function") {
+      entry.followUpTip = window.ClassicsCoach.buildDiaryFollowUpTip(currentChart, entry, status);
+    }
+    saveState();
+    renderDiary();
+    renderMonthlyDiarySummary();
+    renderRevisitContinuityBar();
+    if (cloudAuth && cloudAuth.email) syncVaultToCloud(cloudAuth.email, cloudAuth.pin, true);
+    showToast("어제 대본 체크인 결과를 반영했습니다.", "success");
+  }
+
+  function unlockLockedDiaryEntries() {
+    if (state.tier !== "CMPRO" || !Array.isArray(state.diary) || state.diary.length === 0) return 0;
+    if (!currentChart) currentChart = window.ManseEngine.calculateChart(readChildInput());
+    var unlockedCount = 0;
+    for (var i = 0; i < state.diary.length; i += 1) {
+      var d = state.diary[i];
+      if (!d || !d.coachingLocked) continue;
+      var fb = window.ClassicsCoach.coachDiaryEntry(currentChart, currentParentChart, {
+        situation: d.situation,
+        text: d.text,
+        mood: d.mood || "여유 있음",
+      });
+      fb.parentCheck = buildMoodAdjustedParentCheck(fb.parentCheck, d.mood || "여유 있음");
+      d.feedback = fb;
+      d.coachingLocked = false;
+      unlockedCount += 1;
+    }
+    if (unlockedCount > 0) saveState();
+    return unlockedCount;
+  }
+
   function renderDiary() {
-    var freeLeft = Math.max(0, 2 + state.rewardCredits - state.diary.length);
+    var freeLeft = Math.max(0, 2 + state.rewardCredits - getCoachedDiaryCount());
     var unlimited = state.tier === "CMPRO";
     $("diary-quota").textContent = unlimited
       ? "패밀리 무제한 프로 이용 중 (무제한 기록 가능)"
       : "남은 무료 객관적 명리 코칭 횟수: " + freeLeft + "회";
 
-    var reversed = state.diary.slice().reverse();
-    $("diary-history").innerHTML = reversed
-      .map(function (d, revIdx) {
-        var origIdx = state.diary.length - 1 - revIdx;
+    renderDiaryScopeBar();
+    renderDiaryDailyPrompt();
+    renderDiaryCloudNudge();
+
+    var scoped = getScopedDiaryEntries().slice().reverse();
+    var activeChild = getActiveChild();
+    var cmproUrl = buildPolarCheckoutUrl("CMPRO");
+
+    $("diary-history").innerHTML = scoped
+      .map(function (item, revIdx) {
+        var d = item.entry;
+        var origIdx = item.origIdx;
         var childTag = d.childName ? " · " + escapeHtml(d.childName) : "";
         var moodTag = d.mood ? " · 부모 상태: " + escapeHtml(d.mood) : "";
+        if (d.coachingLocked) {
+          return (
+            '<div class="diary-entry">' +
+            '<div style="font-size:0.78rem;color:#5c6575;">' + escapeHtml(d.date) + " · " + escapeHtml(d.situation) + childTag + moodTag + " · 1줄 메모 저장됨</div>" +
+            '<p style="margin:6px 0;"><strong>상황 메모:</strong> ' + escapeHtml(d.text) + "</p>" +
+            '<div class="diary-locked-card no-print">' +
+            '<p class="diary-locked-copy">이 기록에 맞는 ' + escapeHtml(d.childName || activeChild.name) + ' 명리 코칭과 오늘 밤 대본 열기 — $15 패밀리 Pro</p>' +
+            '<a class="btn btn-primary btn-sm" href="' + cmproUrl + '" target="_blank" rel="noopener" data-checkout-tier="CMPRO" data-checkout-source="diary_locked_card">$15 Pro로 일괄 해금하기</a>' +
+            "</div></div>"
+          );
+        }
         var partnerBtnIdAttr = revIdx === 0 ? ' id="btn-diary-copy-partner"' : "";
+        var fStatus = d.followUpStatus || "";
+        var partnerBtnCls = fStatus === "worked" ? "btn btn-primary btn-sm btn-diary-copy-partner no-print" : "btn btn-sm btn-diary-copy-partner no-print";
+        var partnerBtnLabel = fStatus === "worked"
+          ? "이 성공 대본을 배우자에게 공유해 오늘 같은 톤 맞추기"
+          : "남편/아내에게 오늘 밤 대화 대본 복사하기";
+        var followUpTipHtml = d.followUpTip
+          ? '<div class="followup-tip-box">' + escapeHtml(d.followUpTip) + "</div>"
+          : "";
         return (
           '<div class="diary-entry">' +
           '<div style="font-size:0.78rem;color:#5c6575;">' + escapeHtml(d.date) + " · " + escapeHtml(d.situation) + childTag + moodTag + "</div>" +
@@ -1187,13 +1586,23 @@
           '<p style="margin:6px 0;color:#c85a32;"><strong>객관적 명리 원인:</strong> ' + escapeHtml(d.feedback && d.feedback.diagnosis) + "</p>" +
           '<p style="margin:6px 0;"><strong>오늘 밤 대화 대본:</strong> ' + escapeHtml(d.feedback && d.feedback.actionScript) + "</p>" +
           '<p style="margin:6px 0;font-size:0.84rem;color:#1e6b5c;">' + escapeHtml(d.feedback && d.feedback.parentCheck) + "</p>" +
-          '<div style="margin-top:8px;"><button type="button"' + partnerBtnIdAttr + ' class="btn btn-sm btn-diary-copy-partner no-print" data-diary-idx="' + origIdx + '">남편/아내에게 오늘 밤 대화 대본 복사하기</button></div>' +
+          '<div class="followup-wrap no-print">' +
+          '<span class="followup-label">어제 밤 대화 대본, 아이에게 통했나요?</span>' +
+          '<div class="followup-btn-row">' +
+          '<button type="button" class="btn btn-sm followup-btn' + (fStatus === "worked" ? " active" : "") + '" data-followup-idx="' + origIdx + '" data-followup-status="worked">잘 통했어요</button>' +
+          '<button type="button" class="btn btn-sm followup-btn' + (fStatus === "resisted" ? " active" : "") + '" data-followup-idx="' + origIdx + '" data-followup-status="resisted">조금 반발했어요</button>' +
+          '<button type="button" class="btn btn-sm followup-btn' + (fStatus === "pending" ? " active" : "") + '" data-followup-idx="' + origIdx + '" data-followup-status="pending">아직 못 써봤어요</button>' +
+          "</div>" +
+          followUpTipHtml +
+          "</div>" +
+          '<div style="margin-top:8px;"><button type="button"' + partnerBtnIdAttr + ' class="' + partnerBtnCls + '" data-diary-idx="' + origIdx + '">' + partnerBtnLabel + "</button></div>" +
           "</div>"
         );
       })
       .join("");
 
     renderDiaryRhythm();
+    renderMonthlyDiarySummary();
     updatePwaInstallBtn();
     renderRevisitContinuityBar();
   }
@@ -1218,18 +1627,27 @@
   function openDiaryUpsellModal(context) {
     var modal = $("diary-upsell-modal");
     if (!modal) return;
+    var titleEl = $("diary-upsell-title");
     var dynamicEl = $("diary-upsell-dynamic-copy");
     var shareBtn = $("btn-upsell-share");
     var usedMsg = $("diary-upsell-bonus-used");
     var downsellBtn = $("btn-upsell-bible-downsell");
+    var memoOnlyBtn = $("btn-upsell-memo-only");
 
     var childName = ($("c-name") && $("c-name").value ? $("c-name").value : "우리 아이").trim();
     var stats = getDiaryStats();
+    if (titleEl) {
+      titleEl.textContent = state.tier === "CM5"
+        ? "15문항 바이블은 이미 열려 있습니다"
+        : "무료 육아일기 코칭 횟수를 모두 사용했습니다";
+    }
     if (dynamicEl) {
-      if (context === "multi_child") {
+      if (state.tier === "CM5") {
+        dynamicEl.textContent = "매일 일기 무제한과 둘째·셋째 전환 추가하기 — " + childName + " 기록을 월 구독 없이 $15 패밀리 Pro로 무제한 이어보세요.";
+      } else if (context === "multi_child") {
         dynamicEl.textContent = "첫째 · 둘째 · 셋째 아이별 사주와 일기장을 한 계정에서 전환하려면 패밀리 Pro($15)가 필요합니다.";
-      } else if (state.diary.length > 0) {
-        dynamicEl.textContent = "지금까지 " + childName + "의 [" + stats.topSit + "] 기록 " + state.diary.length + "건이 저장되어 있습니다 — 맥락 끊기지 않고 무제한 이어쓰기";
+      } else if (stats.total > 0) {
+        dynamicEl.textContent = "지금까지 " + childName + "의 [" + stats.topSit + "] 기록 " + stats.total + "건이 저장되어 있습니다 — 맥락 끊기지 않고 무제한 이어쓰기";
       } else {
         dynamicEl.textContent = childName + "의 첫 육아일기 코칭 맥락이 끊기지 않도록 바로 이어보세요.";
       }
@@ -1243,6 +1661,10 @@
     if (downsellBtn) {
       downsellBtn.classList.toggle("hidden", state.tier !== "FREE" || context === "multi_child");
     }
+    if (memoOnlyBtn) {
+      memoOnlyBtn.classList.toggle("hidden", context === "multi_child");
+    }
+    renderInAppGuides();
     syncCheckoutLinks();
     modal.classList.remove("hidden");
   }
@@ -1252,23 +1674,54 @@
     if (modal) modal.classList.add("hidden");
   }
 
-  function submitDiary() {
+  function submitDiary(memoOnly) {
     if (!currentChart) runAnalysis(true);
     var unlimited = state.tier === "CMPRO";
-    var used = state.diary.length;
+    var used = getCoachedDiaryCount();
     var sit = $("d-situation").value;
     var txt = ($("d-text").value || "").trim();
-    if (!unlimited && used >= 2 + state.rewardCredits) {
+    if (!txt) {
+      if (!unlimited && used >= 2 + state.rewardCredits && memoOnly !== true) {
+        state.pendingDiaryDraft = { situation: sit, text: txt };
+        saveState();
+        openDiaryUpsellModal("diary_quota");
+        return;
+      }
+      showToast("오늘 아이와 있었던 상황이나 대화를 한 줄이라도 적어주세요.", "warn");
+      return;
+    }
+    if (!unlimited && used >= 2 + state.rewardCredits && memoOnly !== true) {
       state.pendingDiaryDraft = { situation: sit, text: txt };
       saveState();
       openDiaryUpsellModal("diary_quota");
       return;
     }
-    if (!txt) {
-      showToast("오늘 아이와 있었던 상황이나 대화를 한 줄이라도 적어주세요.", "warn");
+    var activeChild = getActiveChild();
+    if (memoOnly === true) {
+      state.diary.push({
+        date: getKstToday(),
+        createdAt: Date.now(),
+        situation: sit,
+        mood: currentDiaryMood,
+        childId: activeChild.id,
+        childName: activeChild.name,
+        text: txt,
+        coachingLocked: true,
+        feedback: null,
+      });
+      state.pendingDiaryDraft = null;
+      saveState();
+      $("d-text").value = "";
+      closeDiaryUpsellModal();
+      track("tool_run");
+      renderDiary();
+      renderResultsStatusBar();
+      showToast("코칭 없이 오늘 1줄 메모를 저장했습니다. 주간 리듬이 유지됩니다.", "success");
+      if (cloudAuth && cloudAuth.email) {
+        syncVaultToCloud(cloudAuth.email, cloudAuth.pin, true);
+      }
       return;
     }
-    var activeChild = getActiveChild();
     var fb = window.ClassicsCoach.coachDiaryEntry(currentChart, currentParentChart, {
       situation: sit,
       text: txt,
@@ -1283,6 +1736,7 @@
       childId: activeChild.id,
       childName: activeChild.name,
       text: txt,
+      coachingLocked: false,
       feedback: fb,
     });
     state.pendingDiaryDraft = null;
@@ -1310,6 +1764,9 @@
       mood: sampleMood,
     });
     var parentCheck = buildMoodAdjustedParentCheck(fb.parentCheck, sampleMood);
+    var followUpSample = typeof window.ClassicsCoach.buildDiaryFollowUpTip === "function"
+      ? window.ClassicsCoach.buildDiaryFollowUpTip(currentChart, { situation: sampleSit }, "worked")
+      : "";
     box.innerHTML =
       '<div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:6px;">' +
       '<strong style="color:var(--accent);">1초 예시 체험 (무료 횟수 미차감)</strong>' +
@@ -1318,11 +1775,21 @@
       '<p style="margin:4px 0;"><strong>상황:</strong> ' + escapeHtml(sampleText) + " (" + sampleSit + " · " + sampleMood + ")</p>" +
       '<p style="margin:4px 0;color:var(--accent);"><strong>객관적 명리 원인:</strong> ' + escapeHtml(fb.diagnosis) + "</p>" +
       '<p style="margin:4px 0;"><strong>오늘 밤 대화 대본:</strong> ' + escapeHtml(fb.actionScript) + "</p>" +
-      '<p style="margin:4px 0 0;font-size:0.8rem;color:var(--muted);">' + escapeHtml(parentCheck) + "</p>";
+      '<p style="margin:4px 0 6px;font-size:0.8rem;color:var(--muted);">' + escapeHtml(parentCheck) + "</p>" +
+      '<div class="followup-wrap">' +
+      '<button type="button" class="btn btn-sm" id="btn-sample-followup">어제 대본 체크인 미리보기</button>' +
+      '<p id="sample-followup-out" class="followup-tip-box hidden" style="margin-bottom:0;">' + escapeHtml(followUpSample) + "</p>" +
+      "</div>";
     box.classList.remove("hidden");
     var closeBtn = $("btn-close-diary-sample");
     if (closeBtn) {
       closeBtn.addEventListener("click", function () { box.classList.add("hidden"); });
+    }
+    var sfBtn = $("btn-sample-followup");
+    if (sfBtn) {
+      sfBtn.addEventListener("click", function () {
+        if ($("sample-followup-out")) $("sample-followup-out").classList.remove("hidden");
+      });
     }
     track("tool_run");
   }
@@ -1660,6 +2127,9 @@
         }
         state.licenseKey = key;
         state.pendingCheckoutTier = "";
+        if (state.tier === "CMPRO") {
+          unlockLockedDiaryEntries();
+        }
         saveState();
         renderCheckoutReturnBanner();
         closeDiaryUpsellModal();
@@ -1669,6 +2139,8 @@
         renderUnlockStatus();
         renderResultsStatusBar();
         renderUnlockPanelState();
+        renderInAppGuides();
+        updateStickyOfferBar();
         restorePendingDiaryDraft();
         if (cloudAuth && cloudAuth.email) {
           syncVaultToCloud(cloudAuth.email, cloudAuth.pin, true);
@@ -1682,6 +2154,75 @@
         btn.disabled = false;
         btn.textContent = "구매 확인 코드 적용하기";
       });
+  }
+
+  function pasteAndApplyLicenseKey() {
+    var input = $("license-input");
+    if (!navigator.clipboard || typeof navigator.clipboard.readText !== "function") {
+      if (input) input.focus();
+      showToast("아래 입력칸을 길게 눌러 복사한 CM5-/CMPRO- 코드를 붙여넣어 주세요.", "warn");
+      return Promise.resolve(false);
+    }
+    return navigator.clipboard.readText()
+      .then(function (clipText) {
+        var m = String(clipText || "").match(/\b(CM5|CMPRO)-[A-Z0-9-]+\b/i);
+        if (!m) {
+          if (input) input.focus();
+          showToast("클립보드에서 CM5- 또는 CMPRO- 코드를 찾지 못했습니다. 영수증 코드를 먼저 복사해 주세요.", "warn");
+          return false;
+        }
+        if (input) input.value = m[0].toUpperCase();
+        applyLicenseKey();
+        return true;
+      })
+      .catch(function () {
+        if (input) input.focus();
+        showToast("클립보드 접근이 제한되어 아래 입력칸에 직접 붙여넣어 주세요.", "warn");
+        return false;
+      });
+  }
+
+  function updateStickyOfferBar() {
+    var bar = $("sticky-offer-bar");
+    var txtEl = $("sticky-offer-text");
+    var linkEl = $("sticky-offer-link");
+    var resultsEl = $("results-area");
+    if (!bar || !txtEl || !linkEl) return;
+    var resultsShown = Boolean(resultsEl && !resultsEl.classList.contains("hidden"));
+    var shouldShow = resultsShown && state.tier !== "CMPRO" && !isUnlockPanelVisible;
+    bar.classList.toggle("hidden", !shouldShow);
+    if (!shouldShow) return;
+
+    var lockedCount = 12;
+    if (currentChart && window.ClassicsCoach) {
+      lockedCount = window.ClassicsCoach.buildFifteenQuestions(currentChart).filter(function (q) { return !isQUnlocked(q); }).length;
+    }
+    if (state.tier === "CM5") {
+      txtEl.textContent = "매일 육아일기 무제한 + 다자녀 3명 전환";
+      linkEl.textContent = "패밀리 Pro ($15)";
+      linkEl.setAttribute("data-checkout-tier", "CMPRO");
+      linkEl.href = buildPolarCheckoutUrl("CMPRO");
+    } else {
+      txtEl.textContent = "잠긴 " + lockedCount + "개 처방 + PDF 지금 열기";
+      linkEl.textContent = "지금 열기 ($5~)";
+      linkEl.setAttribute("data-checkout-tier", "CM5");
+      linkEl.href = buildPolarCheckoutUrl("CM5");
+    }
+  }
+
+  function initStickyOfferBar() {
+    var panel = $("unlock-panel");
+    if (!panel || typeof IntersectionObserver !== "function") {
+      updateStickyOfferBar();
+      return;
+    }
+    var obs = new IntersectionObserver(function (entries) {
+      if (entries && entries[0]) {
+        isUnlockPanelVisible = Boolean(entries[0].isIntersecting);
+        updateStickyOfferBar();
+      }
+    }, { threshold: 0.05 });
+    obs.observe(panel);
   }
 
   function switchTab(tabId) {
@@ -1710,6 +2251,13 @@
   window.__buildPolarCheckoutUrl = buildPolarCheckoutUrl;
   window.__mergeVaultState = mergeVaultState;
   window.__showToast = showToast;
+  window.__detectInAppBrowser = detectInAppBrowser;
+  window.__buildQuestionHook = buildQuestionHook;
+  window.__getScopedDiaryEntries = getScopedDiaryEntries;
+  window.__pasteAndApplyLicenseKey = pasteAndApplyLicenseKey;
+  window.__buildStateRestoreUrl = buildStateRestoreUrl;
+  window.__syncEmailInputs = syncEmailInputs;
+  window.__setDiaryFollowUp = setDiaryFollowUp;
 
   document.addEventListener("DOMContentLoaded", function () {
     $("c-birthdate").addEventListener("change", function () { syncYmdFromDate("c"); });
@@ -1735,6 +2283,9 @@
         if ($("c-birthdate") && $("c-birthdate").focus) $("c-birthdate").focus();
         showToast("아이의 생년월일을 고르고 정밀 분석 실행을 눌러주세요.", "info");
       });
+    }
+    if ($("btn-preset-share")) {
+      $("btn-preset-share").addEventListener("click", shareCurrentPreset);
     }
 
     if ($("child-tabs-list")) {
@@ -1766,11 +2317,60 @@
     }
     if ($("diary-history")) {
       $("diary-history").addEventListener("click", function (e) {
+        var followBtn = e.target && e.target.closest ? e.target.closest("[data-followup-status]") : null;
+        if (followBtn) {
+          var fIdx = Number(followBtn.getAttribute("data-followup-idx"));
+          var fStatus = followBtn.getAttribute("data-followup-status") || "pending";
+          if (!isNaN(fIdx)) setDiaryFollowUp(fIdx, fStatus);
+          return;
+        }
         var btn = e.target && e.target.closest ? e.target.closest(".btn-diary-copy-partner") : null;
         if (!btn) return;
         var idx = Number(btn.getAttribute("data-diary-idx"));
         if (!isNaN(idx)) copyPartnerDiaryScript(idx);
       });
+    }
+    if ($("diary-scope-bar")) {
+      $("diary-scope-bar").addEventListener("click", function (e) {
+        var btn = e.target && e.target.closest ? e.target.closest("[data-diary-scope]") : null;
+        if (!btn) return;
+        diaryScope = btn.getAttribute("data-diary-scope") === "all" ? "all" : "child";
+        renderDiary();
+      });
+    }
+    if ($("btn-use-daily-prompt")) {
+      $("btn-use-daily-prompt").addEventListener("click", function () {
+        var txtEl = $("diary-daily-prompt-text");
+        if (!txtEl) return;
+        var sit = txtEl.dataset && txtEl.dataset.suggestedSit;
+        var starter = txtEl.dataset && txtEl.dataset.starterText;
+        if (sit && $("d-situation")) $("d-situation").value = sit;
+        if ($("d-text")) {
+          if (starter && !$("d-text").value.trim()) $("d-text").value = starter;
+          $("d-text").focus();
+        }
+      });
+    }
+    if ($("btn-nudge-cloud-focus")) {
+      $("btn-nudge-cloud-focus").addEventListener("click", function () {
+        var card = $("cloud-vault-card");
+        if (card && card.scrollIntoView) card.scrollIntoView({ behavior: "smooth", block: "center" });
+        if ($("cloud-email") && $("cloud-email").focus) $("cloud-email").focus();
+      });
+    }
+    if ($("btn-toggle-pin")) {
+      $("btn-toggle-pin").addEventListener("click", function () {
+        var pinEl = $("cloud-pin");
+        var btn = $("btn-toggle-pin");
+        if (!pinEl || !btn) return;
+        var isHidden = pinEl.type === "password";
+        pinEl.type = isHidden ? "text" : "password";
+        btn.textContent = isHidden ? "숨기기" : "번호 보기";
+        btn.setAttribute("aria-pressed", isHidden ? "true" : "false");
+      });
+    }
+    if ($("btn-monthly-print")) {
+      $("btn-monthly-print").addEventListener("click", function () { window.print(); });
     }
 
     document.querySelectorAll("#diary-quick-chips .quick-chip-btn").forEach(function (btn) {
@@ -1799,6 +2399,24 @@
     });
 
     $("btn-license-apply").addEventListener("click", applyLicenseKey);
+    if ($("btn-paste-license")) {
+      $("btn-paste-license").addEventListener("click", pasteAndApplyLicenseKey);
+    }
+    if ($("btn-upsell-memo-only")) {
+      $("btn-upsell-memo-only").addEventListener("click", function () { submitDiary(true); });
+    }
+    if ($("btn-open-external-browser")) {
+      $("btn-open-external-browser").addEventListener("click", openExternalBrowserFromInApp);
+    }
+    if ($("btn-copy-checkout-url")) {
+      $("btn-copy-checkout-url").addEventListener("click", function () { copyCheckoutUrlOnly(); });
+    }
+    if ($("btn-modal-open-external")) {
+      $("btn-modal-open-external").addEventListener("click", openExternalBrowserFromInApp);
+    }
+    if ($("btn-modal-copy-checkout")) {
+      $("btn-modal-copy-checkout").addEventListener("click", function () { copyCheckoutUrlOnly("CMPRO"); });
+    }
     $("btn-share-top").addEventListener("click", shareTool);
     $("btn-reward-share").addEventListener("click", function () { performVerifiedShare(); });
     $("btn-reward-sponsor").addEventListener("click", startSponsorPreview);
@@ -1808,8 +2426,12 @@
     $("btn-reward-close").addEventListener("click", closeRewardModal);
     $("btn-print").addEventListener("click", function () { window.print(); });
     if ($("cloud-email")) {
-      $("cloud-email").addEventListener("input", syncCheckoutLinks);
-      $("cloud-email").addEventListener("change", syncCheckoutLinks);
+      $("cloud-email").addEventListener("input", function () { syncEmailInputs($("cloud-email").value, "cloud-email"); });
+      $("cloud-email").addEventListener("change", function () { syncEmailInputs($("cloud-email").value, "cloud-email"); });
+    }
+    if ($("checkout-email-prefill")) {
+      $("checkout-email-prefill").addEventListener("input", function () { syncEmailInputs($("checkout-email-prefill").value, "checkout-email-prefill"); });
+      $("checkout-email-prefill").addEventListener("change", function () { syncEmailInputs($("checkout-email-prefill").value, "checkout-email-prefill"); });
     }
 
     if ($("btn-jump-unlock")) {
@@ -1942,6 +2564,9 @@
     );
 
     if (hasCloudAuth || hasLocalUserState) {
+      if (state.tier === "CMPRO") {
+        unlockLockedDiaryEntries();
+      }
       if (state.children && state.children.length > 0) {
         loadChildIntoForm(getActiveChild());
       }
@@ -1958,6 +2583,8 @@
 
     restorePendingDiaryDraft();
     renderCheckoutReturnBanner();
+    renderInAppGuides();
+    initStickyOfferBar();
     syncCheckoutLinks();
 
     try {
@@ -1972,16 +2599,53 @@
         } catch (_) {}
       }
 
+      var qYear = Number(params.get("year") || 0);
+      var seasonParam = (params.get("season") || "").trim().toLowerCase();
+      var guideTopicParam = (params.get("guide_topic") || "").trim();
+      var qMonth = Number(params.get("month") || 0);
+      var qDay = Number(params.get("day") || 0);
+      var qHour = params.get("hour");
+      var qMin = params.get("min");
+      var qName = (params.get("c_name") || "").trim();
+      var qGender = (params.get("gender") || "").trim();
+      var qDraft = (params.get("d_draft") || "").trim();
+
+      var needsReanalysis = false;
+      if (qName && $("c-name")) { $("c-name").value = qName; needsReanalysis = true; }
+      if (qGender === "M" || qGender === "F") { syncGenderUi(qGender); needsReanalysis = true; }
+      if (qYear >= 2005 && qYear <= 2027) {
+        $("c-year").value = qYear;
+        needsReanalysis = true;
+      }
+      if (SEASON_DEFAULT_MD[seasonParam] && !(qMonth >= 1 && qMonth <= 12)) {
+        $("c-month").value = SEASON_DEFAULT_MD[seasonParam].month;
+        $("c-day").value = SEASON_DEFAULT_MD[seasonParam].day;
+        needsReanalysis = true;
+      }
+      if (qMonth >= 1 && qMonth <= 12) { $("c-month").value = qMonth; needsReanalysis = true; }
+      if (qDay >= 1 && qDay <= 31) { $("c-day").value = qDay; needsReanalysis = true; }
+      if (qHour !== null && qHour !== "" && !isNaN(Number(qHour))) { $("c-hour").value = Number(qHour); needsReanalysis = true; }
+      if (qMin !== null && qMin !== "" && !isNaN(Number(qMin))) { $("c-min").value = Number(qMin); needsReanalysis = true; }
+      if (qDraft && $("d-text") && !$("d-text").value.trim()) { $("d-text").value = qDraft; }
+
+      if (qYear >= 2005 && qYear <= 2027 || seasonParam || guideTopicParam) {
+        activeGuideContext = {
+          year: qYear >= 2005 && qYear <= 2027 ? qYear : Number($("c-year").value || 2019),
+          season: SEASON_DEFAULT_MD[seasonParam] ? seasonParam : "spring",
+          guideTopic: guideTopicParam || "",
+        };
+      }
+
       var presetParam = (params.get("preset") || "").trim();
       if (presetParam && PRESET_SCENARIOS[presetParam]) {
         applyPresetScenario(presetParam, false);
       }
 
-      var qYear = Number(params.get("year") || 0);
-      if (qYear >= 2005 && qYear <= 2027) {
-        $("c-year").value = qYear;
+      if (needsReanalysis) {
         syncDateFromYmd("c");
         runAnalysis(true);
+      } else if (activeGuideContext) {
+        renderRevisitContinuityBar();
       }
       var tabParam = params.get("tab");
       if (tabParam === "match" || params.get("utm_source") === "yt_shorts") {
