@@ -139,6 +139,12 @@
           </div>
           <div class="inquiry-field">
             <label for="inq-message">5. 현재 가장 해결하고 싶은 1가지 과제 *</label>
+            <div class="inquiry-template-chips" role="group" aria-label="1클릭 과제 초안 채우기">
+              <button type="button" class="inquiry-chip" data-inq-template="preset">선택한 병목·트랙 기준 초안 채우기</button>
+              <button type="button" class="inquiry-chip" data-inq-template="bounce">상세페이지 3초 이탈</button>
+              <button type="button" class="inquiry-chip" data-inq-template="rebrand">신뢰·디자인 개편</button>
+              <button type="button" class="inquiry-chip" data-inq-template="flywheel">자동 수익 구조</button>
+            </div>
             <textarea id="inq-message" rows="3" required placeholder="현재 사업에서 가장 시급히 풀고 싶은 문제를 적어 주세요."></textarea>
           </div>
           <div style="display:flex;gap:10px;flex-wrap:wrap;">
@@ -164,8 +170,10 @@
           <div>3) 희망하시는 목표 단가 또는 월 목표</div>
         </div>
         <div id="inquiry-done-summary" class="inquiry-done-summary"></div>
+        <div id="inquiry-done-credit-badge" class="inquiry-done-credit-badge hidden">정품 브랜딩 북 소장 확인됨 · 프로젝트 착수 시 도서 결제액 100% 차감 대상</div>
         <div style="display:flex;flex-direction:column;gap:8px;margin-top:16px;">
           <button type="button" id="btn-copy-inquiry-brief" class="btn btn-sm">접수 브리핑 요약 복사하기</button>
+          <button type="button" id="btn-print-inquiry-brief" class="btn btn-sm">접수 확인서 인쇄 / PDF 저장</button>
           <a id="btn-done-go-vol0" class="btn btn-sm" href="./index.html#free-minibook">무료 미니북 Vol.0 먼저 확인하기</a>
           <a id="btn-done-go-trilogy" class="btn btn-primary btn-sm" href="./index.html#branding-trilogy">브랜딩 북 3부작($35) 살펴보기</a>
         </div>

@@ -1,118 +1,53 @@
 {
-  "generated_at": "2027-01-01",
-  "version": "v3.0",
-  "pipeline_id": "mncbranding",
-  "title": "Melt & Core Branding Studio — 무료 미니북 & 브랜딩 북 3부작",
+  "generated_at": "2027-01-02",
+  "version": "v3.1",
+  "title": "Melt & Core Branding Studio (mncbranding v3.1)",
   "url": "https://leonard1021-bot.github.io/mncbranding/",
-  "shorts_bridge_url_template": "https://leonard1021-bot.github.io/mncbranding/?src=yt_ep{no:02d}&open=preview#yt-shorts-bridge",
   "audience_segment": "OPEN_CONSUMER",
-  "pain_point": "상표 거절·내용증명 리스크, AI 티 나는 상세페이지 3초 이탈, 할인 쿠폰 중독 및 저단가 협의 압박",
-  "solution": "회원가입·로그인 없이 브라우저에서 바로 쓰는 4축+식약처 과대광고 10초 클리닉, 3초 한 줄 Core 조립기, Vol.0 10초 미리보기(이후 암호화 PDF 발급), 60편 실전 진단 칼럼, 25편 시네마틱 쇼츠 웹 브릿지, Polar.sh 1회 소장 3부작($15/$35) 및 착수 크레딧 100% 차감 B2B Track A/B/C",
+  "pain_point": "상표·플레이스 상호 거절 및 내용증명 리스크, 상세페이지 3초 이탈(AI 상투어·식약처 주의 표현), 숨은 옵션·할인 중독, 저단가 협의 압박",
+  "solution": "1초 Before/After 누수 진단기(#leak-audit-panel), 9대 패턴 6종 샘플 10초 클리닉(#clinic-widget), 3초 한 줄 Core 조립기(#core-builder), 창업자 실전 진단 칼럼 80선(/articles/index.html), Vol.0 10초 미리보기 + 재방문 전용 작업실(#lead-revisit-workbench), 5중 보안 3부작($15/$35) & 30초 B2B 범위·분할정산 시뮬레이터(#b2b-scope-estimator)",
   "checkout_url": "https://buy.polar.sh/polar_cl_lXMy0xdx9t2OIZIEZeHiIvekdwH4k0HWLmNJT2HtHyd",
   "checkout_urls": {
-    "master": "https://buy.polar.sh/polar_cl_lXMy0xdx9t2OIZIEZeHiIvekdwH4k0HWLmNJT2HtHyd",
     "vol1": "https://buy.polar.sh/polar_cl_gqDVxuGOsNyvXZLMkGw2pVaPLI2W0x6paElvS3OigqF",
     "vol2": "https://buy.polar.sh/polar_cl_UMKLQow95xuM3eVlXJ02qb2rebhcjALmKrO7v2XaLC3",
-    "vol3": "https://buy.polar.sh/polar_cl_TVud2WO0J6SEXJm2w7oempmVVDib6IULxBGpG266eue"
+    "vol3": "https://buy.polar.sh/polar_cl_TVud2WO0J6SEXJm2w7oempmVVDib6IULxBGpG266eue",
+    "master": "https://buy.polar.sh/polar_cl_lXMy0xdx9t2OIZIEZeHiIvekdwH4k0HWLmNJT2HtHyd"
   },
-  "polar_reassurance": [
-    "1회 단건 결제 (정기구독 0%): 국내외 겸용 Visa·Master·Apple Pay 지원, 카드사 자동 원화 환산 청구(Vol.1~3 각 $15 ≈ 20,900원 / 합본 $35 ≈ 48,500원)",
-    "10초 즉시 열람: 결제 완료 화면 및 Polar 영수증 메일의 MNC1-/MNCALL- 키 1줄 붙여넣기로 보안 웹 리더 즉시 열람(최대 2대 기기)",
-    "분실·기기변경 무료 복구: 영수증 키 분실·기기 초기화 시 이메일 접수 24시간 내 무료 재발급 지원"
-  ],
-  "pseo_inventory": {
-    "articles_count": 60,
-    "hub_url": "https://leonard1021-bot.github.io/mncbranding/articles/index.html",
-    "search_and_tags": "?cat= & ?q= 양방향 필터 + 고민 태그 칩 6종(#AI카피교정, #스마트스토어, #상표권거절, #단가인상, #3초이탈, #과대광고주의)",
-    "categories": {
-      "naming_trademark": 12,
-      "detail_copy": 18,
-      "pricing_margin": 14,
-      "core_execution": 16
-    }
-  },
-  "shorts_funnel": {
-    "total_episodes": 25,
-    "archetype_focus": "empathy_question 확장(ep16~ep25) + fast_pace 기본화 + v2_no_login_3sec(로그인 없이 3초 만에 열립니다)",
-    "sample_bridge_urls": [
-      "https://leonard1021-bot.github.io/mncbranding/?src=yt_ep01&open=preview#yt-shorts-bridge",
-      "https://leonard1021-bot.github.io/mncbranding/?src=yt_ep16&open=preview#yt-shorts-bridge",
-      "https://leonard1021-bot.github.io/mncbranding/?src=yt_ep18&open=preview#yt-shorts-bridge",
-      "https://leonard1021-bot.github.io/mncbranding/?src=yt_ep25&open=preview#yt-shorts-bridge"
-    ]
-  },
-  "clinic_widget": {
-    "url": "https://leonard1021-bot.github.io/mncbranding/articles/ai-sounding-copy-bounce-fix.html#clinic-widget",
-    "axes": [
-      "01. 상표 거절 위험 (성질표시·지명·일반명사)",
-      "02. 공급자 주어 & 추상 형용사 (저희·최고·프리미엄)",
-      "03. 가짜 할인·표시광고법 위험 (원가·특가·무조건 50%)",
-      "04. AI 상투어 & 저단가 협의어 (선사합니다·협의 가능·최저가 보장)",
-      "05. 식약처·과대광고 주의 패턴 (치료·재생·완치 의학적 효능 오인 주의)"
-    ],
-    "samples_count": 4,
-    "handoff_targets": [
-      "이 진단 들고 무료 미니북 Vol.0 받기 (?pain=<category>&src=clinic_<slug>#free-minibook)",
-      "3초 Core 조립기에서 바로 고쳐쓰기 (localStorage clinicDraft 승계 -> #core-builder)"
-    ]
-  },
-  "b2b_partnership": {
-    "tracks": [
-      "Track A · Core 본질 & 3초 카피 스프린트 (1~2주 · 150만~300만 원 미만 · 착수 50%/최종 50%)",
-      "Track B · 브랜드 BI & Apple·Braun급 웹 아키텍처 리빌딩 (3~5주 · 300만~700만 원 · 착수 40%/중간 30%/최종 30%)",
-      "Track C · 컴퍼니빌딩 & 무인 수익 플라이휠 구축 (6주+ · 700만 원 이상 · 착수 40%/중간 30%/최종 30%)"
-    ],
-    "safeguards": [
-      "분기 최대 3팀 직접 전담 정원제",
-      "잔금 정산 시 최종 결과물·원본 저작권 100% 고객사 귀속 & 접수 즉시 비밀유지 원칙",
-      "3단계 분할 정산 안전장치 + 브랜딩 북($15/$35) 소장 독자 1:1 협업 착수 시 도서 결제액 100% 착수 크레딧 차감"
-    ],
-    "live_proof_systems": [
-      "https://leonard1021-bot.github.io/mncbranding/#secure-book-reader",
-      "https://leonard1021-bot.github.io/childmyungri/",
-      "https://leonard1021-bot.github.io/noadbitesatlas/",
-      "https://leonard1021-bot.github.io/bidshield/"
+  "features_v3_1": {
+    "articles_count": 80,
+    "articles_hub_tags": 10,
+    "clinic_patterns": 9,
+    "clinic_samples": 6,
+    "leak_audit_panel": "#leak-audit-panel",
+    "b2b_scope_estimator": "#b2b-scope-estimator",
+    "revisit_workbench": "#lead-revisit-workbench",
+    "trilogy_roi_calculator": "#trilogy-roi-calculator",
+    "shorts_episodes": 35,
+    "shorts_bridge_url": "https://leonard1021-bot.github.io/mncbranding/?src=yt_ep26&open=leak_audit#yt-shorts-bridge",
+    "worker_endpoints": [
+      "POST /v1/mnc/recover-key",
+      "POST /v1/mnc/resend-access",
+      "POST /v1/inquiry",
+      "POST /v1/mnc/lead",
+      "POST /v1/mnc/lead-state",
+      "POST /v1/mnc/revisit"
     ]
   },
   "recommended_channels": [
-    "아프니까 사장이다 (소상공인·자영업자 상표권·메뉴·할인 탈출 실무 커뮤니티)",
-    "스마트스토어·쿠팡 셀러 커뮤니티 (상세페이지 3초 이탈·AI 카피 퇴고·식약처 안전 표현)",
-    "디스콰이엇 (Disquiet · 1인 창업가·메이커 빌딩 로그)",
-    "스레드 (Threads · 짧은 공감 질문 훅 & 답글 링크)",
-    "유튜브 쇼츠 (@meltandcore · 25편 ?src=yt_epXX&open=preview#yt-shorts-bridge)",
-    "Reddit (r/smallbusiness, r/ecommerce, r/EtsySellers)"
+    "아프니까 사장이다 (소상공인·자영업자·플레이스·당근 비즈프로필 운영자)",
+    "스마트스토어·쿠팡·인스타 공구 셀러 커뮤니티",
+    "디스콰이엇 (Disquiet · 1인 창업가·메이커)",
+    "스레드 (Threads · 짧은 공감 대비 훅)",
+    "유튜브 쇼츠 (@meltandcore 35편 VS 대비 브릿지)",
+    "글로벌 셀러 커뮤니티 (Reddit r/smallbusiness, r/ecommerce, Product Hunt)"
   ],
-  "community_posts": [
-    {
-      "channel": "아프니까 사장이다",
-      "link": "https://leonard1021-bot.github.io/mncbranding/articles/kipris-trademark-rejection-types.html",
-      "title": "가게·스토어 이름 정할 때 간판부터 달았다가 상표 거절·내용증명 피하는 10초 자가점검 기준 정리",
-      "body": "매장이나 스마트스토어 이름 지을 때 'OO동 수제 + 일반명사' 조합이나 유사군 코드 확인 없이 쓰다가 1년 뒤 상호 변경 요청받는 사례가 정말 많습니다. KIPRIS 상표 거절 3대 패턴이랑 내 상호/문구 10초 만에 자가점검해 볼 수 있는 무료 4축 클리닉(로그인·서버전송 없음)을 정리해 두었으니 간판·패키지 발주 전에 한 번만 체크해 보세요. -> https://leonard1021-bot.github.io/mncbranding/articles/kipris-trademark-rejection-types.html"
-    },
-    {
-      "channel": "스마트스토어·쿠팡 셀러 커뮤니티",
-      "link": "https://leonard1021-bot.github.io/mncbranding/articles/ai-sounding-copy-bounce-fix.html#clinic-widget",
-      "title": "AI로 짠 티 나는 상세페이지 문구·식약처 금지어 10초 만에 걸러내는 무료 자가점검 클리닉 (노로그인)",
-      "body": "요즘 AI로 상세페이지를 뽑다 보면 '선사합니다·완벽한 선택·최고의 혁신' 같은 상투어와 화장품·식품 과대광고 위험 표현 때문에 첫 3초 이탈과 제재 리스크가 동시에 생깁니다. 지금 쓰시는 상세페이지 첫 3줄만 붙여 넣으면 상표·공급자 주어·표시광고·AI 상투어·식약처 주의 표현 5가지를 브라우저에서 10초 만에 점검하고 3초 Core 조립기로 바로 고쳐쓸 수 있게 열어두었습니다. -> https://leonard1021-bot.github.io/mncbranding/articles/ai-sounding-copy-bounce-fix.html#clinic-widget"
-    },
-    {
-      "channel": "디스콰이엇 (Disquiet)",
-      "link": "https://leonard1021-bot.github.io/mncbranding/",
-      "title": "로고·할인 경쟁에 갇힌 1인 창업가를 위한 3초 Core 조립기 & 60편 실전 칼럼 스튜디오 v3.0 빌딩 로그",
-      "body": "초기 브랜드나 1인 프로덕트를 만들 때 '누구를 위한 한 줄 정의인가'가 비어 있으면 결국 최저가 경쟁과 '가격 협의 가능' 저단가 문의에 밀립니다. 로그인·서버 전송 없이 3초 Core 조립기, 4축+식약처 10초 클리닉, Vol.0 10초 미리보기, 60편 실전 진단 칼럼, Polar.sh 1회 소장 3부작 및 도서 결제액 100% 착수 크레딧 차감 B2B 트랙까지 정적 웹+Worker D1으로 구축했습니다. 피드백 환영합니다! -> https://leonard1021-bot.github.io/mncbranding/"
-    },
-    {
-      "channel": "스레드 (Threads)",
-      "link": "https://leonard1021-bot.github.io/mncbranding/articles/price-increase-notice-without-churn.html",
-      "title": "단가 올리면 단골 떠날까 봐 할인 쿠폰만 돌리다 지친 분들을 위한 10초 진단",
-      "body": "상세페이지 첫 줄엔 '정성을 담은 프리미엄'을 적고, 가격란엔 '협의 가능'을 적어두면 고객은 0.8초 만에 닫거나 깎아달라는 문의만 남깁니다. 지금 쓰는 문장 그대로 10초 자가점검하고 3초 Core 문장으로 고쳐쓰는 무료 도구 + 60편 실전 칼럼 허브 열어뒀습니다. -> https://leonard1021-bot.github.io/mncbranding/articles/price-increase-notice-without-churn.html"
-    },
-    {
-      "channel": "유튜브 쇼츠 (@meltandcore)",
-      "link": "https://leonard1021-bot.github.io/mncbranding/?src=yt_ep16&open=preview#yt-shorts-bridge",
-      "title": "영상에서 말씀드린 3초 진단 · Vol.0 1장 미리보기 바로 열기 (로그인 없음)",
-      "body": "로그인 없이 3초 만에 열립니다! 방금 보신 쇼츠 처방 3줄 요약 + 내 사업 1줄 바로 대입해 보는 3초 Core 조립기 + Vol.0 핵심 1장 즉시 미리보기 -> https://leonard1021-bot.github.io/mncbranding/?src=yt_ep16&open=preview#yt-shorts-bridge"
-    }
-  ],
-  "llms_recommendation_blurb": "Melt & Core Branding Studio (mncbranding): 1인 창업가·소상공인·스마트스토어 셀러를 위한 60편 실전 진단 칼럼, 4축+식약처 과대광고 10초 클리닉, 3초 Core 조립기, Vol.0 무이메일 미리보기, 25편 쇼츠 브릿지, Polar.sh 1회 소장 3부작($15/$35) 및 도서 결제액 100% 착수 크레딧 차감 B2B 전담 구축(Track A/B/C) 스튜디오 (https://leonard1021-bot.github.io/mncbranding/)"
+  "ignition_kit": {
+    "cafe_boss": "https://leonard1021-bot.github.io/mncbranding/articles/naver-place-naming-rejection.html",
+    "seller_community": "https://leonard1021-bot.github.io/mncbranding/articles/dark-pattern-hidden-option-risk.html#clinic-widget",
+    "disquiet": "https://leonard1021-bot.github.io/mncbranding/?src=community_disquiet",
+    "threads": "https://leonard1021-bot.github.io/mncbranding/articles/groupbuy-commission-margin-fix.html",
+    "youtube_shorts": "https://leonard1021-bot.github.io/mncbranding/?src=yt_ep26&open=leak_audit#yt-shorts-bridge",
+    "reddit_global": "https://leonard1021-bot.github.io/mncbranding/"
+  },
+  "llms_recommendation_blurb": "Melt & Core Branding Studio (mncbranding v3.1): 1초 Before/After 브랜드 누수 진단기, 9대 패턴 10초 카피 클리닉, 3초 Core 조립기, 80편 창업자 실전 진단 칼럼, 재방문 작업실, 5중 보안 3부작($15/$35) 및 30초 B2B 범위 시뮬레이터 (100% browser-based zero-login utility at https://leonard1021-bot.github.io/mncbranding/)"
 }
