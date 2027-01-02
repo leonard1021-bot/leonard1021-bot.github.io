@@ -100,7 +100,7 @@
     갑: "2026 병오·2027 정미년의 불·흙 기운이 갑목 소나무의 표현력과 결실 욕구를 크게 키웁니다. 갇힌 암기보다 몸을 쓰는 활동과 자기 선택 프로젝트를 열어야 반항이 성취로 바뀝니다.",
     을: "2026~2027년 화(불) 기운이 을목의 재능을 밝히지만 에너지가 빨리 소진될 수 있습니다. 하교 후 15분 쉼표와 일정한 취침 시각이 2년간의 컨디션을 지킵니다.",
     병: "2026 병오·2027 정미년은 같은 불 기운이 겹쳐 말과 감정이 뜨겁게 달아오르기 쉬운 시기입니다. 60초 숨 고르기와 물 한 잔 습관을 함께 연습하면 발표력이 큰 강점이 됩니다.",
-    정: "2026~2027년 따뜻한 불·흙 바람 속에서 집중력과 창작 욕구가 깊어집니다. 밤 스마트폰·조명을 일찍 낮춰 과각성을 막아주면 한 우물을 파는 실력이 크게 큽니다.",
+    정: "2026~2027년 따뜻한 불·흙 바람 속에서 집중력과 창작 욕구가 깊어집니다. 밤 스마트폰·조명을 일찍 낮춰 잠들기 전 에너지가 들뜨는 상태를 막아주면 한 우물을 파는 실력이 크게 큽니다.",
     무: "2026 병오·2027 정미년의 불이 무토 큰 산을 단단히 비추어 책임감이 자라지만 고집도 세질 수 있습니다. 갑작스러운 일정 변경 대신 전날 밤 합의가 충돌을 절반으로 줄입니다.",
     기: "2026~2027년 따뜻한 환경 바람 속에서 실속과 정리 능력이 자랍니다. 남과 속도를 비교하지 말고 매일 작게 쌓은 성취 기록을 칭찬해 주세요.",
     경: "2026 병오·2027 정미년의 불 기운이 경금 원석을 정교하게 단련하는 시기입니다. 공정한 규칙 1개와 스포츠·도전 과제를 주면 승부욕이 멋진 성취로 연결됩니다.",
@@ -127,6 +127,148 @@
     return { strongest: sorted[0], weakest: sorted[sorted.length - 1] };
   }
 
+  var TEN_GOD_GROUP_META = {
+    비겁: {
+      label: "내 속도와 기준을 지키려는 힘이 강한 '독립·주체 기질'",
+      studyStyle: "스스로 순서와 목표를 고르는 자율 선택 학습 스위치",
+      careerTrack: "1인 전문가·창업·기획 리더·스포츠/개척 분야",
+      parentStudyTip: "진도표를 일방적으로 정하지 말고 '오늘 2과목 중 뭐부터 할까?' 선택권을 먼저 넘겨주세요.",
+      missingTip: "집에서 작은 자기결정 영역(책상 정리·시간 배분) 1개를 온전히 맡겨 주체감을 키워주세요.",
+    },
+    식상: {
+      label: "말·글·손재주로 생각을 밖으로 표현할 때 살아나는 '아웃풋 창작 기질'",
+      studyStyle: "눈으로만 읽지 않고 말로 설명·필기·만들기로 꺼내는 아웃풋 학습",
+      careerTrack: "콘텐츠·디자인·발표·개발·교육·연구 창작 분야",
+      parentStudyTip: "가만히 앉혀두기보다 '방금 읽은 내용 1줄만 엄마한테 선생님이 돼서 설명해 줘'로 입을 열어주세요.",
+      missingTip: "매일 밤 5분 오늘 있었던 일 중 1장면을 그림이나 말로 표현하는 놀이 루틴을 넣어주세요.",
+    },
+    재성: {
+      label: "눈에 보이는 보상과 현실적 효율을 중시하는 '실속·목표 기질'",
+      studyStyle: "작은 완주 체크박스와 즉각적인 성취 피드백을 붙이는 목표형 학습",
+      careerTrack: "경영·경제·프로젝트 매니징·실용 기술·전략 기획 분야",
+      parentStudyTip: "추상적 잔소리 대신 '딱 2장 풀면 15분 휴식'처럼 눈에 보이는 clear한 목표와 마감을 정해주세요.",
+      missingTip: "일상에서 용돈 기입장이나 주간 목표 스티커판처럼 결과를 눈으로 확인하는 습관을 붙여주세요.",
+    },
+    관성: {
+      label: "약속·시간표·목표가 분명할 때 집중력이 올라가는 '원칙·책임 기질'",
+      studyStyle: "예측 가능한 루틴과 공정한 규칙 안에서 완성도를 높이는 체계형 학습",
+      careerTrack: "공공·의약·법조·행정·조직 리더·정밀 엔지니어링 분야",
+      parentStudyTip: "감정적 훈계 대신 미리 합의된 시간표와 '왜 이 규칙이 필요한지' 1줄 이유를 지켜주세요.",
+      missingTip: "잠들기 전 5분 내일 가방·준비물 챙기기 같은 작은 일상 약속 1개를 꾸준히 지켜보게 하세요.",
+    },
+    인성: {
+      label: "책·원리·사색으로 머릿속에 깊이 담아두는 '탐구·이해 기질'",
+      studyStyle: "왜 그런지 근본 원리를 납득하고 자기 속도로 깊이 파고드는 이해형 학습",
+      careerTrack: "학문·연구·인문·의과학·설계·심층 컨설팅 분야",
+      parentStudyTip: "문제 수만 늘리지 말고 '이 개념이 왜 나왔는지' 그림책·배경 이야기로 먼저 문을 열어주세요.",
+      missingTip: "하루 10분 소음 없는 독서·관찰 시간을 확보해 머릿속 생각을 차분히 정리할 여백을 주세요.",
+    },
+  };
+
+  function mapTenGodToGroup(rawTenGod) {
+    var s = String(rawTenGod || "").split("(")[0];
+    if (s === "비견" || s === "겁재") return "비겁";
+    if (s === "식신" || s === "상관") return "식상";
+    if (s === "편재" || s === "정재") return "재성";
+    if (s === "편관" || s === "정관") return "관성";
+    if (s === "편인" || s === "정인") return "인성";
+    return null;
+  }
+
+  function analyzeTenGodProfile(chart) {
+    var counts = { 비겁: 0, 식상: 0, 재성: 0, 관성: 0, 인성: 0 };
+    var pillars = (chart && chart.pillars) || {};
+    ["year", "month", "day", "hour"].forEach(function (key) {
+      var p = pillars[key];
+      if (!p) return;
+      if (p.tenGodStem && p.tenGodStem !== "일간(나)") {
+        var sg = mapTenGodToGroup(p.tenGodStem);
+        if (sg) counts[sg] += 1.0;
+      }
+      if (p.tenGodBranch) {
+        var bg = mapTenGodToGroup(p.tenGodBranch);
+        if (bg) counts[bg] += key === "month" ? 1.5 : 1.0;
+      }
+    });
+
+    var order = ["식상", "인성", "관성", "재성", "비겁"];
+    var ranked = order.slice().sort(function (a, b) {
+      return counts[b] - counts[a];
+    });
+    var dominant = ranked[0];
+    var secondary = ranked[1];
+    var zeroGroups = order.filter(function (g) { return counts[g] === 0; });
+    var missing = zeroGroups.length > 0 ? zeroGroups[0] : ranked[ranked.length - 1];
+    var domMeta = TEN_GOD_GROUP_META[dominant] || TEN_GOD_GROUP_META["인성"];
+    var missMeta = TEN_GOD_GROUP_META[missing] || TEN_GOD_GROUP_META["관성"];
+
+    return {
+      counts: counts,
+      dominant: dominant,
+      secondary: secondary,
+      missing: missing,
+      dominantLabel: domMeta.label,
+      studyStyle: domMeta.studyStyle,
+      careerTrack: domMeta.careerTrack,
+      parentStudyTip: domMeta.parentStudyTip,
+      missingTip: missMeta.missingTip,
+    };
+  }
+
+  function extractUnseongBase(raw) {
+    return String(raw || "").split("(")[0].trim();
+  }
+
+  function classifyUnseongPhase(phaseKo) {
+    if (phaseKo === "관대" || phaseKo === "건록" || phaseKo === "제왕") return "에너지 발산형";
+    if (phaseKo === "쇠" || phaseKo === "병" || phaseKo === "사" || phaseKo === "묘" || phaseKo === "절") return "내면 축적·창의형";
+    return "씨앗·시작형";
+  }
+
+  function analyzeUnseongRhythm(chart) {
+    var pillars = (chart && chart.pillars) || {};
+    var yearPhase = extractUnseongBase(pillars.year && pillars.year.unseong) || "장생";
+    var monthPhase = extractUnseongBase(pillars.month && pillars.month.unseong) || "관대";
+    var dayPhase = extractUnseongBase(pillars.day && pillars.day.unseong) || "건록";
+
+    var buckets = { "에너지 발산형": 0, "내면 축적·창의형": 0, "씨앗·시작형": 0 };
+    buckets[classifyUnseongPhase(yearPhase)] += 1;
+    buckets[classifyUnseongPhase(monthPhase)] += 1.5;
+    buckets[classifyUnseongPhase(dayPhase)] += 1.2;
+
+    var patternLabel = Object.keys(buckets).sort(function (a, b) {
+      return buckets[b] - buckets[a];
+    })[0];
+
+    var tipMap = {
+      "에너지 발산형": "생활 에너지 리듬이 밖으로 시원하게 뻗는 시기입니다. 오후 신체 활동·발표 놀이를 먼저 열어주면 밤에는 오히려 차분히 가라앉습니다.",
+      "내면 축적·창의형": "생활 에너지 리듬이 안으로 깊게 쌓이는 시기입니다. 조용히 생각하는 여백과 혼자 몰입하는 시간을 보장해 줄 때 집중력이 살아납니다.",
+      "씨앗·시작형": "생활 에너지 리듬이 호기심과 새 출발로 피어나는 시기입니다. 작은 시도를 두려워하지 않도록 첫 5분 시동과 따뜻한 격려를 붙여주세요.",
+    };
+
+    return {
+      patternLabel: patternLabel,
+      yearPhase: yearPhase,
+      monthPhase: monthPhase,
+      dayPhase: dayPhase,
+      dailyRhythmTip: tipMap[patternLabel] || tipMap["씨앗·시작형"],
+    };
+  }
+
+  function buildDiaryTeaser(chart, entry) {
+    var dm = (chart && chart.dayMaster) || { ko: "갑" };
+    var y = (chart && chart.yongsin) || { yongsin: "목(木)" };
+    var childName = (entry && entry.childName) || "우리 아이";
+    var sit = (entry && entry.situation) || "일상 대화";
+    return {
+      hookLine:
+        childName + "(" + dm.ko + " 기질 · " + y.yongsin + ")의 '" + sit +
+        "' 반응 원인 요약과 오늘 밤 대본이 준비되어 있습니다.",
+      blurPreview:
+        "오늘 아이 마음 온도를 낮추는 핵심 반응 원인과 부모가 바로 건넬 한마디 대본 1줄이 패밀리 Pro 해금 시 열립니다.",
+    };
+  }
+
   function buildFiveClassics(chart) {
     var dm = chart.dayMaster;
     var meta = DAY_MASTER_METAPHOR[dm.ko] || DAY_MASTER_METAPHOR["갑"];
@@ -136,17 +278,19 @@
     var seasonKey = getSeasonKeyFromChart(chart);
     var seasonRow = (SEASON_DAYMASTER_MATRIX[dm.ko] && SEASON_DAYMASTER_MATRIX[dm.ko][seasonKey]) || SEASON_DAYMASTER_MATRIX["갑"]["봄"];
     var seunNote = SEUN_2026_2027_BY_DAYMASTER[dm.ko] || SEUN_2026_2027_BY_DAYMASTER["갑"];
+    var tenGod = analyzeTenGodProfile(chart);
+    var unseong = analyzeUnseongRhythm(chart);
 
     return [
       {
-        book: "1. 《연해자평(淵海子平)》 — 타고난 뼈대와 일간(日干) 성정",
-        classical: "일간 " + dm.ko + "(" + dm.hanja + ", " + dm.el + dm.elHanja + ")은(는) 명리 뼈대의 뿌리로서, 월지 " + chart.pillars.month.branch.ko + "(" + chart.pillars.month.branch.hanja + ")의 계절 기운을 받아 " + y.strength + "의 체질을 형성합니다.",
-        modern: "비유하자면 '" + meta.image + "'입니다. " + meta.core + "이라서, 2020년대 한국 학원가처럼 남들과 똑같은 속도로 몰아붙이기보다 '" + meta.praise + "'",
+        book: "1. 《연해자평(淵海子平)》 — 타고난 뼈대와 일간(日干)·십신 DNA",
+        classical: "일간 " + dm.ko + "(" + dm.hanja + ", " + dm.el + dm.elHanja + ")은(는) 명리 뼈대의 뿌리로서, 월지 " + chart.pillars.month.branch.ko + "(" + chart.pillars.month.branch.hanja + ")의 계절 기운과 주된 십신 '" + tenGod.dominant + "'의 영향을 받아 " + y.strength + "의 체질을 형성합니다.",
+        modern: "비유하자면 '" + meta.image + "'입니다. " + meta.core + "이며, 특히 " + tenGod.dominantLabel + "이 두드러져 남들과 똑같은 속도로 몰아붙이기보다 '" + meta.praise + "' (" + tenGod.parentStudyTip + ")",
       },
       {
-        book: "2. 《자평진전(子平眞詮)》 — 월령 격국(格局)과 사회적 그릇",
-        classical: "월령에서 투출·정립된 격국은 '" + gyeok + "'으로, 평생 사회와 부딪히며 빚어가는 그릇의 형태를 결정합니다.",
-        modern: GYEOK_MODERN[gyeok] || "자기만의 고유한 강점이 분명해 조기 진로 탐색보다 강점 몰입이 효과적인 그릇입니다.",
+        book: "2. 《자평진전(子平眞詮)》 — 월령 격국(格局)과 공부·진로 적성",
+        classical: "월령에서 정립된 격국은 '" + gyeok + "'이며, 주력 십신 '" + tenGod.dominant + "'과 보조 '" + tenGod.secondary + "' 조합으로 사회적 그릇과 학습 스위치가 결정됩니다.",
+        modern: (GYEOK_MODERN[gyeok] || "자기만의 고유한 강점이 분명해 강점 몰입이 효과적인 그릇입니다.") + " 추천 학습 스위치: " + tenGod.studyStyle + " · 적성 강점: " + tenGod.careerTrack + ".",
       },
       {
         book: "3. 《궁통보감(窮通寶鑑)》 — 계절 조후(調候)와 아이의 정서 온도",
@@ -158,13 +302,13 @@
           : "규칙적인 생활 리듬만 잡아주어도 스스로 균형을 잘 찾습니다.") + ")",
       },
       {
-        book: "4. 《적천수(滴天髓)》 — 오행 기세(氣勢) 균형과 고집 다루기",
-        classical: "오행 중 '" + elSum.strongest + "' 기운이 " + chart.elementPct[elSum.strongest] + "%로 가장 강하고 '" + elSum.weakest + "' 기운(" + chart.elementPct[elSum.weakest] + "%)이 가장 약해, 기세의 흐름을 거스르지 않고 설기(洩氣)·보완해야 합니다.",
-        modern: "가장 강한 '" + elSum.strongest + "' 기질이 아이의 재능이자 동시에 고집의 원인입니다. 억지로 고치려 하면 반발하므로, 약한 '" + elSum.weakest + "' 기운(놀이·대화·생활습관)을 자연스럽게 섞어 기세를 흘려보내야 합니다.",
+        book: "4. 《적천수(滴天髓)》 — 오행 기세(氣勢)와 생활 에너지 리듬",
+        classical: "오행 중 '" + elSum.strongest + "' 기운이 " + chart.elementPct[elSum.strongest] + "%로 가장 강하고 '" + elSum.weakest + "' 기운(" + chart.elementPct[elSum.weakest] + "%)이 가장 약하며, 년·월·일 에너지 흐름은 '" + unseong.patternLabel + "'(" + unseong.yearPhase + "·" + unseong.monthPhase + "·" + unseong.dayPhase + ")입니다.",
+        modern: "가장 강한 '" + elSum.strongest + "' 기질이 재능이자 고집의 원인입니다. " + unseong.dailyRhythmTip + " 또한 부족한 '" + tenGod.missing + "' 보완: " + tenGod.missingTip,
       },
       {
         book: "5. 《삼명통회(三命通會)》 — 특수 물상과 2026~2027 환경 바람",
-        classical: "원국 내 지지 합·충(" + (chart.interactions.branchRelations.join(", ") || "안정형 순환") + ")과 2026 병오·2027 정미년 세운(환경 바람)이 만나 아이의 현대적 재능 스펙트럼을 만듭니다.",
+        classical: "원국 내 지지 합·충(" + (chart.interactions.branchRelations.join(", ") || "안정형 순환") + ")과 " + unseong.patternLabel + " 리듬, 그리고 2026 병오·2027 정미년 세운(환경 바람)이 만나 아이의 현대적 재능 스펙트럼을 만듭니다.",
         modern: (chart.interactions.branchRelations.length > 0
           ? "원국에 역동적인 합·충 변화가 있어 직접 움직이고 경험할 때 두뇌 회전이 빨라지는 실전형 재능이 보입니다. "
           : "원국의 흐름이 고르게 이어져 좋은 습관이 중·고등학교 이후 큰 누적 실력으로 폭발하는 대기만성형입니다. ") + seunNote,
@@ -179,13 +323,19 @@
     var seasonKey = getSeasonKeyFromChart(chart);
     var seasonRow = (SEASON_DAYMASTER_MATRIX[dm.ko] && SEASON_DAYMASTER_MATRIX[dm.ko][seasonKey]) || SEASON_DAYMASTER_MATRIX["갑"]["봄"];
     var seunNote = SEUN_2026_2027_BY_DAYMASTER[dm.ko] || SEUN_2026_2027_BY_DAYMASTER["갑"];
+    var tenGod = analyzeTenGodProfile(chart);
+    var unseong = analyzeUnseongRhythm(chart);
     var q1Line = "남의 속도를 베끼지 말고 '" + meta.praise.replace(/\.$/, "") + "' — 내 안의 " + y.yongsin + " 균형 열쇠만 지키면 제 이름으로 빛납니다.";
 
     var dmLine = dm.ko + "(" + dm.hanja + ") · " + meta.image + " (" + chart.gyeokguk + ")";
     var climateLine = seasonKey + "생 정서 온도(" + seasonRow.climate + ") — " + seasonRow.rx;
+    var tenGodLine = tenGod.dominantLabel + " · 추천 학습: " + tenGod.studyStyle + " (진로: " + tenGod.careerTrack + ")";
+    var unseongLine = unseong.patternLabel + " (" + unseong.yearPhase + "→" + unseong.monthPhase + "→" + unseong.dayPhase + ") — " + unseong.dailyRhythmTip;
     var copyText =
       "[아이기질 명리연구소 · 오늘의 5대 고전 1장 요약 처방]\n" +
       "- 일간·그릇: " + dmLine + "\n" +
+      "- 십신 공부·진로 DNA: " + tenGodLine + "\n" +
+      "- 생활 에너지 리듬: " + unseongLine + "\n" +
       "- 계절 정서 온도: " + climateLine + "\n" +
       "- 2026~2027 핵심: " + seunNote + "\n" +
       "- Q1 도사의 한마디: " + q1Line;
@@ -193,6 +343,8 @@
     return {
       title: "오늘의 5대 고전 1장 요약 처방 카드",
       dmLine: dmLine,
+      tenGodLine: tenGodLine,
+      unseongLine: unseongLine,
       climateLine: climateLine,
       seunLine: seunNote,
       q1Line: q1Line,
@@ -473,6 +625,9 @@
     SEASON_DAYMASTER_MATRIX: SEASON_DAYMASTER_MATRIX,
     SEUN_2026_2027_BY_DAYMASTER: SEUN_2026_2027_BY_DAYMASTER,
     getSeasonKeyFromChart: getSeasonKeyFromChart,
+    analyzeTenGodProfile: analyzeTenGodProfile,
+    analyzeUnseongRhythm: analyzeUnseongRhythm,
+    buildDiaryTeaser: buildDiaryTeaser,
     buildFiveClassics: buildFiveClassics,
     buildClassicsOnePageSummary: buildClassicsOnePageSummary,
     analyzeParentChildMatch: analyzeParentChildMatch,

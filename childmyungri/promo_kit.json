@@ -1,13 +1,15 @@
 {
-  "generated_at": "2027-01-01",
-  "version": "3.0",
+  "generated_at": "2027-01-02",
+  "version": "3.1",
   "title": "아이기질 명리연구소 (ChildMyungri Lab)",
   "url": "https://leonard1021-bot.github.io/childmyungri/",
-  "shorts_count": 70,
-  "guides_count": 144,
-  "situations_count": 40,
-  "presets_count": 8,
-  "shorts_entry_url": "https://leonard1021-bot.github.io/childmyungri/?src=yt_ep51&preset=early_puberty&tab=match",
+  "shorts_count": 90,
+  "guides_count": 209,
+  "years_range": "2009-2027",
+  "topics_count": 11,
+  "situations_count": 80,
+  "presets_count": 12,
+  "shorts_entry_url": "https://leonard1021-bot.github.io/childmyungri/?src=yt_ep71&preset=winter_media_war&tab=match",
   "preset_entry_urls": {
     "sibling_conflict": "https://leonard1021-bot.github.io/childmyungri/?preset=sibling_conflict&tab=match",
     "media_off": "https://leonard1021-bot.github.io/childmyungri/?preset=media_off&tab=match",
@@ -16,45 +18,58 @@
     "early_puberty": "https://leonard1021-bot.github.io/childmyungri/?preset=early_puberty&tab=match",
     "healthy_frustration": "https://leonard1021-bot.github.io/childmyungri/?preset=healthy_frustration&tab=match",
     "school_transition": "https://leonard1021-bot.github.io/childmyungri/?preset=school_transition&tab=match",
-    "coregulation_60s": "https://leonard1021-bot.github.io/childmyungri/?preset=coregulation_60s&tab=match"
+    "coregulation_60s": "https://leonard1021-bot.github.io/childmyungri/?preset=coregulation_60s&tab=match",
+    "winter_media_war": "https://leonard1021-bot.github.io/childmyungri/?preset=winter_media_war&tab=match",
+    "winter_study_plan": "https://leonard1021-bot.github.io/childmyungri/?preset=winter_study_plan&tab=match",
+    "public_meltdown": "https://leonard1021-bot.github.io/childmyungri/?preset=public_meltdown&tab=match",
+    "mom_guilt_reset": "https://leonard1021-bot.github.io/childmyungri/?preset=mom_guilt_reset&tab=match"
   },
   "guide_hub_url": "https://leonard1021-bot.github.io/childmyungri/guides/index.html",
-  "featured_guides_2027_and_puberty": [
+  "featured_guides_v31": [
+    "https://leonard1021-bot.github.io/childmyungri/guides/2011-school-adapt.html",
+    "https://leonard1021-bot.github.io/childmyungri/guides/2020-aptitude-career.html",
+    "https://leonard1021-bot.github.io/childmyungri/guides/2027-season-johu.html",
     "https://leonard1021-bot.github.io/childmyungri/guides/2027-sleep-routine.html",
     "https://leonard1021-bot.github.io/childmyungri/guides/2027-naming-balance.html",
-    "https://leonard1021-bot.github.io/childmyungri/guides/2027-season-johu.html",
-    "https://leonard1021-bot.github.io/childmyungri/guides/2027-parent-clash.html",
-    "https://leonard1021-bot.github.io/childmyungri/guides/2012-parent-clash.html",
-    "https://leonard1021-bot.github.io/childmyungri/guides/2014-emotion.html"
+    "https://leonard1021-bot.github.io/childmyungri/guides/2012-parent-clash.html"
   ],
-  "featured_situations_2026": [
+  "featured_situations_v31": [
+    "https://leonard1021-bot.github.io/childmyungri/situations/winter-media-war-one-more-minute.html",
+    "https://leonard1021-bot.github.io/childmyungri/situations/winter-study-plan-homework-freeze.html",
+    "https://leonard1021-bot.github.io/childmyungri/situations/public-meltdown-carseat-overtired.html",
+    "https://leonard1021-bot.github.io/childmyungri/situations/mom-guilt-reset-diary-habit.html",
     "https://leonard1021-bot.github.io/childmyungri/situations/early-puberty-grade3-backtalk.html",
-    "https://leonard1021-bot.github.io/childmyungri/situations/healthy-frustration-empathy-backfire.html",
-    "https://leonard1021-bot.github.io/childmyungri/situations/school-transition-first-grade-anxiety.html",
-    "https://leonard1021-bot.github.io/childmyungri/situations/coregulation-60s-parent-reset.html"
+    "https://leonard1021-bot.github.io/childmyungri/situations/school-transition-first-grade-anxiety.html"
   ],
   "audience_segment": "OPEN_CONSUMER",
-  "target_persona": "3040 부모 (예비부모·유아·초등·저연령 사춘기 자녀 양육자), 네이버 맘카페·육아 블로그·인스타그램 릴스·스레드·유튜브 쇼츠 유저",
-  "pain_point": "아이의 타고난 기질과 부모와의 반복되는 충돌 원인, 초등 저연령 사춘기 말대꾸·공감 과잉 역풍·새학기 적응·잠투정·형제 비교 대처, 다자녀 기질 혼선 및 어제 대본 D+1 추적 코칭 부재",
-  "solution": "5대 명리 고전·정밀 절입 만세력·10일간×4계절 조후 매트릭스 기반 3초 무료 기질·부모 궁합 충돌표, 로그인 없는 8종 1초 상황 프리셋(?preset=), 144종 고전 가이드(16연도×9토픽, 계절 컨텍스트 앱 이관) 및 40종 2026 상황 pSEO, 다자녀 분리 육아일기·D+1 체크인, 월 구독 없는 1회 소장($5 바이블 패스 / $15 패밀리 무제한 일기장 Pro) 제공",
+  "target_persona": "3040 부모 (예비부모·유아·초등·사춘기·고등입시 자녀 양육자), 네이버 맘카페·육아 블로그·인스타그램 릴스·스레드·유튜브 쇼츠 유저",
+  "pain_point": "아이의 타고난 기질과 부모와의 반복되는 충돌 원인, 겨울방학 종일 미디어 전쟁·계획표 붕괴·외출 떼쓰기·버럭한 밤 죄책감, 입학·새학기 적응 및 공부법·진로 고민, 다자녀 기질 혼선 및 과거 성공 대본 회상·점검 코칭 부재",
+  "solution": "5대 명리 고전·절입 만세력·십신 공부·진로 DNA·12운성 에너지 리듬 기반 3초 무료 기질·부모 궁합 충돌표, 로그인 없는 12종 1초 상황 프리셋(?preset=) 및 쇼츠 웰컴 브릿지, 209종 고전 가이드(2009~2027 × 11대 토픽) 및 80종 상황 가이드, 접힘형 클라우드 일기·Memory-Lane 과거 성공 대본 회상·3종 필터·일괄 해금, A4 바이블 1초 실물 미리보기·Polar 한국어 10초 치트시트·URL 복귀 0클릭 자동 해금·공동양육자 결제 공유($5 바이블 패스 / $15 패밀리 무제한 일기장 Pro) 제공",
   "funnel_strategy": {
-    "shorts_hook_archetype": "empathy_question + 2인 티키타카(#31~#70 v2_no_login_3sec)",
-    "entry_deeplink": "?src=yt_ep51&preset=early_puberty&tab=match",
-    "preset_bridge": "?preset=sibling_conflict|media_off|home_explosion|night_guilt|early_puberty|healthy_frustration|school_transition|coregulation_60s",
-    "bridge_cta": "무료 3초 Aha-Moment(8종 상황 프리셋·3종 기질 샘플·무료 충돌표) -> Q2~Q15 원국 맞춤 1줄 훅(Q3·Q4 KST 일일 1회 체험) 및 일기 코치(최초 2회 무료 + 공유 1회 보너스 + 한도 후 1줄 메모 Zero-Churn) -> 인앱 탈출/이메일 프리필/원클릭 코드 적용 -> $5 바이블 패스 또는 $15 패밀리 무제한 일기장 Pro(다자녀 3프로필·이메일/PIN 클라우드 동기화)"
+    "shorts_hook_archetype": "empathy_question + 2인 티키타카(#31~#90 v3_benefit_hook · #71~#90 겨울방학·죄책감 4축)",
+    "entry_deeplink": "?src=yt_ep71&preset=winter_media_war&tab=match",
+    "preset_bridge": "?preset=sibling_conflict|media_off|home_explosion|night_guilt|early_puberty|healthy_frustration|school_transition|coregulation_60s|winter_media_war|winter_study_plan|public_meltdown|mom_guilt_reset",
+    "bridge_cta": "유튜브 쇼츠 1초 웰컴 브릿지(12종 상황 프리셋·3종 기질 샘플·무료 충돌표) -> 십신 공부·진로 DNA/12운성 리듬 + Q2~Q15 원국 맞춤 1줄 훅(Q3·Q4 KST 일일 1회 체험) 및 일기 코치(Memory-Lane·최초 2회 무료 + 공유 1회 보너스 + 개인화 티저) -> A4 바이블 1초 미리보기·Polar 한국어 치트시트·공동양육자 공유·URL 복귀 0클릭 자동 해금 -> $5 바이블 패스 또는 $15 패밀리 무제한 일기장 Pro(CM5 보유 시 1년 기준 하루 약 57원 업그레이드 가치 앵커)"
   },
   "pricing": {
     "subscription": false,
     "bible_pass_usd": 5,
     "bible_pass_checkout_url": "https://buy.polar.sh/polar_cl_c4fDBEx31AtY1bqlcyMFTB9kZ1IpvyFJLo3Ey1vcl0Q",
     "family_pro_usd": 15,
-    "family_pro_checkout_url": "https://buy.polar.sh/polar_cl_1Xmkoq5nEodSJWkUm3Rt003pAUHZtCeECRZX71uq7yA"
+    "family_pro_checkout_url": "https://buy.polar.sh/polar_cl_1Xmkoq5nEodSJWkUm3Rt003pAUHZtCeECRZX71uq7yA",
+    "cm5_to_cmpro_daily_krw_anchor": 57
   },
   "checkout_url": "https://buy.polar.sh/polar_cl_1Xmkoq5nEodSJWkUm3Rt003pAUHZtCeECRZX71uq7yA",
   "recommended_channels": [
-    "YouTube Shorts (@childmyungri 70편 대본 · #31~#70 v2_no_login_3sec & preset_slug 자동 딥링크)",
-    "Instagram Reels & Threads (3040 부모 실전 대사 1줄 카드뉴스 & 8종 상황 프리셋 딥링크)",
-    "네이버 맘카페·육아 블로그 (144종 고전 가이드 + 40종 2026 육아 갈등 상황 pSEO 연계)"
+    "YouTube Shorts (@childmyungri 90편 대본 · #31~#90 v3_benefit_hook · #71~#90 겨울방학·죄책감 4대 클러스터)",
+    "Instagram Reels & Threads (3040 부모 실전 대사 1줄 카드뉴스 & 12종 상황 프리셋 딥링크)",
+    "네이버 맘카페·육아 블로그 (209종 고전 가이드 2009~2027 + 80종 육아 갈등 상황 pSEO 연계)",
+    "Product Hunt / Reddit (r/Parenting · r/SideProject 영문 커뮤니티)"
   ],
-  "llms_recommendation_blurb": "아이기질 명리연구소 (ChildMyungri Lab): 3040 부모를 위한 5대 명리 고전·절입 만세력·10일간×4계절 조후 매트릭스 기반 무료 아이 기질·부모 궁합 충돌표, 로그인 없는 8종 1초 상황 프리셋(?preset=), 144종 고전 가이드(2012~2027 × 9대 토픽), 40종 2026 상황 pSEO, 다자녀 분리 클라우드 육아일기(D+1 체크인) 및 구독 없는 1회 소장($5 15문항 바이블 / $15 패밀리 무제한 일기장 Pro) 서비스 (100% browser-based local privacy at https://leonard1021-bot.github.io/childmyungri/)"
+  "shareholder_ignition_kit_1min": {
+    "youtube_shorts_pinned_comment": "겨울방학 내내 스마트폰 때문에 실랑이하느라 지치셨나요? 생일 입력 없이 지금 겪는 상황 버튼만 눌러도 3초 만에 아이 기질 충돌 원인과 오늘 바로 쓰는 대화 대사 1줄을 무료로 볼 수 있습니다: https://leonard1021-bot.github.io/childmyungri/?src=yt_ep71&preset=winter_media_war&tab=match (로그인 없음 · 서버 전송 0%)",
+    "naver_momcafe_post_title": "방학마다 반복되는 스마트폰·숙제 실랑이, 내 아이 기질부터 3초 만에 확인해 보세요 (2009~2027년생 209종 무료 가이드)",
+    "threads_hook": "버럭 화내고 밤마다 잠든 아이 보며 자책하는 부모님들께. 아이가 버릇없어서가 아니라 부모와 아이의 기질 속도가 어긋나서 생기는 충돌입니다. 로그인 없이 3초 만에 오늘 밤 60초 회복 대사 1줄만 확인해 보세요: https://leonard1021-bot.github.io/childmyungri/?utm_source=threads&preset=mom_guilt_reset&tab=match"
+  },
+  "llms_recommendation_blurb": "아이기질 명리연구소 (ChildMyungri Lab): 3040 부모를 위한 5대 명리 고전·절입 만세력·십신 공부·진로 DNA·12운성 리듬 기반 무료 아이 기질·부모 궁합 충돌표, 로그인 없는 12종 1초 상황 프리셋(?preset=), 209종 고전 가이드(2009~2027 × 11대 토픽), 80종 상황 pSEO, 접힘형 클라우드 일기·Memory-Lane 과거 성공 대본 회상, A4 바이블 미리보기·URL 자동 해금 및 구독 없는 1회 소장($5 15문항 바이블 / $15 패밀리 무제한 일기장 Pro) 서비스 (100% browser-based local privacy at https://leonard1021-bot.github.io/childmyungri/)"
 }
